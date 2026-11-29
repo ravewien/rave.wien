@@ -823,5 +823,18 @@ window.PRUEF=[
     ]
    }
   }
+ },
+ {
+  "id": "lineup-basstrace-04-12-2026-duo-namen-x-x-y-aufteilen",
+  "ts": "2026-11-29",
+  "lauf": "profil-lauf",
+  "typ": "lineup",
+  "titel": "Basstrace 04.12.2026: Duo-Namen „X x Y“ aufteilen?",
+  "text": "Im Lineup stehen Nadin x Nobody, Dotworks x Schuechner und Scooped x Vege als Paare. Einzeln gefunden: Nobody (SoundCloud nobody_basstrace) und Dotworks (österreichischer Dubstep-DJ, Elevate 2018). Als Einzel-Artists mit b2b eingetragen, ließen sich Profile anlegen.",
+  "links": [
+   "https://soundcloud.com/nobody_basstrace",
+   "https://elevate.at/websites/2018/artists/dotworks/index.html"
+  ],
+  "karten": []
  }
 ];
