@@ -799,5 +799,29 @@ window.PRUEF=[
     "links.ig": "https://www.instagram.com/asmo_deus__/"
    }
   }
+ },
+ {
+  "id": "genre-ev-2027-01-22-semmelweisklinik-open-decks-genres",
+  "ts": "2026-11-29",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres fehlen: Semmelweisklinik Open Decks (22.01.2027)",
+  "text": "Open Decks mit wechselnden DJs, keine Genres angekündigt; abgeleiteter Termin (jeden vierten Freitag). Vorschlag nur als grobe Vermutung.",
+  "links": [
+   "https://ra.co/events/2593224"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-22-semmelweisklinik-open-decks",
+   "title": "Semmelweisklinik Open Decks",
+   "data": {
+    "genres": [
+     "House",
+     "Techno"
+    ]
+   }
+  }
  }
 ];
