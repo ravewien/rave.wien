@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-qualia@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T235900
-DTEND;TZID=Europe/Vienna:20261128T050000
-SUMMARY:Qualia
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Harry Knaypp\, Polo\nVeranstalter: Qualia\nEintritt: 10 € (
- Abendkasse)\n\nClubnacht der Reihe Qualia (Instagram: qualia.series) im 
- Club Lucia in den Gürtelbögen. An den Decks stehen Harry Knaypp und Po
- lo. Die Eventseite nennt keinen Beschreibungstext und keine Genres. Eint
- ritt 10 € an der Abendkasse.\n\nhttps://rave.wien/e/2026-11-27-qualia
-URL:https://rave.wien/e/2026-11-27-qualia
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-stefanitanz@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T230000
@@ -54,5 +40,19 @@ DESCRIPTION:CJ Bambi\, Franjazzco\, Harry Knaypp\nVeranstalter: Wohnzimme
  en werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps:/
  /rave.wien/e/2026-12-26-stefanitanz
 URL:https://rave.wien/e/2026-12-26-stefanitanz
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-qualia@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T235900
+DTEND;TZID=Europe/Vienna:20261128T050000
+SUMMARY:Qualia
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Harry Knaypp\, Polo\nVeranstalter: Qualia\nEintritt: 10 € (
+ Abendkasse)\n\nClubnacht der Reihe Qualia (Instagram: qualia.series) im 
+ Club Lucia in den Gürtelbögen. An den Decks stehen Harry Knaypp und Po
+ lo. Die Eventseite nennt keinen Beschreibungstext und keine Genres. Eint
+ ritt 10 € an der Abendkasse.\n\nhttps://rave.wien/e/2026-11-27-qualia
+URL:https://rave.wien/e/2026-11-27-qualia
 END:VEVENT
 END:VCALENDAR

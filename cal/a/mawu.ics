@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-awsm-skyscraper-edition-extra-date@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T050000
-SUMMARY:AWSM. Skyscraper Edition (Extra Date)
-LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
-DESCRIPTION:MAWU\, Benjay\nVeranstalter: AWSM\nEintritt: 40 € (letzte P
- reisstufe\, zzgl. Tickethead-Gebühr\; günstigere Stufen ausverkauft)\n
- \nZusatztermin der ausverkauften AWSM. Skyscraper Edition vom 28.11.: Ro
- oftop-Party in der Altia Skybar im 58. Stock des DC Tower mit Afro House
-  und Melodic House\, 23:00–05:00. Laut RA spielt MAWU\; die AWSM-Websi
- te nennt für den Zusatztermin noch kein Lineup. Stand 25.11. sind die S
- tufen zu 20\, 25 und 30 € ausverkauft\, es gibt nur noch die letzte St
- ufe zu 40 € zzgl. Gebühr\, ausschließlich über Tickethead. Ab 19 mi
- t Ausweis\, Dresscode classy/smart.\n\nhttps://rave.wien/e/2026-11-27-aw
- sm-skyscraper-edition-extra-date
-URL:https://rave.wien/e/2026-11-27-awsm-skyscraper-edition-extra-date
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-awsm-skyscraper-edition@rave.wien
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Vienna:20261128T230000
@@ -98,5 +79,24 @@ DESCRIPTION:MAWU\nVeranstalter: AWSM\nEintritt: 15 € (zzgl. Tickethead-
  02\; die erste S40 zurück fährt um 04:33.\n\nhttps://rave.wien/e/2026-
  11-14-awsm-leopoldi-afterparty
 URL:https://rave.wien/e/2026-11-14-awsm-leopoldi-afterparty
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-awsm-skyscraper-edition-extra-date@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T050000
+SUMMARY:AWSM. Skyscraper Edition (Extra Date)
+LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
+DESCRIPTION:MAWU\, Benjay\nVeranstalter: AWSM\nEintritt: 40 € (letzte P
+ reisstufe\, zzgl. Tickethead-Gebühr\; günstigere Stufen ausverkauft)\n
+ \nZusatztermin der ausverkauften AWSM. Skyscraper Edition vom 28.11.: Ro
+ oftop-Party in der Altia Skybar im 58. Stock des DC Tower mit Afro House
+  und Melodic House\, 23:00–05:00. Laut RA spielt MAWU\; die AWSM-Websi
+ te nennt für den Zusatztermin noch kein Lineup. Stand 25.11. sind die S
+ tufen zu 20\, 25 und 30 € ausverkauft\, es gibt nur noch die letzte St
+ ufe zu 40 € zzgl. Gebühr\, ausschließlich über Tickethead. Ab 19 mi
+ t Ausweis\, Dresscode classy/smart.\n\nhttps://rave.wien/e/2026-11-27-aw
+ sm-skyscraper-edition-extra-date
+URL:https://rave.wien/e/2026-11-27-awsm-skyscraper-edition-extra-date
 END:VEVENT
 END:VCALENDAR

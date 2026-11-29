@@ -26,31 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-flashback-w-thomas-schumacher-techno-classics@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Flashback w/ Thomas Schumacher – Techno Classics
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Thomas Schumacher\, Joro & Joabo\, Rokis\, Tom Sno
- w\, MC Mars\, MC Spot\nKitchen: Martin Oelz\, Peter Pan\, Romen Est Omen
- \, Hanneken\, PA_olo\nVeranstalter: Flashback\, FactX\nEintritt: ab 16 
- €\n\nAusgabe der Techno-Classics-Reihe Flashback (mit FactX) in der Gr
- elle Forelle von 23:00 bis 06:00. Headliner ist der deutsche DJ und Prod
- uzent Thomas Schumacher\, der unter dem Alias Elektrochemie LK mit „Sc
- hall“ einen Charterfolg hatte\, 1998 sein erstes Label Spiel-Zeug Scha
- llplatten gründete\, in den 1990ern bei Bush unter Vertrag war und heut
- e sein Label Electric Ballroom betreibt. Auf dem Mainfloor spielen auße
- rdem Joro & Joabo\, Rokis und Tom Snow\, begleitet von MC Mars und MC Sp
- ot\; in der Kitchen legen Martin Oelz\, Peter Pan\, Romen Est Omen\, Han
- neken und PA_olo auf. Musikalisch geht es um Techno\, Acid und Trance. T
- ickets ab 16 € über ticket.io\; RA nennt 18+\, die Hausregel der Loca
- tion ist 21+.\n\nhttps://rave.wien/e/2026-11-27-flashback-w-thomas-schum
- acher-techno-classics
-URL:https://rave.wien/e/2026-11-27-flashback-w-thomas-schumacher-techno-c
- lassics
-END:VEVENT
-BEGIN:VEVENT
 UID:2024-05-31-flashback-techno-classics-grelle-forelle@rave.wien
 DTSTAMP:20240531T000000Z
 DTSTART;TZID=Europe/Vienna:20240531T230000
@@ -233,5 +208,30 @@ DESCRIPTION:Joro & Joabo\, Tom Snow\, Rokis\, Martin Oelz\, Peter Pan\, M
  no-classics-summer-edition
 URL:https://rave.wien/e/2026-08-29-flashback-techno-classics-summer-editi
  on
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-flashback-w-thomas-schumacher-techno-classics@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Flashback w/ Thomas Schumacher – Techno Classics
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Thomas Schumacher\, Joro & Joabo\, Rokis\, Tom Snow\, MC Mars
+ \, MC Spot\, Martin Oelz\, Peter Pan\, Romen Est Omen\, Hanneken\, PA_ol
+ o\nVeranstalter: Flashback\, FactX\nEintritt: ab 16 €\n\nAusgabe der T
+ echno-Classics-Reihe Flashback (mit FactX) in der Grelle Forelle von 23:
+ 00 bis 06:00. Headliner ist der deutsche DJ und Produzent Thomas Schumac
+ her\, der unter dem Alias Elektrochemie LK mit „Schall“ einen Charte
+ rfolg hatte\, 1998 sein erstes Label Spiel-Zeug Schallplatten gründete\
+ , in den 1990ern bei Bush unter Vertrag war und heute sein Label Electri
+ c Ballroom betreibt. Auf dem Mainfloor spielen außerdem Joro & Joabo\, 
+ Rokis und Tom Snow\, begleitet von MC Mars und MC Spot\; in der Kitchen 
+ legen Martin Oelz\, Peter Pan\, Romen Est Omen\, Hanneken und PA_olo auf
+ . Musikalisch geht es um Techno\, Acid und Trance. Tickets ab 16 € üb
+ er ticket.io\; RA nennt 18+\, die Hausregel der Location ist 21+.\n\nhtt
+ ps://rave.wien/e/2026-11-27-flashback-w-thomas-schumacher-techno-classic
+ s
+URL:https://rave.wien/e/2026-11-27-flashback-w-thomas-schumacher-techno-c
+ lassics
 END:VEVENT
 END:VCALENDAR

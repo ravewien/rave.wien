@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-like-minded@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Like Minded.
-LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
-DESCRIPTION:Tomasz Guiddo\, Flo Førg\, B.visible\n\nClubnacht „Like Mi
- nded.“ im Celeste von 22:00 bis 06:00 mit den DJs Tomasz Guiddo\, Flo 
- Førg und B.visible. Preis\, Genres und Flyer nennt das Celeste nicht.\n
- \nhttps://rave.wien/e/2026-11-27-like-minded
-URL:https://rave.wien/e/2026-11-27-like-minded
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-kalte-das-celeste-wird-12-1-25@rave.wien
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Vienna:20261128T220000
@@ -707,5 +694,18 @@ DESCRIPTION:STAATSEINDE\, IVUR\, ha:kuzaa\, missantroop\, _ra_di_aa_ti_on
  geben\; das Celeste verlinkt dazu nur einen Instagram-Beitrag.\n\nhttps:
  //rave.wien/e/2026-11-21-hosted-by-the-zound-partisans
 URL:https://rave.wien/e/2026-11-21-hosted-by-the-zound-partisans
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-like-minded@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Like Minded.
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Tomasz Guiddo\, Flo Førg\, B.visible\n\nClubnacht „Like Mi
+ nded.“ im Celeste von 22:00 bis 06:00 mit den DJs Tomasz Guiddo\, Flo 
+ Førg und B.visible. Preis\, Genres und Flyer nennt das Celeste nicht.\n
+ \nhttps://rave.wien/e/2026-11-27-like-minded
+URL:https://rave.wien/e/2026-11-27-like-minded
 END:VEVENT
 END:VCALENDAR

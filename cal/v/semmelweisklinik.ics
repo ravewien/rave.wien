@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-semmelweisklinik-open-decks@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T200000
-DTEND;TZID=Europe/Vienna:20261128T010000
-SUMMARY:Semmelweisklinik Open Decks
-LOCATION:Semmelweisklinik\, Hockegasse 37\, 1180 Wien
-DESCRIPTION:Geztek\, YERO\, gomph0\n\nOpen-Decks-Abend in der Semmelweisk
- linik (ehemalige Klinik in Währing\, heute Kultur- und Atelierhaus) –
-  laut Ankündigung der letzte des Jahres. Stundenslots von 20:00 bis 01:
- 00: 22:00 Geztek\, 23:00 YERO\, 00:00 gomph0\; die Slots um 20:00 und 21
- :00 waren zuletzt noch frei. Open Decks gibt es jeden vierten Freitag im
-  Monat\; anmelden bis zum Mittwoch davor per E-Mail an opendecks@semmelw
- eisklinik.at (Genre und Social-Media-Account angeben\, B2B und kürzere 
- Sets möglich). Ein Gratisgetränk pro DJ. Equipment: Pioneer XDJ-RX\, D
- enon Prime Go als Ersatz – Tracks auf FAT32-USB-Stick (WAV/MP3/AAC/AIF
- F\, in Rekordbox analysiert).\n\nhttps://rave.wien/e/2026-11-27-semmelwe
- isklinik-open-decks
-URL:https://rave.wien/e/2026-11-27-semmelweisklinik-open-decks
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-22-semmelweisklinik-open-decks@rave.wien
 DTSTAMP:20270122T000000Z
 DTSTART;TZID=Europe/Vienna:20270122T200000
@@ -72,5 +52,25 @@ DESCRIPTION:T-Krush\, Findus\, Joy Resistance\, Djsus\, Blue Rose\n\nOpen
  ndus 21–22\, Joy Resistance 22–23\, Djsus 23–24\, Blue Rose 0–1 
  Uhr.\n\nhttps://rave.wien/e/2026-10-23-open-decks-night
 URL:https://rave.wien/e/2026-10-23-open-decks-night
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-semmelweisklinik-open-decks@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T200000
+DTEND;TZID=Europe/Vienna:20261128T010000
+SUMMARY:Semmelweisklinik Open Decks
+LOCATION:Semmelweisklinik\, Hockegasse 37\, 1180 Wien
+DESCRIPTION:Geztek\, YERO\, gomph0\n\nOpen-Decks-Abend in der Semmelweisk
+ linik (ehemalige Klinik in Währing\, heute Kultur- und Atelierhaus) –
+  laut Ankündigung der letzte des Jahres. Stundenslots von 20:00 bis 01:
+ 00: 22:00 Geztek\, 23:00 YERO\, 00:00 gomph0\; die Slots um 20:00 und 21
+ :00 waren zuletzt noch frei. Open Decks gibt es jeden vierten Freitag im
+  Monat\; anmelden bis zum Mittwoch davor per E-Mail an opendecks@semmelw
+ eisklinik.at (Genre und Social-Media-Account angeben\, B2B und kürzere 
+ Sets möglich). Ein Gratisgetränk pro DJ. Equipment: Pioneer XDJ-RX\, D
+ enon Prime Go als Ersatz – Tracks auf FAT32-USB-Stick (WAV/MP3/AAC/AIF
+ F\, in Rekordbox analysiert).\n\nhttps://rave.wien/e/2026-11-27-semmelwe
+ isklinik-open-decks
+URL:https://rave.wien/e/2026-11-27-semmelweisklinik-open-decks
 END:VEVENT
 END:VCALENDAR

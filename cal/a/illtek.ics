@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-20-jahre-cpe@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T030000
-SUMMARY:20 Jahre CPE
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:WONKA CTK\, MANY MAMMUT\, Illtek\, CPE Crew & Friends\nVerans
- talter: CPE\nEintritt: 15 €\n\nDie CPE-Crew feiert ihr 20-jähriges Be
- stehen unter dem Motto „Wir haben noch lange nicht genug!“ im Club E
- xil in Vösendorf (Marktstraße 13) – 20 Jahre Freundschaft\, Wahnsinn
-  und gemeinsame Leidenschaft. Versprochen wird eine laute\, intensive Na
- cht mit alten Geschichten und Leuten\, die von Anfang an dabei waren\, 
- „eine Nacht wie damals 2006“. Auf allen Floors spielen WONKA CTK\, M
- ANY MAMMUT\, Illtek sowie die CPE Crew & Friends – „All Floors and a
- ll Minds Open“. Tickets kosten 15 € über ticket.io.\n\nhttps://rave
- .wien/e/2026-11-27-20-jahre-cpe
-URL:https://rave.wien/e/2026-11-27-20-jahre-cpe
-END:VEVENT
-BEGIN:VEVENT
 UID:2024-09-07-sin-x-uberdruck-soundsystem-w-gehlektek-blazin-bo@rave.wien
 DTSTAMP:20240907T000000Z
 DTSTART;VALUE=DATE:20240907
@@ -70,5 +51,24 @@ DESCRIPTION:Bushman\, Mazatek\, Illtek\, Optimatek\nVeranstalter: Step to
  ek-illtek-optima
 URL:https://rave.wien/e/2024-12-28-step-to-tek-xl-with-bushman-mazatek-il
  ltek-optima
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-20-jahre-cpe@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T030000
+SUMMARY:20 Jahre CPE
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:WONKA CTK\, MANY MAMMUT\, Illtek\, CPE Crew & Friends\nVerans
+ talter: CPE\nEintritt: 15 €\n\nDie CPE-Crew feiert ihr 20-jähriges Be
+ stehen unter dem Motto „Wir haben noch lange nicht genug!“ im Club E
+ xil in Vösendorf (Marktstraße 13) – 20 Jahre Freundschaft\, Wahnsinn
+  und gemeinsame Leidenschaft. Versprochen wird eine laute\, intensive Na
+ cht mit alten Geschichten und Leuten\, die von Anfang an dabei waren\, 
+ „eine Nacht wie damals 2006“. Auf allen Floors spielen WONKA CTK\, M
+ ANY MAMMUT\, Illtek sowie die CPE Crew & Friends – „All Floors and a
+ ll Minds Open“. Tickets kosten 15 € über ticket.io.\n\nhttps://rave
+ .wien/e/2026-11-27-20-jahre-cpe
+URL:https://rave.wien/e/2026-11-27-20-jahre-cpe
 END:VEVENT
 END:VCALENDAR

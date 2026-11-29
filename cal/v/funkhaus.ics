@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-cafe-disko-x-firlefunk@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T050000
-SUMMARY:Cafe Disko x Firlefunk
-LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Diskohengst\, Mickey Gee\, Elasoul\, Floreal\, Felix Wolfs\nV
- eranstalter: Firlefunk\nEintritt: 15 €\n\nDisko und Firlefunk tun sich
-  zusammen und holen Diskohengst alias Shacke One aus Berlin zurück nach
-  Wien – die letzte gemeinsame Nacht soll so heiß gewesen sein\, dass 
- „die Decke geschwitzt“ hat\, daher geht es diesmal in den größeren
-  Raum des Funkhauses. Neben Diskohengst legen Mickey Gee\, Elasoul\, Flo
- real und Felix Wolfs Disco\, Funk und Soul auf. Das Motto: in Bewegung b
- leiben\, den Kopf in die Musik stecken und selbstbewusst tanzen. 22:00
- –05:00\, Eintritt 15 €\, ab 18\; Poster von Coletta.\n\nhttps://rave
- .wien/e/2026-11-27-cafe-disko-x-firlefunk
-URL:https://rave.wien/e/2026-11-27-cafe-disko-x-firlefunk
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-apartment-acht-birthday-rave@rave.wien
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Vienna:20261128T220000
@@ -340,5 +321,24 @@ DESCRIPTION:Reeno Reluv\, dr.schick\, ooku.\, DJ Soup\nVeranstalter: shar
  luv und DJ Soup.\n\nhttps://rave.wien/e/2026-11-25-shared-frequencies-li
  stening-session
 URL:https://rave.wien/e/2026-11-25-shared-frequencies-listening-session
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-cafe-disko-x-firlefunk@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T050000
+SUMMARY:Cafe Disko x Firlefunk
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Diskohengst\, Mickey Gee\, Elasoul\, Floreal\, Felix Wolfs\nV
+ eranstalter: Firlefunk\nEintritt: 15 €\n\nDisko und Firlefunk tun sich
+  zusammen und holen Diskohengst alias Shacke One aus Berlin zurück nach
+  Wien – die letzte gemeinsame Nacht soll so heiß gewesen sein\, dass 
+ „die Decke geschwitzt“ hat\, daher geht es diesmal in den größeren
+  Raum des Funkhauses. Neben Diskohengst legen Mickey Gee\, Elasoul\, Flo
+ real und Felix Wolfs Disco\, Funk und Soul auf. Das Motto: in Bewegung b
+ leiben\, den Kopf in die Musik stecken und selbstbewusst tanzen. 22:00
+ –05:00\, Eintritt 15 €\, ab 18\; Poster von Coletta.\n\nhttps://rave
+ .wien/e/2026-11-27-cafe-disko-x-firlefunk
+URL:https://rave.wien/e/2026-11-27-cafe-disko-x-firlefunk
 END:VEVENT
 END:VCALENDAR

@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-dj-wifi-presents-hotspot@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T180000
-DTEND;TZID=Europe/Vienna:20261127T230000
-SUMMARY:DJ WIFI presents HOTSPOT
-LOCATION:Wiener Würstelstand Spittelau\, U-Bahn-Station Spittelau\, 1090
-  Wien
-DESCRIPTION:Dj Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick\, Aleta\n\n„HOT
- SPOT“ ist ein Abend von DJ Wifi & Friends am Wiener Würstelstand bei 
- der U4-Station Spittelau – einem Bio-Würstelstand\, an dem regelmäß
- ig DJs auflegen (Reihe „Auflegerei“). Laut Eventprogramm des Würste
- lstands spielen DJ Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick und Aleta. B
- eginn 18:00\; Preis und Ende sind nicht angegeben.\n\nhttps://rave.wien/
- e/2026-11-27-dj-wifi-presents-hotspot
-URL:https://rave.wien/e/2026-11-27-dj-wifi-presents-hotspot
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-soundlabs-am-wurstelstand@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T180000
@@ -91,5 +74,22 @@ DESCRIPTION:Martin_Van_Vienna\, Revax\nEintritt frei / free entry\n\nDrum
  nacht. Eintritt frei.\n\nhttps://rave.wien/e/2026-10-30-drum-bass-am-wur
  stelstand
 URL:https://rave.wien/e/2026-10-30-drum-bass-am-wurstelstand
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-dj-wifi-presents-hotspot@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T180000
+DTEND;TZID=Europe/Vienna:20261127T230000
+SUMMARY:DJ WIFI presents HOTSPOT
+LOCATION:Wiener Würstelstand Spittelau\, U-Bahn-Station Spittelau\, 1090
+  Wien
+DESCRIPTION:Dj Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick\, Aleta\n\n„HOT
+ SPOT“ ist ein Abend von DJ Wifi & Friends am Wiener Würstelstand bei 
+ der U4-Station Spittelau – einem Bio-Würstelstand\, an dem regelmäß
+ ig DJs auflegen (Reihe „Auflegerei“). Laut Eventprogramm des Würste
+ lstands spielen DJ Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick und Aleta. B
+ eginn 18:00\; Preis und Ende sind nicht angegeben.\n\nhttps://rave.wien/
+ e/2026-11-27-dj-wifi-presents-hotspot
+URL:https://rave.wien/e/2026-11-27-dj-wifi-presents-hotspot
 END:VEVENT
 END:VCALENDAR

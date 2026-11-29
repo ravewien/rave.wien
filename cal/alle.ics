@@ -26,370 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-dj-wifi-presents-hotspot@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T180000
-DTEND;TZID=Europe/Vienna:20261127T230000
-SUMMARY:DJ WIFI presents HOTSPOT
-LOCATION:Wiener Würstelstand Spittelau\, U-Bahn-Station Spittelau\, 1090
-  Wien
-DESCRIPTION:Dj Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick\, Aleta\n\n„HOT
- SPOT“ ist ein Abend von DJ Wifi & Friends am Wiener Würstelstand bei 
- der U4-Station Spittelau – einem Bio-Würstelstand\, an dem regelmäß
- ig DJs auflegen (Reihe „Auflegerei“). Laut Eventprogramm des Würste
- lstands spielen DJ Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick und Aleta. B
- eginn 18:00\; Preis und Ende sind nicht angegeben.\n\nhttps://rave.wien/
- e/2026-11-27-dj-wifi-presents-hotspot
-URL:https://rave.wien/e/2026-11-27-dj-wifi-presents-hotspot
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-semmelweisklinik-open-decks@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T200000
-DTEND;TZID=Europe/Vienna:20261128T010000
-SUMMARY:Semmelweisklinik Open Decks
-LOCATION:Semmelweisklinik\, Hockegasse 37\, 1180 Wien
-DESCRIPTION:Geztek\, YERO\, gomph0\n\nOpen-Decks-Abend in der Semmelweisk
- linik (ehemalige Klinik in Währing\, heute Kultur- und Atelierhaus) –
-  laut Ankündigung der letzte des Jahres. Stundenslots von 20:00 bis 01:
- 00: 22:00 Geztek\, 23:00 YERO\, 00:00 gomph0\; die Slots um 20:00 und 21
- :00 waren zuletzt noch frei. Open Decks gibt es jeden vierten Freitag im
-  Monat\; anmelden bis zum Mittwoch davor per E-Mail an opendecks@semmelw
- eisklinik.at (Genre und Social-Media-Account angeben\, B2B und kürzere 
- Sets möglich). Ein Gratisgetränk pro DJ. Equipment: Pioneer XDJ-RX\, D
- enon Prime Go als Ersatz – Tracks auf FAT32-USB-Stick (WAV/MP3/AAC/AIF
- F\, in Rekordbox analysiert).\n\nhttps://rave.wien/e/2026-11-27-semmelwe
- isklinik-open-decks
-URL:https://rave.wien/e/2026-11-27-semmelweisklinik-open-decks
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-funk-to-bass@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T210000
-DTEND;TZID=Europe/Vienna:20261128T020000
-SUMMARY:Funk to Bass
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:\nClubnacht „Funk to Bass“ im Kramladen ab 21 Uhr\, laut 
- Techno Airlines und Resident Advisor. Der Titel verspricht einen Bogen v
- on Funk bis zu Bass-Musik\; Line-up\, Preis und Ende sind nicht veröffe
- ntlicht.\n\nhttps://rave.wien/e/2026-11-27-funk-to-bass
-URL:https://rave.wien/e/2026-11-27-funk-to-bass
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-20-jahre-cpe@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T030000
-SUMMARY:20 Jahre CPE
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:WONKA CTK\, MANY MAMMUT\, Illtek\, CPE Crew & Friends\nVerans
- talter: CPE\nEintritt: 15 €\n\nDie CPE-Crew feiert ihr 20-jähriges Be
- stehen unter dem Motto „Wir haben noch lange nicht genug!“ im Club E
- xil in Vösendorf (Marktstraße 13) – 20 Jahre Freundschaft\, Wahnsinn
-  und gemeinsame Leidenschaft. Versprochen wird eine laute\, intensive Na
- cht mit alten Geschichten und Leuten\, die von Anfang an dabei waren\, 
- „eine Nacht wie damals 2006“. Auf allen Floors spielen WONKA CTK\, M
- ANY MAMMUT\, Illtek sowie die CPE Crew & Friends – „All Floors and a
- ll Minds Open“. Tickets kosten 15 € über ticket.io.\n\nhttps://rave
- .wien/e/2026-11-27-20-jahre-cpe
-URL:https://rave.wien/e/2026-11-27-20-jahre-cpe
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-luv-affair@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T030000
-SUMMARY:Luv Affair
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Schmorrn\, Diego\, Clarky\, K8\, Lim Banda\, BenBorn\, Lev\, 
- Ernsthaft Lieb\, JP Bechamel\, Franjazzco\nVeranstalter: Luv Affair\nEin
- tritt: 15 € (bis 00:00) / 20 € (ab 00:00)\, nur Abendkasse\n\nLuv Af
- fair feiert im FLUCC das siebenjährige Bestehen der Reihe – unter dem
-  Motto „The 7 Year Itch – Das verflixte 7. Jahr“\, auf Wanne und D
- eck ab 22 Uhr. Laut Veranstalter stehen sieben Jahre Musik\, Freundschaf
- ten\, lange Nächte und „beautiful chaos“ im Mittelpunkt – „Stil
- l in Luv. Still figuring it out.“ Es spielen Schmorrn (live)\, Diego\,
-  Clarky & K8\, Lim Banda & BenBorn\, Lev\, Ernsthaft Lieb sowie JP Becha
- mel & Franjazzco. Eintritt 15 € bis Mitternacht\, danach 20 €\, nur 
- Abendkasse.\n\nhttps://rave.wien/e/2026-11-27-luv-affair
-URL:https://rave.wien/e/2026-11-27-luv-affair
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-access-another-atmosphere-w-cosmic-gate-ruben-de@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Access Another Atmosphere w/ Cosmic Gate & Ruben de Ronde
-LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
-DESCRIPTION:Main Floor: Cosmic Gate\, Ruben de Ronde\, DJ Observer\nPsytr
- ance Floor: Alezzaro\nVeranstalter: Triple A Events\nEintritt: 19 €\n\
- nTriple A Events lädt mit Access Another Atmosphere zu einer Trance-Nac
- ht in den Prater DOME. Am Main Floor spielen das deutsche Trance-Duo Cos
- mic Gate (Armada\, Black Hole\, Wake Your Mind) und der niederländische
-  Trance-DJ und -Produzent Ruben de Ronde\, ergänzt durch DJ Observer. E
- in eigener Psytrance Floor ist mit DJ Alezzaro besetzt. Die Nacht läuft
-  von 22:00 bis 06:00 Uhr\, Einlass ab 18 Jahren.\n\nhttps://rave.wien/e/
- 2026-11-27-access-another-atmosphere-w-cosmic-gate-ruben-de
-URL:https://rave.wien/e/2026-11-27-access-another-atmosphere-w-cosmic-gat
- e-ruben-de
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-like-minded@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Like Minded.
-LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
-DESCRIPTION:Tomasz Guiddo\, Flo Førg\, B.visible\n\nClubnacht „Like Mi
- nded.“ im Celeste von 22:00 bis 06:00 mit den DJs Tomasz Guiddo\, Flo 
- Førg und B.visible. Preis\, Genres und Flyer nennt das Celeste nicht.\n
- \nhttps://rave.wien/e/2026-11-27-like-minded
-URL:https://rave.wien/e/2026-11-27-like-minded
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-cafe-disko-x-firlefunk@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T050000
-SUMMARY:Cafe Disko x Firlefunk
-LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Diskohengst\, Mickey Gee\, Elasoul\, Floreal\, Felix Wolfs\nV
- eranstalter: Firlefunk\nEintritt: 15 €\n\nDisko und Firlefunk tun sich
-  zusammen und holen Diskohengst alias Shacke One aus Berlin zurück nach
-  Wien – die letzte gemeinsame Nacht soll so heiß gewesen sein\, dass 
- „die Decke geschwitzt“ hat\, daher geht es diesmal in den größeren
-  Raum des Funkhauses. Neben Diskohengst legen Mickey Gee\, Elasoul\, Flo
- real und Felix Wolfs Disco\, Funk und Soul auf. Das Motto: in Bewegung b
- leiben\, den Kopf in die Musik stecken und selbstbewusst tanzen. 22:00
- –05:00\, Eintritt 15 €\, ab 18\; Poster von Coletta.\n\nhttps://rave
- .wien/e/2026-11-27-cafe-disko-x-firlefunk
-URL:https://rave.wien/e/2026-11-27-cafe-disko-x-firlefunk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-cyclic-existence@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T040000
-SUMMARY:Cyclic Existence
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:ISI\, Hastad\, PJPJPJ\nVeranstalter: Cyclic Existence\n\nDie 
- Reihe Cyclic Existence\, zuletzt mit deeperen House-Nächten im SASS unt
- erwegs\, kehrt ins Tagada in Ottakring zurück. Laut Freytag spielen ISI
- \, Hastad und PJPJPJ (Housetiere-Kollektiv) von 22 bis 4 Uhr. Eintritt u
- nd Ticketinfos sind nicht angegeben.\n\nhttps://rave.wien/e/2026-11-27-c
- yclic-existence
-URL:https://rave.wien/e/2026-11-27-cyclic-existence
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-flashback-w-thomas-schumacher-techno-classics@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Flashback w/ Thomas Schumacher – Techno Classics
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Thomas Schumacher\, Joro & Joabo\, Rokis\, Tom Sno
- w\, MC Mars\, MC Spot\nKitchen: Martin Oelz\, Peter Pan\, Romen Est Omen
- \, Hanneken\, PA_olo\nVeranstalter: Flashback\, FactX\nEintritt: ab 16 
- €\n\nAusgabe der Techno-Classics-Reihe Flashback (mit FactX) in der Gr
- elle Forelle von 23:00 bis 06:00. Headliner ist der deutsche DJ und Prod
- uzent Thomas Schumacher\, der unter dem Alias Elektrochemie LK mit „Sc
- hall“ einen Charterfolg hatte\, 1998 sein erstes Label Spiel-Zeug Scha
- llplatten gründete\, in den 1990ern bei Bush unter Vertrag war und heut
- e sein Label Electric Ballroom betreibt. Auf dem Mainfloor spielen auße
- rdem Joro & Joabo\, Rokis und Tom Snow\, begleitet von MC Mars und MC Sp
- ot\; in der Kitchen legen Martin Oelz\, Peter Pan\, Romen Est Omen\, Han
- neken und PA_olo auf. Musikalisch geht es um Techno\, Acid und Trance. T
- ickets ab 16 € über ticket.io\; RA nennt 18+\, die Hausregel der Loca
- tion ist 21+.\n\nhttps://rave.wien/e/2026-11-27-flashback-w-thomas-schum
- acher-techno-classics
-URL:https://rave.wien/e/2026-11-27-flashback-w-thomas-schumacher-techno-c
- lassics
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-party-modern-prst-station-rose@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Party Modern × PRST: Station Rose
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Stipo\, Station Rose\, Konman\, Julia Goldfarb\nVeranstalter:
-  Wien Modern\nEintritt: €12–15 (€5 mit Festivalpass)\n\nParty Mode
- rn ist die Clubnacht des Festivals Wien Modern\, die heuer gemeinsam mit
-  dem PRST (Club Praterstraße) stattfindet. Laut Festivalkalender läuft
-  sie von 23 Uhr bis ca. 6 Uhr\, der Club ist barrierefrei. Im Mittelpunk
- t steht Station Rose: Das Wiener Duo aus Elisa Rose und Gary Danner wurd
- e 1988 gegründet\, verbindet Techno mit digitaler Medienkunst und audio
- visuellen Arbeiten und gilt als Pionier der digitalen Kunst in Österrei
- ch. Ebenfalls angekündigt ist „Gunafa Clubbing // Nature Is Cool AI 1
- 126 (UA)“. An den Decks stehen außerdem Stipo\, Konman und Julia Gold
- farb.\n\nhttps://rave.wien/e/2026-11-27-party-modern-prst-station-rose
-URL:https://rave.wien/e/2026-11-27-party-modern-prst-station-rose
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-resident-night-golpe-detoxx@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Resident Night: GOLPE // DETOXX
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Main Floor: DETOXX\, Golpe\, Dj Wifi\nLuster Floor: Kingsmo\,
-  NIKLIST\, Arman Shadow\, Rantom\nVeranstalter: AUDIO303\nEintritt: 12
- –20 €\n\nResident Night im Werk mit den Residents DETOXX und Golpe\,
-  die gemeinsam mit DJ Wifi den Main Floor bespielen. Auf dem Luster Floo
- r legen Kingsmo\, NIKLIST\, Arman Shadow und Rantom auf. Musikalisch ste
- hen laut Ankündigung Schranz\, Hardtechno und Bounce im Mittelpunkt\; d
- ie Visuals kommen von itscatherines. Die Nacht läuft von 23 bis 6 Uhr\,
-  Einlass ab 18\, Tickets kosten 12–20 €. Das Werk weist unter dem Mo
- tto „Respect the Club“ darauf hin\, dass Sexismus\, Rassismus\, Homo
- phobie und Transphobie keinen Platz haben.\n\nhttps://rave.wien/e/2026-1
- 1-27-resident-night-golpe-detoxx
-URL:https://rave.wien/e/2026-11-27-resident-night-golpe-detoxx
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-bassbussi-allstars-3-years-anniversary@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Bassbussi Allstars – 3 Years Anniversary
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:Oben: Andrew Ahmed\, Sluzy\, PartyPauli\, maro\, Arman Shadow
- \, Leanne\nUnten: Ave Maria\, Christella\, WO.IZZY\, DJ Parkverbot\, Asc
- henbrenner\, Zeq\, Anatol\, Pinklotion\nVeranstalter: Bassbussi\nEintrit
- t: 11 €\n\nBassbussi feiert den dritten Geburtstag im The Loft mit ein
- em „BB-Allstars B2B Special“: drei Jahre Bass\, Nächte am Dancefloo
- r und gemeinsame Erinnerungen. Oben spielen Andrew Ahmed b2b Sluzy\, Par
- tyPauli b2b Maro und Arman Shadow b2b Leanne\, unten Ave Maria b2b Chris
- tella\, WO.IZZY b2b DJ Parkverbot\, Aschenbrenner b2b Zeq und Anatol b2b
-  Pinklotion – alle Sets als B2B. Start 23:00\, Eintritt 15 €. Set-Ze
- iten\, Ende und Mindestalter nennt die Location nicht.\n\nhttps://rave.w
- ien/e/2026-11-27-bassbussi-allstars-3-years-anniversary
-URL:https://rave.wien/e/2026-11-27-bassbussi-allstars-3-years-anniversary
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-awsm-skyscraper-edition-extra-date@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T050000
-SUMMARY:AWSM. Skyscraper Edition (Extra Date)
-LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
-DESCRIPTION:MAWU\, Benjay\nVeranstalter: AWSM\nEintritt: 40 € (letzte P
- reisstufe\, zzgl. Tickethead-Gebühr\; günstigere Stufen ausverkauft)\n
- \nZusatztermin der ausverkauften AWSM. Skyscraper Edition vom 28.11.: Ro
- oftop-Party in der Altia Skybar im 58. Stock des DC Tower mit Afro House
-  und Melodic House\, 23:00–05:00. Laut RA spielt MAWU\; die AWSM-Websi
- te nennt für den Zusatztermin noch kein Lineup. Stand 25.11. sind die S
- tufen zu 20\, 25 und 30 € ausverkauft\, es gibt nur noch die letzte St
- ufe zu 40 € zzgl. Gebühr\, ausschließlich über Tickethead. Ab 19 mi
- t Ausweis\, Dresscode classy/smart.\n\nhttps://rave.wien/e/2026-11-27-aw
- sm-skyscraper-edition-extra-date
-URL:https://rave.wien/e/2026-11-27-awsm-skyscraper-edition-extra-date
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-vivid-frieden-liebe@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Vivid – Frieden & Liebe
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Alice\, Stefan Hofer\, Clem Vital\nVeranstalter: Frieden & Li
- ebe\nEintritt: 10–15 €\n\nVivid\, präsentiert von Frieden & Liebe\,
-  im SASS Music Club von 23 bis 6 Uhr. Als Gast hat Frieden & Liebe die 
- österreichische DJ Alice eingeladen\, die nach elektronischen Spuren de
- r 90er- und 2000er-Jahre sucht\; dazu spielen Stefan Hofer\, laut Locati
- on ein langjähriger Vinyl-Digger mit energiegeladenem Mixing\, und Clem
-  Vital\, der zwischen reduzierten und rohen Sounds pendelt. Angekündigt
-  sind organische Sounds und hypnotische Grooves. Eintritt 10–15 €\, 
- ein Willkommensgetränk ist inklusive. Alle SASS-Veranstaltungen werden 
- von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- und Tasc
- henkontrolle.\n\nhttps://rave.wien/e/2026-11-27-vivid-frieden-liebe
-URL:https://rave.wien/e/2026-11-27-vivid-frieden-liebe
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-high-voltage-fairies-in-the-pit-metal-x-dnb@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:High Voltage Fairies in the Pit – Metal x DnB
-LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
-DESCRIPTION:AKOV\, Van:Hill\, Dave & Bass\, Rosi\, WNR\, Fairy Mary\nVera
- nstalter: High Voltage Fairies\nEintritt: VVK 10\,50–15\,75 € (2nd/3
- rd Release) / Fairy Ticket (nur im Fairy-Kostüm) 10\,50 €\n\nDer „F
- airy Pit“ kehrt ins Flex zurück – laut Flex Wiens einzige Metal-&-D
- rum-&-Bass-Party\, bei der Alt\, Nu Metal und Metalcore auf Drum & Bass 
- treffen. Im Zentrum steht ein Metal-x-DnB-Set von AKOV b2b Van:Hill mit 
- Live-Metal-Gesang von AKOV\, Frontmann der Band Aenygma. Special Guest i
- st Dave & Bass\, die Residents Rosi\, WNR und Fairy Mary liefern den „
- High Voltage“-Sound\; dazu gibt es Live-Fairy-Dance-Performances auf d
- er Bühne. Einlass 23:00\; Tickets im VVK (Eventim Light\, oeticket) und
-  an der Abendkasse\, Preise sind nicht angegeben.\n\nhttps://rave.wien/e
- /2026-11-27-high-voltage-fairies-in-the-pit-metal-x-dnb
-URL:https://rave.wien/e/2026-11-27-high-voltage-fairies-in-the-pit-metal-
- x-dnb
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-november-transmission@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T040000
-SUMMARY:November-Transmission
-LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:Eintritt: 8–12 € (je nach Einlasszeit) / AK 20 € / Stag
- e-Ticket 49 €\n\nMonatliche „Transmission“-Nacht im O – der Klub
-  auf drei Floors unter der Oper\, jeder mit eigenem Sound: Core mit Hits
-  & Classics\, Orbit mit Melodic House & Techno und das Konsulat mit Hip-
- Hop & Urban. Beginn 23:00\, Tickets 8–12 €\, Dresscode casual chic\,
-  Tischreservierung mit VIP-Eingang möglich\; ab 18 laut Hausregel. Ein 
- Lineup ist noch nicht genannt. Die Meta-Beschreibung der Seite verweist 
- noch auf eine frühere Ausgabe („2. Jänner“\, „Free entry“)\, d
- er Eventtext nennt aber den 27.11. und Ticketpreise.\n\nhttps://rave.wie
- n/e/2026-11-27-november-transmission
-URL:https://rave.wien/e/2026-11-27-november-transmission
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-kruger-club-beats@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T053000
-SUMMARY:Kruger Club & Beats
-LOCATION:Kruger Club\, Krugerstraße 8\, 1010 Wien
-DESCRIPTION:VYKT\, LAVO\, ALYF\nVeranstalter: Dance Spirit Events\nEintri
- tt: 10 €\n\nClubnacht im Kruger Club in der Innenstadt mit „kuratier
- ten Grooves und nicht-kommerziellen Beats“\, beworben von Dance Spirit
-  Events. Es spielen VYKT\, LAVO und ALYF zwischen House und Tech House. 
- Einlass laut RA ab 20 Jahren\, Eintritt 10 €.\n\nhttps://rave.wien/e/2
- 026-11-27-kruger-club-beats
-URL:https://rave.wien/e/2026-11-27-kruger-club-beats
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-fuelized-friends@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T233000
-DTEND;TZID=Europe/Vienna:20261128T050000
-SUMMARY:Fuelized & Friends
-LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Veranstalter: Fuelized\nEintritt: Freie Spende\n\nDrum-&-Bass
- -Nacht der Wiener Reihe Fuelized im Loop am Gürtel. Laut Loop-Programm 
- mit einem zu 100 % lokalen Wiener Lineup\; die Namen sind noch nicht ver
- öffentlicht. 23:30–05:00\, Eintritt gegen freie Spende.\n\nhttps://ra
- ve.wien/e/2026-11-27-fuelized-friends
-URL:https://rave.wien/e/2026-11-27-fuelized-friends
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-qualia@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T235900
-DTEND;TZID=Europe/Vienna:20261128T050000
-SUMMARY:Qualia
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Harry Knaypp\, Polo\nVeranstalter: Qualia\nEintritt: 10 € (
- Abendkasse)\n\nClubnacht der Reihe Qualia (Instagram: qualia.series) im 
- Club Lucia in den Gürtelbögen. An den Decks stehen Harry Knaypp und Po
- lo. Die Eventseite nennt keinen Beschreibungstext und keine Genres. Eint
- ritt 10 € an der Abendkasse.\n\nhttps://rave.wien/e/2026-11-27-qualia
-URL:https://rave.wien/e/2026-11-27-qualia
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-28-hart-lab-resonance@rave.wien
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Vienna:20261128T160000
@@ -29027,5 +28663,369 @@ DESCRIPTION:Reika\, Dcascallana\nVeranstalter: Dark Pressure\n\nDonnersta
   04:00\; einen Eintrittspreis nennt RA nicht.\n\nhttps://rave.wien/e/202
  6-11-26-konzept-x-dark-pressure
 URL:https://rave.wien/e/2026-11-26-konzept-x-dark-pressure
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-dj-wifi-presents-hotspot@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T180000
+DTEND;TZID=Europe/Vienna:20261127T230000
+SUMMARY:DJ WIFI presents HOTSPOT
+LOCATION:Wiener Würstelstand Spittelau\, U-Bahn-Station Spittelau\, 1090
+  Wien
+DESCRIPTION:Dj Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick\, Aleta\n\n„HOT
+ SPOT“ ist ein Abend von DJ Wifi & Friends am Wiener Würstelstand bei 
+ der U4-Station Spittelau – einem Bio-Würstelstand\, an dem regelmäß
+ ig DJs auflegen (Reihe „Auflegerei“). Laut Eventprogramm des Würste
+ lstands spielen DJ Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick und Aleta. B
+ eginn 18:00\; Preis und Ende sind nicht angegeben.\n\nhttps://rave.wien/
+ e/2026-11-27-dj-wifi-presents-hotspot
+URL:https://rave.wien/e/2026-11-27-dj-wifi-presents-hotspot
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-semmelweisklinik-open-decks@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T200000
+DTEND;TZID=Europe/Vienna:20261128T010000
+SUMMARY:Semmelweisklinik Open Decks
+LOCATION:Semmelweisklinik\, Hockegasse 37\, 1180 Wien
+DESCRIPTION:Geztek\, YERO\, gomph0\n\nOpen-Decks-Abend in der Semmelweisk
+ linik (ehemalige Klinik in Währing\, heute Kultur- und Atelierhaus) –
+  laut Ankündigung der letzte des Jahres. Stundenslots von 20:00 bis 01:
+ 00: 22:00 Geztek\, 23:00 YERO\, 00:00 gomph0\; die Slots um 20:00 und 21
+ :00 waren zuletzt noch frei. Open Decks gibt es jeden vierten Freitag im
+  Monat\; anmelden bis zum Mittwoch davor per E-Mail an opendecks@semmelw
+ eisklinik.at (Genre und Social-Media-Account angeben\, B2B und kürzere 
+ Sets möglich). Ein Gratisgetränk pro DJ. Equipment: Pioneer XDJ-RX\, D
+ enon Prime Go als Ersatz – Tracks auf FAT32-USB-Stick (WAV/MP3/AAC/AIF
+ F\, in Rekordbox analysiert).\n\nhttps://rave.wien/e/2026-11-27-semmelwe
+ isklinik-open-decks
+URL:https://rave.wien/e/2026-11-27-semmelweisklinik-open-decks
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-funk-to-bass@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T210000
+DTEND;TZID=Europe/Vienna:20261128T020000
+SUMMARY:Funk to Bass
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:\nClubnacht „Funk to Bass“ im Kramladen ab 21 Uhr\, laut 
+ Techno Airlines und Resident Advisor. Der Titel verspricht einen Bogen v
+ on Funk bis zu Bass-Musik\; Line-up\, Preis und Ende sind nicht veröffe
+ ntlicht.\n\nhttps://rave.wien/e/2026-11-27-funk-to-bass
+URL:https://rave.wien/e/2026-11-27-funk-to-bass
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-20-jahre-cpe@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T030000
+SUMMARY:20 Jahre CPE
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:WONKA CTK\, MANY MAMMUT\, Illtek\, CPE Crew & Friends\nVerans
+ talter: CPE\nEintritt: 15 €\n\nDie CPE-Crew feiert ihr 20-jähriges Be
+ stehen unter dem Motto „Wir haben noch lange nicht genug!“ im Club E
+ xil in Vösendorf (Marktstraße 13) – 20 Jahre Freundschaft\, Wahnsinn
+  und gemeinsame Leidenschaft. Versprochen wird eine laute\, intensive Na
+ cht mit alten Geschichten und Leuten\, die von Anfang an dabei waren\, 
+ „eine Nacht wie damals 2006“. Auf allen Floors spielen WONKA CTK\, M
+ ANY MAMMUT\, Illtek sowie die CPE Crew & Friends – „All Floors and a
+ ll Minds Open“. Tickets kosten 15 € über ticket.io.\n\nhttps://rave
+ .wien/e/2026-11-27-20-jahre-cpe
+URL:https://rave.wien/e/2026-11-27-20-jahre-cpe
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-luv-affair@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T030000
+SUMMARY:Luv Affair
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Schmorrn\, Diego\, Clarky\, K8\, Lim Banda\, BenBorn\, Lev\, 
+ Ernsthaft Lieb\, JP Bechamel\, Franjazzco\nVeranstalter: Luv Affair\nEin
+ tritt: 15 € (bis 00:00) / 20 € (ab 00:00)\, nur Abendkasse\n\nLuv Af
+ fair feiert im FLUCC das siebenjährige Bestehen der Reihe – unter dem
+  Motto „The 7 Year Itch – Das verflixte 7. Jahr“\, auf Wanne und D
+ eck ab 22 Uhr. Laut Veranstalter stehen sieben Jahre Musik\, Freundschaf
+ ten\, lange Nächte und „beautiful chaos“ im Mittelpunkt – „Stil
+ l in Luv. Still figuring it out.“ Es spielen Schmorrn (live)\, Diego\,
+  Clarky & K8\, Lim Banda & BenBorn\, Lev\, Ernsthaft Lieb sowie JP Becha
+ mel & Franjazzco. Eintritt 15 € bis Mitternacht\, danach 20 €\, nur 
+ Abendkasse.\n\nhttps://rave.wien/e/2026-11-27-luv-affair
+URL:https://rave.wien/e/2026-11-27-luv-affair
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-access-another-atmosphere-w-cosmic-gate-ruben-de@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Access Another Atmosphere w/ Cosmic Gate & Ruben de Ronde
+LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
+DESCRIPTION:Cosmic Gate\, Ruben de Ronde\, DJ Observer\, Alezzaro\nVerans
+ talter: Triple A Events\nEintritt: 19 €\n\nTriple A Events lädt mit A
+ ccess Another Atmosphere zu einer Trance-Nacht in den Prater DOME. Am Ma
+ in Floor spielen das deutsche Trance-Duo Cosmic Gate (Armada\, Black Hol
+ e\, Wake Your Mind) und der niederländische Trance-DJ und -Produzent Ru
+ ben de Ronde\, ergänzt durch DJ Observer. Ein eigener Psytrance Floor i
+ st mit DJ Alezzaro besetzt. Die Nacht läuft von 22:00 bis 06:00 Uhr\, E
+ inlass ab 18 Jahren.\n\nhttps://rave.wien/e/2026-11-27-access-another-at
+ mosphere-w-cosmic-gate-ruben-de
+URL:https://rave.wien/e/2026-11-27-access-another-atmosphere-w-cosmic-gat
+ e-ruben-de
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-like-minded@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Like Minded.
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Tomasz Guiddo\, Flo Førg\, B.visible\n\nClubnacht „Like Mi
+ nded.“ im Celeste von 22:00 bis 06:00 mit den DJs Tomasz Guiddo\, Flo 
+ Førg und B.visible. Preis\, Genres und Flyer nennt das Celeste nicht.\n
+ \nhttps://rave.wien/e/2026-11-27-like-minded
+URL:https://rave.wien/e/2026-11-27-like-minded
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-cafe-disko-x-firlefunk@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T050000
+SUMMARY:Cafe Disko x Firlefunk
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Diskohengst\, Mickey Gee\, Elasoul\, Floreal\, Felix Wolfs\nV
+ eranstalter: Firlefunk\nEintritt: 15 €\n\nDisko und Firlefunk tun sich
+  zusammen und holen Diskohengst alias Shacke One aus Berlin zurück nach
+  Wien – die letzte gemeinsame Nacht soll so heiß gewesen sein\, dass 
+ „die Decke geschwitzt“ hat\, daher geht es diesmal in den größeren
+  Raum des Funkhauses. Neben Diskohengst legen Mickey Gee\, Elasoul\, Flo
+ real und Felix Wolfs Disco\, Funk und Soul auf. Das Motto: in Bewegung b
+ leiben\, den Kopf in die Musik stecken und selbstbewusst tanzen. 22:00
+ –05:00\, Eintritt 15 €\, ab 18\; Poster von Coletta.\n\nhttps://rave
+ .wien/e/2026-11-27-cafe-disko-x-firlefunk
+URL:https://rave.wien/e/2026-11-27-cafe-disko-x-firlefunk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-cyclic-existence@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T040000
+SUMMARY:Cyclic Existence
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:ISI\, Hastad\, PJPJPJ\nVeranstalter: Cyclic Existence\n\nDie 
+ Reihe Cyclic Existence\, zuletzt mit deeperen House-Nächten im SASS unt
+ erwegs\, kehrt ins Tagada in Ottakring zurück. Laut Freytag spielen ISI
+ \, Hastad und PJPJPJ (Housetiere-Kollektiv) von 22 bis 4 Uhr. Eintritt u
+ nd Ticketinfos sind nicht angegeben.\n\nhttps://rave.wien/e/2026-11-27-c
+ yclic-existence
+URL:https://rave.wien/e/2026-11-27-cyclic-existence
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-flashback-w-thomas-schumacher-techno-classics@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Flashback w/ Thomas Schumacher – Techno Classics
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Thomas Schumacher\, Joro & Joabo\, Rokis\, Tom Snow\, MC Mars
+ \, MC Spot\, Martin Oelz\, Peter Pan\, Romen Est Omen\, Hanneken\, PA_ol
+ o\nVeranstalter: Flashback\, FactX\nEintritt: ab 16 €\n\nAusgabe der T
+ echno-Classics-Reihe Flashback (mit FactX) in der Grelle Forelle von 23:
+ 00 bis 06:00. Headliner ist der deutsche DJ und Produzent Thomas Schumac
+ her\, der unter dem Alias Elektrochemie LK mit „Schall“ einen Charte
+ rfolg hatte\, 1998 sein erstes Label Spiel-Zeug Schallplatten gründete\
+ , in den 1990ern bei Bush unter Vertrag war und heute sein Label Electri
+ c Ballroom betreibt. Auf dem Mainfloor spielen außerdem Joro & Joabo\, 
+ Rokis und Tom Snow\, begleitet von MC Mars und MC Spot\; in der Kitchen 
+ legen Martin Oelz\, Peter Pan\, Romen Est Omen\, Hanneken und PA_olo auf
+ . Musikalisch geht es um Techno\, Acid und Trance. Tickets ab 16 € üb
+ er ticket.io\; RA nennt 18+\, die Hausregel der Location ist 21+.\n\nhtt
+ ps://rave.wien/e/2026-11-27-flashback-w-thomas-schumacher-techno-classic
+ s
+URL:https://rave.wien/e/2026-11-27-flashback-w-thomas-schumacher-techno-c
+ lassics
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-party-modern-prst-station-rose@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Party Modern × PRST: Station Rose
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Stipo\, Station Rose\, Konman\, Julia Goldfarb\nVeranstalter:
+  Wien Modern\nEintritt: €12–15 (€5 mit Festivalpass)\n\nParty Mode
+ rn ist die Clubnacht des Festivals Wien Modern\, die heuer gemeinsam mit
+  dem PRST (Club Praterstraße) stattfindet. Laut Festivalkalender läuft
+  sie von 23 Uhr bis ca. 6 Uhr\, der Club ist barrierefrei. Im Mittelpunk
+ t steht Station Rose: Das Wiener Duo aus Elisa Rose und Gary Danner wurd
+ e 1988 gegründet\, verbindet Techno mit digitaler Medienkunst und audio
+ visuellen Arbeiten und gilt als Pionier der digitalen Kunst in Österrei
+ ch. Ebenfalls angekündigt ist „Gunafa Clubbing // Nature Is Cool AI 1
+ 126 (UA)“. An den Decks stehen außerdem Stipo\, Konman und Julia Gold
+ farb.\n\nhttps://rave.wien/e/2026-11-27-party-modern-prst-station-rose
+URL:https://rave.wien/e/2026-11-27-party-modern-prst-station-rose
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-resident-night-golpe-detoxx@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Resident Night: GOLPE // DETOXX
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:DETOXX\, Golpe\, Dj Wifi\, Kingsmo\, NIKLIST\, Arman Shadow\,
+  Rantom\nVeranstalter: AUDIO303\nEintritt: 12–20 €\n\nResident Night
+  im Werk mit den Residents DETOXX und Golpe\, die gemeinsam mit DJ Wifi 
+ den Main Floor bespielen. Auf dem Luster Floor legen Kingsmo\, NIKLIST\,
+  Arman Shadow und Rantom auf. Musikalisch stehen laut Ankündigung Schra
+ nz\, Hardtechno und Bounce im Mittelpunkt\; die Visuals kommen von itsca
+ therines. Die Nacht läuft von 23 bis 6 Uhr\, Einlass ab 18\, Tickets ko
+ sten 12–20 €. Das Werk weist unter dem Motto „Respect the Club“ 
+ darauf hin\, dass Sexismus\, Rassismus\, Homophobie und Transphobie kein
+ en Platz haben.\n\nhttps://rave.wien/e/2026-11-27-resident-night-golpe-d
+ etoxx
+URL:https://rave.wien/e/2026-11-27-resident-night-golpe-detoxx
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-bassbussi-allstars-3-years-anniversary@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Bassbussi Allstars – 3 Years Anniversary
+LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
+DESCRIPTION:Andrew Ahmed\, Sluzy\, PartyPauli\, maro\, Arman Shadow\, Lea
+ nne\, Ave Maria\, Christella\, WO.IZZY\, DJ Parkverbot\, Aschenbrenner\,
+  Zeq\, Anatol\, Pinklotion\nVeranstalter: Bassbussi\nEintritt: 11 €\n\
+ nBassbussi feiert den dritten Geburtstag im The Loft mit einem „BB-All
+ stars B2B Special“: drei Jahre Bass\, Nächte am Dancefloor und gemein
+ same Erinnerungen. Oben spielen Andrew Ahmed b2b Sluzy\, PartyPauli b2b 
+ Maro und Arman Shadow b2b Leanne\, unten Ave Maria b2b Christella\, WO.I
+ ZZY b2b DJ Parkverbot\, Aschenbrenner b2b Zeq und Anatol b2b Pinklotion 
+ – alle Sets als B2B. Start 23:00\, Eintritt 15 €. Set-Zeiten\, Ende 
+ und Mindestalter nennt die Location nicht.\n\nhttps://rave.wien/e/2026-1
+ 1-27-bassbussi-allstars-3-years-anniversary
+URL:https://rave.wien/e/2026-11-27-bassbussi-allstars-3-years-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-awsm-skyscraper-edition-extra-date@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T050000
+SUMMARY:AWSM. Skyscraper Edition (Extra Date)
+LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
+DESCRIPTION:MAWU\, Benjay\nVeranstalter: AWSM\nEintritt: 40 € (letzte P
+ reisstufe\, zzgl. Tickethead-Gebühr\; günstigere Stufen ausverkauft)\n
+ \nZusatztermin der ausverkauften AWSM. Skyscraper Edition vom 28.11.: Ro
+ oftop-Party in der Altia Skybar im 58. Stock des DC Tower mit Afro House
+  und Melodic House\, 23:00–05:00. Laut RA spielt MAWU\; die AWSM-Websi
+ te nennt für den Zusatztermin noch kein Lineup. Stand 25.11. sind die S
+ tufen zu 20\, 25 und 30 € ausverkauft\, es gibt nur noch die letzte St
+ ufe zu 40 € zzgl. Gebühr\, ausschließlich über Tickethead. Ab 19 mi
+ t Ausweis\, Dresscode classy/smart.\n\nhttps://rave.wien/e/2026-11-27-aw
+ sm-skyscraper-edition-extra-date
+URL:https://rave.wien/e/2026-11-27-awsm-skyscraper-edition-extra-date
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-vivid-frieden-liebe@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Vivid – Frieden & Liebe
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Alice\, Stefan Hofer\, Clem Vital\nVeranstalter: Frieden & Li
+ ebe\nEintritt: 10–15 €\n\nVivid\, präsentiert von Frieden & Liebe\,
+  im SASS Music Club von 23 bis 6 Uhr. Als Gast hat Frieden & Liebe die 
+ österreichische DJ Alice eingeladen\, die nach elektronischen Spuren de
+ r 90er- und 2000er-Jahre sucht\; dazu spielen Stefan Hofer\, laut Locati
+ on ein langjähriger Vinyl-Digger mit energiegeladenem Mixing\, und Clem
+  Vital\, der zwischen reduzierten und rohen Sounds pendelt. Angekündigt
+  sind organische Sounds und hypnotische Grooves. Eintritt 10–15 €\, 
+ ein Willkommensgetränk ist inklusive. Alle SASS-Veranstaltungen werden 
+ von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- und Tasc
+ henkontrolle.\n\nhttps://rave.wien/e/2026-11-27-vivid-frieden-liebe
+URL:https://rave.wien/e/2026-11-27-vivid-frieden-liebe
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-high-voltage-fairies-in-the-pit-metal-x-dnb@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:High Voltage Fairies in the Pit – Metal x DnB
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:AKOV\, Van:Hill\, Dave & Bass\, Rosi\, WNR\, Fairy Mary\nVera
+ nstalter: High Voltage Fairies\nEintritt: VVK 10\,50–15\,75 € (2nd/3
+ rd Release) / Fairy Ticket (nur im Fairy-Kostüm) 10\,50 €\n\nDer „F
+ airy Pit“ kehrt ins Flex zurück – laut Flex Wiens einzige Metal-&-D
+ rum-&-Bass-Party\, bei der Alt\, Nu Metal und Metalcore auf Drum & Bass 
+ treffen. Im Zentrum steht ein Metal-x-DnB-Set von AKOV b2b Van:Hill mit 
+ Live-Metal-Gesang von AKOV\, Frontmann der Band Aenygma. Special Guest i
+ st Dave & Bass\, die Residents Rosi\, WNR und Fairy Mary liefern den „
+ High Voltage“-Sound\; dazu gibt es Live-Fairy-Dance-Performances auf d
+ er Bühne. Einlass 23:00\; Tickets im VVK (Eventim Light\, oeticket) und
+  an der Abendkasse\, Preise sind nicht angegeben.\n\nhttps://rave.wien/e
+ /2026-11-27-high-voltage-fairies-in-the-pit-metal-x-dnb
+URL:https://rave.wien/e/2026-11-27-high-voltage-fairies-in-the-pit-metal-
+ x-dnb
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-november-transmission@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T040000
+SUMMARY:November-Transmission
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Eintritt: 8–12 € (je nach Einlasszeit) / AK 20 € / Stag
+ e-Ticket 49 €\n\nMonatliche „Transmission“-Nacht im O – der Klub
+  auf drei Floors unter der Oper\, jeder mit eigenem Sound: Core mit Hits
+  & Classics\, Orbit mit Melodic House & Techno und das Konsulat mit Hip-
+ Hop & Urban. Beginn 23:00\, Tickets 8–12 €\, Dresscode casual chic\,
+  Tischreservierung mit VIP-Eingang möglich\; ab 18 laut Hausregel. Ein 
+ Lineup ist noch nicht genannt. Die Meta-Beschreibung der Seite verweist 
+ noch auf eine frühere Ausgabe („2. Jänner“\, „Free entry“)\, d
+ er Eventtext nennt aber den 27.11. und Ticketpreise.\n\nhttps://rave.wie
+ n/e/2026-11-27-november-transmission
+URL:https://rave.wien/e/2026-11-27-november-transmission
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-kruger-club-beats@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T230000
+DTEND;TZID=Europe/Vienna:20261128T053000
+SUMMARY:Kruger Club & Beats
+LOCATION:Kruger Club\, Krugerstraße 8\, 1010 Wien
+DESCRIPTION:VYKT\, LAVO\, ALYF\nVeranstalter: Dance Spirit Events\nEintri
+ tt: 10 €\n\nClubnacht im Kruger Club in der Innenstadt mit „kuratier
+ ten Grooves und nicht-kommerziellen Beats“\, beworben von Dance Spirit
+  Events. Es spielen VYKT\, LAVO und ALYF zwischen House und Tech House. 
+ Einlass laut RA ab 20 Jahren\, Eintritt 10 €.\n\nhttps://rave.wien/e/2
+ 026-11-27-kruger-club-beats
+URL:https://rave.wien/e/2026-11-27-kruger-club-beats
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-fuelized-friends@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T233000
+DTEND;TZID=Europe/Vienna:20261128T050000
+SUMMARY:Fuelized & Friends
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Veranstalter: Fuelized\nEintritt: Freie Spende\n\nDrum-&-Bass
+ -Nacht der Wiener Reihe Fuelized im Loop am Gürtel. Laut Loop-Programm 
+ mit einem zu 100 % lokalen Wiener Lineup\; die Namen sind noch nicht ver
+ öffentlicht. 23:30–05:00\, Eintritt gegen freie Spende.\n\nhttps://ra
+ ve.wien/e/2026-11-27-fuelized-friends
+URL:https://rave.wien/e/2026-11-27-fuelized-friends
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-qualia@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T235900
+DTEND;TZID=Europe/Vienna:20261128T050000
+SUMMARY:Qualia
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Harry Knaypp\, Polo\nVeranstalter: Qualia\nEintritt: 10 € (
+ Abendkasse)\n\nClubnacht der Reihe Qualia (Instagram: qualia.series) im 
+ Club Lucia in den Gürtelbögen. An den Decks stehen Harry Knaypp und Po
+ lo. Die Eventseite nennt keinen Beschreibungstext und keine Genres. Eint
+ ritt 10 € an der Abendkasse.\n\nhttps://rave.wien/e/2026-11-27-qualia
+URL:https://rave.wien/e/2026-11-27-qualia
 END:VEVENT
 END:VCALENDAR

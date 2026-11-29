@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-fuelized-friends@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T233000
-DTEND;TZID=Europe/Vienna:20261128T050000
-SUMMARY:Fuelized & Friends
-LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Veranstalter: Fuelized\nEintritt: Freie Spende\n\nDrum-&-Bass
- -Nacht der Wiener Reihe Fuelized im Loop am Gürtel. Laut Loop-Programm 
- mit einem zu 100 % lokalen Wiener Lineup\; die Namen sind noch nicht ver
- öffentlicht. 23:30–05:00\, Eintritt gegen freie Spende.\n\nhttps://ra
- ve.wien/e/2026-11-27-fuelized-friends
-URL:https://rave.wien/e/2026-11-27-fuelized-friends
-END:VEVENT
-BEGIN:VEVENT
 UID:2025-03-08-fuelized-pres-sessions-vol-1@rave.wien
 DTSTAMP:20250308T000000Z
 DTSTART;VALUE=DATE:20250308
@@ -160,5 +146,19 @@ DESCRIPTION:Minor Forms\, Chrome\, AudioDevice\, ICY.DJ\, Incognito\, M4Y
  -chrome
 URL:https://rave.wien/e/2026-11-07-fuelized-3-year-anniversary-w-minor-fo
  rms-chrome
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-fuelized-friends@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T233000
+DTEND;TZID=Europe/Vienna:20261128T050000
+SUMMARY:Fuelized & Friends
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Veranstalter: Fuelized\nEintritt: Freie Spende\n\nDrum-&-Bass
+ -Nacht der Wiener Reihe Fuelized im Loop am Gürtel. Laut Loop-Programm 
+ mit einem zu 100 % lokalen Wiener Lineup\; die Namen sind noch nicht ver
+ öffentlicht. 23:30–05:00\, Eintritt gegen freie Spende.\n\nhttps://ra
+ ve.wien/e/2026-11-27-fuelized-friends
+URL:https://rave.wien/e/2026-11-27-fuelized-friends
 END:VEVENT
 END:VCALENDAR

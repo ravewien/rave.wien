@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-27-access-another-atmosphere-w-cosmic-gate-ruben-de@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Access Another Atmosphere w/ Cosmic Gate & Ruben de Ronde
-LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
-DESCRIPTION:Main Floor: Cosmic Gate\, Ruben de Ronde\, DJ Observer\nPsytr
- ance Floor: Alezzaro\nVeranstalter: Triple A Events\nEintritt: 19 €\n\
- nTriple A Events lädt mit Access Another Atmosphere zu einer Trance-Nac
- ht in den Prater DOME. Am Main Floor spielen das deutsche Trance-Duo Cos
- mic Gate (Armada\, Black Hole\, Wake Your Mind) und der niederländische
-  Trance-DJ und -Produzent Ruben de Ronde\, ergänzt durch DJ Observer. E
- in eigener Psytrance Floor ist mit DJ Alezzaro besetzt. Die Nacht läuft
-  von 22:00 bis 06:00 Uhr\, Einlass ab 18 Jahren.\n\nhttps://rave.wien/e/
- 2026-11-27-access-another-atmosphere-w-cosmic-gate-ruben-de
-URL:https://rave.wien/e/2026-11-27-access-another-atmosphere-w-cosmic-gat
- e-ruben-de
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-22-access-another-atmosphere-w-andrew-rayel-ben-gold@rave.wien
 DTSTAMP:20270122T000000Z
 DTSTART;TZID=Europe/Vienna:20270122T230000
@@ -67,5 +48,24 @@ DESCRIPTION:Main Floor: Andrew Rayel\, Ben Gold\, Modeā\, Olly James\nVe
  n-gold
 URL:https://rave.wien/e/2027-01-22-access-another-atmosphere-w-andrew-ray
  el-ben-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-27-access-another-atmosphere-w-cosmic-gate-ruben-de@rave.wien
+DTSTAMP:20261127T000000Z
+DTSTART;TZID=Europe/Vienna:20261127T220000
+DTEND;TZID=Europe/Vienna:20261128T060000
+SUMMARY:Access Another Atmosphere w/ Cosmic Gate & Ruben de Ronde
+LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
+DESCRIPTION:Cosmic Gate\, Ruben de Ronde\, DJ Observer\, Alezzaro\nVerans
+ talter: Triple A Events\nEintritt: 19 €\n\nTriple A Events lädt mit A
+ ccess Another Atmosphere zu einer Trance-Nacht in den Prater DOME. Am Ma
+ in Floor spielen das deutsche Trance-Duo Cosmic Gate (Armada\, Black Hol
+ e\, Wake Your Mind) und der niederländische Trance-DJ und -Produzent Ru
+ ben de Ronde\, ergänzt durch DJ Observer. Ein eigener Psytrance Floor i
+ st mit DJ Alezzaro besetzt. Die Nacht läuft von 22:00 bis 06:00 Uhr\, E
+ inlass ab 18 Jahren.\n\nhttps://rave.wien/e/2026-11-27-access-another-at
+ mosphere-w-cosmic-gate-ruben-de
+URL:https://rave.wien/e/2026-11-27-access-another-atmosphere-w-cosmic-gat
+ e-ruben-de
 END:VEVENT
 END:VCALENDAR
