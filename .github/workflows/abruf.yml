@@ -4,6 +4,10 @@ name: Abrufdienst
 # Die automatischen Läufe lesen diese Kopien statt selbst Seiten abzurufen.
 on:
   schedule:
+    # GitHub verzögert geplante Läufe teils um Stunden – darum drei Startzeiten (UTC);
+    # der erste, der durchkommt, ruft ab, die anderen merken „heute schon erledigt“ und enden sofort.
+    - cron: "17 1 * * *"
+    - cron: "43 2 * * *"
     - cron: "15 4 * * *"
   workflow_dispatch:
     inputs:
@@ -26,10 +30,19 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+      - name: Heute schon abgerufen?
+        id: skip
+        if: github.event_name == 'schedule'
+        run: |
+          if git fetch -q --depth 1 origin abruf 2>/dev/null && [ "$(git log -1 --format=%cd --date=format:%Y-%m-%d FETCH_HEAD)" = "$(TZ=Europe/Vienna date +%F)" ] && [ "$(TZ=Europe/Vienna date +%H)" -ge 1 ]; then
+            echo "Heute (Wiener Zeit) schon abgerufen – nichts zu tun."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-node@v4
+        if: steps.skip.outputs.skip != '1'
         with:
           node-version: 20
       - name: Alte Nachlade-Branches aufräumen
+        if: steps.skip.outputs.skip != '1'
         run: |
           now=$(date +%s)
           for b in $(git ls-remote --heads origin 'abruf-n*' | sed 's#.*refs/heads/##'); do
@@ -37,10 +50,12 @@ jobs:
             if [ $((now - t)) -gt 7200 ]; then git push -q origin --delete "$b" || true; echo "gelöscht: $b"; fi
           done
       - name: Abrufen
+        if: steps.skip.outputs.skip != '1'
         env:
           URLS: ${{ github.event.inputs.urls }}
         run: node .github/scripts/abruf.js "$RUNNER_TEMP/abruf"
       - name: Verschlüsseln und ablegen
+        if: steps.skip.outputs.skip != '1'
         env:
           TAG: ${{ github.event.inputs.tag }}
         run: |
