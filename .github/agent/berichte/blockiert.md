@@ -4,29 +4,34 @@ Geführt von der täglichen Lauf-Kontrolle. Art „Freigabe“ = Abruf hing an e
 
 | Website (Host) | Art (Freigabe / Website blockt) | zuerst gesehen | zuletzt gesehen | an wie vielen Tagen | Beispiel-Adresse | Fehlermeldung |
 |---|---|---|---|---|---|---|
-| b72.at | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.b72.at/ | fetch failed |
-| euphonic.de | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.euphonic.de/ | fetch failed |
-| eventim-light.com | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6ae4eacab6a71e455d880ae3 | HTTP 403 |
-| eventim.de | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.eventim.de/en/event/elektro-guzzi-wuk-21874254/ | Zeitüberschreitung |
-| grelleforelle.com | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.grelleforelle.com/ | Schutzseite (Cloudflare/Captcha) |
-| hallmann-dome.at | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.hallmann-dome.at/ | fetch failed |
-| hausgemacht.org | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.hausgemacht.org/en/events | Schutzseite (Cloudflare/Captcha) |
-| mahlwerkmoves.com | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://mahlwerkmoves.com/events/2027-01-29-mahlwerk-grelle-forelle/ | Schutzseite (Cloudflare/Captcha) |
+| b72.at | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.b72.at/ | fetch failed |
+| euphonic.de | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.euphonic.de/ | fetch failed |
+| eventim-light.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6ae4eacab6a71e455d880ae3 | HTTP 403 |
+| eventim.de | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.eventim.de/en/event/elektro-guzzi-wuk-21874254/ | Zeitüberschreitung |
+| grelleforelle.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.grelleforelle.com/ | Schutzseite (Cloudflare/Captcha) |
+| hallmann-dome.at | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.hallmann-dome.at/ | fetch failed |
+| hausgemacht.org | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.hausgemacht.org/en/events | Schutzseite (Cloudflare/Captcha) |
+| mahlwerkmoves.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://mahlwerkmoves.com/events/2027-01-29-mahlwerk-grelle-forelle/ | Schutzseite (Cloudflare/Captcha) |
+| oeticket.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.oeticket.com/en/city/wien-600/venue/grelle-forelle-wien-20470/ | Zeitüberschreitung |
+| ra.co | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://de.ra.co/clubs/16057 | Schutzseite (Cloudflare/Captcha) |
+| regioactive.de | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.regioactive.de/ | Schutzseite (Cloudflare/Captcha) |
+| shop.o-klub.at | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://shop.o-klub.at/shop/registrations?event_id=127ad224-dabb-45d6-80d0-b15827889fa0 | fetch failed |
+| songkick.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.songkick.com/concerts/43043051-trinix-at-werkstatten-and-kulturhaus | HTTP 406 |
+| theinnercircle.at | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://theinnercircle.at/ | Schutzseite (Cloudflare/Captcha) |
 | melia.com | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.melia.com/de/hotels/osterreich/wien/melia-vienna/restaurants/altia-skybar | HTTP 403 |
-| oeticket.com | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.oeticket.com/en/city/wien-600/venue/grelle-forelle-wien-20470/ | Zeitüberschreitung |
-| ra.co | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://de.ra.co/clubs/16057 | Schutzseite (Cloudflare/Captcha) |
-| regioactive.de | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.regioactive.de/ | Schutzseite (Cloudflare/Captcha) |
-| shop.o-klub.at | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://shop.o-klub.at/shop/registrations?event_id=127ad224-dabb-45d6-80d0-b15827889fa0 | fetch failed |
-| songkick.com | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.songkick.com/concerts/43043051-trinix-at-werkstatten-and-kulturhaus | HTTP 406 |
-| theinnercircle.at | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://theinnercircle.at/ | Schutzseite (Cloudflare/Captcha) |
-| himmel.at | Website blockt | 2026-11-23 | 2026-11-28 | 6 |  | HTTP 403 |
-| libelle.at | Website blockt | 2026-11-23 | 2026-11-28 | 6 |  | HTTP 404 |
-| linktr.ee | Website blockt | 2026-11-20 | 2026-11-28 | 6 | https://linktr.ee/mahlwerk | HTTP 406 |
-| musicaustria.at | Website blockt | 2026-11-23 | 2026-11-28 | 6 |  | HTTP 403 |
-| zorro-azul.com | Website blockt | 2026-11-23 | 2026-11-28 | 6 |  | HTTP 404 |
-| 808factory.stager.co | Website blockt | 2026-11-25 | 2026-11-28 | 4 |  | Schutzseite (Cloudflare/Captcha) |
+| himmel.at | Website blockt | 2026-11-23 | 2026-11-29 | 7 |  | HTTP 403 |
+| libelle.at | Website blockt | 2026-11-23 | 2026-11-29 | 7 |  | HTTP 404 |
+| linktr.ee | Website blockt | 2026-11-20 | 2026-11-29 | 7 | https://linktr.ee/mahlwerk | HTTP 406 |
+| musicaustria.at | Website blockt | 2026-11-23 | 2026-11-29 | 7 |  | HTTP 403 |
+| zorro-azul.com | Website blockt | 2026-11-23 | 2026-11-29 | 7 |  | HTTP 404 |
+| 808factory.stager.co | Website blockt | 2026-11-25 | 2026-11-29 | 5 |  | Schutzseite (Cloudflare/Captcha) |
+| flucc.at | Website blockt | 2026-11-26 | 2026-11-29 | 4 |  | HTTP 404 |
 | herzfrequenz-techno.com | Website blockt | 2026-11-20 | 2026-11-25 | 4 | https://herzfrequenz-techno.com/tickets | fetch failed |
-| flucc.at | Website blockt | 2026-11-26 | 2026-11-28 | 3 |  | HTTP 404 |
+| o-klub.at | Website blockt | 2026-11-27 | 2026-11-29 | 3 |  | HTTP 403 |
+| queertactics.at | Website blockt | 2026-11-27 | 2026-11-29 | 3 |  | HTTP 403 |
+| ttbb.at | Website blockt | 2026-11-23 | 2026-11-29 | 3 |  | fetch failed |
+| u4.at | Website blockt | 2026-11-27 | 2026-11-29 | 3 |  | HTTP 403 |
+| ventil-records.com | Website blockt | 2026-11-27 | 2026-11-29 | 3 |  | HTTP 403 |
 | visionserpentrecords.com | Website blockt | 2026-11-20 | 2026-11-28 | 3 | https://visionserpentrecords.com/ | HTTP 406 |
 | 4lthangrund.jetzt | Website blockt | 2026-11-22 | 2026-11-26 | 2 | https://4lthangrund.jetzt/ (im Bericht nur der Host genannt) | Zeitüberschreitung |
 | amsterdam-dance-event.nl | Website blockt | 2026-11-20 | 2026-11-21 | 2 | https://www.amsterdam-dance-event.nl/en/artists-speakers/lavo/2829406/ | Captcha |
@@ -35,14 +40,9 @@ Geführt von der täglichen Lauf-Kontrolle. Art „Freigabe“ = Abruf hing an e
 | magika.fm | Website blockt | 2026-11-21 | 2026-11-22 | 2 | https://magika.fm/ | HTTP 500 |
 | mixcloud.com | Website blockt | 2026-11-20 | 2026-11-21 | 2 | https://www.mixcloud.com/picasco/serotania-live-j%C3%B6rgerwirt-20220109/ | Schutzseite (Cloudflare/Captcha) |
 | nrj.fr | Website blockt | 2026-11-20 | 2026-11-21 | 2 | https://www.nrj.fr/artistes/trinix/biographie | 403 |
-| o-klub.at | Website blockt | 2026-11-27 | 2026-11-28 | 2 |  | HTTP 403 |
 | pan-african-music.com | Website blockt | 2026-11-20 | 2026-11-21 | 2 | https://pan-african-music.com/en/lesothos-morena-leraba-teams-up-with-polish-angolan-duo-lua-preta/ | Schutzseite (Cloudflare/Captcha) |
-| queertactics.at | Website blockt | 2026-11-27 | 2026-11-28 | 2 |  | HTTP 403 |
 | rhiz.wien | Website blockt | 2026-11-23 | 2026-11-25 | 2 |  | fetch failed |
 | sassvienna.com | Website blockt | 2026-11-23 | 2026-11-25 | 2 |  | fetch failed |
-| ttbb.at | Website blockt | 2026-11-23 | 2026-11-25 | 2 |  | fetch failed |
-| u4.at | Website blockt | 2026-11-27 | 2026-11-28 | 2 |  | HTTP 403 |
-| ventil-records.com | Website blockt | 2026-11-27 | 2026-11-28 | 2 |  | HTTP 403 |
 | wasmachma.at | Website blockt | 2026-11-23 | 2026-11-25 | 2 |  | fetch failed |
 | cocobar.at | Website blockt | 2026-11-20 | 2026-11-20 | 1 | https://cocobar.at/ | fetch failed |
 | dancefloor.fm | Website blockt | 2026-11-20 | 2026-11-20 | 1 | https://dancefloor.fm/de/event/71373-groove-revival-invites-andy-luff-at-tagada-club | 403 Schutzseite (Cloudflare/Captcha) |
