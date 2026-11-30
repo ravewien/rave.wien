@@ -57,19 +57,20 @@ body{width:1080px;height:1350px;background:#08090b;color:#e9ecf1;font-family:BC,
 .date{display:flex;align-items:flex-start;font-family:Doto;font-weight:900;font-size:86px;line-height:.95;letter-spacing:-.01em;color:#1f8bff;-webkit-text-stroke:2px #1f8bff;white-space:nowrap;text-shadow:0 0 22px rgba(31,139,255,.45)}
 .sub{margin-top:14px;font-family:JB;font-weight:700;font-size:22px;letter-spacing:.14em;color:#8f96a3;text-transform:uppercase}
 .list{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;justify-content:space-evenly;margin-top:12px}
-.ev{display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:26px;padding:17px 0;border-bottom:1px solid #1d2026}
+.ev{display:grid;grid-template-columns:218px minmax(0,1fr);column-gap:28px;padding:19px 0;border-bottom:1px solid #1d2026}
 .ev:last-child{border-bottom:0}
-.t{font-family:DSEG7;color:#1f8bff;font-size:46px;text-align:right;line-height:1;text-shadow:0 0 14px rgba(31,139,255,.4)}
-.t small{display:block;margin-top:10px;font-size:26px;color:#5d8fd0;text-shadow:none}
+.t{font-family:DSEG7;color:#1f8bff;font-size:51px;text-align:right;line-height:1;text-shadow:0 0 14px rgba(31,139,255,.4)}
+.t small{display:block;margin-top:10px;font-size:28px;color:#5d8fd0;text-shadow:none}
 .t.tAft{color:rgb(170,110,255);text-shadow:none}.t.tAft small{color:#8a8f99}
 .t.tDay{color:rgb(255,196,60);text-shadow:none}.t.tDay small{color:#8a8f99}
-.ti{font-family:Doto;font-weight:900;font-size:36px;line-height:1.08;color:#fff;-webkit-text-stroke:1px #fff;overflow:hidden;display:-webkit-box;-webkit-line-clamp:var(--lc,2);-webkit-box-orient:vertical;word-break:break-word}
+.ti{font-family:Doto;font-weight:900;font-size:40px;line-height:1.08;color:#fff;-webkit-text-stroke:1px #fff;overflow:hidden;display:-webkit-box;-webkit-line-clamp:var(--lc,2);-webkit-box-orient:vertical;word-break:break-word}
 .meta{margin-top:10px;display:flex;justify-content:space-between;align-items:flex-end;gap:18px}
 .where{flex:1 1 auto;display:flex;flex-wrap:wrap;align-items:center;gap:4px 22px;min-width:0}
-.ven{display:inline-flex;align-items:center;gap:6px;color:#2fd145;font-weight:700;font-size:27px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
-.ven svg{width:22px;height:22px;flex:none}
-.pr{font-family:JB;font-weight:700;font-size:28px;color:#e9ecf1;white-space:nowrap;padding-bottom:1px;flex:none}
-.col{display:inline-flex;align-items:center;gap:7px;color:#ff8c1a;font-weight:600;font-size:26px;letter-spacing:.03em;white-space:normal;min-width:0;max-width:100%}
+.ven .wx{display:inline-flex;align-items:center;gap:6px;margin-left:16px;padding:2px 12px 2px 9px;border-radius:6px;background:rgba(255,255,255,.08);color:#e9ecf1;font-weight:600;letter-spacing:.02em}.ven .wx svg{width:1.05em;height:1.05em;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}.ven .wx em{font-style:normal;color:#7cc4ff;margin-left:6px}
+.ven{display:inline-flex;align-items:center;gap:6px;color:#2fd145;font-weight:700;font-size:29px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.ven svg{width:24px;height:24px;flex:none}
+.pr{font-family:JB;font-weight:700;font-size:30px;color:#e9ecf1;white-space:nowrap;padding-bottom:1px;flex:none}
+.col{display:inline-flex;align-items:center;gap:7px;color:#ff8c1a;font-weight:600;font-size:28px;letter-spacing:.03em;white-space:normal;min-width:0;max-width:100%}
 .col svg{width:24px;height:24px;flex:none}
 .pr.free{color:#ffffff}.pr.ak{color:#ffd24a}.pr.tbd{color:#8f96a3}
 .foot{display:flex;justify-content:space-between;align-items:center;padding-top:26px;border-top:2px solid #2a2e36;font-family:JB;font-weight:700;font-size:24px;letter-spacing:.06em;color:#8f96a3}
@@ -94,7 +95,7 @@ const slide=(EVS,pg,i,n,label,dd,mm,lc)=>{let h=slide0(EVS,pg,i,n,label,dd,mm,lc
 const slide0=(EVS,pg,i,n,label,dd,mm,lc)=>`<!doctype html><meta charset="utf-8"><style>${CSS}</style><body class="${EVS.length<=3?'few':''}" style="--lc:${lc||2}"><div class="bg"></div><div class="grid"></div><div class="wrap">
  <div class="head"><div class="hrow"><div class="day">${esc(label)}</div><div class="date"><span>${dd}</span><i class="dd"></i><span>${mm}</span><i class="dd"></i></div></div><div class="sub">${EVS.length} Event${EVS.length===1?'':'s'} in Wien</div></div>
  <div class="list">${pg.map(e=>{const pr=price(e.p);return `<div class="ev"><div class="t ${tk(e.s)}">${esc(e.s||'--:--')}${e.e?`<small>-${esc(e.e)}</small>`:''}</div>
-  <div><div class="ti">${esc(e.t)}</div><div class="meta"><div class="where"><span class="ven">${PIN}${esc(e.v)}</span>${e.c.length?`<span class="col">${GRP}${esc(e.c.join(' · '))}</span>`:''}</div>${pr==='Eintritt frei'?`<span class="pr free">${esc(pr)}</span>`:''}</div></div></div>`}).join('')}</div>
+  <div><div class="ti">${esc(e.t)}</div><div class="meta"><div class="where"><span class="ven">${PIN}${esc(e.v)}${e.wx?`<span class="wx"><svg viewBox="0 0 16 16">${e.wx.svg}</svg>${esc(String(e.wx.T))}°${e.wx.P!=null&&e.wx.P>=40?`<em>${e.wx.P}%</em>`:''}</span>`:''}</span>${e.c.length?`<span class="col">${GRP}${esc(e.c.join(' · '))}</span>`:''}</div>${pr==='Eintritt frei'?`<span class="pr free">${esc(pr)}</span>`:''}</div></div></div>`}).join('')}</div>
  <div class="foot"><span>Lineups, Tickets &amp; mehr auf <b>rave<i></i>wien</b></span>${n>1?`<span class="pg">${i+1}/${n}</span>`:''}</div></div></body>`;
 // ---- Post-Text ----
 function caption(EVS,label,dd,mm,wd){
@@ -124,7 +125,7 @@ function caption(EVS,label,dd,mm,wd){
  const queue=[];
  for(const {d,at} of jobs){
   const EVS=await pg.evaluate(d=>{const ig=o=>{const m=JSON.stringify(o||{}).match(/instagram\.com\/([A-Za-z0-9._]+)/);return m&&!/^(p|reel|explore|stories)$/.test(m[1])?'@'+m[1].replace(/\.$/,''):''};
-   return EV.filter(e=>e.d===d&&!e.cancel).map(e=>({t:e.title,s:e.s,e:e.e||'',v:e.venue,p:e.price||'',c:e.coll||[],vig:ig(VINFO[e.venue]),cig:(e.coll||[]).map(x=>[x,ig(CINFO[x])])}))},d);
+   return EV.filter(e=>e.d===d&&!e.cancel).map(e=>({wx:(()=>{try{const w=typeof wxOf==='function'?wxOf(e):null;return w?{k:w.k,T:w.T,P:w.P,G:w.G,svg:WXI[w.k]}:null}catch(_){return null}})(),t:e.title,s:e.s,e:e.e||'',v:e.venue,p:e.price||'',c:e.coll||[],vig:ig(VINFO[e.venue]),cig:(e.coll||[]).map(x=>[x,ig(CINFO[x])])}))},d);
   const dir=OUT+'/'+d;fs.rmSync(dir,{recursive:true,force:true});
   if(!EVS.length){console.log(d,'keine Events – kein Post');continue}
   const MIN=+plan.min_events||1; // von Hand angeforderte Tage (node insta.js DATUM) werden immer erzeugt
@@ -133,7 +134,7 @@ function caption(EVS,label,dd,mm,wd){
   curD=d;const wd=wdOf(d);const label=WD[wd][0].toUpperCase()+WD[wd].slice(1);const [,mm,dd]=d.split('-');
   const split=NP=>{const ps=[];let i=0;for(let k=0;k<NP;k++){const n=Math.ceil((EVS.length-i)/(NP-k));ps.push(EVS.slice(i,i+n));i+=n}return ps};
   let files=[];
-  for(let NP=Math.max(1,Math.ceil(EVS.length/8));NP<=10;NP++){const pages=split(NP);const shots=[];let ok=true;
+  for(let NP=Math.max(1,Math.ceil(EVS.length/6));NP<=10;NP++){const pages=split(NP);const shots=[];let ok=true;
    for(let i=0;i<pages.length;i++){
     // Titel so vollständig wie möglich: erst bis zu 4 Zeilen, nur wenn der Platz nicht reicht auf 3 bzw. 2 Zeilen kürzen
     let fit=false;for(const lc of [4,3,2]){await page.setContent(slide(EVS,pages[i],i,pages.length,label,dd,mm,lc));await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);
