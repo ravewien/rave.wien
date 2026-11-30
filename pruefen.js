@@ -836,5 +836,42 @@ window.PRUEF=[
    "https://elevate.at/websites/2018/artists/dotworks/index.html"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-09-12-2026-aircraft-cafe-carina-elektronisch",
+  "ts": "2026-11-30",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "09.12.2026 Aircraft @ Café Carina – elektronisch?",
+  "text": "Techno Airlines listet „Aircraft comes back to Vienna!“ am 9.12. ab 19:00 im Café Carina (Lineup: Aircraft). Keine weiteren Angaben auffindbar; Café Carina ist eher Live-Konzert-Bar, daher nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/aircraft-comes-back-to-vienna-cafe-carina-9-december-2026-cafe-carina-2026-12-09",
+   "https://ra.co/events/2565603"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-ev-2026-12-19-sometimes-we-need-help-genres",
+  "ts": "2026-11-30",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "19.12.2026 Sometimes We Need Help (Rhiz) – Genres fehlen",
+  "text": "Neu aus Techno Airlines; zu DJ Ybsole und dem Abend sind keine Genres auffindbar. Vorschlag ist nur eine Vermutung nach dem typischen Rhiz-Programm.",
+  "links": [
+   "https://www.technoairlines.com/event/sometimes-we-need-help-rhiz-2026-12-19",
+   "https://ra.co/events/2595645"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-19-sometimes-we-need-help",
+   "title": "Sometimes We Need Help",
+   "data": {
+    "genres": [
+     "Electronica"
+    ]
+   }
+  }
  }
 ];
