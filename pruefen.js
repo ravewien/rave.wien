@@ -873,5 +873,50 @@ window.PRUEF=[
     ]
    }
   }
+ },
+ {
+  "id": "spotify-art-steya-links-sp",
+  "ts": "2026-11-30",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Steya – Spotify-Profil?",
+  "text": "Spotify-Artist „STEYA“ gefunden, dazu der Track „4am Lullaby“ (OGUZ, STEYA). Name passt, Zugehörigkeit zur Berliner Techno-DJ Steya aber nicht über Label/Release belegt.",
+  "links": [
+   "https://open.spotify.com/artist/4Swfn7qm8Y0OMly9LIBgc7",
+   "https://open.spotify.com/track/6YZTk7YTYWoX6O4Gr26V1A"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Steya",
+   "title": "Steya",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/4Swfn7qm8Y0OMly9LIBgc7"
+   }
+  }
+ },
+ {
+  "id": "link-art-ybsole-links-ig",
+  "ts": "2026-11-30",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "Ybsole – Instagram @ybsole?",
+  "text": "Instagram „yuri (@ybsole)“ und SoundCloud-Mixe „A&A: YBsole [03]“ (Augend&Addend) bzw. „Curated #3.4 Ashida Park w/ YBsole“ (Res.Radio) gefunden; Bezug zu Wien/Rhiz nicht belegt.",
+  "links": [
+   "https://www.instagram.com/ybsole/",
+   "https://soundcloud.com/augendaddend/aa-ybsole-03",
+   "https://soundcloud.com/resradio/curated-34-ashida-park-w-ybsole"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Ybsole",
+   "title": "Ybsole",
+   "data": {
+    "links.ig": "https://www.instagram.com/ybsole/"
+   }
+  }
  }
 ];

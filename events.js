@@ -11907,7 +11907,8 @@ const AR={
  "Alex Maurer": {
   "noLinks": "2026-11-03",
   "noImg": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-11-30"
  },
  "DJ Bottleghost": {
   "noLinks": "2026-11-03",
@@ -12181,7 +12182,8 @@ const AR={
  "Foxloe": {
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-11-30"
  },
  "Reinhard Zach": {
   "noImg": "2026-10-28",
@@ -23619,7 +23621,9 @@ const AR={
   ],
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "setsChecked": "2026-11-03"
+  "setsChecked": "2026-11-03",
+  "spChk": "2026-11-30",
+  "noLinks": "2026-11-30"
  },
  "Steya": {
   "img": "https://static.ra.co/images/profiles/square/steya.jpg?dateUpdated=1665391284000",
@@ -23658,7 +23662,8 @@ const AR={
    "https://soundcloud.com/steya_music"
   ],
   "infoChk": "2026-11-03",
-  "setsChecked": "2026-11-03"
+  "setsChecked": "2026-11-03",
+  "spChk": "2026-11-30"
  },
  "Prydie": {
   "genres": [
@@ -32803,7 +32808,8 @@ const AR={
  "Verleger": {
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "spChk": "2026-11-30"
  },
  "wanek": {
   "infoChk": "2026-11-03",
@@ -46733,7 +46739,8 @@ const AR={
   "img": "https://static.ra.co/images/profiles/square/marcelfengler.jpg?dateUpdated=1746051559657",
   "links": {
    "ra": "https://ra.co/dj/marcelfengler",
-   "sc": "https://soundcloud.com/marcel-fengler"
+   "sc": "https://soundcloud.com/marcel-fengler",
+   "sp": "https://open.spotify.com/artist/3mHW156q5j1Zh0rEgIijxG"
   },
   "genres": [
    "Techno"
@@ -46769,7 +46776,8 @@ const AR={
     "u": "https://soundcloud.com/resident-advisor/ra209-marcel-fengler"
    }
   ],
-  "setsChecked": "2026-11-04"
+  "setsChecked": "2026-11-04",
+  "spChk": "2026-11-30"
  },
  "Cera Khin": {
   "img": "https://static.ra.co/images/profiles/square/cerakhin.jpg?dateUpdated=1779828455197",
@@ -49941,7 +49949,8 @@ const AR={
   "infoChk": "2026-11-06",
   "src": [
    "https://ra.co/dj/bambalan"
-  ]
+  ],
+  "spChk": "2026-11-30"
  },
  "NO ONE": {
   "noImg": "2026-11-15",
@@ -57943,6 +57952,18 @@ const AR={
   "noLinks": "2026-11-29",
   "infoChk": "2026-11-29",
   "spChk": "2026-11-29"
+ },
+ "Ybsole": {
+  "noImg": "2026-11-30",
+  "noLinks": "2026-11-30",
+  "infoChk": "2026-11-30",
+  "spChk": "2026-11-30"
+ },
+ "Schoenhofer": {
+  "noImg": "2026-11-30",
+  "noLinks": "2026-11-30",
+  "infoChk": "2026-11-30",
+  "spChk": "2026-11-30"
  }
 };
 
