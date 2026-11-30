@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2025-12-19-808factory-with-neuf-goldi-kat-ze-philo@rave.wien
+DTSTAMP:20251219T000000Z
+DTSTART;VALUE=DATE:20251219
+DTEND;VALUE=DATE:20251220
+SUMMARY:808Factory with NEUF\, GOLDI\, Kat Ze & Philo
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:NEUF\, Goldi\, Kat Ze\, Philo\n\nhttps://rave.wien/e/2025-12-
+ 19-808factory-with-neuf-goldi-kat-ze-philo
+URL:https://rave.wien/e/2025-12-19-808factory-with-neuf-goldi-kat-ze-philo
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-28-patches@rave.wien
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Vienna:20261128T220000
@@ -42,16 +53,5 @@ DESCRIPTION:Philo_\, Dr. Schick\, Meander\, dj ayran\, Tursa\, Peter Spie
  ilian Weber\; Eintritt laut RA 5 €\, 22:00 bis 04:30.\n\nhttps://rave.
  wien/e/2026-11-28-patches
 URL:https://rave.wien/e/2026-11-28-patches
-END:VEVENT
-BEGIN:VEVENT
-UID:2025-12-19-808factory-with-neuf-goldi-kat-ze-philo@rave.wien
-DTSTAMP:20251219T000000Z
-DTSTART;VALUE=DATE:20251219
-DTEND;VALUE=DATE:20251220
-SUMMARY:808Factory with NEUF\, GOLDI\, Kat Ze & Philo
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:NEUF\, Goldi\, Kat Ze\, Philo\n\nhttps://rave.wien/e/2025-12-
- 19-808factory-with-neuf-goldi-kat-ze-philo
-URL:https://rave.wien/e/2025-12-19-808factory-with-neuf-goldi-kat-ze-philo
 END:VEVENT
 END:VCALENDAR

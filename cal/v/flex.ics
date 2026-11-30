@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-switch-presents-primate-sticks-stones-europe-tour@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:Switch! presents Primate – Sticks & Stones Europe Tour
-LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
-DESCRIPTION:Primate\, Disorder\, Replic\, Splinta\, Mr. Highfi\, L3nny\, 
- Breeze\, MC Jimmy Danger\nVeranstalter: Switch!\nEintritt: €18 (Regula
- r\; €12/€15 ausverkauft)\n\nSwitch! holt Primate aus Belgien im Rahm
- en seiner „Sticks & Stones Europe Tour“ ins Flex. Dazu spielen Disor
- der\, Replic\, Splinta\, Mr. Highfi\, L3nny und Breeze\; Host ist MC Jim
- my Danger\, Live-Visuals kommen von Moving Eyes. Einlass 23:00\, ab 16\;
-  Tickets im VVK über switch.ticket.io (18 € regulär\, 12/15 €-Stuf
- en ausverkauft) und an der Abendkasse. Set-Zeiten und Ende sind nicht an
- gegeben.\n\nhttps://rave.wien/e/2026-11-28-switch-presents-primate-stick
- s-stones-europe-tour
-URL:https://rave.wien/e/2026-11-28-switch-presents-primate-sticks-stones-
- europe-tour
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-oage-tekke@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T230000
@@ -170,5 +150,25 @@ DESCRIPTION:AKOV\, Van:Hill\, Dave & Bass\, Rosi\, WNR\, Fairy Mary\nVera
  /2026-11-27-high-voltage-fairies-in-the-pit-metal-x-dnb
 URL:https://rave.wien/e/2026-11-27-high-voltage-fairies-in-the-pit-metal-
  x-dnb
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-switch-presents-primate-sticks-stones-europe-tour@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:Switch! presents Primate – Sticks & Stones Europe Tour
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Primate\, Disorder\, Replic\, Splinta\, Mr. Highfi\, L3nny\, 
+ Breeze\, MC Jimmy Danger\nVeranstalter: Switch!\nEintritt: €18 (Regula
+ r\; €12/€15 ausverkauft)\n\nSwitch! holt Primate aus Belgien im Rahm
+ en seiner „Sticks & Stones Europe Tour“ ins Flex. Dazu spielen Disor
+ der\, Replic\, Splinta\, Mr. Highfi\, L3nny und Breeze\; Host ist MC Jim
+ my Danger\, Live-Visuals kommen von Moving Eyes. Einlass 23:00\, ab 16\;
+  Tickets im VVK über switch.ticket.io (18 € regulär\, 12/15 €-Stuf
+ en ausverkauft) und an der Abendkasse. Set-Zeiten und Ende sind nicht an
+ gegeben.\n\nhttps://rave.wien/e/2026-11-28-switch-presents-primate-stick
+ s-stones-europe-tour
+URL:https://rave.wien/e/2026-11-28-switch-presents-primate-sticks-stones-
+ europe-tour
 END:VEVENT
 END:VCALENDAR

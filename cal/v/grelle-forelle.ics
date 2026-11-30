@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-selected-bassbussi-w-cara-elizabeth-frederic@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:Selected × Bassbussi w/ Cara Elizabeth & Frederic.
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Cara Elizabeth\, Frederic.\, Andrew Ahmed\nVeranst
- alter: Selected\, Bassbussi\nEintritt: VVK 21\,50 € (Phase Three\, zzg
- l. Gebühr\; frühere Phasen vergriffen)\n\nGemeinsame Nacht von Selecte
- d und dem Kollektiv Bassbussi in der Grelle Forelle. Am Mainfloor spiele
- n Cara Elizabeth\, Frederic. und Andrew Ahmed\, die Kitchen wird von Bas
- sbussi gehostet (Lineup noch offen). Einlass und Abendkassa ab 23:00\, V
- orverkauf über oeticket (aktuell nur noch Phase Three um 21\,50 €).\n
- \nhttps://rave.wien/e/2026-11-28-selected-bassbussi-w-cara-elizabeth-fre
- deric
-URL:https://rave.wien/e/2026-11-28-selected-bassbussi-w-cara-elizabeth-fr
- ederic
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-step-forward-pres-eargasm-god@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T230000
@@ -3780,5 +3761,23 @@ DESCRIPTION:Thomas Schumacher\, Joro & Joabo\, Rokis\, Tom Snow\, MC Mars
  s
 URL:https://rave.wien/e/2026-11-27-flashback-w-thomas-schumacher-techno-c
  lassics
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-selected-bassbussi-w-cara-elizabeth-frederic@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:Selected × Bassbussi w/ Cara Elizabeth & Frederic.
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Cara Elizabeth\, Frederic.\, Andrew Ahmed\nVeranstalter: Sele
+ cted\, Bassbussi\nEintritt: VVK 21\,50 € (Phase Three\, zzgl. Gebühr\
+ ; frühere Phasen vergriffen)\n\nGemeinsame Nacht von Selected und dem K
+ ollektiv Bassbussi in der Grelle Forelle. Am Mainfloor spielen Cara Eliz
+ abeth\, Frederic. und Andrew Ahmed\, die Kitchen wird von Bassbussi geho
+ stet (Lineup noch offen). Einlass und Abendkassa ab 23:00\, Vorverkauf 
+ über oeticket (aktuell nur noch Phase Three um 21\,50 €).\n\nhttps://
+ rave.wien/e/2026-11-28-selected-bassbussi-w-cara-elizabeth-frederic
+URL:https://rave.wien/e/2026-11-28-selected-bassbussi-w-cara-elizabeth-fr
+ ederic
 END:VEVENT
 END:VCALENDAR

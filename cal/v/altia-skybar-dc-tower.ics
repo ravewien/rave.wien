@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-awsm-skyscraper-edition@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T050000
-SUMMARY:AWSM. Skyscraper Edition
-LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
-DESCRIPTION:MAWU\, Benjay\nVeranstalter: AWSM\nEintritt: €30–40 (gün
- stigere Stufen ausverkauft)\n\nRooftop-House-Party von AWSM in der Altia
-  Skybar im 58. Stock des 220 Meter hohen DC Tower (Zugang über das Hote
- l Meliá Vienna) mit Afro House und Melodic House von MAWU und Benjay\, 
- 23:00–05:00. AUSVERKAUFT: Alle Ticketstufen (15–40 €) sind vergrif
- fen\, es gibt eine Warteliste\; Zusatztermin am 27.11. Ab 19 mit Ausweis
- \, Dresscode classy/smart\; Anreise mit der U1 bis Kaisermühlen-VIC.\n\
- nhttps://rave.wien/e/2026-11-28-awsm-skyscraper-edition
-URL:https://rave.wien/e/2026-11-28-awsm-skyscraper-edition
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-27-awsm-skyscraper-edition-extra-date@rave.wien
 DTSTAMP:20261127T000000Z
 DTSTART;TZID=Europe/Vienna:20261127T230000
@@ -60,5 +43,22 @@ DESCRIPTION:MAWU\, Benjay\nVeranstalter: AWSM\nEintritt: 40 € (letzte P
  t Ausweis\, Dresscode classy/smart.\n\nhttps://rave.wien/e/2026-11-27-aw
  sm-skyscraper-edition-extra-date
 URL:https://rave.wien/e/2026-11-27-awsm-skyscraper-edition-extra-date
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-awsm-skyscraper-edition@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T050000
+SUMMARY:AWSM. Skyscraper Edition
+LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
+DESCRIPTION:MAWU\, Benjay\nVeranstalter: AWSM\nEintritt: €30–40 (gün
+ stigere Stufen ausverkauft)\n\nRooftop-House-Party von AWSM in der Altia
+  Skybar im 58. Stock des 220 Meter hohen DC Tower (Zugang über das Hote
+ l Meliá Vienna) mit Afro House und Melodic House von MAWU und Benjay\, 
+ 23:00–05:00. AUSVERKAUFT: Alle Ticketstufen (15–40 €) sind vergrif
+ fen\, es gibt eine Warteliste\; Zusatztermin am 27.11. Ab 19 mit Ausweis
+ \, Dresscode classy/smart\; Anreise mit der U1 bis Kaisermühlen-VIC.\n\
+ nhttps://rave.wien/e/2026-11-28-awsm-skyscraper-edition
+URL:https://rave.wien/e/2026-11-28-awsm-skyscraper-edition
 END:VEVENT
 END:VCALENDAR

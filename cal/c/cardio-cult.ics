@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-cardio-cult@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T050000
-SUMMARY:Cardio Cult
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Schr0mmi\, Mo The Prophet\, Magsi\nVeranstalter: Cardio Cult\
- nEintritt: 10–15 € (inkl. Welcome-Drink)\n\nCardio Cult im SASS Musi
- c Club von 23 bis 5 Uhr\, diesmal unter dem Motto „München trifft Wie
- n“: Zu Gast sind Schr0mmi und Mo The Prophet\, die gemeinsam als Sonic
-  Vibrations auftreten und laut SASS zwei prägende Figuren der Münchner
-  Clubszene und Plattensammler sind. Local Selecta Magsi spielt den Start
-  und hält den Puls oben. Der Eintritt beträgt 10–15 €\, ein Willko
- mmensgetränk ist inklusive. Alle SASS-Veranstaltungen werden von einem 
- Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026-11
- -28-cardio-cult
-URL:https://rave.wien/e/2026-11-28-cardio-cult
-END:VEVENT
-BEGIN:VEVENT
 UID:2025-07-11-cardio-cult-invites-80k-and-rudina@rave.wien
 DTSTAMP:20250711T000000Z
 DTSTART;VALUE=DATE:20250711
@@ -120,5 +101,24 @@ LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
 DESCRIPTION:Toni Stark\nVeranstalter: Cardio Cult\n\nhttps://rave.wien/e/
  2026-10-08-cardio-cult-with-toni-stark
 URL:https://rave.wien/e/2026-10-08-cardio-cult-with-toni-stark
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-cardio-cult@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T050000
+SUMMARY:Cardio Cult
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Schr0mmi\, Mo The Prophet\, Magsi\nVeranstalter: Cardio Cult\
+ nEintritt: 10–15 € (inkl. Welcome-Drink)\n\nCardio Cult im SASS Musi
+ c Club von 23 bis 5 Uhr\, diesmal unter dem Motto „München trifft Wie
+ n“: Zu Gast sind Schr0mmi und Mo The Prophet\, die gemeinsam als Sonic
+  Vibrations auftreten und laut SASS zwei prägende Figuren der Münchner
+  Clubszene und Plattensammler sind. Local Selecta Magsi spielt den Start
+  und hält den Puls oben. Der Eintritt beträgt 10–15 €\, ein Willko
+ mmensgetränk ist inklusive. Alle SASS-Veranstaltungen werden von einem 
+ Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026-11
+ -28-cardio-cult
+URL:https://rave.wien/e/2026-11-28-cardio-cult
 END:VEVENT
 END:VCALENDAR

@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-citruscue-presents-coido-wingz@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T235900
-DTEND;TZID=Europe/Vienna:20261129T050000
-SUMMARY:CitrusCue presents COIDO & Wingz
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:COIDO\, Wingz\, yarx\, vazov\, fejv\nVeranstalter: CitrusCue\
- nEintritt: 12–15 €\n\nCitrusCue kehrt für eine Bass-Music-Nacht von
-  tiefen\, atmosphärischen Klängen bis zu schwerer\, groovelastiger Clu
- bmusik in den Club Lucia zurück. Headliner COIDO verbindet futuristisch
-  Techno\, Breakbeat\, Jersey Club und globale Grooves. Wingz aus Wien sp
- ielt präzisen\, atmosphärischen Drum & Bass. Lokale Unterstützung: ya
- rx (Dubstep\, Grime\, Footwork\, dekonstruierte Rhythmen)\, fejv (UK Bas
- s von klassisch bis experimentell) und vazov (früher Subcurrent\; schne
- ller\, hypnotischer Techno mit viel Tiefbass).\n\nhttps://rave.wien/e/20
- 26-11-28-citruscue-presents-coido-wingz
-URL:https://rave.wien/e/2026-11-28-citruscue-presents-coido-wingz
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-hot-wet-x-citrus-cue-christmas-party@rave.wien
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Vienna:20261129T143000
@@ -79,5 +60,24 @@ DESCRIPTION:A.Fruit\, fejv\, RUV3N\, DICEFACE\, Tesa\nVeranstalter: Citru
  echno auf dem Programm. Endzeit und Preis sind nicht angegeben.\n\nhttps
  ://rave.wien/e/2026-11-20-over-tone-x-citruscue-pres-by-wums
 URL:https://rave.wien/e/2026-11-20-over-tone-x-citruscue-pres-by-wums
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-citruscue-presents-coido-wingz@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T235900
+DTEND;TZID=Europe/Vienna:20261129T050000
+SUMMARY:CitrusCue presents COIDO & Wingz
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:COIDO\, Wingz\, yarx\, vazov\, fejv\nVeranstalter: CitrusCue\
+ nEintritt: 12–15 €\n\nCitrusCue kehrt für eine Bass-Music-Nacht von
+  tiefen\, atmosphärischen Klängen bis zu schwerer\, groovelastiger Clu
+ bmusik in den Club Lucia zurück. Headliner COIDO verbindet futuristisch
+  Techno\, Breakbeat\, Jersey Club und globale Grooves. Wingz aus Wien sp
+ ielt präzisen\, atmosphärischen Drum & Bass. Lokale Unterstützung: ya
+ rx (Dubstep\, Grime\, Footwork\, dekonstruierte Rhythmen)\, fejv (UK Bas
+ s von klassisch bis experimentell) und vazov (früher Subcurrent\; schne
+ ller\, hypnotischer Techno mit viel Tiefbass).\n\nhttps://rave.wien/e/20
+ 26-11-28-citruscue-presents-coido-wingz
+URL:https://rave.wien/e/2026-11-28-citruscue-presents-coido-wingz
 END:VEVENT
 END:VCALENDAR

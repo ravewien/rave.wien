@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-sweat@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T235900
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:SWEAT
-LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
-DESCRIPTION:HYSTERIE\, Frau F\, Nakrasia\nVeranstalter: SWEAT\nEintritt: 
- 10 €\n\nPremiere der neuen Reihe SWEAT im Rhiz am Gürtel\, initiiert 
- von DJ HYSTERIE. Drei Zwei-Stunden-Sets: HYSTERIE mit Hardgroove\, Tranc
- e und Peak Time\, Frau F mit UK Garage und UK Bass\, Nakrasia mit Raw Te
- chno\, Hardgroove und Breakbeat. Laut Beschreibung ist der Eintritt eine
-  freie Spende\; RA nennt dagegen 10 €. Die Beschreibung spricht von 
- „Fr\, 28.11.“ ab 00:00 – der 28. 11. 2026 ist ein Samstag\, RA fü
- hrt Samstag 23:59.\n\nhttps://rave.wien/e/2026-11-28-sweat
-URL:https://rave.wien/e/2026-11-28-sweat
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-krach-am-kanal@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T200000
@@ -54,6 +37,20 @@ DESCRIPTION:\n„Krach am Kanal“ im Rhiz unter den Gürtelbögen\, Begi
  rlines bekannt\; Lineup\, Preis und Ende sind noch nicht veröffentlicht
  .\n\nhttps://rave.wien/e/2026-12-04-krach-am-kanal
 URL:https://rave.wien/e/2026-12-04-krach-am-kanal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-sometimes-we-need-help@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T200000
+DTEND;TZID=Europe/Vienna:20261220T020000
+SUMMARY:Sometimes We Need Help
+LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
+DESCRIPTION:Ybsole\n\nClubabend „Sometimes We Need Help“ in der Rhiz-
+ Bar unter den Gürtelbögen\, laut Techno Airlines von 20 bis 2 Uhr. Als
+  DJ angekündigt ist Ybsole. Weitere Details (Preis\, Konzept\, Flyer) w
+ aren noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-19-somet
+ imes-we-need-help
+URL:https://rave.wien/e/2026-12-19-sometimes-we-need-help
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-alles-allen-no-halloween-birthday-bash@rave.wien
@@ -180,5 +177,22 @@ DESCRIPTION:Gawdesque\, anxxxious_t\, Kmanxak\, Ironica Los Culos\, Nova.
  06:00\, der Beschreibungstext 22:00–04:00. Ein Eintrittspreis ist nich
  t angegeben.\n\nhttps://rave.wien/e/2026-11-21-polychaos-dubium
 URL:https://rave.wien/e/2026-11-21-polychaos-dubium
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-sweat@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T235900
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:SWEAT
+LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
+DESCRIPTION:HYSTERIE\, Frau F\, Nakrasia\nVeranstalter: SWEAT\nEintritt: 
+ 10 €\n\nPremiere der neuen Reihe SWEAT im Rhiz am Gürtel\, initiiert 
+ von DJ HYSTERIE. Drei Zwei-Stunden-Sets: HYSTERIE mit Hardgroove\, Tranc
+ e und Peak Time\, Frau F mit UK Garage und UK Bass\, Nakrasia mit Raw Te
+ chno\, Hardgroove und Breakbeat. Laut Beschreibung ist der Eintritt eine
+  freie Spende\; RA nennt dagegen 10 €. Die Beschreibung spricht von 
+ „Fr\, 28.11.“ ab 00:00 – der 28. 11. 2026 ist ein Samstag\, RA fü
+ hrt Samstag 23:59.\n\nhttps://rave.wien/e/2026-11-28-sweat
+URL:https://rave.wien/e/2026-11-28-sweat
 END:VEVENT
 END:VCALENDAR

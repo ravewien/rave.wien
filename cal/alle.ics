@@ -26,312 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-28-hart-lab-resonance@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T160000
-DTEND;TZID=Europe/Vienna:20261128T220000
-SUMMARY:Hart Lab: Resonance
-LOCATION:Creative Cluster Vienna\, Viktor-Christ-Gasse 10\, 1050 Wien
-DESCRIPTION:Evren de concecao\, Autonomuse\, Anemona\nVeranstalter: Hart 
- Lab\n\nDas Wiener Kollektiv Hart Lab lädt unter dem Titel „Resonance
- “ zu einer Daytime-Veranstaltung ins Creative Cluster in der Viktor-Ch
- rist-Gasse (Margareten)\, einem Atelier- und Kreativhaus in einer ehemal
- igen Schule. Hart Lab hat zuvor u. a. im FLUCC\, im Tagada und im Werk (
- WERKSTADT mit Carbone Records) veranstaltet. Es spielen Evren de conceca
- o\, Autonomuse und Anemona. Beginn 16 Uhr\; Ende\, Preis und Genres ware
- n bei der Prüfung nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-11
- -28-hart-lab-resonance
-URL:https://rave.wien/e/2026-11-28-hart-lab-resonance
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-eroffnung-60-jahre-gastarbajt-die-verhaltnisse-zu@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T180000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:Eröffnung 60 Jahre Gastarbajt – Die Verhältnisse zum Tanzen b
- ringen – happiness as resistance
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:ŽEN\, Hor 29. Novembar\, Marko Dinić\, Rolltreppe\, Popsimo
- nova\, Marie Cherie\, Drei Küsse\, Virgin Helena\, doplgenger\nEintritt
- : Freie Spende\n\nEröffnung der Ausstellung zu 60 Jahren Anwerbeabkomme
- n zwischen Österreich und Jugoslawien\, kuratiert von Mikal Maldoror\, 
- über alle Bereiche des FLUCC (Wanne\, Deck\, Cantina\, Terrassen\, Bill
- boards\, Praterstern). Mit historischen Fotos\, privaten Archiven und ze
- itgenössischer Kunst geht es um Arbeit\, Ausgrenzung\, Selbstorganisati
- on\, Solidarität und kollektive Freude. Unter dem Motto Happiness as Re
- sistance verbindet der Abend Vortrag\, Diskurs\, Film\, Performance\, Ko
- nzert und Clubkultur bis 06:00. Das Programm nennt u. a. doplgenger\, Dr
- ei Küsse\, Hor 29. Novembar\, Marie Cherie\, Popsimonova\, Rolltreppe\,
-  Virgin Helena\, ŽEN sowie zahlreiche Vortragende und Kunstschaffende (
- z. B. Queer Museum Vienna\, Ljubomir Bratić\, Vida Bakondy)\; eine Zuor
- dnung zu Floors gibt es nicht.\n\nhttps://rave.wien/e/2026-11-28-eroffnu
- ng-60-jahre-gastarbajt-die-verhaltnisse-zu
-URL:https://rave.wien/e/2026-11-28-eroffnung-60-jahre-gastarbajt-die-verh
- altnisse-zu
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-trinix@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T200000
-DTEND;TZID=Europe/Vienna:20261129T010000
-SUMMARY:Trinix
-LOCATION:WUK\, Währinger Straße 59\, 1090 Wien
-DESCRIPTION:Trinix\nEintritt: 38\,64 €\n\nDas französische Electro-DJ-
- Duo Trinix spielt eine Live-Show im Saal des WUK. 2025 füllten die beid
- en das Zénith in Paris und veröffentlichten ihr Album „Origin“\; i
- hre Single „Vaitimbora“ landete laut WUK in über 70 Ländern in den
-  Charts. Auf ihrem Konto stehen Auftritte im L'Olympia\, beim Tomorrowla
- nd\, bei Solidays\, Vieilles Charrues und Paléo. Einlass 19 Uhr\, Begin
- n 20 Uhr\; der Saal (Eingang C) ist barrierefrei\, um Anmeldung wird geb
- eten.\n\nhttps://rave.wien/e/2026-11-28-trinix
-URL:https://rave.wien/e/2026-11-28-trinix
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-kalte-das-celeste-wird-12-1-25@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T220000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:KÄLTE! das celeste wird 12+1+25
-LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
-DESCRIPTION:Rosa Nebel\, Mitra\, Lucia Kagramanyan\, Heap\, DJ Keshi\n\nD
- as Celeste feiert Geburtstag („wird 12+1+25“) mit der Nacht „KÄLT
- E!“. Live spielen Rosa Nebel und Mitra\, als DJs sind Lucia Kagramanya
- n\, Heap und DJ Keshi dabei. Von 22:00 bis 06:00. Preis\, Genres und Fly
- er sind auf der Seite des Celeste nicht angegeben.\n\nhttps://rave.wien/
- e/2026-11-28-kalte-das-celeste-wird-12-1-25
-URL:https://rave.wien/e/2026-11-28-kalte-das-celeste-wird-12-1-25
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-patches@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T220000
-DTEND;TZID=Europe/Vienna:20261129T043000
-SUMMARY:Patches
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:Philo_\, Dr. Schick\, Meander\, dj ayran\, Tursa\, Peter Spie
- lmann\nVeranstalter: Patches\nEintritt: 5 €\n\nNeue Ausgabe der Wiener
-  Breakbeat-/Club-Reihe Patches\, erstmals im Tagada. Als Gäste spielen 
- Philo_ und Dr. Schick\, dazu die Patches-Crew mit Meander\, dj ayran\, T
- ursa und Peter Spielmann. Die Veranstalter betonen\, dass eine Party nur
-  Spaß macht\, wenn sie für alle Spaß macht: Wer sich unsicher oder un
- wohl fühlt\, kann sich an die Crew am Eingang wenden. Artwork von Maxim
- ilian Weber\; Eintritt laut RA 5 €\, 22:00 bis 04:30.\n\nhttps://rave.
- wien/e/2026-11-28-patches
-URL:https://rave.wien/e/2026-11-28-patches
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-apartment-acht-birthday-rave@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T220000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:Apartment Acht Birthday Rave
-LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Veranstalter: Apartment Acht\nEintritt: 15–25 € (Shop-Tic
- kets 20 €)\n\nDas Wiener Kollektiv Apartment Acht feiert im Funkhaus d
- en ersten Geburtstag seines neuen Shops in der Reindorfgasse 44 (15. Bez
- irk)\; tagsüber gibt es dort ein In-Store-Programm\, danach geht es ins
-  Funkhaus\, das alte Radiogebäude vor seinem geplanten Umbau. Das Lineu
- p ist geheim: zwei internationale Gäste werden später verraten\, Boris
-  bringt sein Soundsystem aus Slowenien mit. Laut RA Techno und House\, 2
- 2:00–06:00\, ab 18. Tickets: Early Bird 15 € bzw. 20 € (limitiert\
- , über RA)\, regulär 25 €\, Shop-Tickets 20 €\; Resttickets an der
-  Abendkasse nach dem Prinzip „first come\, first served“\, keine Gä
- ste- oder Freundeslisten\, Soli-Tickets per E-Mail. Hausregeln: keine Ha
- ndys\, keine Fotos\, die Tanzfläche ist zum Tanzen da.\n\nhttps://rave.
- wien/e/2026-11-28-apartment-acht-birthday-rave
-URL:https://rave.wien/e/2026-11-28-apartment-acht-birthday-rave
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-selected-bassbussi-w-cara-elizabeth-frederic@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:Selected × Bassbussi w/ Cara Elizabeth & Frederic.
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Cara Elizabeth\, Frederic.\, Andrew Ahmed\nVeranst
- alter: Selected\, Bassbussi\nEintritt: VVK 21\,50 € (Phase Three\, zzg
- l. Gebühr\; frühere Phasen vergriffen)\n\nGemeinsame Nacht von Selecte
- d und dem Kollektiv Bassbussi in der Grelle Forelle. Am Mainfloor spiele
- n Cara Elizabeth\, Frederic. und Andrew Ahmed\, die Kitchen wird von Bas
- sbussi gehostet (Lineup noch offen). Einlass und Abendkassa ab 23:00\, V
- orverkauf über oeticket (aktuell nur noch Phase Three um 21\,50 €).\n
- \nhttps://rave.wien/e/2026-11-28-selected-bassbussi-w-cara-elizabeth-fre
- deric
-URL:https://rave.wien/e/2026-11-28-selected-bassbussi-w-cara-elizabeth-fr
- ederic
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-awsm-skyscraper-edition@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T050000
-SUMMARY:AWSM. Skyscraper Edition
-LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
-DESCRIPTION:MAWU\, Benjay\nVeranstalter: AWSM\nEintritt: €30–40 (gün
- stigere Stufen ausverkauft)\n\nRooftop-House-Party von AWSM in der Altia
-  Skybar im 58. Stock des 220 Meter hohen DC Tower (Zugang über das Hote
- l Meliá Vienna) mit Afro House und Melodic House von MAWU und Benjay\, 
- 23:00–05:00. AUSVERKAUFT: Alle Ticketstufen (15–40 €) sind vergrif
- fen\, es gibt eine Warteliste\; Zusatztermin am 27.11. Ab 19 mit Ausweis
- \, Dresscode classy/smart\; Anreise mit der U1 bis Kaisermühlen-VIC.\n\
- nhttps://rave.wien/e/2026-11-28-awsm-skyscraper-edition
-URL:https://rave.wien/e/2026-11-28-awsm-skyscraper-edition
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-switch-presents-primate-sticks-stones-europe-tour@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:Switch! presents Primate – Sticks & Stones Europe Tour
-LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
-DESCRIPTION:Primate\, Disorder\, Replic\, Splinta\, Mr. Highfi\, L3nny\, 
- Breeze\, MC Jimmy Danger\nVeranstalter: Switch!\nEintritt: €18 (Regula
- r\; €12/€15 ausverkauft)\n\nSwitch! holt Primate aus Belgien im Rahm
- en seiner „Sticks & Stones Europe Tour“ ins Flex. Dazu spielen Disor
- der\, Replic\, Splinta\, Mr. Highfi\, L3nny und Breeze\; Host ist MC Jim
- my Danger\, Live-Visuals kommen von Moving Eyes. Einlass 23:00\, ab 16\;
-  Tickets im VVK über switch.ticket.io (18 € regulär\, 12/15 €-Stuf
- en ausverkauft) und an der Abendkasse. Set-Zeiten und Ende sind nicht an
- gegeben.\n\nhttps://rave.wien/e/2026-11-28-switch-presents-primate-stick
- s-stones-europe-tour
-URL:https://rave.wien/e/2026-11-28-switch-presents-primate-sticks-stones-
- europe-tour
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-cardio-cult@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T050000
-SUMMARY:Cardio Cult
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Schr0mmi\, Mo The Prophet\, Magsi\nVeranstalter: Cardio Cult\
- nEintritt: 10–15 € (inkl. Welcome-Drink)\n\nCardio Cult im SASS Musi
- c Club von 23 bis 5 Uhr\, diesmal unter dem Motto „München trifft Wie
- n“: Zu Gast sind Schr0mmi und Mo The Prophet\, die gemeinsam als Sonic
-  Vibrations auftreten und laut SASS zwei prägende Figuren der Münchner
-  Clubszene und Plattensammler sind. Local Selecta Magsi spielt den Start
-  und hält den Puls oben. Der Eintritt beträgt 10–15 €\, ein Willko
- mmensgetränk ist inklusive. Alle SASS-Veranstaltungen werden von einem 
- Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026-11
- -28-cardio-cult
-URL:https://rave.wien/e/2026-11-28-cardio-cult
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-kshmr-pres-by-prater-dome@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:KSHMR pres. by Prater DOME
-LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
-DESCRIPTION:Main Floor: KSHMR\, MEDUN\, WESH\nSecond Floor: MYKAL\nClassi
- cs Floor: RICKY\nEintritt: VVK 18\,46–20\,58 €\, Fast Lane 26\,92 
- €\, Kombiticket 27.+28.11. 32\,21 €\n\nKSHMR ist zurück im Prater D
- OME: Der US-amerikanische DJ und Produzent (Niles Hollowell-Dhar)\, der 
- u. a. mit David Guetta\, Tiësto und Hardwell produziert hat\, spielte z
- uletzt 2023 im Haus. Auf dem Main Floor (EDM\, Clubtunes) wird er von Re
- sident MEDUN und WESH unterstützt. Dazu kommen der Second Floor mit Hip
- Hop und Black Music (MYKAL)\, der Classics Floor mit Party-Classics (RIC
- KY) und die Rooftop-Area mit Chill-out-Beats. Einlass ab 23:00\, ab 18 J
- ahren. Ticketpreise und Abendkassa sind laut Prater DOME noch TBA.\n\nht
- tps://rave.wien/e/2026-11-28-kshmr-pres-by-prater-dome
-URL:https://rave.wien/e/2026-11-28-kshmr-pres-by-prater-dome
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-red-groove-social-club-with-nick-curly@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:RED GROOVE (Social Club) with Nick Curly
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Nick Curly\, KILL.DB\, RED GROOVE SYSTEM\nVeranstalter: Red G
- roove Social Club\, It's George\nEintritt: 15–20 €\n\nDie PRST-Reihe
-  Red Groove (Social Club) für House und Disco holt Nick Curly zurück i
- n die Praterstraße – laut RA ist es sein dritter Besuch im PRST. Der 
- in Mannheim ansässige DJ und Produzent betreibt die Labels Cécille und
-  8Bit Records und zählt seit Jahren zu den bekannten Namen im House. Ne
- ben ihm spielen KILL.DB und das Red Groove System. Laut RA läuft der Ab
- end von 23:00 bis 06:00\, der Eintritt kostet 15–20 €\, Einlass ab 2
- 0 Jahren\; veranstaltet von It's George.\n\nhttps://rave.wien/e/2026-11-
- 28-red-groove-social-club-with-nick-curly
-URL:https://rave.wien/e/2026-11-28-red-groove-social-club-with-nick-curly
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-dead-end-showcase-with-paralich-pres-by-gdn@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:DEAD END Showcase with Paralich pres. by GDN
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Paralich\, THIRD 2HIFT\, Valenthin\, SAYA\nSecond 
- Floor: catercarlo\, Dj Wifi\, Kristus\, LUZZT\, ANER\, Rantom\nVeranstal
- ter: GDN\nEintritt: 18 € (Phase 2\; Early Bird und Phase 1 vergriffen)
- \n\nGDN (Gesindel der Nacht) präsentiert im Werk einen Label-Showcase v
- on DEAD END Records aus Budapest mit Paralich. Auf dem Mainfloor spielen
-  die DEAD-END-Residents Paralich\, THIRD 2HIFT sowie Valenthin b2b SAYA\
- , den zweiten Floor bespielen GDN-Residents und Freunde (catercarlo\, DJ
-  Wifi\, Kristus\, LUZZT b2b ANER\, Rantom). Es gilt eine strikte No-Phot
- o-Policy: Handykameras werden abgeklebt\, vor Ort gibt es eine Fotobox. 
- Ein geschultes Awareness-Team ist anwesend\, erkennbar an roten Teufelsh
- örnern und Leuchtbändern am Arm.\n\nhttps://rave.wien/e/2026-11-28-dea
- d-end-showcase-with-paralich-pres-by-gdn
-URL:https://rave.wien/e/2026-11-28-dead-end-showcase-with-paralich-pres-b
- y-gdn
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-citruscue-presents-coido-wingz@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T235900
-DTEND;TZID=Europe/Vienna:20261129T050000
-SUMMARY:CitrusCue presents COIDO & Wingz
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:COIDO\, Wingz\, yarx\, vazov\, fejv\nVeranstalter: CitrusCue\
- nEintritt: 12–15 €\n\nCitrusCue kehrt für eine Bass-Music-Nacht von
-  tiefen\, atmosphärischen Klängen bis zu schwerer\, groovelastiger Clu
- bmusik in den Club Lucia zurück. Headliner COIDO verbindet futuristisch
-  Techno\, Breakbeat\, Jersey Club und globale Grooves. Wingz aus Wien sp
- ielt präzisen\, atmosphärischen Drum & Bass. Lokale Unterstützung: ya
- rx (Dubstep\, Grime\, Footwork\, dekonstruierte Rhythmen)\, fejv (UK Bas
- s von klassisch bis experimentell) und vazov (früher Subcurrent\; schne
- ller\, hypnotischer Techno mit viel Tiefbass).\n\nhttps://rave.wien/e/20
- 26-11-28-citruscue-presents-coido-wingz
-URL:https://rave.wien/e/2026-11-28-citruscue-presents-coido-wingz
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-xperiment-nights@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T235900
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:Xperiment Nights
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:Leen Tilt\, MORASS\, DYMINIX\, DJ Ecoton\nVeranstalter: Xperi
- ment Records\n\nWeitere Ausgabe der Reihe Xperiment Nights des Labels Xp
- eriment Records im Kramladen unter dem Motto „Techno without Judgment!
- “. Es spielen die Label-Artists Leen Tilt\, MORASS und DYMINIX\, dazu 
- DJ Ecoton\, der nur im Beschreibungstext\, nicht aber im RA-Lineup genan
- nt wird. Laut RA Techno\, 23:59–06:00. Preis\, Mindestalter und Ticket
- infos sind nicht angegeben.\n\nhttps://rave.wien/e/2026-11-28-xperiment-
- nights
-URL:https://rave.wien/e/2026-11-28-xperiment-nights
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-sweat@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T235900
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:SWEAT
-LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
-DESCRIPTION:HYSTERIE\, Frau F\, Nakrasia\nVeranstalter: SWEAT\nEintritt: 
- 10 €\n\nPremiere der neuen Reihe SWEAT im Rhiz am Gürtel\, initiiert 
- von DJ HYSTERIE. Drei Zwei-Stunden-Sets: HYSTERIE mit Hardgroove\, Tranc
- e und Peak Time\, Frau F mit UK Garage und UK Bass\, Nakrasia mit Raw Te
- chno\, Hardgroove und Breakbeat. Laut Beschreibung ist der Eintritt eine
-  freie Spende\; RA nennt dagegen 10 €. Die Beschreibung spricht von 
- „Fr\, 28.11.“ ab 00:00 – der 28. 11. 2026 ist ein Samstag\, RA fü
- hrt Samstag 23:59.\n\nhttps://rave.wien/e/2026-11-28-sweat
-URL:https://rave.wien/e/2026-11-28-sweat
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-29-morgengymnastik-donaurave@rave.wien
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Vienna:20261129T060000
@@ -525,15 +219,16 @@ DTEND;TZID=Europe/Vienna:20261204T200000
 SUMMARY:COFFEE RAVE Krampus Special
 LOCATION:Tchibo Mariahilfer Straße\, Mariahilfer Straße 81\, 1060 Wien
 DESCRIPTION:Veranstalter: Febration\nEintritt: 10 € (inkl. 1 Freigeträ
- nk)\n\nCoffee Rave in der Tchibo-Filiale auf der Mariahilfer Straße: Am
-  Freitag von 17 bis 20 Uhr wird der Laden zur Tanzfläche\, diesmal mit 
- Krampus-Twist. Veranstaltet von Febration (Moments with Febration) mit e
- lektronischer Tanzmusik quer durch Techno\, Drum & Bass\, Trance und UK 
- Garage\, dazu Espresso Martini\, Bier und Spritzer sowie limitierte Coff
- ee-Rave-Shirts. Das DJ-Lineup war beim Eintragen noch nicht angekündigt
- . Die Plätze sind limitiert\, Einlass nur mit Ticket\; jedes Ticket ent
- hält ein Freigetränk (Early Bird 8 € ausverkauft\, Regular 10 €).\
- n\nhttps://rave.wien/e/2026-12-04-coffee-rave-krampus-special
+ nk\; Early Bird 8 € ausverkauft)\n\nCoffee Rave in der Tchibo-Filiale 
+ auf der Mariahilfer Straße: Am Freitag von 17 bis 20 Uhr wird der Laden
+  zur Tanzfläche\, diesmal mit Krampus-Twist. Veranstaltet von Febration
+  (Moments with Febration) mit elektronischer Tanzmusik quer durch Techno
+ \, Drum & Bass\, Trance und UK Garage\, dazu Espresso Martini\, Bier und
+  Spritzer sowie limitierte Coffee-Rave-Shirts. Das DJ-Lineup war beim Ei
+ ntragen noch nicht angekündigt. Die Plätze sind limitiert\, Einlass nu
+ r mit Ticket\; jedes Ticket enthält ein Freigetränk (Early Bird 8 € 
+ ausverkauft\, Regular 10 €).\n\nhttps://rave.wien/e/2026-12-04-coffee-
+ rave-krampus-special
 URL:https://rave.wien/e/2026-12-04-coffee-rave-krampus-special
 END:VEVENT
 BEGIN:VEVENT
@@ -2423,6 +2118,20 @@ DESCRIPTION:Main Floor: Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\n
  an Sozialtickets ist per Mail anfragbar.\n\nhttps://rave.wien/e/2026-12-
  19-zusammenkommen-16
 URL:https://rave.wien/e/2026-12-19-zusammenkommen-16
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-sometimes-we-need-help@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T200000
+DTEND;TZID=Europe/Vienna:20261220T020000
+SUMMARY:Sometimes We Need Help
+LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
+DESCRIPTION:Ybsole\n\nClubabend „Sometimes We Need Help“ in der Rhiz-
+ Bar unter den Gürtelbögen\, laut Techno Airlines von 20 bis 2 Uhr. Als
+  DJ angekündigt ist Ybsole. Weitere Details (Preis\, Konzept\, Flyer) w
+ aren noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-19-somet
+ imes-we-need-help
+URL:https://rave.wien/e/2026-12-19-sometimes-we-need-help
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-sama-recordings-pres-schweben@rave.wien
@@ -29027,5 +28736,310 @@ DESCRIPTION:Harry Knaypp\, Polo\nVeranstalter: Qualia\nEintritt: 10 € (
  lo. Die Eventseite nennt keinen Beschreibungstext und keine Genres. Eint
  ritt 10 € an der Abendkasse.\n\nhttps://rave.wien/e/2026-11-27-qualia
 URL:https://rave.wien/e/2026-11-27-qualia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-hart-lab-resonance@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T160000
+DTEND;TZID=Europe/Vienna:20261128T220000
+SUMMARY:Hart Lab: Resonance
+LOCATION:Creative Cluster Vienna\, Viktor-Christ-Gasse 10\, 1050 Wien
+DESCRIPTION:Evren de concecao\, Autonomuse\, Anemona\nVeranstalter: Hart 
+ Lab\n\nDas Wiener Kollektiv Hart Lab lädt unter dem Titel „Resonance
+ “ zu einer Daytime-Veranstaltung ins Creative Cluster in der Viktor-Ch
+ rist-Gasse (Margareten)\, einem Atelier- und Kreativhaus in einer ehemal
+ igen Schule. Hart Lab hat zuvor u. a. im FLUCC\, im Tagada und im Werk (
+ WERKSTADT mit Carbone Records) veranstaltet. Es spielen Evren de conceca
+ o\, Autonomuse und Anemona. Beginn 16 Uhr\; Ende\, Preis und Genres ware
+ n bei der Prüfung nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-11
+ -28-hart-lab-resonance
+URL:https://rave.wien/e/2026-11-28-hart-lab-resonance
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-eroffnung-60-jahre-gastarbajt-die-verhaltnisse-zu@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T180000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:Eröffnung 60 Jahre Gastarbajt – Die Verhältnisse zum Tanzen b
+ ringen – happiness as resistance
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:ŽEN\, Hor 29. Novembar\, Marko Dinić\, Rolltreppe\, Popsimo
+ nova\, Marie Cherie\, Drei Küsse\, Virgin Helena\, doplgenger\nEintritt
+ : Freie Spende\n\nEröffnung der Ausstellung zu 60 Jahren Anwerbeabkomme
+ n zwischen Österreich und Jugoslawien\, kuratiert von Mikal Maldoror\, 
+ über alle Bereiche des FLUCC (Wanne\, Deck\, Cantina\, Terrassen\, Bill
+ boards\, Praterstern). Mit historischen Fotos\, privaten Archiven und ze
+ itgenössischer Kunst geht es um Arbeit\, Ausgrenzung\, Selbstorganisati
+ on\, Solidarität und kollektive Freude. Unter dem Motto Happiness as Re
+ sistance verbindet der Abend Vortrag\, Diskurs\, Film\, Performance\, Ko
+ nzert und Clubkultur bis 06:00. Das Programm nennt u. a. doplgenger\, Dr
+ ei Küsse\, Hor 29. Novembar\, Marie Cherie\, Popsimonova\, Rolltreppe\,
+  Virgin Helena\, ŽEN sowie zahlreiche Vortragende und Kunstschaffende (
+ z. B. Queer Museum Vienna\, Ljubomir Bratić\, Vida Bakondy)\; eine Zuor
+ dnung zu Floors gibt es nicht.\n\nhttps://rave.wien/e/2026-11-28-eroffnu
+ ng-60-jahre-gastarbajt-die-verhaltnisse-zu
+URL:https://rave.wien/e/2026-11-28-eroffnung-60-jahre-gastarbajt-die-verh
+ altnisse-zu
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-trinix@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T200000
+DTEND;TZID=Europe/Vienna:20261129T010000
+SUMMARY:Trinix
+LOCATION:WUK\, Währinger Straße 59\, 1090 Wien
+DESCRIPTION:Trinix\nEintritt: 38\,64 €\n\nDas französische Electro-DJ-
+ Duo Trinix spielt eine Live-Show im Saal des WUK. 2025 füllten die beid
+ en das Zénith in Paris und veröffentlichten ihr Album „Origin“\; i
+ hre Single „Vaitimbora“ landete laut WUK in über 70 Ländern in den
+  Charts. Auf ihrem Konto stehen Auftritte im L'Olympia\, beim Tomorrowla
+ nd\, bei Solidays\, Vieilles Charrues und Paléo. Einlass 19 Uhr\, Begin
+ n 20 Uhr\; der Saal (Eingang C) ist barrierefrei\, um Anmeldung wird geb
+ eten.\n\nhttps://rave.wien/e/2026-11-28-trinix
+URL:https://rave.wien/e/2026-11-28-trinix
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-kalte-das-celeste-wird-12-1-25@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T220000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:KÄLTE! das celeste wird 12+1+25
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Rosa Nebel\, Mitra\, Lucia Kagramanyan\, Heap\, DJ Keshi\n\nD
+ as Celeste feiert Geburtstag („wird 12+1+25“) mit der Nacht „KÄLT
+ E!“. Live spielen Rosa Nebel und Mitra\, als DJs sind Lucia Kagramanya
+ n\, Heap und DJ Keshi dabei. Von 22:00 bis 06:00. Preis\, Genres und Fly
+ er sind auf der Seite des Celeste nicht angegeben.\n\nhttps://rave.wien/
+ e/2026-11-28-kalte-das-celeste-wird-12-1-25
+URL:https://rave.wien/e/2026-11-28-kalte-das-celeste-wird-12-1-25
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-patches@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T220000
+DTEND;TZID=Europe/Vienna:20261129T043000
+SUMMARY:Patches
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Philo_\, Dr. Schick\, Meander\, dj ayran\, Tursa\, Peter Spie
+ lmann\nVeranstalter: Patches\nEintritt: 5 €\n\nNeue Ausgabe der Wiener
+  Breakbeat-/Club-Reihe Patches\, erstmals im Tagada. Als Gäste spielen 
+ Philo_ und Dr. Schick\, dazu die Patches-Crew mit Meander\, dj ayran\, T
+ ursa und Peter Spielmann. Die Veranstalter betonen\, dass eine Party nur
+  Spaß macht\, wenn sie für alle Spaß macht: Wer sich unsicher oder un
+ wohl fühlt\, kann sich an die Crew am Eingang wenden. Artwork von Maxim
+ ilian Weber\; Eintritt laut RA 5 €\, 22:00 bis 04:30.\n\nhttps://rave.
+ wien/e/2026-11-28-patches
+URL:https://rave.wien/e/2026-11-28-patches
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-apartment-acht-birthday-rave@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T220000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:Apartment Acht Birthday Rave
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Veranstalter: Apartment Acht\nEintritt: 15–25 € (Shop-Tic
+ kets 20 €)\n\nDas Wiener Kollektiv Apartment Acht feiert im Funkhaus d
+ en ersten Geburtstag seines neuen Shops in der Reindorfgasse 44 (15. Bez
+ irk)\; tagsüber gibt es dort ein In-Store-Programm\, danach geht es ins
+  Funkhaus\, das alte Radiogebäude vor seinem geplanten Umbau. Das Lineu
+ p ist geheim: zwei internationale Gäste werden später verraten\, Boris
+  bringt sein Soundsystem aus Slowenien mit. Laut RA Techno und House\, 2
+ 2:00–06:00\, ab 18. Tickets: Early Bird 15 € bzw. 20 € (limitiert\
+ , über RA)\, regulär 25 €\, Shop-Tickets 20 €\; Resttickets an der
+  Abendkasse nach dem Prinzip „first come\, first served“\, keine Gä
+ ste- oder Freundeslisten\, Soli-Tickets per E-Mail. Hausregeln: keine Ha
+ ndys\, keine Fotos\, die Tanzfläche ist zum Tanzen da.\n\nhttps://rave.
+ wien/e/2026-11-28-apartment-acht-birthday-rave
+URL:https://rave.wien/e/2026-11-28-apartment-acht-birthday-rave
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-selected-bassbussi-w-cara-elizabeth-frederic@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:Selected × Bassbussi w/ Cara Elizabeth & Frederic.
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Cara Elizabeth\, Frederic.\, Andrew Ahmed\nVeranstalter: Sele
+ cted\, Bassbussi\nEintritt: VVK 21\,50 € (Phase Three\, zzgl. Gebühr\
+ ; frühere Phasen vergriffen)\n\nGemeinsame Nacht von Selected und dem K
+ ollektiv Bassbussi in der Grelle Forelle. Am Mainfloor spielen Cara Eliz
+ abeth\, Frederic. und Andrew Ahmed\, die Kitchen wird von Bassbussi geho
+ stet (Lineup noch offen). Einlass und Abendkassa ab 23:00\, Vorverkauf 
+ über oeticket (aktuell nur noch Phase Three um 21\,50 €).\n\nhttps://
+ rave.wien/e/2026-11-28-selected-bassbussi-w-cara-elizabeth-frederic
+URL:https://rave.wien/e/2026-11-28-selected-bassbussi-w-cara-elizabeth-fr
+ ederic
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-awsm-skyscraper-edition@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T050000
+SUMMARY:AWSM. Skyscraper Edition
+LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
+DESCRIPTION:MAWU\, Benjay\nVeranstalter: AWSM\nEintritt: €30–40 (gün
+ stigere Stufen ausverkauft)\n\nRooftop-House-Party von AWSM in der Altia
+  Skybar im 58. Stock des 220 Meter hohen DC Tower (Zugang über das Hote
+ l Meliá Vienna) mit Afro House und Melodic House von MAWU und Benjay\, 
+ 23:00–05:00. AUSVERKAUFT: Alle Ticketstufen (15–40 €) sind vergrif
+ fen\, es gibt eine Warteliste\; Zusatztermin am 27.11. Ab 19 mit Ausweis
+ \, Dresscode classy/smart\; Anreise mit der U1 bis Kaisermühlen-VIC.\n\
+ nhttps://rave.wien/e/2026-11-28-awsm-skyscraper-edition
+URL:https://rave.wien/e/2026-11-28-awsm-skyscraper-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-switch-presents-primate-sticks-stones-europe-tour@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:Switch! presents Primate – Sticks & Stones Europe Tour
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Primate\, Disorder\, Replic\, Splinta\, Mr. Highfi\, L3nny\, 
+ Breeze\, MC Jimmy Danger\nVeranstalter: Switch!\nEintritt: €18 (Regula
+ r\; €12/€15 ausverkauft)\n\nSwitch! holt Primate aus Belgien im Rahm
+ en seiner „Sticks & Stones Europe Tour“ ins Flex. Dazu spielen Disor
+ der\, Replic\, Splinta\, Mr. Highfi\, L3nny und Breeze\; Host ist MC Jim
+ my Danger\, Live-Visuals kommen von Moving Eyes. Einlass 23:00\, ab 16\;
+  Tickets im VVK über switch.ticket.io (18 € regulär\, 12/15 €-Stuf
+ en ausverkauft) und an der Abendkasse. Set-Zeiten und Ende sind nicht an
+ gegeben.\n\nhttps://rave.wien/e/2026-11-28-switch-presents-primate-stick
+ s-stones-europe-tour
+URL:https://rave.wien/e/2026-11-28-switch-presents-primate-sticks-stones-
+ europe-tour
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-cardio-cult@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T050000
+SUMMARY:Cardio Cult
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Schr0mmi\, Mo The Prophet\, Magsi\nVeranstalter: Cardio Cult\
+ nEintritt: 10–15 € (inkl. Welcome-Drink)\n\nCardio Cult im SASS Musi
+ c Club von 23 bis 5 Uhr\, diesmal unter dem Motto „München trifft Wie
+ n“: Zu Gast sind Schr0mmi und Mo The Prophet\, die gemeinsam als Sonic
+  Vibrations auftreten und laut SASS zwei prägende Figuren der Münchner
+  Clubszene und Plattensammler sind. Local Selecta Magsi spielt den Start
+  und hält den Puls oben. Der Eintritt beträgt 10–15 €\, ein Willko
+ mmensgetränk ist inklusive. Alle SASS-Veranstaltungen werden von einem 
+ Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026-11
+ -28-cardio-cult
+URL:https://rave.wien/e/2026-11-28-cardio-cult
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-kshmr-pres-by-prater-dome@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:KSHMR pres. by Prater DOME
+LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
+DESCRIPTION:KSHMR\, MEDUN\, WESH\, MYKAL\, RICKY\nEintritt: VVK 18\,46–
+ 20\,58 €\, Fast Lane 26\,92 €\, Kombiticket 27.+28.11. 32\,21 €\n\
+ nKSHMR ist zurück im Prater DOME: Der US-amerikanische DJ und Produzent
+  (Niles Hollowell-Dhar)\, der u. a. mit David Guetta\, Tiësto und Hardw
+ ell produziert hat\, spielte zuletzt 2023 im Haus. Auf dem Main Floor (E
+ DM\, Clubtunes) wird er von Resident MEDUN und WESH unterstützt. Dazu k
+ ommen der Second Floor mit HipHop und Black Music (MYKAL)\, der Classics
+  Floor mit Party-Classics (RICKY) und die Rooftop-Area mit Chill-out-Bea
+ ts. Einlass ab 23:00\, ab 18 Jahren. Ticketpreise und Abendkassa sind la
+ ut Prater DOME noch TBA.\n\nhttps://rave.wien/e/2026-11-28-kshmr-pres-by
+ -prater-dome
+URL:https://rave.wien/e/2026-11-28-kshmr-pres-by-prater-dome
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-red-groove-social-club-with-nick-curly@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:RED GROOVE (Social Club) with Nick Curly
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Nick Curly\, KILL.DB\, RED GROOVE SYSTEM\nVeranstalter: Red G
+ roove Social Club\, It's George\nEintritt: 15–20 €\n\nDie PRST-Reihe
+  Red Groove (Social Club) für House und Disco holt Nick Curly zurück i
+ n die Praterstraße – laut RA ist es sein dritter Besuch im PRST. Der 
+ in Mannheim ansässige DJ und Produzent betreibt die Labels Cécille und
+  8Bit Records und zählt seit Jahren zu den bekannten Namen im House. Ne
+ ben ihm spielen KILL.DB und das Red Groove System. Laut RA läuft der Ab
+ end von 23:00 bis 06:00\, der Eintritt kostet 15–20 €\, Einlass ab 2
+ 0 Jahren\; veranstaltet von It's George.\n\nhttps://rave.wien/e/2026-11-
+ 28-red-groove-social-club-with-nick-curly
+URL:https://rave.wien/e/2026-11-28-red-groove-social-club-with-nick-curly
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-dead-end-showcase-with-paralich-pres-by-gdn@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T230000
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:DEAD END Showcase with Paralich pres. by GDN
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Paralich\, THIRD 2HIFT\, Valenthin\, SAYA\, catercarlo\, Dj W
+ ifi\, Kristus\, LUZZT\, ANER\, Rantom\nVeranstalter: GDN\nEintritt: 18 
+ € (Phase 2\; Early Bird und Phase 1 vergriffen)\n\nGDN (Gesindel der N
+ acht) präsentiert im Werk einen Label-Showcase von DEAD END Records aus
+  Budapest mit Paralich. Auf dem Mainfloor spielen die DEAD-END-Residents
+  Paralich\, THIRD 2HIFT sowie Valenthin b2b SAYA\, den zweiten Floor bes
+ pielen GDN-Residents und Freunde (catercarlo\, DJ Wifi\, Kristus\, LUZZT
+  b2b ANER\, Rantom). Es gilt eine strikte No-Photo-Policy: Handykameras 
+ werden abgeklebt\, vor Ort gibt es eine Fotobox. Ein geschultes Awarenes
+ s-Team ist anwesend\, erkennbar an roten Teufelshörnern und Leuchtbänd
+ ern am Arm.\n\nhttps://rave.wien/e/2026-11-28-dead-end-showcase-with-par
+ alich-pres-by-gdn
+URL:https://rave.wien/e/2026-11-28-dead-end-showcase-with-paralich-pres-b
+ y-gdn
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-citruscue-presents-coido-wingz@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T235900
+DTEND;TZID=Europe/Vienna:20261129T050000
+SUMMARY:CitrusCue presents COIDO & Wingz
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:COIDO\, Wingz\, yarx\, vazov\, fejv\nVeranstalter: CitrusCue\
+ nEintritt: 12–15 €\n\nCitrusCue kehrt für eine Bass-Music-Nacht von
+  tiefen\, atmosphärischen Klängen bis zu schwerer\, groovelastiger Clu
+ bmusik in den Club Lucia zurück. Headliner COIDO verbindet futuristisch
+  Techno\, Breakbeat\, Jersey Club und globale Grooves. Wingz aus Wien sp
+ ielt präzisen\, atmosphärischen Drum & Bass. Lokale Unterstützung: ya
+ rx (Dubstep\, Grime\, Footwork\, dekonstruierte Rhythmen)\, fejv (UK Bas
+ s von klassisch bis experimentell) und vazov (früher Subcurrent\; schne
+ ller\, hypnotischer Techno mit viel Tiefbass).\n\nhttps://rave.wien/e/20
+ 26-11-28-citruscue-presents-coido-wingz
+URL:https://rave.wien/e/2026-11-28-citruscue-presents-coido-wingz
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-xperiment-nights@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T235900
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:Xperiment Nights
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Leen Tilt\, MORASS\, DYMINIX\, DJ Ecoton\nVeranstalter: Xperi
+ ment Records\n\nWeitere Ausgabe der Reihe Xperiment Nights des Labels Xp
+ eriment Records im Kramladen unter dem Motto „Techno without Judgment!
+ “. Es spielen die Label-Artists Leen Tilt\, MORASS und DYMINIX\, dazu 
+ DJ Ecoton\, der nur im Beschreibungstext\, nicht aber im RA-Lineup genan
+ nt wird. Laut RA Techno\, 23:59–06:00. Preis\, Mindestalter und Ticket
+ infos sind nicht angegeben.\n\nhttps://rave.wien/e/2026-11-28-xperiment-
+ nights
+URL:https://rave.wien/e/2026-11-28-xperiment-nights
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-28-sweat@rave.wien
+DTSTAMP:20261128T000000Z
+DTSTART;TZID=Europe/Vienna:20261128T235900
+DTEND;TZID=Europe/Vienna:20261129T060000
+SUMMARY:SWEAT
+LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
+DESCRIPTION:HYSTERIE\, Frau F\, Nakrasia\nVeranstalter: SWEAT\nEintritt: 
+ 10 €\n\nPremiere der neuen Reihe SWEAT im Rhiz am Gürtel\, initiiert 
+ von DJ HYSTERIE. Drei Zwei-Stunden-Sets: HYSTERIE mit Hardgroove\, Tranc
+ e und Peak Time\, Frau F mit UK Garage und UK Bass\, Nakrasia mit Raw Te
+ chno\, Hardgroove und Breakbeat. Laut Beschreibung ist der Eintritt eine
+  freie Spende\; RA nennt dagegen 10 €. Die Beschreibung spricht von 
+ „Fr\, 28.11.“ ab 00:00 – der 28. 11. 2026 ist ein Samstag\, RA fü
+ hrt Samstag 23:59.\n\nhttps://rave.wien/e/2026-11-28-sweat
+URL:https://rave.wien/e/2026-11-28-sweat
 END:VEVENT
 END:VCALENDAR
