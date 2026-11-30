@@ -4,28 +4,28 @@ Geführt von der täglichen Lauf-Kontrolle. Art „Freigabe“ = Abruf hing an e
 
 | Website (Host) | Art (Freigabe / Website blockt) | zuerst gesehen | zuletzt gesehen | an wie vielen Tagen | Beispiel-Adresse | Fehlermeldung |
 |---|---|---|---|---|---|---|
-| b72.at | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.b72.at/ | fetch failed |
-| euphonic.de | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.euphonic.de/ | fetch failed |
-| eventim-light.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6ae4eacab6a71e455d880ae3 | HTTP 403 |
-| eventim.de | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.eventim.de/en/event/elektro-guzzi-wuk-21874254/ | Zeitüberschreitung |
-| grelleforelle.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.grelleforelle.com/ | Schutzseite (Cloudflare/Captcha) |
-| hallmann-dome.at | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.hallmann-dome.at/ | fetch failed |
-| hausgemacht.org | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.hausgemacht.org/en/events | Schutzseite (Cloudflare/Captcha) |
-| mahlwerkmoves.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://mahlwerkmoves.com/events/2027-01-29-mahlwerk-grelle-forelle/ | Schutzseite (Cloudflare/Captcha) |
-| oeticket.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.oeticket.com/en/city/wien-600/venue/grelle-forelle-wien-20470/ | Zeitüberschreitung |
-| ra.co | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://de.ra.co/clubs/16057 | Schutzseite (Cloudflare/Captcha) |
-| regioactive.de | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.regioactive.de/ | Schutzseite (Cloudflare/Captcha) |
-| shop.o-klub.at | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://shop.o-klub.at/shop/registrations?event_id=127ad224-dabb-45d6-80d0-b15827889fa0 | fetch failed |
-| songkick.com | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://www.songkick.com/concerts/43043051-trinix-at-werkstatten-and-kulturhaus | HTTP 406 |
-| theinnercircle.at | Website blockt | 2026-11-20 | 2026-11-29 | 10 | https://theinnercircle.at/ | Schutzseite (Cloudflare/Captcha) |
+| b72.at | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.b72.at/ | fetch failed |
+| euphonic.de | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.euphonic.de/ | fetch failed |
+| eventim-light.com | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6ae4eacab6a71e455d880ae3 | HTTP 403 |
+| eventim.de | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.eventim.de/en/event/elektro-guzzi-wuk-21874254/ | Zeitüberschreitung |
+| grelleforelle.com | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.grelleforelle.com/ | Schutzseite (Cloudflare/Captcha) |
+| hallmann-dome.at | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.hallmann-dome.at/ | fetch failed |
+| hausgemacht.org | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.hausgemacht.org/en/events | Schutzseite (Cloudflare/Captcha) |
+| mahlwerkmoves.com | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://mahlwerkmoves.com/events/2027-01-29-mahlwerk-grelle-forelle/ | Schutzseite (Cloudflare/Captcha) |
+| oeticket.com | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.oeticket.com/en/city/wien-600/venue/grelle-forelle-wien-20470/ | Zeitüberschreitung |
+| ra.co | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://de.ra.co/clubs/16057 | Schutzseite (Cloudflare/Captcha) |
+| regioactive.de | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.regioactive.de/ | Schutzseite (Cloudflare/Captcha) |
+| shop.o-klub.at | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://shop.o-klub.at/shop/registrations?event_id=127ad224-dabb-45d6-80d0-b15827889fa0 | fetch failed |
+| songkick.com | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://www.songkick.com/concerts/43043051-trinix-at-werkstatten-and-kulturhaus | HTTP 406 |
+| theinnercircle.at | Website blockt | 2026-11-20 | 2026-11-30 | 11 | https://theinnercircle.at/ | Schutzseite (Cloudflare/Captcha) |
 | melia.com | Website blockt | 2026-11-20 | 2026-11-28 | 9 | https://www.melia.com/de/hotels/osterreich/wien/melia-vienna/restaurants/altia-skybar | HTTP 403 |
-| himmel.at | Website blockt | 2026-11-23 | 2026-11-29 | 7 |  | HTTP 403 |
-| libelle.at | Website blockt | 2026-11-23 | 2026-11-29 | 7 |  | HTTP 404 |
-| linktr.ee | Website blockt | 2026-11-20 | 2026-11-29 | 7 | https://linktr.ee/mahlwerk | HTTP 406 |
-| musicaustria.at | Website blockt | 2026-11-23 | 2026-11-29 | 7 |  | HTTP 403 |
-| zorro-azul.com | Website blockt | 2026-11-23 | 2026-11-29 | 7 |  | HTTP 404 |
+| himmel.at | Website blockt | 2026-11-23 | 2026-11-30 | 8 |  | HTTP 404 |
+| libelle.at | Website blockt | 2026-11-23 | 2026-11-30 | 8 |  | HTTP 404 |
+| linktr.ee | Website blockt | 2026-11-20 | 2026-11-30 | 8 | https://linktr.ee/mahlwerk | HTTP 406 |
+| musicaustria.at | Website blockt | 2026-11-23 | 2026-11-30 | 8 |  | HTTP 404 |
+| zorro-azul.com | Website blockt | 2026-11-23 | 2026-11-30 | 8 |  | HTTP 404 |
 | 808factory.stager.co | Website blockt | 2026-11-25 | 2026-11-29 | 5 |  | Schutzseite (Cloudflare/Captcha) |
-| flucc.at | Website blockt | 2026-11-26 | 2026-11-29 | 4 |  | HTTP 404 |
+| flucc.at | Website blockt | 2026-11-26 | 2026-11-30 | 5 |  | HTTP 404 |
 | herzfrequenz-techno.com | Website blockt | 2026-11-20 | 2026-11-25 | 4 | https://herzfrequenz-techno.com/tickets | fetch failed |
 | o-klub.at | Website blockt | 2026-11-27 | 2026-11-29 | 3 |  | HTTP 403 |
 | queertactics.at | Website blockt | 2026-11-27 | 2026-11-29 | 3 |  | HTTP 403 |
@@ -57,6 +57,7 @@ Geführt von der täglichen Lauf-Kontrolle. Art „Freigabe“ = Abruf hing an e
 | eventworld.com | Website blockt | 2026-11-20 | 2026-11-20 | 1 | https://www.eventworld.com/twocolors-wien-tickets-13-03-2027/event/485807 | 403 |
 | festlocator.com | Website blockt | 2026-11-23 | 2026-11-23 | 1 |  | fetch failed |
 | findxrave.at | Website blockt | 2026-11-25 | 2026-11-25 | 1 |  | Zeitüberschreitung |
+| frey-tag.at | Website blockt | 2026-11-30 | 2026-11-30 | 1 |  | Zeitüberschreitung |
 | hanzom.net | Website blockt | 2026-11-20 | 2026-11-20 | 1 | https://hanzom.net/ | fetch failed |
 | himmelundwasser.at | Website blockt | 2026-11-25 | 2026-11-25 | 1 |  | Zeitüberschreitung |
 | hofburg.com | Website blockt | 2026-11-20 | 2026-11-20 | 1 | https://www.hofburg.com/en | Captcha (Schutzseite Cloudflare) |
