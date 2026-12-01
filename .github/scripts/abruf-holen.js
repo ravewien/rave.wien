@@ -76,6 +76,21 @@ if (urls.length) {
   if (!ok) { console.error("Zeitüberschreitung beim Abruf"); process.exit(3); }
 }
 const g = path.join(tmp, "g"); sh(`git clone -q --depth 1 -b ${branch} https://github.com/${repo}.git ${g}`);
+// Täglicher Abruf veraltet (GitHub startet geplante Läufe oft Stunden zu spät)? Dann jetzt selbst anstoßen und warten.
+if (!urls.length && !process.env.ABRUF_ALT_OK) {
+  const wien = d => new Date(d).toLocaleDateString("sv-SE", { timeZone: "Europe/Vienna" });
+  const stand = sh(`git -C ${g} log -1 --format=%cI`).trim(), heute = wien(Date.now());
+  const stunde = +new Date().toLocaleString("en-GB", { timeZone: "Europe/Vienna", hour: "2-digit", hour12: false });
+  if (wien(stand) !== heute && stunde >= 4) {
+    console.log(`Täglicher Abruf ist von ${wien(stand)} – stoße den heutigen Abruf an und warte (ca. 3–5 Minuten) …`);
+    const alt = sh(`git ls-remote https://github.com/${repo}.git refs/heads/abruf`).split("\t")[0];
+    try { sh(`gh api -X POST repos/${repo}/actions/workflows/abruf.yml/dispatches -f ref=main`); } catch (e) { console.error("Anstoßen fehlgeschlagen – arbeite mit dem alten Stand: " + String(e.message || e).slice(0, 200)); }
+    let neu = false;
+    for (let i = 0; i < 54 && !neu; i++) { x("sleep 10"); try { neu = sh(`git ls-remote https://github.com/${repo}.git refs/heads/abruf`).split("\t")[0] !== alt; } catch (_) {} }
+    if (neu) { fs.rmSync(g, { recursive: true, force: true }); sh(`git clone -q --depth 1 -b ${branch} https://github.com/${repo}.git ${g}`); console.log("Heutiger Abruf ist da."); }
+    else console.error("⚠️ Heutiger Abruf kam nicht rechtzeitig – arbeite mit dem Stand vom " + wien(stand));
+  }
+}
 sh(`node ${path.join(__dirname, "abruf-krypt.js")} auf ${g}/abruf.enc ${tmp}/k.pem ${tmp}/a.tgz`);
 const z = urls.length ? path.join(ziel, "nach-" + branch.slice(6)) : ziel;
 fs.mkdirSync(z, { recursive: true }); sh(`tar xzf ${tmp}/a.tgz -C ${z}`);
