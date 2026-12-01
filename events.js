@@ -6994,6 +6994,17 @@ const CI={
    "https://rausgegangen.de/en/events/groovers-x-it-s-all-about-house-free-open-air-kunstkraftwerk-0/",
    "https://de.ra.co/events/2470380"
   ]
+ },
+ "Non Funxion": {
+  "de": "Veranstalter der Clubnacht „Shuttle Service“ im B72; veröffentlicht auf SoundCloud die Mixreihe „Special Agent“.",
+  "en": "Organiser of the club night 'Shuttle Service' at B72; publishes the 'Special Agent' mix series on SoundCloud.",
+  "sc": "https://soundcloud.com/non-funxion",
+  "noLogo": "2026-12-01",
+  "infoChk": "2026-12-01",
+  "src": [
+   "https://soundcloud.com/non-funxion",
+   "https://www.technoairlines.com/event/shuttle-service-by-non-funxion-b72-2026-12-11"
+  ]
  }
 };
 const VI={
@@ -11719,7 +11730,8 @@ const AR={
  "Meril Fox": {
   "noLinks": "2026-11-03",
   "noImg": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-01"
  },
  "Noel": {
   "noLinks": "2026-11-03",
@@ -14819,7 +14831,19 @@ const AR={
   },
   "alias": [
    "Sheesh"
-  ]
+  ],
+  "sets": [
+   {
+    "t": "Nugi & Kollektiv Sheesh @ Mystic Creatures Festival (2024)",
+    "u": "https://soundcloud.com/kollektivsheesh/nugi-kollektiv-sheesh-i-mystic-creatures-festival-2024-i-last-sunrise-i-creatures-corner"
+   },
+   {
+    "t": "Matija & Kollektiv Sheesh @ Im Freudentaumel, FLUCC Vienna (2023)",
+    "u": "https://soundcloud.com/kollektivsheesh/matija-kollektiv-sheesh-im-freudentaumel-flucc-vienna-2023"
+   }
+  ],
+  "setsChecked": "2026-12-01",
+  "spChk": "2026-12-01"
  },
  "Chris Freud": {
   "img": "https://static.ra.co/images/profiles/square/chrisfreud.jpg?dateUpdated=1747310537723",
@@ -24514,7 +24538,8 @@ const AR={
   ],
   "infoChk": "2026-11-03",
   "setsChecked": "2026-11-03",
-  "lt": "https://linktr.ee/mobama"
+  "lt": "https://linktr.ee/mobama",
+  "spChk": "2026-12-01"
  },
  "Der Werther": {
   "sets": [
@@ -27218,7 +27243,8 @@ const AR={
   "src": [
    "https://ra.co/dj/nhoah"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-01"
  },
  "Paul Boese": {
   "links": {
@@ -33375,7 +33401,19 @@ const AR={
   "src": [
    "https://ra.co/dj/miklei"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "sets": [
+   {
+    "t": "MIKLEI @ BLASFÉMIA WAX2 (26.04.)",
+    "u": "https://soundcloud.com/miklei/miklei-blasfemia-wax2-264"
+   },
+   {
+    "t": "MIKLEI Mix for Urban FM #154",
+    "u": "https://soundcloud.com/urban-fm-prishtina/miklei"
+   }
+  ],
+  "setsChecked": "2026-12-01",
+  "spChk": "2026-12-01"
  },
  "Patrick Mason": {
   "img": "https://static.ra.co/images/profiles/square/patrickmason.jpg?dateUpdated=1647525923427",
@@ -45279,7 +45317,10 @@ const AR={
  "NHDT aka Tino": {
   "infoChk": "2026-11-04",
   "noImg": "2026-11-04",
-  "noLinks": "2026-11-04"
+  "noLinks": "2026-11-04",
+  "alias": [
+   "NHDT"
+  ]
  },
  "Davie Jones": {
   "infoChk": "2026-11-04",
@@ -48779,7 +48820,8 @@ const AR={
    "https://soundcloud.com/swsvn/kassette-77-yanther",
    "https://soundcloud.com/lagunalife/muschelmix004"
   ],
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "spChk": "2026-12-01"
  },
  "Palms Trax": {
   "img": "https://static.ra.co/images/profiles/square/palmstrax.jpg?dateUpdated=1734602133000",
@@ -57987,7 +58029,162 @@ const AR={
  "Mayla.": {
   "links": {
    "sc": "https://soundcloud.com/maylamaylamayla"
-  }
+  },
+  "noImg": "2026-12-01",
+  "infoChk": "2026-12-01",
+  "setsChecked": "2026-12-01",
+  "spChk": "2026-12-01"
+ },
+ "Max Cooper": {
+  "from": {
+   "de": "Nordirland; lebt in London",
+   "en": "Northern Ireland; based in London"
+  },
+  "bio": {
+   "de": "Nordirischer Produzent und Live-Act mit Sitz in London, bekannt für audiovisuelle Live-Shows und immersive Installationen, etwa in der Royal Festival Hall oder beim London Design Festival. Seine Musik bewegt sich zwischen Ambient, Electronica und Techno und erscheint auf dem Label Mesh, u. a. das Album „Unspoken Words“ und die „Maps“-EP.",
+   "en": "Northern Irish producer and live act based in London, known for audiovisual live shows and immersive installations, e.g. at the Royal Festival Hall or the London Design Festival. His music moves between ambient, electronica and techno and is released on the Mesh label, including the album 'Unspoken Words' and the 'Maps' EP."
+  },
+  "genres": [
+   "Electronica",
+   "Ambient",
+   "Techno"
+  ],
+  "labels": [
+   "Mesh"
+  ],
+  "albums": [
+   "Unspoken Words"
+  ],
+  "eps": [
+   "Maps"
+  ],
+  "img": "https://f4.bcbits.com/img/0037038038_10.jpg",
+  "links": {
+   "ra": "https://ra.co/dj/maxcooper",
+   "sp": "https://open.spotify.com/artist/0WSSKmoRbxqLf3MnXInQ2J",
+   "sc": "https://soundcloud.com/max-cooper",
+   "mc": "https://www.mixcloud.com/maxcoopermax/",
+   "bc": "https://maxcooper.bandcamp.com",
+   "ig": "https://www.instagram.com/maxcoopermax",
+   "web": "https://maxcooper.net"
+  },
+  "sets": [
+   {
+    "t": "RA Live – Max Cooper @ Waterworks (2025)",
+    "u": "https://soundcloud.com/resident-advisor/ra-live-max-cooper-waterworks-2025"
+   },
+   {
+    "t": "Max Cooper @ Dark Matter Berlin (08.06.2024)",
+    "u": "https://soundcloud.com/max-cooper/maxcooperdjset-darkmatterberlin2024"
+   }
+  ],
+  "setsChecked": "2026-12-01",
+  "spChk": "2026-12-01",
+  "infoChk": "2026-12-01",
+  "src": [
+   "https://maxcooper.net",
+   "https://maxcooper.bandcamp.com",
+   "https://ra.co/dj/maxcooper/editorial"
+  ]
+ },
+ "Piz Nadjini": {
+  "bio": {
+   "de": "DJ, der in Wien u. a. im Klub-O, in der Pratersauna und in der Praterstraße auflegt und dort Closing-Sets für Koletzki und Lufthaus spielte; außerdem mit einem Set beim Borderland-Festival 2022.",
+   "en": "DJ playing in Vienna at venues such as Klub-O, Pratersauna and Praterstraße, including closing sets for Koletzki and Lufthaus; also played a set at Borderland festival in 2022."
+  },
+  "genres": [
+   "Electronic"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/piznadjini"
+  },
+  "sets": [
+   {
+    "t": "Riding Cloud Seven @ Pratersauna Vienna [Closing for Lufthaus]",
+    "u": "https://soundcloud.com/piznadjini/riding-cloud-seven-pratersauna-vienna-closing-for-lufthaus"
+   },
+   {
+    "t": "Come Get Me @ Klub-O Vienna [Closing for Koletzki]",
+    "u": "https://soundcloud.com/piznadjini/come-get-me-klub-o-vienna"
+   }
+  ],
+  "noImg": "2026-12-01",
+  "infoChk": "2026-12-01",
+  "setsChecked": "2026-12-01",
+  "spChk": "2026-12-01",
+  "src": [
+   "https://soundcloud.com/piznadjini/popular-tracks"
+  ]
+ },
+ "Replicah": {
+  "genres": [
+   "Electronic"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/re_plicah",
+   "ig": "https://www.instagram.com/re_plicah/"
+  },
+  "noImg": "2026-12-01",
+  "infoChk": "2026-12-01",
+  "setsChecked": "2026-12-01",
+  "spChk": "2026-12-01",
+  "src": [
+   "https://soundcloud.com/re_plicah"
+  ]
+ },
+ "DIM T.": {
+  "links": {
+   "ra": "https://ra.co/dj/dimt."
+  },
+  "noImg": "2026-12-01",
+  "infoChk": "2026-12-01",
+  "spChk": "2026-12-01",
+  "src": [
+   "https://ra.co/dj/dimt."
+  ]
+ },
+ "Wulfo": {
+  "bio": {
+   "de": "Wulfo hat u. a. eine Folge der Mixreihe down.cast (°71) der Wiener Reihe down. gemixt und legt bei „Im Freudentaumel“ im FLUCC auf.",
+   "en": "Wulfo has mixed an episode of the down.cast series (°71) by Vienna's down. and plays at 'Im Freudentaumel' at FLUCC."
+  },
+  "noImg": "2026-12-01",
+  "noLinks": "2026-12-01",
+  "infoChk": "2026-12-01",
+  "spChk": "2026-12-01",
+  "src": [
+   "https://soundcloud.com/downvienna/downcast-71-mit-wulfo"
+  ]
+ },
+ "Ufonyca": {
+  "bio": {
+   "de": "Psytrance- und Hi-Tech-DJ aus der Wiener Szene, der u. a. bei Euphony im Club Utopia, bei Psytrance Universe im Club Exil und bei Fractal Fusion im Kramladen spielte.",
+   "en": "Psytrance and hi-tech DJ from the Vienna scene who has played at Euphony at Club Utopia, Psytrance Universe at Club Exil and Fractal Fusion at Kramladen, among others."
+  },
+  "genres": [
+   "Psytrance",
+   "Hi-Tech"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/ufonyca",
+   "mc": "https://www.mixcloud.com/ufonyca/"
+  },
+  "sets": [
+   {
+    "t": "Euphony #3 @ Club Utopia – Vienna 2019",
+    "u": "https://soundcloud.com/ufonyca/01-euphony-2"
+   }
+  ],
+  "noImg": "2026-12-01",
+  "infoChk": "2026-12-01",
+  "setsChecked": "2026-12-01",
+  "spChk": "2026-12-01",
+  "src": [
+   "https://soundcloud.com/ufonyca/01-euphony-2",
+   "https://ra.co/events/2106497",
+   "https://ra.co/events/2303893",
+   "https://www.goabase.net/party/bass-productioin-christmas-psytrance-hi-tech-experience/118541"
+  ]
  }
 };
 

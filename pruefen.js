@@ -980,5 +980,30 @@ window.PRUEF=[
     ]
    }
   }
+ },
+ {
+  "id": "spotify-nhoah-spotify-artist-seite-nicht-ermittelbar",
+  "ts": "2026-12-01",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Nhoah – Spotify-Artist-Seite nicht ermittelbar",
+  "text": "Auf Spotify gibt es Releases von NHOAH (u. a. „The Whistle“ EP, „Radio Waves“ EP, Tracks mit Mello1, Playlist von r.o.t-records) – passt zu Label R.O.T Records. Die Artist-ID ließ sich aber nicht auslesen; bitte Link aus einer der Albumseiten übernehmen.",
+  "links": [
+   "https://open.spotify.com/album/2m1Bwj5qzKZqH8HqgXH0cH",
+   "https://open.spotify.com/album/0tptDuuYoiJyuEPwItho3E"
+  ],
+  "karten": []
+ },
+ {
+  "id": "doppelt-nhdt-nhdt-aka-tino-feuchte-traume-07-12",
+  "ts": "2026-12-01",
+  "lauf": "profil-lauf",
+  "typ": "doppelt",
+  "titel": "NHDT = NHDT aka Tino? (Feuchte Träume 07.12.)",
+  "text": "Im Lineup von Feuchte Träume am 07.12. steht „NHDT“; bei Feuchte Träume im März 2026 stand „NHDT aka Tino“. NHDT wurde daher als alias von „NHDT aka Tino“ eingetragen – bitte bestätigen.",
+  "links": [
+   "https://feuchtetraeu.me/"
+  ],
+  "karten": []
  }
 ];
