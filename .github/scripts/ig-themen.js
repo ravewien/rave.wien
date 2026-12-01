@@ -1,3 +1,4 @@
+// Maskottchen: der Astronaut heißt „Nauti“ (seit 01.12.2026) – in Texten so nennen.
 // Feiertags-Deko für die Instagram-Tagesbilder (1080×1350).
 //   Dezember: Schneeflocken im Hintergrund (1.–24. dazu Zipfelmütze); schon früher ab ig/plan.json "schnee_ab"
 //   31. Oktober: Teufels-Astronaut + Pixel-Kürbis
