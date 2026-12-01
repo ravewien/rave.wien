@@ -66,6 +66,22 @@ DESCRIPTION:Nhoah\n\nSilvester-Clubnacht „Zirkus Neujahr“ im WUK\, vo
 URL:https://rave.wien/e/2026-12-31-zirkus-neujahr
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-03-05-max-cooper@rave.wien
+DTSTAMP:20270305T000000Z
+DTSTART;TZID=Europe/Vienna:20270305T200000
+DTEND;TZID=Europe/Vienna:20270306T010000
+SUMMARY:Max Cooper
+LOCATION:WUK\, Währinger Straße 59\, 1090 Wien
+DESCRIPTION:Max Cooper\nEintritt: ab 37\,50 €\n\nDer nordirische Produz
+ ent und Live-Act Max Cooper kommt mit einer Live-Show ins WUK. Cooper ve
+ rbindet elektronische Musik zwischen Ambient und Techno mit eigens gesta
+ lteten Visuals und ist für audiovisuelle Live-Performances bekannt. Ein
+ lass laut Songkick ab 20:00\, Tickets ab 37\,50 € (oeticket)\; weitere
+  Details hat das WUK noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
+ 2027-03-05-max-cooper
+URL:https://rave.wien/e/2027-03-05-max-cooper
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-28-trinix@rave.wien
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Vienna:20261128T200000

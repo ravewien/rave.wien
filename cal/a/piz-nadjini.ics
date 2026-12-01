@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Piz Nadjini · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-07-feuchte-traume-roses-thorns@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T210000
+DTEND;TZID=Europe/Vienna:20261208T060000
+SUMMARY:Feuchte Träume – Roses & Thorns
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mainfloor: MoBama\, NHDT\, Piz Nadjini\, Replicah\nKitchen: B
+ luest\, Frau Hofmann\, Karolina\, Miklei\nVeranstalter: Feuchte Träume\
+ nEintritt: 44\,64–47\,46 € / Member 35\,71 €\n\nZwölfte Ausgabe (
+ FT 12) der sexpositiven Partyreihe Feuchte Träume\, die elektronische M
+ usik mit feministischer\, antirassistischer Clubkultur verbindet – die
+ smal unter dem Motto „Roses & Thorns“ rund um Lust und Schmerz\, Sch
+ önheit und Wildheit\, Kontrolle geben und nehmen. Am Mainfloor der Grel
+ le Forelle spielen MoBama\, NHDT\, Piz Nadjini und Replicah\, in der Kit
+ chen Bluest\, Frau Hofmann\, Karolina und Miklei (Lineup laut Grelle For
+ elle). 21:00–06:00\, in der Nacht vor dem Feiertag. Einlass nur mit an
+ genommener Online-Bewerbung und personalisiertem Vorverkaufsticket\, kei
+ ne Abendkassa\; Early Bird und Phase 1 sind ausverkauft\, aktuell Phase 
+ 2 um 44\,64 €\, Final Release 47\,46 €\, Mitglieder 35\,71 €. Dres
+ scode: kreativer Ausdruck der eigenen Identität oder Sexualität\, kein
+ e Alltagskleidung\; Handykameras werden abgeklebt\, ein Awareness-Team i
+ st vor Ort und es gilt Consent first.\n\nhttps://rave.wien/e/2026-12-07-
+ feuchte-traume-roses-thorns
+URL:https://rave.wien/e/2026-12-07-feuchte-traume-roses-thorns
+END:VEVENT
+END:VCALENDAR

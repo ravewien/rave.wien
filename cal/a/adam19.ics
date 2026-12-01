@@ -67,6 +67,25 @@ DESCRIPTION:Main Stage: Mario Ranieri\, Kjaer\, Wanuel\, INZIDIOUZ\, JP e
 URL:https://rave.wien/e/2026-12-07-ravecon-mind-x-mas-feat-mario-ranieri
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-rave-am-mittwoch-special@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T230000
+DTEND;TZID=Europe/Vienna:20261226T040000
+SUMMARY:Rave am Mittwoch Special
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Adam19\, Huebl\, Meril Fox\nVeranstalter: Rave am Mittwoch\, 
+ Fifi\nEintritt: VVK 12 € / AK 15 €\n\nWeihnachtsausgabe („RAM X-MA
+ S Edition“) des wöchentlichen Rave am Mittwoch (RAM) im Werk unter de
+ m Motto „Recharge Wednesdays“ – diese Ausgabe findet ausnahmsweise
+  am Christtag (Freitag\, 25.12.) statt und wird von Fifi gehostet. Es sp
+ ielen Adam19\, Huebl und Meril Fox sowie die Gewinnerin bzw. der Gewinne
+ r eines DJ-Contests. Beginn 23 Uhr\, Vorverkauf 12 €\, Abendkassa 15 
+ €\; kein Dresscode („come as you are“)\, Awareness-Team vor Ort. F
+ rühere Ausgaben liefen mit Hardgroove und Techno.\n\nhttps://rave.wien/
+ e/2026-12-25-rave-am-mittwoch-special
+URL:https://rave.wien/e/2026-12-25-rave-am-mittwoch-special
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-30-schwerkraft-w-alex-tb-prakas-osmos@rave.wien
 DTSTAMP:20261030T000000Z
 DTSTART;TZID=Europe/Vienna:20261030T230000
