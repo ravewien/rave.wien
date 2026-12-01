@@ -944,5 +944,41 @@ window.PRUEF=[
     ]
    }
   }
+ },
+ {
+  "id": "lineup-ev-2026-12-04-step-forward-pres-eargasm-god-floors",
+  "ts": "2026-12-01",
+  "lauf": "laptop-lauf",
+  "typ": "lineup",
+  "titel": "2026-12-04 Step Forward pres. Eargasm God – Anna Ullrich im Lineup?",
+  "text": "In unserem Eintrag steht Anna Ullrich am Mainfloor, die Eventseite der Grelle Forelle (am 01.12. im Laptop-Browser gelesen) nennt nur Eargasm God, Who is Ela¿ und Distorgina. Anna Ullrich hostet am 05.12. ihre eigene Nacht im PRST – evtl. ist sie hier fälschlich eingetragen.",
+  "links": [
+   "https://www.grelleforelle.com/project/0412-step-forward-pres-eargasm-god/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-04-step-forward-pres-eargasm-god",
+   "title": "Step Forward pres. Eargasm God",
+   "data": {
+    "floors": [
+     {
+      "f": "Mainfloor",
+      "a": [
+       "Eargasm God",
+       "Who is Ela¿",
+       "Distorgina"
+      ]
+     },
+     {
+      "f": "Kitchen (Mahlwerk)",
+      "a": [
+       "TBA"
+      ]
+     }
+    ]
+   }
+  }
  }
 ];
