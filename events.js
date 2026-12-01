@@ -4930,7 +4930,8 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "ig": "https://www.instagram.com/vvax.collective/"
+  "ig": "https://www.instagram.com/vvax.collective/",
+  "logo": "https://rave.wien/logos/ig/vvax.collective.jpg"
  },
  "PUSH": {
   "de": "Initiative in der Grelle Forelle, die neben Partys (u. a. mit Carmen Electro, Lucia Lu und Überkikz) auch von der Stadt Wien geförderte DJ-Workshops für FLINTA* aller Levels veranstaltet.",
@@ -4976,7 +4977,8 @@ const CI={
   "from": "Wien",
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "ig": "https://www.instagram.com/deepdive.vie/"
+  "ig": "https://www.instagram.com/deepdive.vie/",
+  "logo": "https://rave.wien/logos/ig/deepdive.vie.jpg"
  },
  "Soundbüglerei": {
   "de": "Reihe rund um die DJ Anna Soto („Soundbüglerei / Soto & Friends“), u. a. im SASS Music Club, Tagada, FLUCC und Celeste; Soundbüglerei-Sets von Anna Soto liefen auch bei Radio Rudina.",
@@ -5132,7 +5134,8 @@ const CI={
    "https://www.facebook.com/TechnoKomet.official/"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/ig/technokomet.official.jpg"
  },
  "Duality": {
   "de": "Wiener Techno-Reihe auf zwei Floors zwischen Minimal Techno und Hard Techno („Zwischen zwei Welten gefangen sein“); 2023 von Hausgemacht veranstaltet, u. a. in The Loft und in der Grelle Forelle, 2024 als Duality x Demolate in der Grelle Forelle.",
@@ -5189,7 +5192,8 @@ const CI={
    "https://de.ra.co/promoters/170159"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/ig/schere3000.jpg"
  },
  "Dualism": {
   "de": "Berliner Partyreihe (DUALISM Berlin) für Trance und Techno, u. a. mit dem 50-stündigen „Dualism Weekender“ im ://about blank. In Wien gastierte Dualism im Club Exil – angekündigt mit „bouncy trance, happy vibes“.",
@@ -5259,7 +5263,8 @@ const CI={
    "https://ra.co/events/2379959"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/ig/void.vienna.jpg"
  },
  "Addicted to Pressure": {
   "de": "Rave-Reihe im Club Exil in Vösendorf, bekannt für ihre 30-stündigen Silvester-Raves mit Acid, Tekno, Techno, Hardtechno, Acidcore, Psy und Neoacid; als Veranstalter tritt auf RA sunmoonevents auf.",
@@ -5308,7 +5313,8 @@ const CI={
    "https://ra.co/events/1983837"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "logo": "https://rave.wien/logos/ig/festklub_.jpg"
  },
  "Zorro Azul": {
   "de": "Veranstalter von Tech-House- und Afro-House-Abenden, in Wien als Reihe „Zorro Azul x PRST“ in der Praterstraße (u. a. Krampus-Special 2024).",
@@ -5322,7 +5328,8 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "ig": "https://www.instagram.com/_zorro_azul/"
+  "ig": "https://www.instagram.com/_zorro_azul/",
+  "logo": "https://rave.wien/logos/ig/_zorro_azul.jpg"
  },
  "Multicolor": {
   "de": "Freitagsreihe der Pratersauna („der neue Freitag mit elektronischer Musik in ihren schönsten Facetten“), 2024 mit Techno und House auf Mainfloor und Bunker; Gäste u. a. ESH, Ross From Friends, Dan Shake, Themba sowie Mr. Belt & Wezol.",
@@ -5354,7 +5361,8 @@ const CI={
    "https://ra.co/events/2195862"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "logo": "https://rave.wien/logos/ig/spectrum.vie.jpg"
  },
  "Club Fatale": {
   "alias": [
@@ -5416,7 +5424,8 @@ const CI={
   "ig": "https://www.instagram.com/grooveoperators.collective/",
   "src": [
    "https://ra.co/events/2064882"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/ig/grooveoperators.collective.jpg"
  },
  "Dance 2 House": {
   "infoChk": "2026-11-15",
@@ -5442,7 +5451,8 @@ const CI={
   "src": [
    "https://ra.co/events/2031575",
    "https://ra.co/events/2148692"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/ig/_____oxygene________.jpg"
  },
  "Out of Space": {
   "de": "Psytrance-Clubnacht im Wiener Weberknecht am Lerchenfelder Gürtel, die dort schon 2019/2020 als „Out of Space Psytrance Club“ lief; 2025 und 2026 wieder im Programm, teils als Goa-Ausgabe.",
@@ -5507,7 +5517,8 @@ const CI={
   "src": [
    "https://ra.co/events/2576335",
    "https://ra.co/events/2299426"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/ig/meetdiscordia.jpg"
  },
  "Rhythmic Playground": {
   "infoChk": "2026-11-15",
@@ -5543,7 +5554,8 @@ const CI={
    "https://de.ra.co/events/2068583"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/ig/vertigo.vienna.jpg"
  },
  "fm.einfamilienhaus": {
   "infoChk": "2026-11-15",
@@ -5588,7 +5600,8 @@ const CI={
    "https://ra.co/events/2411672"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/ig/spaetschicht.oida.jpg"
  },
  "Hot & Flirty": {
   "de": "Flirt-Party im Wiener FLUCC (seit 2025, 2026 bereits Teil 4): Liebe in allen Formen feiern, Singles sollen Partner, Crush oder Freunde finden. Musikalisch Pop, Groove, Trance, Bounce, Acid und Techno; auf RA eingetragen von MEIOSISS.",
@@ -5670,7 +5683,8 @@ const CI={
    "https://ra.co/events/2150124"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/ig/playdate.on.jpg"
  },
  "MinimaL": {
   "de": "Tech-House-Reihe im Wiener PRST (Praterstraße), 2025 mehrfach als „MinimaL x PRST“ mit House und Tech House, u. a. mit DJ PTR, Allaire und Laulee.",
@@ -5786,7 +5800,8 @@ const CI={
    "https://de.ra.co/events/1928472"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/ig/_clubcasa.jpg"
  },
  "Function Blue": {
   "de": "Partyreihe im PRST, die mit Live-Acts beginnt und dann in eine House-Party übergeht. Im November 2025 fand bereits die dritte Ausgabe statt, u. a. mit Carl Bergé, KILL.DB und HELLNAH DETTO.",
@@ -5831,7 +5846,8 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "ig": "https://www.instagram.com/_buntergrund/"
+  "ig": "https://www.instagram.com/_buntergrund/",
+  "logo": "https://rave.wien/logos/ig/_buntergrund.jpg"
  },
  "Profiliga": {
   "infoChk": "2026-11-15",
@@ -5879,7 +5895,8 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "ig": "https://www.instagram.com/melting_minds_vienna/"
+  "ig": "https://www.instagram.com/melting_minds_vienna/",
+  "logo": "https://rave.wien/logos/ig/melting_minds_vienna.jpg"
  },
  "Luft & Liebe": {
   "de": "Techno-Reihe in der Pratersauna, belegt seit 2017, mit Gästen wie Dominik Eulberg, Artbat, Christian Smith und Echonomist – angekündigt „von zart bis hart“, oft gemeinsam mit Rave On Society oder Ponyhof.",
@@ -5950,7 +5967,8 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "ig": "https://www.instagram.com/elemnt.at/"
+  "ig": "https://www.instagram.com/elemnt.at/",
+  "logo": "https://rave.wien/logos/ig/elemnt.at.jpg"
  },
  "Du Tanzt Mich Mal": {
   "de": "Wiener Veranstalter von House- und Tech-House-Open-Airs, etwa dem „Frühlings Tanz Open Air Rave“ auf der Donauinsel (2026) und dem Open Air am Karlsplatz beim Club U mit Afterparty im Vestibül des Burgtheaters im Rahmen von ImPulsTanz. 2024 auch im PRST zusammen mit Frieden & Liebe.",
@@ -5964,7 +5982,8 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "ig": "https://www.instagram.com/dutanztmichmal.at/"
+  "ig": "https://www.instagram.com/dutanztmichmal.at/",
+  "logo": "https://rave.wien/logos/ig/dutanztmichmal.at.jpg"
  },
  "Subwaves": {
   "de": "Wiener Veranstaltungsreihe für House und Garage, auch UK Garage, Hardgroove und Breaks. Sie veranstaltet Gratis-Open-Airs am Wiener Würstelstand Spittelau, Raves auf der Donauinsel und 2026 ein Event mit Der Radio im Club U.",
