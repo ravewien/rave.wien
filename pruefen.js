@@ -918,5 +918,31 @@ window.PRUEF=[
     "links.ig": "https://www.instagram.com/ybsole/"
    }
   }
+ },
+ {
+  "id": "genre-ev-2026-12-11-shuttle-service-by-non-funxion-genres",
+  "ts": "2026-12-01",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres für Shuttle Service by Non Funxion (11.12., B72)",
+  "text": "Weder Techno Airlines noch Suchtreffer nennen Genres für diese Nacht mit Yanther und DIM T.; Yanther spielte zuletzt bei Acid Lambada (House, UK Garage, Breaks, Electro). Vermutung, bitte prüfen.",
+  "links": [
+   "https://www.technoairlines.com/event/shuttle-service-by-non-funxion-b72-2026-12-11",
+   "https://ra.co/events/2596219"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-11-shuttle-service-by-non-funxion",
+   "title": "Shuttle Service by Non Funxion",
+   "data": {
+    "genres": [
+     "House",
+     "Electro",
+     "Breakbeat"
+    ]
+   }
+  }
  }
 ];
