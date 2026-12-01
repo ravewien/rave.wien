@@ -14027,7 +14027,10 @@ const AR={
   "infoChk": "2026-11-15",
   "noImg": "2026-11-15",
   "noLinks": "2026-11-15",
-  "spChk": "2026-11-15"
+  "spChk": "2026-11-15",
+  "alias": [
+   "NIKLIST"
+  ]
  },
  "Feli Nightingale": {
   "img": "https://static.ra.co/images/profiles/square/felinightingale.jpg?dateUpdated=1778683118337",
@@ -43309,11 +43312,6 @@ const AR={
   "noImg": "2026-11-04",
   "noLinks": "2026-11-04"
  },
- "nuno": {
-  "infoChk": "2026-11-04",
-  "noImg": "2026-11-04",
-  "noLinks": "2026-11-04"
- },
  "Technimatic": {
   "img": "https://static.ra.co/images/profiles/square/technimatic-uk.jpg?dateUpdated=1444905158403",
   "links": {
@@ -53374,12 +53372,6 @@ const AR={
    "https://soundcloud.com/djtinu"
   ]
  },
- "NIKLIST": {
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
-  "infoChk": "2026-11-15",
-  "spChk": "2026-11-15"
- },
  "MYKAL": {
   "noImg": "2026-11-15",
   "noLinks": "2026-11-15",
@@ -57813,7 +57805,10 @@ const AR={
   "noImg": "2026-11-27",
   "noLinks": "2026-11-27",
   "infoChk": "2026-11-27",
-  "spChk": "2026-11-27"
+  "spChk": "2026-11-27",
+  "alias": [
+   "nuno"
+  ]
  },
  "Klamauk": {
   "noImg": "2026-11-27",
