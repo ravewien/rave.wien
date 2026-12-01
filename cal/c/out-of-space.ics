@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-24-out-of-space-xmas-eve@rave.wien
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Vienna:20261224T230000
-DTEND;TZID=Europe/Vienna:20261225T060000
-SUMMARY:OUT OF SPACE Xmas Eve
-LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
-DESCRIPTION:Veranstalter: Nasty Connexion\, Out of Space\n\nWeihnachtsaus
- gabe der Psytrance-Reihe Out of Space von Nasty Connexion\, die sonst do
- nnerstags im Weberknecht läuft (zuletzt 5 € inkl. Shot). Line-up folg
- t.\n\nhttps://rave.wien/e/2026-12-24-out-of-space-xmas-eve
-URL:https://rave.wien/e/2026-12-24-out-of-space-xmas-eve
-END:VEVENT
-BEGIN:VEVENT
 UID:2025-10-23-out-of-space@rave.wien
 DTSTAMP:20251023T000000Z
 DTSTART;VALUE=DATE:20251023

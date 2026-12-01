@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester@rave.wien
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Vienna:20270101T010000
+DTEND;TZID=Europe/Vienna:20270101T070000
+SUMMARY:Auf der Lauer – The Greatest of All Time Silvester
+DESCRIPTION:Veranstalter: Auf der Lauer\n\nSilvester-Ausgabe der Wiener P
+ artyreihe Auf der Lauer (treibender House\, Tech House und dunkle Groove
+ s) unter dem Motto „The Greatest of All Time“ – Beginn in der Neuj
+ ahrsnacht um 1 Uhr\, Ende um 7 Uhr. Die Location ist noch nicht angekün
+ digt\; im Vorjahr feierte die Reihe ihre Silvestersause im Funkhaus. Lin
+ e-up und Preise folgen\, Tickets laufen über RA.\n\nhttps://rave.wien/e
+ /2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester
+URL:https://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-time
+ -silvester
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-02-27-auf-der-lauer@rave.wien
 DTSTAMP:20260227T000000Z
 DTSTART;VALUE=DATE:20260227

@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-29-hot-wet-x-citrus-cue-christmas-party@rave.wien
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Vienna:20261129T143000
-DTEND;TZID=Europe/Vienna:20261129T220000
-SUMMARY:HOT&WET x Citrus Cue Christmas Party
-DESCRIPTION:Veranstalter: CitrusCue\nEintritt frei (Gratis-Ticket nötig)
- \n\nWeihnachtsfeier der Partyreihe Hot&Wet gemeinsam mit dem Wiener Koll
- ektiv CitrusCue am Sonntagnachmittag\, verbunden mit einem Video-Recordi
- ng im Studio von CitrusCue im 12. Bezirk. Einlass ab 14 Uhr\, Programm 1
- 4:30 bis maximal 22 Uhr. Da höchstens 50 Personen zugelassen sind\, gib
- t es kostenlose Tickets über Eventfrog (first come\, first served\; Ver
- kauf bis Samstag 28.11.\, 12 Uhr) – Einlass nur mit Ticket\, die genau
- e Adresse erhalten Ticketinhaber. Getränke gibt es gegen freie Spende\,
-  Mitbringen ist erwünscht. Eventfrog führt das Event unter House & Tec
- hno\; ein Lineup ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
- 2026-11-29-hot-wet-x-citrus-cue-christmas-party
-URL:https://rave.wien/e/2026-11-29-hot-wet-x-citrus-cue-christmas-party
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-over-tone-x-citruscue-pres-by-wums@rave.wien
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Vienna:20261120T220000
@@ -79,5 +60,24 @@ DESCRIPTION:COIDO\, Wingz\, yarx\, vazov\, fejv\nVeranstalter: CitrusCue\
  ller\, hypnotischer Techno mit viel Tiefbass).\n\nhttps://rave.wien/e/20
  26-11-28-citruscue-presents-coido-wingz
 URL:https://rave.wien/e/2026-11-28-citruscue-presents-coido-wingz
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29-hot-wet-x-citrus-cue-christmas-party@rave.wien
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Vienna:20261129T143000
+DTEND;TZID=Europe/Vienna:20261129T220000
+SUMMARY:HOT&WET x Citrus Cue Christmas Party
+DESCRIPTION:Veranstalter: CitrusCue\nEintritt frei (Gratis-Ticket nötig)
+ \n\nWeihnachtsfeier der Partyreihe Hot&Wet gemeinsam mit dem Wiener Koll
+ ektiv CitrusCue am Sonntagnachmittag\, verbunden mit einem Video-Recordi
+ ng im Studio von CitrusCue im 12. Bezirk. Einlass ab 14 Uhr\, Programm 1
+ 4:30 bis maximal 22 Uhr. Da höchstens 50 Personen zugelassen sind\, gib
+ t es kostenlose Tickets über Eventfrog (first come\, first served\; Ver
+ kauf bis Samstag 28.11.\, 12 Uhr) – Einlass nur mit Ticket\, die genau
+ e Adresse erhalten Ticketinhaber. Getränke gibt es gegen freie Spende\,
+  Mitbringen ist erwünscht. Eventfrog führt das Event unter House & Tec
+ hno\; ein Lineup ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
+ 2026-11-29-hot-wet-x-citrus-cue-christmas-party
+URL:https://rave.wien/e/2026-11-29-hot-wet-x-citrus-cue-christmas-party
 END:VEVENT
 END:VCALENDAR

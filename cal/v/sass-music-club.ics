@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-29-morgengymnastik-donaurave@rave.wien
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Vienna:20261129T060000
-DTEND;TZID=Europe/Vienna:20261129T110000
-SUMMARY:Morgengymnastik × Donaurave
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:DONAURAVE\nVeranstalter: Morgengymnastik\nEintritt: 15 €\n\
- nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\, wird von 
- 6 bis 11 Uhr von DONAURAVE (@donaurave.wien) übernommen. Der Eintritt b
- eträgt 15 €. Alle SASS-Veranstaltungen werden von einem Awareness-Tea
- m begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nhttps:
- //rave.wien/e/2026-11-29-morgengymnastik-donaurave
-URL:https://rave.wien/e/2026-11-29-morgengymnastik-donaurave
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-donnerstag-nacht@rave.wien
 DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Vienna:20261203T230000
@@ -3828,5 +3813,20 @@ DESCRIPTION:Schr0mmi\, Mo The Prophet\, Magsi\nVeranstalter: Cardio Cult\
  Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026-11
  -28-cardio-cult
 URL:https://rave.wien/e/2026-11-28-cardio-cult
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29-morgengymnastik-donaurave@rave.wien
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Vienna:20261129T060000
+DTEND;TZID=Europe/Vienna:20261129T110000
+SUMMARY:Morgengymnastik × Donaurave
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:DONAURAVE\nVeranstalter: Morgengymnastik\nEintritt: 15 €\n\
+ nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\, wird von 
+ 6 bis 11 Uhr von DONAURAVE (@donaurave.wien) übernommen. Der Eintritt b
+ eträgt 15 €. Alle SASS-Veranstaltungen werden von einem Awareness-Tea
+ m begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nhttps:
+ //rave.wien/e/2026-11-29-morgengymnastik-donaurave
+URL:https://rave.wien/e/2026-11-29-morgengymnastik-donaurave
 END:VEVENT
 END:VCALENDAR

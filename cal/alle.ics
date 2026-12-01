@@ -26,83 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-29-morgengymnastik-donaurave@rave.wien
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Vienna:20261129T060000
-DTEND;TZID=Europe/Vienna:20261129T110000
-SUMMARY:Morgengymnastik × Donaurave
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:DONAURAVE\nVeranstalter: Morgengymnastik\nEintritt: 15 €\n\
- nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\, wird von 
- 6 bis 11 Uhr von DONAURAVE (@donaurave.wien) übernommen. Der Eintritt b
- eträgt 15 €. Alle SASS-Veranstaltungen werden von einem Awareness-Tea
- m begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nhttps:
- //rave.wien/e/2026-11-29-morgengymnastik-donaurave
-URL:https://rave.wien/e/2026-11-29-morgengymnastik-donaurave
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-flut-x-callshop-radio-week-48@rave.wien
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Vienna:20261129T140000
-DTEND;TZID=Europe/Vienna:20261129T200000
-SUMMARY:FLUT x Callshop Radio – Week 48
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:serene & philosofiesta\, POK & Linda Oblique\, TJR\, Simón J
- aVa\, Swanahaus\, DJ Keshi\, Alma\, Montaha\nVeranstalter: Callshop Radi
- o\, Spumante Records\nEintritt frei\n\nFLUT ist die Radioschiene des FLU
- CC in Kooperation mit Callshop Radio\, das auch in Düsseldorf\, Leipzig
-  und Paris sendet\; die Session wird über Stream 2 auf callshopradio.co
- m übertragen. Week 48 hosten Spumante Records aus Wien: Es spielen sere
- ne & philosofiesta\, POK & Linda Oblique\, TJR mit Simón JaVa sowie Swa
- nahaus mit DJ Keshi\, Alma und Montaha. Während des Streams hat die Dec
- k Bar geöffnet\, Gäste können den Sonntagnachmittag mit Live-DJs verb
- ringen. Von 14:00 bis 20:00\, Eintritt frei.\n\nhttps://rave.wien/e/2026
- -11-29-flut-x-callshop-radio-week-48
-URL:https://rave.wien/e/2026-11-29-flut-x-callshop-radio-week-48
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-hot-wet-x-citrus-cue-christmas-party@rave.wien
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Vienna:20261129T143000
-DTEND;TZID=Europe/Vienna:20261129T220000
-SUMMARY:HOT&WET x Citrus Cue Christmas Party
-DESCRIPTION:Veranstalter: CitrusCue\nEintritt frei (Gratis-Ticket nötig)
- \n\nWeihnachtsfeier der Partyreihe Hot&Wet gemeinsam mit dem Wiener Koll
- ektiv CitrusCue am Sonntagnachmittag\, verbunden mit einem Video-Recordi
- ng im Studio von CitrusCue im 12. Bezirk. Einlass ab 14 Uhr\, Programm 1
- 4:30 bis maximal 22 Uhr. Da höchstens 50 Personen zugelassen sind\, gib
- t es kostenlose Tickets über Eventfrog (first come\, first served\; Ver
- kauf bis Samstag 28.11.\, 12 Uhr) – Einlass nur mit Ticket\, die genau
- e Adresse erhalten Ticketinhaber. Getränke gibt es gegen freie Spende\,
-  Mitbringen ist erwünscht. Eventfrog führt das Event unter House & Tec
- hno\; ein Lineup ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
- 2026-11-29-hot-wet-x-citrus-cue-christmas-party
-URL:https://rave.wien/e/2026-11-29-hot-wet-x-citrus-cue-christmas-party
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-29-party-modern-muk-owa@rave.wien
-DTSTAMP:20261129T000000Z
-DTSTART;TZID=Europe/Vienna:20261129T180000
-DTEND;TZID=Europe/Vienna:20261129T213000
-SUMMARY:Party Modern | MUK@OWA
-LOCATION:Otto Wagner Areal\, Baumgartner Höhe 1\, 1140 Wien
-DESCRIPTION:Veronica Klavžar\, DUSKND\, Artur Akhiamov\, Parsa Badiei Sa
- bet\, Martin Siewert\, Masha Dabelka\, Christian Fennesz\nVeranstalter: 
- Wien Modern\nEintritt frei\n\nParty im Rahmen des Festivals Wien Modern 
- im MUK-Pavillon 10 am Otto Wagner Areal\, kuratiert von Helga Arias und 
- produziert von Wien Modern und der Musik und Kunst Privatuniversität de
- r Stadt Wien (MUK). Studierende und Lehrende der MUK sowie Gäst:innen b
- espielen den Abend zwischen Komposition\, Improvisation und DJ-Kultur: V
- eronica Klavžar (Electric Harp)\, DUSKND (Kontrabassflöte\, Elektronik
- )\, Artur Akhiamov und Parsa Badiei Sabet (Elektronik). Dazu kommen Mart
- in Siewert mit dem Kurs Improvisation mit Live-Elektronik\, Masha Dabelk
- a mit ihrem DJ-Seminar und Christian Fennesz mit dem Kurs Ambient Music 
- and Improvisation. 18:00 bis ca. 21:30 Uhr\, Eintritt frei bei begrenzte
- r Platzkapazität\; der Pavillon ist barrierefrei.\n\nhttps://rave.wien/
- e/2026-11-29-party-modern-muk-owa
-URL:https://rave.wien/e/2026-11-29-party-modern-muk-owa
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-30-harmont-live-with-a-phan-frnrke@rave.wien
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Vienna:20261130T190000
@@ -351,12 +274,12 @@ DTSTART;TZID=Europe/Vienna:20261204T220000
 DTEND;TZID=Europe/Vienna:20261205T030000
 SUMMARY:Bravo invites
 LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:André Dancekowski\, Tanja Turner\n\n„Bravo invites“ im F
- unkhaus ab 22 Uhr: Eingeladen sind André Dancekowski und die Wiener DJ 
- und Kuratorin Tanja Turner\, deren Sets zwischen introspektiv-düster un
- d verspielt-energetisch pendeln. Techno Airlines und RA listen die Nacht
- \; Preis\, Ende und weitere Details sind bisher nicht veröffentlicht.\n
- \nhttps://rave.wien/e/2026-12-04-bravo-invites
+DESCRIPTION:André Dancekowski\, Tanja Turner\, Felix Wolfs\n\n„Bravo i
+ nvites“ im Funkhaus ab 22 Uhr: Eingeladen sind André Dancekowski und 
+ die Wiener DJ und Kuratorin Tanja Turner\, deren Sets zwischen introspek
+ tiv-düster und verspielt-energetisch pendeln. Techno Airlines und RA li
+ sten die Nacht\; Preis\, Ende und weitere Details sind bisher nicht ver
+ öffentlicht.\n\nhttps://rave.wien/e/2026-12-04-bravo-invites
 URL:https://rave.wien/e/2026-12-04-bravo-invites
 END:VEVENT
 BEGIN:VEVENT
@@ -1413,6 +1336,22 @@ DESCRIPTION:Xeno & Oaklander\, Art Fact\, Annie High\, ADHS Lene\, Toxo\n
 URL:https://rave.wien/e/2026-12-11-sniffin-glue
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-shuttle-service-by-non-funxion@rave.wien
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Vienna:20261211T220000
+DTEND;TZID=Europe/Vienna:20261212T040000
+SUMMARY:Shuttle Service by Non Funxion
+LOCATION:B72\, Hernalser Gürtel 72–73\, 1080 Wien
+DESCRIPTION:Yanther\, DIM T.\nVeranstalter: Non Funxion\n\nNeue Clubnacht
+  der Reihe Shuttle Service von Non Funxion im B72 am Gürtel\, von 22 bi
+ s 4 Uhr. Am Pult stehen Yanther – DJ mit Mixen u. a. für die Reihen 
+ „kassette“ von sowasvon\, „muschelmix“ von Laguna Life und FRUIT
+ CAST – sowie DIM T. Preise und weitere Details stehen bisher nur auf d
+ er RA-Eventseite\, die Techno Airlines verlinkt.\n\nhttps://rave.wien/e/
+ 2026-12-11-shuttle-service-by-non-funxion
+URL:https://rave.wien/e/2026-12-11-shuttle-service-by-non-funxion
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-zuckerwatt-w-ellen-allien@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T230000
@@ -2265,17 +2204,27 @@ URL:https://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-
  w-mariam-re
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-24-out-of-space-xmas-eve@rave.wien
+UID:2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
 DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Vienna:20261224T230000
+DTSTART;TZID=Europe/Vienna:20261224T220000
 DTEND;TZID=Europe/Vienna:20261225T060000
-SUMMARY:OUT OF SPACE Xmas Eve
+SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psyt
+ rance Night
 LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
-DESCRIPTION:Veranstalter: Nasty Connexion\, Out of Space\n\nWeihnachtsaus
- gabe der Psytrance-Reihe Out of Space von Nasty Connexion\, die sonst do
- nnerstags im Weberknecht läuft (zuletzt 5 € inkl. Shot). Line-up folg
- t.\n\nhttps://rave.wien/e/2026-12-24-out-of-space-xmas-eve
-URL:https://rave.wien/e/2026-12-24-out-of-space-xmas-eve
+DESCRIPTION:Nasty\, Lee U Mash\, Cougar\, Fullip\, Serex\, Oblix\nVeranst
+ alter: Bassproduction\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome
+  Shot)\n\nErste Nacht des zweitägigen „Christmas Psytrance & Hi-Tech 
+ Experience“-Wochenendes im Weberknecht (Lerchenfelder Gürtel 47–49)
+ \, veranstaltet von Bassproduction mit Nasty Connexion – der Termin li
+ ef zuvor als Weihnachtsausgabe von Out of Space. Am Heiligabend gibt es 
+ eine Psytrance-Nacht ab 22 Uhr mit einem rein lokalen Line-up: Nasty (Pi
+ xan Record)\, Lee U Mash (NachtAktiv Vienna)\, Cougar (Spirit Base) sowi
+ e Fullip\, Serex und Oblix von Psytrance Universe Vienna. Die Deko kommt
+  von Deeprog. Eintritt 10 € inklusive Welcome Shot\; am 25. Dezember f
+ olgt eine Hi-Tech-Nacht am selben Ort.\n\nhttps://rave.wien/e/2026-12-24
+ -bassproduction-christmas-psytrance-hi-tech-experi
+URL:https://rave.wien/e/2026-12-24-bassproduction-christmas-psytrance-hi-
+ tech-experi
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-yulemorph-awakening-the-long-night@rave.wien
@@ -2365,6 +2314,27 @@ DESCRIPTION:Nunø\, Klamauk\, PAUNA\nEintritt: 10–15 €\n\n„Lampenfi
   Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; E
  inlass ab 18.\n\nhttps://rave.wien/e/2026-12-25-lampenfieber
 URL:https://rave.wien/e/2026-12-25-lampenfieber
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T230000
+DTEND;TZID=Europe/Vienna:20261226T060000
+SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Hi-T
+ ech Night
+LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
+DESCRIPTION:Askeladd\, Ufonyca\, Cheddar Boyz\, Karam\nVeranstalter: Bass
+ production\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome Shot)\n\nZ
+ weite Nacht des „Christmas Psytrance & Hi-Tech Experience“-Wochenend
+ es von Bassproduction mit Nasty Connexion im Weberknecht: Am Christtag g
+ eht es ab 23 Uhr mit schnellem Hi-Tech weiter. Es spielen Askeladd (Dark
+ woods)\, Ufonyca (Tribal Vibes)\, Cheddar Boyz (Psypierence) und Karam (
+ Tribal Vibes) – alles lokale DJs. Deko von Deeprog\; Eintritt 10 € i
+ nklusive Welcome Shot. Am Vorabend (24. Dezember) läuft am selben Ort e
+ ine Psytrance-Nacht.\n\nhttps://rave.wien/e/2026-12-25-bassproduction-ch
+ ristmas-psytrance-hi-tech-experi
+URL:https://rave.wien/e/2026-12-25-bassproduction-christmas-psytrance-hi-
+ tech-experi
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-synergy@rave.wien
@@ -2571,6 +2541,22 @@ DESCRIPTION:Vanessa\, Fritello Tonat\, maximo\, Leon Diamant\, Migu\nEint
 URL:https://rave.wien/e/2026-12-31-nye-gala
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-zirkus-neujahr@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T050000
+SUMMARY:Zirkus Neujahr
+LOCATION:WUK\, Währinger Straße 59\, 1090 Wien
+DESCRIPTION:Nhoah\n\nSilvester-Clubnacht „Zirkus Neujahr“ im WUK\, vo
+ n 23 bis 5 Uhr. Angekündigt ist NHOAH – in Berlin geborener Produzent
+ \, Komponist und DJ\, der in Berlin und Wien lebt\, das Label R.O.T Reco
+ rds betreibt und in Wien u. a. bei Techno am Wasser und beim Wild Gemisc
+ ht Festival gespielt hat. Weitere Acts\, Preise und Floors waren bisher 
+ nicht veröffentlicht\; Tickets über RA.\n\nhttps://rave.wien/e/2026-12
+ -31-zirkus-neujahr
+URL:https://rave.wien/e/2026-12-31-zirkus-neujahr
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900
@@ -2583,6 +2569,22 @@ DESCRIPTION:Eintritt: ab 20 €\n\nSilvesternacht im PRST Club an der Pra
  noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-31-new-years-
  eve-at-prst-club
 URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester@rave.wien
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Vienna:20270101T010000
+DTEND;TZID=Europe/Vienna:20270101T070000
+SUMMARY:Auf der Lauer – The Greatest of All Time Silvester
+DESCRIPTION:Veranstalter: Auf der Lauer\n\nSilvester-Ausgabe der Wiener P
+ artyreihe Auf der Lauer (treibender House\, Tech House und dunkle Groove
+ s) unter dem Motto „The Greatest of All Time“ – Beginn in der Neuj
+ ahrsnacht um 1 Uhr\, Ende um 7 Uhr. Die Location ist noch nicht angekün
+ digt\; im Vorjahr feierte die Reihe ihre Silvestersause im Funkhaus. Lin
+ e-up und Preise folgen\, Tickets laufen über RA.\n\nhttps://rave.wien/e
+ /2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester
+URL:https://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-time
+ -silvester
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-2027-transmission@rave.wien
@@ -29051,5 +29053,82 @@ DESCRIPTION:HYSTERIE\, Frau F\, Nakrasia\nVeranstalter: SWEAT\nEintritt:
  „Fr\, 28.11.“ ab 00:00 – der 28. 11. 2026 ist ein Samstag\, RA fü
  hrt Samstag 23:59.\n\nhttps://rave.wien/e/2026-11-28-sweat
 URL:https://rave.wien/e/2026-11-28-sweat
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29-morgengymnastik-donaurave@rave.wien
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Vienna:20261129T060000
+DTEND;TZID=Europe/Vienna:20261129T110000
+SUMMARY:Morgengymnastik × Donaurave
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:DONAURAVE\nVeranstalter: Morgengymnastik\nEintritt: 15 €\n\
+ nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\, wird von 
+ 6 bis 11 Uhr von DONAURAVE (@donaurave.wien) übernommen. Der Eintritt b
+ eträgt 15 €. Alle SASS-Veranstaltungen werden von einem Awareness-Tea
+ m begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nhttps:
+ //rave.wien/e/2026-11-29-morgengymnastik-donaurave
+URL:https://rave.wien/e/2026-11-29-morgengymnastik-donaurave
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29-flut-x-callshop-radio-week-48@rave.wien
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Vienna:20261129T140000
+DTEND;TZID=Europe/Vienna:20261129T200000
+SUMMARY:FLUT x Callshop Radio – Week 48
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:serene & philosofiesta\, POK & Linda Oblique\, TJR\, Simón J
+ aVa\, Swanahaus\, DJ Keshi\, Alma\, Montaha\nVeranstalter: Callshop Radi
+ o\, Spumante Records\nEintritt frei\n\nFLUT ist die Radioschiene des FLU
+ CC in Kooperation mit Callshop Radio\, das auch in Düsseldorf\, Leipzig
+  und Paris sendet\; die Session wird über Stream 2 auf callshopradio.co
+ m übertragen. Week 48 hosten Spumante Records aus Wien: Es spielen sere
+ ne & philosofiesta\, POK & Linda Oblique\, TJR mit Simón JaVa sowie Swa
+ nahaus mit DJ Keshi\, Alma und Montaha. Während des Streams hat die Dec
+ k Bar geöffnet\, Gäste können den Sonntagnachmittag mit Live-DJs verb
+ ringen. Von 14:00 bis 20:00\, Eintritt frei.\n\nhttps://rave.wien/e/2026
+ -11-29-flut-x-callshop-radio-week-48
+URL:https://rave.wien/e/2026-11-29-flut-x-callshop-radio-week-48
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29-hot-wet-x-citrus-cue-christmas-party@rave.wien
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Vienna:20261129T143000
+DTEND;TZID=Europe/Vienna:20261129T220000
+SUMMARY:HOT&WET x Citrus Cue Christmas Party
+DESCRIPTION:Veranstalter: CitrusCue\nEintritt frei (Gratis-Ticket nötig)
+ \n\nWeihnachtsfeier der Partyreihe Hot&Wet gemeinsam mit dem Wiener Koll
+ ektiv CitrusCue am Sonntagnachmittag\, verbunden mit einem Video-Recordi
+ ng im Studio von CitrusCue im 12. Bezirk. Einlass ab 14 Uhr\, Programm 1
+ 4:30 bis maximal 22 Uhr. Da höchstens 50 Personen zugelassen sind\, gib
+ t es kostenlose Tickets über Eventfrog (first come\, first served\; Ver
+ kauf bis Samstag 28.11.\, 12 Uhr) – Einlass nur mit Ticket\, die genau
+ e Adresse erhalten Ticketinhaber. Getränke gibt es gegen freie Spende\,
+  Mitbringen ist erwünscht. Eventfrog führt das Event unter House & Tec
+ hno\; ein Lineup ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
+ 2026-11-29-hot-wet-x-citrus-cue-christmas-party
+URL:https://rave.wien/e/2026-11-29-hot-wet-x-citrus-cue-christmas-party
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-29-party-modern-muk-owa@rave.wien
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Vienna:20261129T180000
+DTEND;TZID=Europe/Vienna:20261129T213000
+SUMMARY:Party Modern | MUK@OWA
+LOCATION:Otto Wagner Areal\, Baumgartner Höhe 1\, 1140 Wien
+DESCRIPTION:Veronica Klavžar\, DUSKND\, Artur Akhiamov\, Parsa Badiei Sa
+ bet\, Martin Siewert\, Masha Dabelka\, Christian Fennesz\nVeranstalter: 
+ Wien Modern\nEintritt frei\n\nParty im Rahmen des Festivals Wien Modern 
+ im MUK-Pavillon 10 am Otto Wagner Areal\, kuratiert von Helga Arias und 
+ produziert von Wien Modern und der Musik und Kunst Privatuniversität de
+ r Stadt Wien (MUK). Studierende und Lehrende der MUK sowie Gäst:innen b
+ espielen den Abend zwischen Komposition\, Improvisation und DJ-Kultur: V
+ eronica Klavžar (Electric Harp)\, DUSKND (Kontrabassflöte\, Elektronik
+ )\, Artur Akhiamov und Parsa Badiei Sabet (Elektronik). Dazu kommen Mart
+ in Siewert mit dem Kurs Improvisation mit Live-Elektronik\, Masha Dabelk
+ a mit ihrem DJ-Seminar und Christian Fennesz mit dem Kurs Ambient Music 
+ and Improvisation. 18:00 bis ca. 21:30 Uhr\, Eintritt frei bei begrenzte
+ r Platzkapazität\; der Pavillon ist barrierefrei.\n\nhttps://rave.wien/
+ e/2026-11-29-party-modern-muk-owa
+URL:https://rave.wien/e/2026-11-29-party-modern-muk-owa
 END:VEVENT
 END:VCALENDAR

@@ -50,6 +50,22 @@ URL:https://rave.wien/e/2026-12-05-elektro-guzzi-special-guests-palazzo-f
  estival
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-zirkus-neujahr@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T050000
+SUMMARY:Zirkus Neujahr
+LOCATION:WUK\, Währinger Straße 59\, 1090 Wien
+DESCRIPTION:Nhoah\n\nSilvester-Clubnacht „Zirkus Neujahr“ im WUK\, vo
+ n 23 bis 5 Uhr. Angekündigt ist NHOAH – in Berlin geborener Produzent
+ \, Komponist und DJ\, der in Berlin und Wien lebt\, das Label R.O.T Reco
+ rds betreibt und in Wien u. a. bei Techno am Wasser und beim Wild Gemisc
+ ht Festival gespielt hat. Weitere Acts\, Preise und Floors waren bisher 
+ nicht veröffentlicht\; Tickets über RA.\n\nhttps://rave.wien/e/2026-12
+ -31-zirkus-neujahr
+URL:https://rave.wien/e/2026-12-31-zirkus-neujahr
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-28-trinix@rave.wien
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Vienna:20261128T200000

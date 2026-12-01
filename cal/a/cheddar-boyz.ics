@@ -26,6 +26,27 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-25-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T230000
+DTEND;TZID=Europe/Vienna:20261226T060000
+SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Hi-T
+ ech Night
+LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
+DESCRIPTION:Askeladd\, Ufonyca\, Cheddar Boyz\, Karam\nVeranstalter: Bass
+ production\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome Shot)\n\nZ
+ weite Nacht des „Christmas Psytrance & Hi-Tech Experience“-Wochenend
+ es von Bassproduction mit Nasty Connexion im Weberknecht: Am Christtag g
+ eht es ab 23 Uhr mit schnellem Hi-Tech weiter. Es spielen Askeladd (Dark
+ woods)\, Ufonyca (Tribal Vibes)\, Cheddar Boyz (Psypierence) und Karam (
+ Tribal Vibes) – alles lokale DJs. Deko von Deeprog\; Eintritt 10 € i
+ nklusive Welcome Shot. Am Vorabend (24. Dezember) läuft am selben Ort e
+ ine Psytrance-Nacht.\n\nhttps://rave.wien/e/2026-12-25-bassproduction-ch
+ ristmas-psytrance-hi-tech-experi
+URL:https://rave.wien/e/2026-12-25-bassproduction-christmas-psytrance-hi-
+ tech-experi
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-29-paradise-winter-festival-2027-nacht-1@rave.wien
 DTSTAMP:20270129T000000Z
 DTSTART;TZID=Europe/Vienna:20270129T210000
