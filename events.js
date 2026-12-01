@@ -45320,7 +45320,8 @@ const AR={
   "noLinks": "2026-11-04",
   "alias": [
    "NHDT"
-  ]
+  ],
+  "spChk": "2026-12-01"
  },
  "Davie Jones": {
   "infoChk": "2026-11-04",
