@@ -17751,7 +17751,7 @@ const AR={
   "links": {
    "ra": "https://ra.co/dj/geraldvdh",
    "sc": "https://soundcloud.com/geraldvdh",
-   "ig": "https://www.instagram.com/geraldvdh",
+   "ig": "https://www.instagram.com/gerald_vdh/",
    "web": "https://www.blakksheep.com/artist/gerald-vdh/",
    "sp": "https://open.spotify.com/artist/4op9PVwV13vzIsKyNiYbpX"
   },
@@ -17797,7 +17797,8 @@ const AR={
    "https://soundcloud.com/conceptualviolence/guest-series-gerald-vdh-fish-market-grelle-forelle-290624"
   ],
   "infoChk": "2026-11-02",
-  "spChk": "2026-11-15"
+  "spChk": "2026-11-15",
+  "man": 1
  },
  "Gomez & Nickfried": {
   "infoChk": "2026-11-15",
