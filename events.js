@@ -6113,7 +6113,8 @@ const CI={
   "infoChk": "2026-11-15",
   "src": [
    "https://ra.co/events/2543911"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/ig/nomenklatur.notes.jpg"
  },
  "AIMmanagemnt": {
   "de": "Veranstalter von Psytrance-Nächten in Wien, etwa „OUT OF SPACE“ im Weberknecht.",
@@ -6132,7 +6133,8 @@ const CI={
   "src": [
    "https://ra.co/events/2575843"
   ],
-  "ig": "https://www.instagram.com/patches.vienna/"
+  "ig": "https://www.instagram.com/patches.vienna/",
+  "logo": "https://rave.wien/logos/ig/patches.vienna.jpg"
  },
  "Kleingeld Kollektiv": {
   "de": "Wiener Kollektiv, das Klubnächte im Club Lucia veranstaltet.",
@@ -6187,7 +6189,8 @@ const CI={
   "src": [
    "https://flucc.at/events/8UqrQQ-restless-album-release/"
   ],
-  "lt": "https://linktr.ee/restless_dj"
+  "lt": "https://linktr.ee/restless_dj",
+  "logo": "https://rave.wien/logos/ig/restless_26.jpg"
  },
  "Qualia": {
   "noLogo": "2026-11-15",
@@ -6207,7 +6210,8 @@ const CI={
   "src": [
    "https://startnext.com/en/4lthangrund/more-info"
   ],
-  "ig": "https://www.instagram.com/4lthangrund/"
+  "ig": "https://www.instagram.com/4lthangrund/",
+  "logo": "https://rave.wien/logos/ig/4lthangrund.jpg"
  },
  "Yolo Taxi": {
   "de": "Act bzw. Reihe aus Wien, auf RA seit 2026 gelistet, mit Abenden vor allem im Funkhaus Wien.",
@@ -6219,7 +6223,8 @@ const CI={
    "https://ra.co/dj/yolotaxi",
    "https://ra.co/events/2579685"
   ],
-  "ig": "https://www.instagram.com/yolo.taxi/"
+  "ig": "https://www.instagram.com/yolo.taxi/",
+  "logo": "https://rave.wien/logos/ig/yolo.taxi.jpg"
  },
  "Ventil Records": {
   "de": "Wiener Label (Vinyl) an der Schnittstelle von Field Recordings, Elektroakustik und Post-Techno, gegründet von Ursula Winterauer, Peter Kutin, Michael Lahner und Florian Kindlinger. Betreibt mit den Westbahnstudios die Artist-Residency „Eardrum“.",
@@ -6272,7 +6277,8 @@ const CI={
   "src": [
    "https://www.technoairlines.com/event/10-years-of-publegenden-feat-bort-club-u-2026-11-13"
   ],
-  "ig": "https://www.instagram.com/publegenden/"
+  "ig": "https://www.instagram.com/publegenden/",
+  "logo": "https://rave.wien/logos/ig/publegenden.jpg"
  },
  "Bass Cave": {
   "de": "Wiener Drum-and-Bass-Reihe mit eigenen Residents, u. a. im Einbaumöbel (1bm) im Gürtelbogen; gemeinsame Specials mit Shake It and Break It im WARDA.",
@@ -6319,12 +6325,14 @@ const CI={
  "Acidic Juice": {
   "noLogo": "2026-11-10",
   "infoChk": "2026-11-15",
-  "ig": "https://www.instagram.com/acidicjuice2000/"
+  "ig": "https://www.instagram.com/acidicjuice2000/",
+  "logo": "https://rave.wien/logos/ig/acidicjuice2000.jpg"
  },
  "NOTYOURORDINARY": {
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "ig": "https://www.instagram.com/notyourordinary.official/"
+  "ig": "https://www.instagram.com/notyourordinary.official/",
+  "logo": "https://rave.wien/logos/ig/notyourordinary.official.jpg"
  },
  "Endless Insanity": {
   "de": "Partyreihe im Maschinenraum des Club Exil in Vösendorf bei Wien – laut Ankündigung mit langen Sets und „ohne Kompromisse“. Teil III steigt am 21.11.2026, Teil IV am 10.04.2027.",
@@ -6339,7 +6347,8 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "ig": "https://www.instagram.com/endlessinsanity__/"
+  "ig": "https://www.instagram.com/endlessinsanity__/",
+  "logo": "https://rave.wien/logos/ig/endlessinsanity__.jpg"
  },
  "KRAWALL": {
   "de": "Partyreihe aus Köln (Trance, Techno) mit Kölner Residents wie Elyante, Schana, Kippenhaus, Jokkel, DJ Hüftschwung und Evi B. Am 05.12.2026 holt KRAWALL zum vierjährigen Bestehen seine Residency für das erste internationale Event als „KRAMPUS RAVE“ in den Club Lucia nach Wien.",
@@ -6389,7 +6398,8 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "ig": "https://www.instagram.com/uniquely.journeys/"
+  "ig": "https://www.instagram.com/uniquely.journeys/",
+  "logo": "https://rave.wien/logos/ig/uniquely.journeys.jpg"
  },
  "FromDuskTillDawn": {
   "noLogo": "2026-11-15",
@@ -6545,7 +6555,8 @@ const CI={
   "src": [
    "https://ra.co/events/2586324"
   ],
-  "infoChk": "2026-11-17"
+  "infoChk": "2026-11-17",
+  "logo": "https://rave.wien/logos/ig/basstscho.event.jpg"
  },
  "Wums": {
   "alias": [
@@ -6573,7 +6584,8 @@ const CI={
   "infoChk": "2026-11-18",
   "src": [
    "https://ra.co/events/2100181"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/ig/fourcast.vienna.jpg"
  },
  "Melodic Monday": {
   "type": [
@@ -6644,7 +6656,8 @@ const CI={
    "Promoter"
   ],
   "infoChk": "2026-11-20",
-  "noLogo": "2026-11-20"
+  "noLogo": "2026-11-20",
+  "logo": "https://rave.wien/logos/ig/memorandum_at.jpg"
  },
  "Let It Roll": {
   "de": "Großes Drum-&-Bass-Festival aus Tschechien, das 2026 sein 25-jähriges Bestehen feiert und mit der Reihe „Let It Roll On Tour“ auch Clubnächte in anderen Städten veranstaltet.",
@@ -6675,7 +6688,8 @@ const CI={
   "infoChk": "2026-11-20",
   "noLogo": "2026-11-20",
   "ig": "https://www.instagram.com/sharedfrequencies_/",
-  "man": 1
+  "man": 1,
+  "logo": "https://rave.wien/logos/ig/sharedfrequencies_.jpg"
  },
  "Dance Spirit Events": {
   "de": "Wiener Veranstalter der Clubnacht „Kruger Club & Beats“ im Kruger Club in der Innenstadt, angekündigt mit „kuratierten Grooves und nicht-kommerziellen Beats“ zwischen House und Tech House.",
@@ -6783,7 +6797,8 @@ const CI={
   "src": [
    "https://forbiddenfrequency.at/",
    "https://forbiddenfrequency.at/djs"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/ig/forbidden.frequency.vie.jpg"
  },
  "Crossover": {
   "de": "Wiener Kulturverein („Crossover – Verein zur Förderung von Kunst und Kultur“), der u. a. die Reihe „Tram & Bass“ veranstaltet: Raves in einer fahrenden Straßenbahn mit Techno, Dubstep, UK Garage und Drum & Bass.",
@@ -6924,7 +6939,8 @@ const CI={
   "src": [
    "https://moments.febration.com/",
    "https://flatticket.at/de/event/54b263348b0dccc9"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/ig/febration.jpg"
  },
  "Bassbehörde": {
   "ig": "https://www.instagram.com/bassbehoerde/",
@@ -6940,7 +6956,8 @@ const CI={
    "https://ra.co/events/2028508",
    "https://ra.co/events/2121088",
    "https://soundcloud.com/bassbehoerde"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/ig/bassbehoerde.jpg"
  },
  "Sachsentrance": {
   "ig": "https://www.instagram.com/sachsentrance/",
