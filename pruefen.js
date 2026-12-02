@@ -1005,5 +1005,66 @@ window.PRUEF=[
    "https://feuchtetraeu.me/"
   ],
   "karten": []
+ },
+ {
+  "id": "lineup-ev-2026-12-19-herzfrequenz-weekender-day-2-floors",
+  "ts": "2026-12-02",
+  "lauf": "laptop-lauf",
+  "typ": "lineup",
+  "titel": "2026-12-19 HERZFREQUENZ WEEKENDER: DAY 2 – Gesamt-Lineup des Wochenendes",
+  "text": "Eventim Light (Ticketshop von Das Werk) nennt für Freitag UND Samstag dieselbe Liste: Special Guests AMØN feat. FRONSI, HNAS, KØ:LAB, NIKKI030, SEKTOR69 plus 23 Artists (A–Z), ohne Aufteilung nach Tagen. Bei Day 2 stehen bisher nur Joey und Amøn – unklar, wer an welchem Tag spielt; Vorschlag übernimmt die ganze Liste für Day 2.",
+  "links": [
+   "https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6af85d2cdb74f9e6038e202a",
+   "https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6af85cd3eda4243a70da183e"
+  ],
+  "karten": [
+   [
+    "ev",
+    "2026-12-19-herzfrequenz-weekender-day-2"
+   ]
+  ],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-19-herzfrequenz-weekender-day-2",
+   "title": "HERZFREQUENZ WEEKENDER: DAY 2",
+   "data": {
+    "floors": [
+     {
+      "f": "",
+      "a": [
+       "Joey",
+       "Amøn",
+       "HNAS",
+       "Kø:lab",
+       "Nikki030",
+       "Sektor69",
+       "Adrialin",
+       "Arman Shadow",
+       "Ben Parker 030",
+       "carlo kalu",
+       "CI_RED",
+       "Crave",
+       "Crystal O",
+       "Du Parkverbot",
+       "DJ WiFi",
+       "DJ Wolle",
+       "Feli Nightingale",
+       "Grafus",
+       "JO Trauner",
+       "Jordxn",
+       "Kat Ze",
+       "keha",
+       "Melissah",
+       "Rantom",
+       "Vierzudrei",
+       "WO.IZZY",
+       "Yohan.aif",
+       "YØNDER"
+      ]
+     }
+    ]
+   }
+  }
  }
 ];
