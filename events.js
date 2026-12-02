@@ -23311,7 +23311,8 @@ const AR={
   "src": [
    "https://ra.co/dj/wolfram"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-02"
  },
  "Johannes Schuster": {
   "img": "https://static.ra.co/images/profiles/johannesschuster.jpg?dateUpdated=1692784872000",
@@ -58202,6 +58203,54 @@ const AR={
    "https://ra.co/events/2106497",
    "https://ra.co/events/2303893",
    "https://www.goabase.net/party/bass-productioin-christmas-psytrance-hi-tech-experience/118541"
+  ]
+ },
+ "Geostatic": {
+  "from": {
+   "de": "Graz, Österreich",
+   "en": "Graz, Austria"
+  },
+  "genres": [
+   "Drum & Bass"
+  ],
+  "labels": [
+   "Transparent Audio",
+   "Delta9 Recordings",
+   "EKOU Recordings",
+   "Forbidden Frequencies",
+   "Celsius Recordings",
+   "The Mob Recordings"
+  ],
+  "bio": {
+   "de": "Drum-&-Bass-Produzent und DJ aus Graz, bekannt für tiefen, minimalistischen Sound mit reduzierten Drums, rollenden Bässen und melancholischer Note. Er gilt als eine der prägenden Stimmen des britischen Labels Transparent Audio (u. a. „Bad Prophecy“-EP) und veröffentlichte außerdem auf Delta9, EKOU, Forbidden Frequencies und Celsius.",
+   "en": "Drum & bass producer and DJ from Graz, known for a deep, minimal sound with stripped-back drums, rolling basslines and a melancholic edge. He is regarded as one of the key artists of UK label Transparent Audio (e.g. the “Bad Prophecy” EP) and has also released on Delta9, EKOU, Forbidden Frequencies and Celsius."
+  },
+  "img": "https://f4.bcbits.com/img/0031355055_10.jpg",
+  "links": {
+   "ra": "https://ra.co/dj/geostatic",
+   "sc": "https://soundcloud.com/geostatic",
+   "bc": "https://geostatic.bandcamp.com",
+   "ig": "https://www.instagram.com/geostatic.music/",
+   "sp": "https://open.spotify.com/artist/0uE3sTkAIJQg99cNZur1vw"
+  },
+  "sets": [
+   {
+    "t": "FFS150: Geostatic (Free From Sleep)",
+    "u": "https://soundcloud.com/freefromsleep/ffs150-geostatic"
+   },
+   {
+    "t": "Geostatic // Showcase Mix 016 (Transparent Audio)",
+    "u": "https://soundcloud.com/transparentaudiouk/geostatic-showcase-mix-016"
+   }
+  ],
+  "setsChecked": "2026-12-02",
+  "spChk": "2026-12-02",
+  "infoChk": "2026-12-02",
+  "src": [
+   "https://ra.co/dj/geostatic",
+   "https://geostatic.bandcamp.com/music",
+   "https://dev2.elevate.at/en/music/artists/geostatic/",
+   "https://datatransmission.co/dt-dnb/geostatic-drops-bad-prophecy-ep-on-transparent-audio/"
   ]
  }
 };
