@@ -143,6 +143,22 @@ DESCRIPTION:Eintritt: ab 20 €\n\nSilvesternacht im PRST Club an der Pra
 URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-disco-ball-w-wolfram@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T060000
+SUMMARY:Disco Ball w/ Wolfram
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Wolfram\nEintritt: ab 12 €\n\nDisco-Nacht „Disco Ball“ 
+ im Club Praterstraße (PRST) mit Wolfram als Headliner\, von 23:00 bis 0
+ 6:00. Wolfram ist ein österreichischer Produzent und DJ\, auch als Disk
+ okaine bekannt\, der u. a. auf Permanent Vacation\, DFA\, Mute\, Gomma u
+ nd Crème Organization veröffentlicht hat und für Disco\, Italo und El
+ ectro steht. Tickets gibt es ab 12 € im PRST-Ticketshop.\n\nhttps://ra
+ ve.wien/e/2027-01-22-disco-ball-w-wolfram
+URL:https://rave.wien/e/2027-01-22-disco-ball-w-wolfram
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-27-klang909-with-benwal@rave.wien
 DTSTAMP:20270127T000000Z
 DTSTART;TZID=Europe/Vienna:20270127T230000

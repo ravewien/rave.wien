@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Geostatic · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-19-drumworks-presents-geostatic@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T233000
+DTEND;TZID=Europe/Vienna:20261220T043000
+SUMMARY:Drumworks presents Geostatic
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Geostatic\nVeranstalter: Drumworks\n\nDie Wiener Drum-&-Bass-
+ Reihe Drumworks holt Geostatic in den Club Lucia am Lerchenfelder Gürte
+ l\, Beginn 23:30. Geostatic ist ein österreichischer Drum-&-Bass-Produz
+ ent\, der u. a. auf dem britischen Label Transparent Audio veröffentlic
+ ht (etwa die „Bad Prophecy“-EP) und für dunklen\, rollenden Sound s
+ teht. Support\, Preis und Flyer waren beim Eintragen noch nicht veröffe
+ ntlicht\; Tickets über Resident Advisor.\n\nhttps://rave.wien/e/2026-12
+ -19-drumworks-presents-geostatic
+URL:https://rave.wien/e/2026-12-19-drumworks-presents-geostatic
+END:VEVENT
+END:VCALENDAR

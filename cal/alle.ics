@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-30-harmont-live-with-a-phan-frnrke@rave.wien
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Vienna:20261130T190000
-DTEND;TZID=Europe/Vienna:20261130T230000
-SUMMARY:Harmont Live with A_Phan & FRNRKE
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Harmont\, A_Phan\, FRNRKE\nEintritt: 15 €\n\nLive-Abend im 
- Club Lucia: Harmont ist ein Electronica-Jazz-Duo aus dem Raum Wien (Konr
- ad Milan\, Andreas Moser) mit filmischer\, genreübergreifender Musik\, 
- beeinflusst von The Cinematic Orchestra\, Ólafur Arnalds und Portico Qu
- artet. A_Phan & FRNRKE sind ein Wiener Künstlerduo zwischen elektronisc
- hem Minimalismus und Alternative Pop\; live kombinieren sie Gesang mit M
- odularsynthesizern\, ihr Debütalbum „7Y“ erschien im November 2025.
-  Beginn 19:00\, Ende 23:00.\n\nhttps://rave.wien/e/2026-11-30-harmont-li
- ve-with-a-phan-frnrke
-URL:https://rave.wien/e/2026-11-30-harmont-live-with-a-phan-frnrke
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-02-tonic-walter-ii-tour-2026@rave.wien
 DTSTAMP:20261202T000000Z
 DTSTART;TZID=Europe/Vienna:20261202T190000
@@ -142,16 +124,16 @@ DTEND;TZID=Europe/Vienna:20261204T200000
 SUMMARY:COFFEE RAVE Krampus Special
 LOCATION:Tchibo Mariahilfer Straße\, Mariahilfer Straße 81\, 1060 Wien
 DESCRIPTION:Veranstalter: Febration\nEintritt: 10 € (inkl. 1 Freigeträ
- nk\; Early Bird 8 € ausverkauft)\n\nCoffee Rave in der Tchibo-Filiale 
- auf der Mariahilfer Straße: Am Freitag von 17 bis 20 Uhr wird der Laden
-  zur Tanzfläche\, diesmal mit Krampus-Twist. Veranstaltet von Febration
-  (Moments with Febration) mit elektronischer Tanzmusik quer durch Techno
- \, Drum & Bass\, Trance und UK Garage\, dazu Espresso Martini\, Bier und
-  Spritzer sowie limitierte Coffee-Rave-Shirts. Das DJ-Lineup war beim Ei
- ntragen noch nicht angekündigt. Die Plätze sind limitiert\, Einlass nu
- r mit Ticket\; jedes Ticket enthält ein Freigetränk (Early Bird 8 € 
- ausverkauft\, Regular 10 €).\n\nhttps://rave.wien/e/2026-12-04-coffee-
- rave-krampus-special
+ nk) – ausverkauft\n\nCoffee Rave in der Tchibo-Filiale auf der Mariahi
+ lfer Straße: Am Freitag von 17 bis 20 Uhr wird der Laden zur Tanzfläch
+ e\, diesmal mit Krampus-Twist. Veranstaltet von Febration (Moments with 
+ Febration) mit elektronischer Tanzmusik quer durch Techno\, Drum & Bass\
+ , Trance und UK Garage\, dazu Espresso Martini\, Bier und Spritzer sowie
+  limitierte Coffee-Rave-Shirts. Das DJ-Lineup war beim Eintragen noch ni
+ cht angekündigt. Laut Moments with Febration ist die Ausgabe inzwischen
+  ausverkauft (Stand 2. Dezember)\; jedes Ticket enthielt ein Freigeträn
+ k (Early Bird 8 €\, Regular 10 €).\n\nhttps://rave.wien/e/2026-12-04
+ -coffee-rave-krampus-special
 URL:https://rave.wien/e/2026-12-04-coffee-rave-krampus-special
 END:VEVENT
 BEGIN:VEVENT
@@ -1638,6 +1620,21 @@ DESCRIPTION:Seba\, Alice\, Emina\nEintritt: 10–15 €\n\nSamstagnacht (
 URL:https://rave.wien/e/2026-12-12-samso-night
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-4girls1deck-x-lucia-fest@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T233000
+DTEND;TZID=Europe/Vienna:20261213T043000
+SUMMARY:4girls1deck x Lucia Fest
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:\nClubnacht „4girls1deck x Lucia Fest“ im Club Lucia am L
+ erchenfelder Gürtel ab 23:30. Der Titel verweist auf ein Format\, bei d
+ em vier DJs gemeinsam an einem Pult auflegen\, kombiniert mit dem Lucia-
+ Fest des Clubs. Lineup\, Genres und Preis waren beim Eintragen noch nich
+ t veröffentlicht\; Tickets laufen über Resident Advisor.\n\nhttps://ra
+ ve.wien/e/2026-12-12-4girls1deck-x-lucia-fest
+URL:https://rave.wien/e/2026-12-12-4girls1deck-x-lucia-fest
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-bird-house@rave.wien
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Vienna:20261212T235900
@@ -2175,6 +2172,23 @@ DESCRIPTION:Kirsch\, Siggatunez\, Marie Phi\, Chris Ku\nEintritt: 10–15
 URL:https://rave.wien/e/2026-12-19-23xi-berlin
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-drumworks-presents-geostatic@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T233000
+DTEND;TZID=Europe/Vienna:20261220T043000
+SUMMARY:Drumworks presents Geostatic
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Geostatic\nVeranstalter: Drumworks\n\nDie Wiener Drum-&-Bass-
+ Reihe Drumworks holt Geostatic in den Club Lucia am Lerchenfelder Gürte
+ l\, Beginn 23:30. Geostatic ist ein österreichischer Drum-&-Bass-Produz
+ ent\, der u. a. auf dem britischen Label Transparent Audio veröffentlic
+ ht (etwa die „Bad Prophecy“-EP) und für dunklen\, rollenden Sound s
+ teht. Support\, Preis und Flyer waren beim Eintragen noch nicht veröffe
+ ntlicht\; Tickets über Resident Advisor.\n\nhttps://rave.wien/e/2026-12
+ -19-drumworks-presents-geostatic
+URL:https://rave.wien/e/2026-12-19-drumworks-presents-geostatic
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-20-morgengymnastik-wos-soundsystem@rave.wien
 DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Vienna:20261220T060000
@@ -2457,11 +2471,13 @@ DTEND;TZID=Europe/Vienna:20270101T060000
 SUMMARY:PsyJungle New Year's Eve
 LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
 DESCRIPTION:Ananda\, Lee U Mash\, Petronik\, Progtamin\nVeranstalter: Nac
- htAktiv\n\nSilvesternacht der Reihe PsyJungle von NachtAktiv im Loop in 
- den Stadtbahnbögen. Laut goabase spielen Ananda\, Lee U Mash\, Petronik
-  und Progtamin\, dazu der Gewinner bzw. die Gewinnerin eines DJ-Contests
- . Die Party läuft von 22:00 bis 06:00. Preis und Tickets sind noch nich
- t angegeben.\n\nhttps://rave.wien/e/2026-12-31-psyjungle-new-year-s-eve
+ htAktiv\nEintritt: 0–5 €\n\nSilvesternacht der Reihe PsyJungle von N
+ achtAktiv im Loop in den Stadtbahnbögen am Gürtel\, von 22:00 bis 06:0
+ 0. Laut Loop und goabase gibt es Psytrance\, Progressive und Psyprog von
+  Ananda\, Lee U Mash\, Petronik und Progtamin\, dazu spielt der Gewinner
+  bzw. die Gewinnerin eines DJ-Contests. Eintritt laut Loop 0–5 €\; e
+ inen Vorverkauf gibt es nicht.\n\nhttps://rave.wien/e/2026-12-31-psyjung
+ le-new-year-s-eve
 URL:https://rave.wien/e/2026-12-31-psyjungle-new-year-s-eve
 END:VEVENT
 BEGIN:VEVENT
@@ -2752,6 +2768,22 @@ DESCRIPTION:Main Floor: Andrew Rayel\, Ben Gold\, Modeā\, Olly James\nVe
  n-gold
 URL:https://rave.wien/e/2027-01-22-access-another-atmosphere-w-andrew-ray
  el-ben-gold
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-disco-ball-w-wolfram@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T060000
+SUMMARY:Disco Ball w/ Wolfram
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Wolfram\nEintritt: ab 12 €\n\nDisco-Nacht „Disco Ball“ 
+ im Club Praterstraße (PRST) mit Wolfram als Headliner\, von 23:00 bis 0
+ 6:00. Wolfram ist ein österreichischer Produzent und DJ\, auch als Disk
+ okaine bekannt\, der u. a. auf Permanent Vacation\, DFA\, Mute\, Gomma u
+ nd Crème Organization veröffentlicht hat und für Disco\, Italo und El
+ ectro steht. Tickets gibt es ab 12 € im PRST-Ticketshop.\n\nhttps://ra
+ ve.wien/e/2027-01-22-disco-ball-w-wolfram
+URL:https://rave.wien/e/2027-01-22-disco-ball-w-wolfram
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-between-us-x-emdb@rave.wien
@@ -29153,5 +29185,23 @@ DESCRIPTION:Veronica Klavžar\, DUSKND\, Artur Akhiamov\, Parsa Badiei Sa
  r Platzkapazität\; der Pavillon ist barrierefrei.\n\nhttps://rave.wien/
  e/2026-11-29-party-modern-muk-owa
 URL:https://rave.wien/e/2026-11-29-party-modern-muk-owa
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-harmont-live-with-a-phan-frnrke@rave.wien
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Vienna:20261130T190000
+DTEND;TZID=Europe/Vienna:20261130T230000
+SUMMARY:Harmont Live with A_Phan & FRNRKE
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Harmont\, A_Phan\, FRNRKE\nEintritt: 15 €\n\nLive-Abend im 
+ Club Lucia: Harmont ist ein Electronica-Jazz-Duo aus dem Raum Wien (Konr
+ ad Milan\, Andreas Moser) mit filmischer\, genreübergreifender Musik\, 
+ beeinflusst von The Cinematic Orchestra\, Ólafur Arnalds und Portico Qu
+ artet. A_Phan & FRNRKE sind ein Wiener Künstlerduo zwischen elektronisc
+ hem Minimalismus und Alternative Pop\; live kombinieren sie Gesang mit M
+ odularsynthesizern\, ihr Debütalbum „7Y“ erschien im November 2025.
+  Beginn 19:00\, Ende 23:00.\n\nhttps://rave.wien/e/2026-11-30-harmont-li
+ ve-with-a-phan-frnrke
+URL:https://rave.wien/e/2026-11-30-harmont-live-with-a-phan-frnrke
 END:VEVENT
 END:VCALENDAR

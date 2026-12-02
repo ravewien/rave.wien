@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-30-harmont-live-with-a-phan-frnrke@rave.wien
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Vienna:20261130T190000
-DTEND;TZID=Europe/Vienna:20261130T230000
-SUMMARY:Harmont Live with A_Phan & FRNRKE
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Harmont\, A_Phan\, FRNRKE\nEintritt: 15 €\n\nLive-Abend im 
- Club Lucia: Harmont ist ein Electronica-Jazz-Duo aus dem Raum Wien (Konr
- ad Milan\, Andreas Moser) mit filmischer\, genreübergreifender Musik\, 
- beeinflusst von The Cinematic Orchestra\, Ólafur Arnalds und Portico Qu
- artet. A_Phan & FRNRKE sind ein Wiener Künstlerduo zwischen elektronisc
- hem Minimalismus und Alternative Pop\; live kombinieren sie Gesang mit M
- odularsynthesizern\, ihr Debütalbum „7Y“ erschien im November 2025.
-  Beginn 19:00\, Ende 23:00.\n\nhttps://rave.wien/e/2026-11-30-harmont-li
- ve-with-a-phan-frnrke
-URL:https://rave.wien/e/2026-11-30-harmont-live-with-a-phan-frnrke
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-heavy-listening-5-season-closing@rave.wien
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Vienna:20261217T200000
@@ -74,5 +56,23 @@ DESCRIPTION:luci jacuzzi\, FRNRKE\, A_Phan\, mel e logan\nVeranstalter: C
   logan. Genres laut RA: Experimental\, Electronica. Eintritt frei.\n\nht
  tps://rave.wien/e/2026-11-13-clubgewandte-free-entry
 URL:https://rave.wien/e/2026-11-13-clubgewandte-free-entry
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-harmont-live-with-a-phan-frnrke@rave.wien
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Vienna:20261130T190000
+DTEND;TZID=Europe/Vienna:20261130T230000
+SUMMARY:Harmont Live with A_Phan & FRNRKE
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Harmont\, A_Phan\, FRNRKE\nEintritt: 15 €\n\nLive-Abend im 
+ Club Lucia: Harmont ist ein Electronica-Jazz-Duo aus dem Raum Wien (Konr
+ ad Milan\, Andreas Moser) mit filmischer\, genreübergreifender Musik\, 
+ beeinflusst von The Cinematic Orchestra\, Ólafur Arnalds und Portico Qu
+ artet. A_Phan & FRNRKE sind ein Wiener Künstlerduo zwischen elektronisc
+ hem Minimalismus und Alternative Pop\; live kombinieren sie Gesang mit M
+ odularsynthesizern\, ihr Debütalbum „7Y“ erschien im November 2025.
+  Beginn 19:00\, Ende 23:00.\n\nhttps://rave.wien/e/2026-11-30-harmont-li
+ ve-with-a-phan-frnrke
+URL:https://rave.wien/e/2026-11-30-harmont-live-with-a-phan-frnrke
 END:VEVENT
 END:VCALENDAR

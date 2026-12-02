@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-11-30-harmont-live-with-a-phan-frnrke@rave.wien
-DTSTAMP:20261130T000000Z
-DTSTART;TZID=Europe/Vienna:20261130T190000
-DTEND;TZID=Europe/Vienna:20261130T230000
-SUMMARY:Harmont Live with A_Phan & FRNRKE
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Harmont\, A_Phan\, FRNRKE\nEintritt: 15 €\n\nLive-Abend im 
- Club Lucia: Harmont ist ein Electronica-Jazz-Duo aus dem Raum Wien (Konr
- ad Milan\, Andreas Moser) mit filmischer\, genreübergreifender Musik\, 
- beeinflusst von The Cinematic Orchestra\, Ólafur Arnalds und Portico Qu
- artet. A_Phan & FRNRKE sind ein Wiener Künstlerduo zwischen elektronisc
- hem Minimalismus und Alternative Pop\; live kombinieren sie Gesang mit M
- odularsynthesizern\, ihr Debütalbum „7Y“ erschien im November 2025.
-  Beginn 19:00\, Ende 23:00.\n\nhttps://rave.wien/e/2026-11-30-harmont-li
- ve-with-a-phan-frnrke
-URL:https://rave.wien/e/2026-11-30-harmont-live-with-a-phan-frnrke
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-discordia@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T234500
@@ -112,6 +94,21 @@ DESCRIPTION:KWEEN BEE\, Chiara Allnutt\, L.O.S.S.\nVeranstalter: Taktgef
 URL:https://rave.wien/e/2026-12-11-taktgefuhl-vol-2
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-4girls1deck-x-lucia-fest@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T233000
+DTEND;TZID=Europe/Vienna:20261213T043000
+SUMMARY:4girls1deck x Lucia Fest
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:\nClubnacht „4girls1deck x Lucia Fest“ im Club Lucia am L
+ erchenfelder Gürtel ab 23:30. Der Titel verweist auf ein Format\, bei d
+ em vier DJs gemeinsam an einem Pult auflegen\, kombiniert mit dem Lucia-
+ Fest des Clubs. Lineup\, Genres und Preis waren beim Eintragen noch nich
+ t veröffentlicht\; Tickets laufen über Resident Advisor.\n\nhttps://ra
+ ve.wien/e/2026-12-12-4girls1deck-x-lucia-fest
+URL:https://rave.wien/e/2026-12-12-4girls1deck-x-lucia-fest
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-vvax-vinyl-only-techno-1-year-anniversary@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T233000
@@ -127,6 +124,23 @@ DESCRIPTION:pezel\, AMOVV\, CPR0\, Dcascallana\nVeranstalter: VVAX\nEintr
  ps://rave.wien/e/2026-12-18-vvax-vinyl-only-techno-1-year-anniversary
 URL:https://rave.wien/e/2026-12-18-vvax-vinyl-only-techno-1-year-annivers
  ary
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-drumworks-presents-geostatic@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T233000
+DTEND;TZID=Europe/Vienna:20261220T043000
+SUMMARY:Drumworks presents Geostatic
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Geostatic\nVeranstalter: Drumworks\n\nDie Wiener Drum-&-Bass-
+ Reihe Drumworks holt Geostatic in den Club Lucia am Lerchenfelder Gürte
+ l\, Beginn 23:30. Geostatic ist ein österreichischer Drum-&-Bass-Produz
+ ent\, der u. a. auf dem britischen Label Transparent Audio veröffentlic
+ ht (etwa die „Bad Prophecy“-EP) und für dunklen\, rollenden Sound s
+ teht. Support\, Preis und Flyer waren beim Eintragen noch nicht veröffe
+ ntlicht\; Tickets über Resident Advisor.\n\nhttps://rave.wien/e/2026-12
+ -19-drumworks-presents-geostatic
+URL:https://rave.wien/e/2026-12-19-drumworks-presents-geostatic
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-sama-recordings-pres-schweben@rave.wien
@@ -1111,5 +1125,23 @@ DESCRIPTION:COIDO\, Wingz\, yarx\, vazov\, fejv\nVeranstalter: CitrusCue\
  ller\, hypnotischer Techno mit viel Tiefbass).\n\nhttps://rave.wien/e/20
  26-11-28-citruscue-presents-coido-wingz
 URL:https://rave.wien/e/2026-11-28-citruscue-presents-coido-wingz
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-30-harmont-live-with-a-phan-frnrke@rave.wien
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Vienna:20261130T190000
+DTEND;TZID=Europe/Vienna:20261130T230000
+SUMMARY:Harmont Live with A_Phan & FRNRKE
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Harmont\, A_Phan\, FRNRKE\nEintritt: 15 €\n\nLive-Abend im 
+ Club Lucia: Harmont ist ein Electronica-Jazz-Duo aus dem Raum Wien (Konr
+ ad Milan\, Andreas Moser) mit filmischer\, genreübergreifender Musik\, 
+ beeinflusst von The Cinematic Orchestra\, Ólafur Arnalds und Portico Qu
+ artet. A_Phan & FRNRKE sind ein Wiener Künstlerduo zwischen elektronisc
+ hem Minimalismus und Alternative Pop\; live kombinieren sie Gesang mit M
+ odularsynthesizern\, ihr Debütalbum „7Y“ erschien im November 2025.
+  Beginn 19:00\, Ende 23:00.\n\nhttps://rave.wien/e/2026-11-30-harmont-li
+ ve-with-a-phan-frnrke
+URL:https://rave.wien/e/2026-11-30-harmont-live-with-a-phan-frnrke
 END:VEVENT
 END:VCALENDAR
