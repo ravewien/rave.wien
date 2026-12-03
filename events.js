@@ -4756,7 +4756,11 @@ const CI={
   "noLogo": "2026-11-15",
   "rules": {
    "lgbtq": 1
-  }
+  },
+  "alias": [
+   "Ficken Plus"
+  ],
+  "man": 1
  },
  "Raveladen": {
   "de": "Techno-Reihe im Kramladen mit lokalen DJs, teils bei freiem Eintritt; die Abende stehen unter dem Motto „Everyone is welcome“ und gegen Rassismus, Sexismus und Homophobie. Inzwischen über 50 Ausgaben.",
