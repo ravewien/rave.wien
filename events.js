@@ -8263,16 +8263,29 @@ const VI={
    "Indoor"
   ],
   "src": [
-   "https://www.technoairlines.com/event/ashida-park-x-underworld-nye-2027-opera-club-2026-12-31"
-  ]
+   "https://www.technoairlines.com/event/ashida-park-x-underworld-nye-2027-opera-club-2026-12-31",
+   "https://de.ra.co/clubs/41817"
+  ],
+  "de": "Club in Wien-Wieden, auf RA als eigene Club-Location gelistet.",
+  "en": "Club in Vienna's Wieden district, listed on RA as a club venue.",
+  "noLogo": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "accChk": "2026-12-03"
  },
  "Palais Auersperg": {
   "io": [
    "Indoor"
   ],
   "src": [
-   "https://stagedates.com/events/noir-dorient-palais-auersrperg-20261218-0Pc8M"
-  ]
+   "https://stagedates.com/events/noir-dorient-palais-auersrperg-20261218-0Pc8M",
+   "https://en.wikipedia.org/wiki/Palais_Auersperg",
+   "https://www.eventlocations.com/de/venues/palais-auersperg-vienna"
+  ],
+  "de": "Barockes Stadtpalais in der Josefstadt nahe dem Ring, das heute als Eventlocation für Bälle, Konzerte und Partys genutzt wird.",
+  "en": "Baroque city palace in Josefstadt near the Ring, now used as an event venue for balls, concerts and parties.",
+  "noLogo": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "accChk": "2026-12-03"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -23686,7 +23699,8 @@ const AR={
   ],
   "infoChk": "2026-11-03",
   "setsChecked": "2026-11-03",
-  "lt": "https://linktr.ee/violetta.liz"
+  "lt": "https://linktr.ee/violetta.liz",
+  "spChk": "2026-12-03"
  },
  "Manu:ra": {
   "links": {
@@ -45035,7 +45049,8 @@ const AR={
   "src": [
    "https://ra.co/dj/temudo"
   ],
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "spChk": "2026-12-03"
  },
  "DJ Guestlist": {
   "img": "https://static.ra.co/images/profiles/square/djguestlist.jpg?dateUpdated=1726485479000",
@@ -58270,6 +58285,208 @@ const AR={
    "https://geostatic.bandcamp.com/music",
    "https://dev2.elevate.at/en/music/artists/geostatic/",
    "https://datatransmission.co/dt-dnb/geostatic-drops-bad-prophecy-ep-on-transparent-audio/"
+  ]
+ },
+ "Davide D'Amico": {
+  "links": {
+   "ra": "https://ra.co/dj/davidedamico"
+  },
+  "genres": [
+   "House"
+  ],
+  "bio": {
+   "de": "Davide D'Amico ist ein House-DJ, der u. a. in der Audioteca in Neapel, bei Pitaya Soundsystem im Djoon in Paris und bei Dimensionless Unity im Berliner Paloma auflegte; mit Danilo Plessow (MCDE) spielte er b2b.",
+   "en": "Davide D'Amico is a house DJ who has played at Audioteca in Naples, Pitaya Soundsystem at Djoon in Paris and Dimensionless Unity at Paloma in Berlin, and has gone b2b with Danilo Plessow (MCDE)."
+  },
+  "noImg": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03",
+  "src": [
+   "https://ra.co/dj/davidedamico",
+   "https://ra.co/events/1811325",
+   "https://ra.co/events/1878761",
+   "https://ra.co/events/2467293"
+  ]
+ },
+ "Aleksandra Marr": {
+  "real": "Aleksandra Maricic",
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "links": {
+   "ra": "https://ra.co/dj/aleksandramarr"
+  },
+  "img": "https://images.ctfassets.net/cp7twrvu7vxo/4c6fwkhxiHBb9hs2fpNMQt/e84f7e930360685642e4ed3b37036f3e/under_3.jpg",
+  "bio": {
+   "de": "Aleksandra Marr (Aleksandra Maricic) ist eine Wiener Radiomoderatorin, Selectorin und Veranstalterin mit Gespür für soulvolle, intime Atmosphären; sie ist Resident bei Radio Tempo Não Pára in Amsterdam. Ihr jüngstes Projekt Between Us verbindet Radioreihe und Eventplattform für soulful Music.",
+   "en": "Aleksandra Marr (Aleksandra Maricic) is a Vienna-based radio host, selector and promoter known for soulful, intimate atmospheres; she holds a residency at Radio Tempo Não Pára in Amsterdam. Her latest project Between Us combines a radio series and event platform for soulful music."
+  },
+  "sets": [
+   {
+    "t": "Aleksandra Marr b2b Fabio Wolkenstein @ ZMAR 2026",
+    "u": "https://soundcloud.com/zmarfestival/aleksandra-marr-fabio-wolkenstein-zmar-2026"
+   },
+   {
+    "t": "LIFT TAPE 034 - Aleksandra Marr",
+    "u": "https://soundcloud.com/liftbg/lift-tape-034-aleksandra-marr"
+   }
+  ],
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03",
+  "src": [
+   "https://kioskradio.com/artist/aleksandra-marr",
+   "https://ra.co/dj/aleksandramarr",
+   "https://ra.co/events/1983025"
+  ]
+ },
+ "Candela": {
+  "noImg": "2026-12-03",
+  "noLinks": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03"
+ },
+ "Vaito": {
+  "noImg": "2026-12-03",
+  "noLinks": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03"
+ },
+ "Layla Jawhara": {
+  "noImg": "2026-12-03",
+  "noLinks": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03"
+ },
+ "Gwen de Lien": {
+  "links": {
+   "sc": "https://soundcloud.com/gwen-de-lien",
+   "ig": "https://www.instagram.com/gwendelienmusic/"
+  },
+  "genres": [
+   "Afro House",
+   "House"
+  ],
+  "bio": {
+   "de": "Gwen de Lien ist eine DJ und Produzentin mit Schwerpunkt Afro House und orientalisch geprägten Sounds. Auf SoundCloud veröffentlicht sie eigene Tracks wie „Crazy Africa“ und „Dilo Dilo Yaylalar“ sowie Afro- und Latin-House-Mixe; ihre Releases sind auch auf Beatport erhältlich.",
+   "en": "Gwen de Lien is a DJ and producer focusing on Afro house and oriental-influenced sounds. On SoundCloud she shares her own tracks such as “Crazy Africa” and “Dilo Dilo Yaylalar” along with Afro and Latin house mixes; her releases are also available on Beatport."
+  },
+  "sets": [
+   {
+    "t": "Yatch Party - Afro House & Latin House Mix",
+    "u": "https://soundcloud.com/gwen-de-lien/yatch-party-afro-house-latin-house-mix"
+   },
+   {
+    "t": "House DJ Set - Day of the Dead",
+    "u": "https://soundcloud.com/gwen-de-lien/house-dj-set-day-of-the-dead"
+   }
+  ],
+  "setsChecked": "2026-12-03",
+  "noImg": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03",
+  "src": [
+   "https://soundcloud.com/gwen-de-lien",
+   "https://www.beatport.com/artist/gwen-de-lien/1239715",
+   "https://stagedates.com/events/noir-dorient-palais-auersrperg-20261218-0Pc8M"
+  ]
+ },
+ "Hakan Işık": {
+  "genres": [
+   "Afro House"
+  ],
+  "noImg": "2026-12-03",
+  "noLinks": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03",
+  "src": [
+   "https://stagedates.com/events/noir-dorient-palais-auersrperg-20261218-0Pc8M"
+  ]
+ },
+ "Edis Araç": {
+  "genres": [
+   "Afro House"
+  ],
+  "noImg": "2026-12-03",
+  "noLinks": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03",
+  "src": [
+   "https://stagedates.com/events/noir-dorient-palais-auersrperg-20261218-0Pc8M"
+  ]
+ },
+ "Andy C": {
+  "real": "Andrew Clarke",
+  "from": {
+   "de": "England",
+   "en": "England"
+  },
+  "genres": [
+   "Drum & Bass"
+  ],
+  "labels": [
+   "RAM Records"
+  ],
+  "img": "https://i.scdn.co/image/ab6761610000e5ebc87c37a04ed309f2de4d8da1",
+  "links": {
+   "ra": "https://ra.co/dj/andyc",
+   "sc": "https://soundcloud.com/andyc_ram",
+   "sp": "https://open.spotify.com/artist/75HK7rgkmDMTnWwwmcN53N"
+  },
+  "bio": {
+   "de": "Andy C (Andrew Clarke) zählt zu den prägendsten Figuren des Drum & Bass und ist Mitgründer von RAM Records. Bekannt für seine schnellen Mixe, hatte er eine Residency bei BBC Radio 1, spielte ein Essential Mix von Glastonbury und füllt mit seinen „AllNight“-Shows große Hallen.",
+   "en": "Andy C (Andrew Clarke) is one of the defining figures of drum & bass and co-founder of RAM Records. Known for his rapid-fire mixing, he has held a BBC Radio 1 residency, recorded a Glastonbury Essential Mix and headlines large venues with his “AllNight” shows."
+  },
+  "sets": [
+   {
+    "t": "Andy C - Radio 1 Residency Mix (07.04.2022)",
+    "u": "https://soundcloud.com/andyc_ram/radio-1-residency-mix-07042022"
+   },
+   {
+    "t": "Andy C - Glastonbury Essential Mix @ BBC Radio 1 (27.06.2015)",
+    "u": "https://soundcloud.com/andyc_ram/essential-mix-bbc-radio-1"
+   }
+  ],
+  "setsChecked": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03",
+  "src": [
+   "https://ra.co/dj/andyc",
+   "https://recentmusic.com/artist/75HK7rgkmDMTnWwwmcN53N/",
+   "https://soundcloud.com/andyc_ram"
+  ]
+ },
+ "Tonn Piper": {
+  "genres": [
+   "Drum & Bass"
+  ],
+  "img": "https://i.scdn.co/image/ab6761610000e5ebf47151ed288ee2d57f9c9901",
+  "links": {
+   "ra": "https://ra.co/dj/tonnpiper",
+   "mc": "https://www.mixcloud.com/TonnPiper/",
+   "sp": "https://open.spotify.com/artist/7pS4GeVpAnMx1ZMUdPSLLQ"
+  },
+  "bio": {
+   "de": "Tonn Piper ist ein Drum-&-Bass-MC, bekannt für seine dynamischen Vocal-Styles. Er steht regelmäßig mit Andy C (RAM Records) auf der Bühne und ist auf Tracks wie „Boom“ mit Andy C und „The Purge“ mit Benny L zu hören.",
+   "en": "Tonn Piper is a drum & bass MC known for his dynamic vocal styles. He regularly performs alongside Andy C (RAM Records) and features on tracks such as “Boom” with Andy C and “The Purge” with Benny L."
+  },
+  "sets": [
+   {
+    "t": "Tonn Piper & Mark XTC",
+    "u": "https://www.mixcloud.com/TonnPiper/tonn-piper-mark-xtc/"
+   },
+   {
+    "t": "Andy C feat. MC Tonn Piper @ Rampage, Sportpaleis Antwerpen (30.03.2019)",
+    "u": "https://www.mixcloud.com/evil_concussion/rampage-2019-weekend-13-andy-c-feat-mc-tonn-piper-ram-sportpaleis-antwerpen-30032019/"
+   }
+  ],
+  "setsChecked": "2026-12-03",
+  "infoChk": "2026-12-03",
+  "spChk": "2026-12-03",
+  "src": [
+   "https://ra.co/dj/tonnpiper",
+   "https://ukf.com/artist/tonn-piper",
+   "https://recentmusic.com/artist/7pS4GeVpAnMx1ZMUdPSLLQ/"
   ]
  }
 };
