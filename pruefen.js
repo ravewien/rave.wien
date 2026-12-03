@@ -1112,5 +1112,17 @@ window.PRUEF=[
     ]
    }
   }
+ },
+ {
+  "id": "hinweis-2027-03-12-dominik-eulberg-songkick-nennt-jetzt-szene-wien",
+  "ts": "2026-12-03",
+  "lauf": "laptop-lauf",
+  "typ": "hinweis",
+  "titel": "2027-03-12 Dominik Eulberg – Songkick nennt jetzt Szene Wien",
+  "text": "Die Songkick-Elektronikliste für Wien führt Dominik Eulberg am 12.03.2027 jetzt in der Szene Wien (bisher Simm City Festsaal, siehe älteren Prüfpunkt). Konzertformat weiter unklar, daher nicht eingetragen.",
+  "links": [
+   "https://www.songkick.com/metro-areas/26771-austria-vienna/genre/electronic"
+  ],
+  "karten": []
  }
 ];
