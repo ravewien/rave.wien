@@ -1066,5 +1066,51 @@ window.PRUEF=[
     ]
    }
   }
+ },
+ {
+  "id": "genre-ev-2026-12-12-yolo-taxi-with-candela-vaito-layla-jawhara-genres",
+  "ts": "2026-12-03",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres für Yolo Taxi with Candela & Vaito & Layla Jawhara (12.12.)",
+  "text": "Für die Funkhaus-Nacht stehen in den Quellen (Techno Airlines, RA-Link) keine Genres; Artists ohne Profil. Vorige Ausgabe mit Umafricana/Lua Preta deutet auf Afro-House-Umfeld hin – unsicher.",
+  "links": [
+   "https://www.technoairlines.com/event/yolo-taxi-with-candela-vaito-layla-jawhara-funkhaus-wien-2026-12-12"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-12-yolo-taxi-with-candela-vaito-layla-jawhara",
+   "title": "Yolo Taxi with Candela & Vaito & Layla Jawhara",
+   "data": {
+    "genres": [
+     "Afro House"
+    ]
+   }
+  }
+ },
+ {
+  "id": "genre-ev-2026-12-31-ashida-park-x-underworld-nye-2027-genres",
+  "ts": "2026-12-03",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres für Ashida Park x Underworld NYE 2027 (31.12., Opera Club)",
+  "text": "Silvesternacht nur über Techno Airlines/RA bekannt, ohne Lineup und Genres. Ashida Park ist laut früheren RA-Events ein Wiener Kollektiv mit Techno-/Clubsound – Vermutung.",
+  "links": [
+   "https://www.technoairlines.com/event/ashida-park-x-underworld-nye-2027-opera-club-2026-12-31"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-31-ashida-park-x-underworld-nye-2027",
+   "title": "Ashida Park x Underworld NYE 2027",
+   "data": {
+    "genres": [
+     "Techno"
+    ]
+   }
+  }
  }
 ];
