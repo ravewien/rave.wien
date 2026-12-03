@@ -4743,8 +4743,8 @@ const CI={
   "logo": "https://i1.sndcdn.com/avatars-B6FcoQZgXtn2zmgf-F8s7NA-t500x500.jpg"
  },
  "F*cken Plus": {
-  "de": "Partyreihe in der Grelle Forelle mit Techno- und Pop-Sounds; Ausgaben u. a. als „Megerparty“, zum Pride Closing und gemeinsam mit Mayday.",
-  "en": "Party series at Grelle Forelle with techno and pop sounds; editions include a “Megerparty”, a Pride closing and a collaboration with Mayday.",
+  "de": "Queere Partyreihe für LGBTQs und Freunde in der Grelle Forelle (früher auch im Werk): auf einem Floor Techno, auf dem anderen Pop, Trash, R'n'B und Remixes. Ausgaben u. a. als „Megerparty“, zum Pride Closing und gemeinsam mit Mayday.",
+  "en": "Queer party series for LGBTQs and friends at Grelle Forelle (formerly also at Das Werk): techno on one floor, pop, trash, R'n'B and remixes on the other. Editions include a “Megerparty”, a Pride closing and a collaboration with Mayday.",
   "type": [
    "Reihe"
   ],
@@ -4753,7 +4753,10 @@ const CI={
    "https://de.ra.co/events/1581788"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Raveladen": {
   "de": "Techno-Reihe im Kramladen mit lokalen DJs, teils bei freiem Eintritt; die Abende stehen unter dem Motto „Everyone is welcome“ und gegen Rassismus, Sexismus und Homophobie. Inzwischen über 50 Ausgaben.",
