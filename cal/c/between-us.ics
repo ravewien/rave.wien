@@ -26,6 +26,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-11-the-house-of-funk-between-us-davide-d-amico@rave.wien
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Vienna:20261211T230000
+DTEND;TZID=Europe/Vienna:20261212T040000
+SUMMARY:The House of Funk & Between Us: Davide D'Amico
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Davide D'Amico\, Aleksandra Marr\nVeranstalter: The House of 
+ Funk\, Between Us\n\nGemeinsame Nacht der Wiener Reihen The House of Fun
+ k und Between Us im Funkhaus. Als Gast ist Davide D'Amico angekündigt\,
+  dazu spielt Aleksandra Marr. The House of Funk veranstaltet regelmäßi
+ g im Funkhaus\, Between Us steht für soulful Dance Music und war bisher
+  u. a. im PRST\, Tagada und Celeste zu Gast. Beginn 23 Uhr\; Preis\, End
+ e und Flyer sind noch nicht bekannt\, Tickets über RA.\n\nhttps://rave.
+ wien/e/2026-12-11-the-house-of-funk-between-us-davide-d-amico
+URL:https://rave.wien/e/2026-12-11-the-house-of-funk-between-us-davide-d-
+ amico
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-24-between-us-x-emdb@rave.wien
 DTSTAMP:20270124T000000Z
 DTSTART;TZID=Europe/Vienna:20270124T220000

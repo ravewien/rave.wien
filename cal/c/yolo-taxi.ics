@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-12-yolo-taxi-with-candela-vaito-layla-jawhara@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T220000
+DTEND;TZID=Europe/Vienna:20261213T030000
+SUMMARY:Yolo Taxi with Candela & Vaito & Layla Jawhara
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Candela\, Vaito\, Layla Jawhara\nVeranstalter: Yolo Taxi\n\nN
+ eue Ausgabe von Yolo Taxi im Funkhaus – die Wiener Reihe ist seit 2026
+  auf RA gelistet und lädt vor allem ins Funkhaus. Diesmal sind Candela\
+ , Vaito und Layla Jawhara angekündigt. Beginn 22 Uhr\; Preis\, Ende und
+  Flyer stehen noch aus\, Tickets über RA.\n\nhttps://rave.wien/e/2026-1
+ 2-12-yolo-taxi-with-candela-vaito-layla-jawhara
+URL:https://rave.wien/e/2026-12-12-yolo-taxi-with-candela-vaito-layla-jaw
+ hara
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-21-yolo-taxi-with-umafricana-lua-preta-miss-roshni@rave.wien
 DTSTAMP:20261121T000000Z
 DTSTART;TZID=Europe/Vienna:20261121T220000

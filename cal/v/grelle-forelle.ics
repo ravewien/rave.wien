@@ -137,6 +137,23 @@ URL:https://rave.wien/e/2026-12-12-contrast-pres-dance-macabre-w-simula-e
  nei-skantia
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-f-cken-plus-temudo@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:F*CKEN PLUS – Temudo
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Temudo\, Violetta\, DJ Deadlift\nVeranstalter: F*cken Plus\n\
+ nNeue Ausgabe der Grelle-Forelle-Reihe F*cken Plus mit dem portugiesisch
+ en Techno-Produzenten Temudo (João Rodrigues) als Headliner\, der u. a.
+  auf Soma veröffentlicht hat. Dazu spielen Violetta\, Resident bei Meat
+  Market und regelmäßig in Grelle Forelle und Werk zu hören\, sowie DJ
+  Deadlift\, der u. a. bei Fish Market in der Grelle Forelle auflegt. Beg
+ inn 23 Uhr\, Tickets über RA\; Preis und Flyer sind noch nicht bekannt.
+ \n\nhttps://rave.wien/e/2026-12-18-f-cken-plus-temudo
+URL:https://rave.wien/e/2026-12-18-f-cken-plus-temudo
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-15yrs-grelle-forelle-malugi@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T230000
@@ -253,6 +270,21 @@ DESCRIPTION:Hybrid Minds\, Tempza\nVeranstalter: Contrast\nEintritt: 22
  2027-02-20-contrast-12th-anniversary-hybrid-minds-tempza
 URL:https://rave.wien/e/2027-02-20-contrast-12th-anniversary-hybrid-minds
  -tempza
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-13-andy-c@rave.wien
+DTSTAMP:20270313T000000Z
+DTSTART;TZID=Europe/Vienna:20270313T230000
+DTEND;TZID=Europe/Vienna:20270314T040000
+SUMMARY:Andy C
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Andy C\, Tonn Piper\n\nDrum-&-Bass-Nacht in der Grelle Forell
+ e mit Andy C\, dem britischen Pionier des Genres und Mitgründer von RAM
+  Records\, der seit den 1990ern zu den prägendsten DJs der Szene zählt
+ . Dazu ist Tonn Piper angekündigt. Bisher nur über Songkick gelistet (
+ Beginn 23 Uhr)\; Veranstalter\, Preis und Tickets sind noch offen.\n\nht
+ tps://rave.wien/e/2027-03-13-andy-c
+URL:https://rave.wien/e/2027-03-13-andy-c
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-20-mahlwerk-grelle-forelle@rave.wien

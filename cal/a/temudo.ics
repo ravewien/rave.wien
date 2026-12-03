@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-18-f-cken-plus-temudo@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:F*CKEN PLUS – Temudo
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Temudo\, Violetta\, DJ Deadlift\nVeranstalter: F*cken Plus\n\
+ nNeue Ausgabe der Grelle-Forelle-Reihe F*cken Plus mit dem portugiesisch
+ en Techno-Produzenten Temudo (João Rodrigues) als Headliner\, der u. a.
+  auf Soma veröffentlicht hat. Dazu spielen Violetta\, Resident bei Meat
+  Market und regelmäßig in Grelle Forelle und Werk zu hören\, sowie DJ
+  Deadlift\, der u. a. bei Fish Market in der Grelle Forelle auflegt. Beg
+ inn 23 Uhr\, Tickets über RA\; Preis und Flyer sind noch nicht bekannt.
+ \n\nhttps://rave.wien/e/2026-12-18-f-cken-plus-temudo
+URL:https://rave.wien/e/2026-12-18-f-cken-plus-temudo
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-02-20-fish-market-x-holey-feat-temudo-u-a@rave.wien
 DTSTAMP:20260220T000000Z
 DTSTART;VALUE=DATE:20260220

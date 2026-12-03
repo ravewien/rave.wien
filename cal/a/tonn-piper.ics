@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tonn Piper · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-13-andy-c@rave.wien
+DTSTAMP:20270313T000000Z
+DTSTART;TZID=Europe/Vienna:20270313T230000
+DTEND;TZID=Europe/Vienna:20270314T040000
+SUMMARY:Andy C
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Andy C\, Tonn Piper\n\nDrum-&-Bass-Nacht in der Grelle Forell
+ e mit Andy C\, dem britischen Pionier des Genres und Mitgründer von RAM
+  Records\, der seit den 1990ern zu den prägendsten DJs der Szene zählt
+ . Dazu ist Tonn Piper angekündigt. Bisher nur über Songkick gelistet (
+ Beginn 23 Uhr)\; Veranstalter\, Preis und Tickets sind noch offen.\n\nht
+ tps://rave.wien/e/2027-03-13-andy-c
+URL:https://rave.wien/e/2027-03-13-andy-c
+END:VEVENT
+END:VCALENDAR

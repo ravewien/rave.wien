@@ -99,6 +99,40 @@ DESCRIPTION:Max Wanderer\, Catlex\, SHIZZLE\nVeranstalter: Untz Baby Untz
 URL:https://rave.wien/e/2026-12-06-untz-baby-untz-nikolo-im-funkhaus
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-the-house-of-funk-between-us-davide-d-amico@rave.wien
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Vienna:20261211T230000
+DTEND;TZID=Europe/Vienna:20261212T040000
+SUMMARY:The House of Funk & Between Us: Davide D'Amico
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Davide D'Amico\, Aleksandra Marr\nVeranstalter: The House of 
+ Funk\, Between Us\n\nGemeinsame Nacht der Wiener Reihen The House of Fun
+ k und Between Us im Funkhaus. Als Gast ist Davide D'Amico angekündigt\,
+  dazu spielt Aleksandra Marr. The House of Funk veranstaltet regelmäßi
+ g im Funkhaus\, Between Us steht für soulful Dance Music und war bisher
+  u. a. im PRST\, Tagada und Celeste zu Gast. Beginn 23 Uhr\; Preis\, End
+ e und Flyer sind noch nicht bekannt\, Tickets über RA.\n\nhttps://rave.
+ wien/e/2026-12-11-the-house-of-funk-between-us-davide-d-amico
+URL:https://rave.wien/e/2026-12-11-the-house-of-funk-between-us-davide-d-
+ amico
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-yolo-taxi-with-candela-vaito-layla-jawhara@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T220000
+DTEND;TZID=Europe/Vienna:20261213T030000
+SUMMARY:Yolo Taxi with Candela & Vaito & Layla Jawhara
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Candela\, Vaito\, Layla Jawhara\nVeranstalter: Yolo Taxi\n\nN
+ eue Ausgabe von Yolo Taxi im Funkhaus – die Wiener Reihe ist seit 2026
+  auf RA gelistet und lädt vor allem ins Funkhaus. Diesmal sind Candela\
+ , Vaito und Layla Jawhara angekündigt. Beginn 22 Uhr\; Preis\, Ende und
+  Flyer stehen noch aus\, Tickets über RA.\n\nhttps://rave.wien/e/2026-1
+ 2-12-yolo-taxi-with-candela-vaito-layla-jawhara
+URL:https://rave.wien/e/2026-12-12-yolo-taxi-with-candela-vaito-layla-jaw
+ hara
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-lovedancin-vienna@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T220000
