@@ -1990,7 +1990,10 @@ const CI={
   ],
   "founded": "2009",
   "foundedNote": 1,
-  "from": "Wien"
+  "from": "Wien",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Selected": {
   "src": [
