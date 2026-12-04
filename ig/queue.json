@@ -1,22 +1,6 @@
 {
  "posts": [
   {
-   "datum": "2026-12-03",
-   "posten_ab": "2026-12-02T16:00:00+01:00",
-   "bilder": [
-    "ig/2026-12-03/1.jpg",
-    "ig/extra/space/1.mp4"
-   ],
-   "text": "DONNERSTAG 03.12. – 3 Events in Wien 🖤\n\n20:00 15 Years Restless – Album Release Party\n📍 @fluccvienna · @restless_26\n\n23:00 Donnerstag Nacht\n📍 @sassmusicclub\n\n23:30 FIFI RAVE\n📍 Kramladen · @fifi__rave\n\nAlle Lineups, Preise & Tickets auf rave.wien 🔗 Link in Bio\n\n#ravewien #techno #wien #vienna #rave #viennanightlife #clubbing",
-   "erwaehnt": [
-    "@fluccvienna",
-    "@restless_26",
-    "@sassmusicclub",
-    "@fifi__rave"
-   ],
-   "events": 3
-  },
-  {
    "datum": "2026-12-04",
    "posten_ab": "2026-12-03T16:00:00+01:00",
    "bilder": [
@@ -93,6 +77,21 @@
     "@loopwien"
    ],
    "events": 19
+  },
+  {
+   "datum": "2026-12-06",
+   "posten_ab": "2026-12-05T16:00:00+01:00",
+   "bilder": [
+    "ig/2026-12-06/1.jpg",
+    "ig/extra/space/1.mp4"
+   ],
+   "text": "SONNTAG 06.12. – 2 Events in Wien 🖤\n\n06:00 Morgengymnastik\n📍 @sassmusicclub · Morgengymnastik\n\n13:00 Untz Baby Untz – Nikolo im Funkhaus\n📍 @funkhaus_official · @untz.baby.untz\n\nAlle Lineups, Preise & Tickets auf rave.wien 🔗 Link in Bio\n\n#ravewien #techno #wien #vienna #rave #wienwochenende #viennanightlife #clubbing",
+   "erwaehnt": [
+    "@sassmusicclub",
+    "@funkhaus_official",
+    "@untz.baby.untz"
+   ],
+   "events": 2
   }
  ]
 }
