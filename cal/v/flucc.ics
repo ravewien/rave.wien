@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-02-tonic-walter-ii-tour-2026@rave.wien
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Vienna:20261202T190000
-DTEND;TZID=Europe/Vienna:20261203T000000
-SUMMARY:Tonic Walter – II Tour 2026
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Tonic Walter\nEintritt: VVK ab 31\,40 €\n\nDas Duo Tonic Wa
- lter kommt mit seiner „II Tour 2026“ ins FLUCC und stellt dort sein 
- zweites Album „II“ live vor. Die Show verbindet Melodic House und Te
- chno mit Live-Band-Elementen\; 2025 tourte das Duo u. a. mit Tycho und F
- ritz Kalkbrenner. Weitere Tourstopps sind Hamburg\, Berlin\, München un
- d Köln. Beginn 20:00\; es handelt sich um ein Live-Konzert\, Support un
- d Preis sind noch nicht bekannt.\n\nhttps://rave.wien/e/2026-12-02-tonic
- -walter-ii-tour-2026
-URL:https://rave.wien/e/2026-12-02-tonic-walter-ii-tour-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-15-years-restless-album-release-party@rave.wien
 DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Vienna:20261203T200000
@@ -4018,5 +4001,22 @@ DESCRIPTION:serene & philosofiesta\, POK & Linda Oblique\, TJR\, Simón J
  ringen. Von 14:00 bis 20:00\, Eintritt frei.\n\nhttps://rave.wien/e/2026
  -11-29-flut-x-callshop-radio-week-48
 URL:https://rave.wien/e/2026-11-29-flut-x-callshop-radio-week-48
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-tonic-walter-ii-tour-2026@rave.wien
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Vienna:20261202T190000
+DTEND;TZID=Europe/Vienna:20261203T000000
+SUMMARY:Tonic Walter – II Tour 2026
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Tonic Walter\nEintritt: VVK ab 31\,40 €\n\nDas Duo Tonic Wa
+ lter kommt mit seiner „II Tour 2026“ ins FLUCC und stellt dort sein 
+ zweites Album „II“ live vor. Die Show verbindet Melodic House und Te
+ chno mit Live-Band-Elementen\; 2025 tourte das Duo u. a. mit Tycho und F
+ ritz Kalkbrenner. Weitere Tourstopps sind Hamburg\, Berlin\, München un
+ d Köln. Beginn 20:00\; es handelt sich um ein Live-Konzert\, Support un
+ d Preis sind noch nicht bekannt.\n\nhttps://rave.wien/e/2026-12-02-tonic
+ -walter-ii-tour-2026
+URL:https://rave.wien/e/2026-12-02-tonic-walter-ii-tour-2026
 END:VEVENT
 END:VCALENDAR

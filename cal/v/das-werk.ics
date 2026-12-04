@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-02-rave-am-mittwoch@rave.wien
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Vienna:20261202T230000
-DTEND;TZID=Europe/Vienna:20261203T040000
-SUMMARY:Rave am Mittwoch
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am 
- Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – lau
- t Veranstalter jede Woche harte Beats und lange Nächte\, Beginn 23 Uhr.
-  Frühere Ausgaben liefen mit Hardgroove und Techno\, Eintritt gegen fre
- iwillige Spende\, ohne Dresscode und mit Awareness-Team. Das Line-up die
- ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
- 12-02-rave-am-mittwoch
-URL:https://rave.wien/e/2026-12-02-rave-am-mittwoch
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-ninecircles@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T230000
@@ -3524,5 +3508,21 @@ DESCRIPTION:Paralich\, THIRD 2HIFT\, Valenthin\, SAYA\, catercarlo\, Dj W
  alich-pres-by-gdn
 URL:https://rave.wien/e/2026-11-28-dead-end-showcase-with-paralich-pres-b
  y-gdn
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-rave-am-mittwoch@rave.wien
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Vienna:20261202T230000
+DTEND;TZID=Europe/Vienna:20261203T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am 
+ Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – lau
+ t Veranstalter jede Woche harte Beats und lange Nächte\, Beginn 23 Uhr.
+  Frühere Ausgaben liefen mit Hardgroove und Techno\, Eintritt gegen fre
+ iwillige Spende\, ohne Dresscode und mit Awareness-Team. Das Line-up die
+ ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
+ 12-02-rave-am-mittwoch
+URL:https://rave.wien/e/2026-12-02-rave-am-mittwoch
 END:VEVENT
 END:VCALENDAR

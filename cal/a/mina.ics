@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-19-switch@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:SWITCH!
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:AC13\, Pythius\, Demased\, Splinta\, Concept One\, Mina\, Sch
+ at_Lag\, MC Word\nVeranstalter: Switch!\n\nDie Wiener Drum-&-Bass-Reihe 
+ Switch! ist wieder im Flex. Angekündigt sind AC13\, Pythius (britischer
+  Neurofunk-Produzent)\, Demased\, Splinta (Wien)\, Concept One\, Mina un
+ d Schat_Lag\, gehostet von MC Word\; für die Live-Visuals sorgt Moving 
+ Eyes. Einlass ab 23 Uhr\, Eintritt ab 16 Jahren. Tickets gibt es an der 
+ Abendkassa und im Vorverkauf über ticket.io\; einen Preis nennt das Fle
+ x noch nicht.\n\nhttps://rave.wien/e/2026-12-19-switch
+URL:https://rave.wien/e/2026-12-19-switch
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-31-k-re-halloween-rave-2026@rave.wien
 DTSTAMP:20261031T000000Z
 DTSTART;TZID=Europe/Vienna:20261031T220000

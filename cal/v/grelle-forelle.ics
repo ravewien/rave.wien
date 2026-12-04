@@ -273,6 +273,22 @@ URL:https://rave.wien/e/2027-02-20-contrast-12th-anniversary-hybrid-minds
  -tempza
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-27-zuckerwatt-w-laurent-garnier@rave.wien
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=Europe/Vienna:20270227T230000
+DTEND;TZID=Europe/Vienna:20270228T060000
+SUMMARY:Zuckerwatt w/ Laurent Garnier
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Laurent Garnier\nVeranstalter: Zuckerwatt\nEintritt: ab 20 
+ €\n\nDie Wiener Techno-Reihe Zuckerwatt holt Laurent Garnier wieder in
+  die Grelle Forelle – der französische Techno- und House-Pionier (F C
+ ommunications\, Pariser Rex Club) war in den vergangenen Jahren regelmä
+ ßig Gast bei Zuckerwatt. Weitere Acts und die Floor-Aufteilung sind noc
+ h nicht angekündigt. 23:00–06:00\, Vorverkauf über ticket.io ab 20 
+ €.\n\nhttps://rave.wien/e/2027-02-27-zuckerwatt-w-laurent-garnier
+URL:https://rave.wien/e/2027-02-27-zuckerwatt-w-laurent-garnier
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-13-andy-c@rave.wien
 DTSTAMP:20270313T000000Z
 DTSTART;TZID=Europe/Vienna:20270313T230000

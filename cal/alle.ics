@@ -26,39 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-02-tonic-walter-ii-tour-2026@rave.wien
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Vienna:20261202T190000
-DTEND;TZID=Europe/Vienna:20261203T000000
-SUMMARY:Tonic Walter – II Tour 2026
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Tonic Walter\nEintritt: VVK ab 31\,40 €\n\nDas Duo Tonic Wa
- lter kommt mit seiner „II Tour 2026“ ins FLUCC und stellt dort sein 
- zweites Album „II“ live vor. Die Show verbindet Melodic House und Te
- chno mit Live-Band-Elementen\; 2025 tourte das Duo u. a. mit Tycho und F
- ritz Kalkbrenner. Weitere Tourstopps sind Hamburg\, Berlin\, München un
- d Köln. Beginn 20:00\; es handelt sich um ein Live-Konzert\, Support un
- d Preis sind noch nicht bekannt.\n\nhttps://rave.wien/e/2026-12-02-tonic
- -walter-ii-tour-2026
-URL:https://rave.wien/e/2026-12-02-tonic-walter-ii-tour-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-02-rave-am-mittwoch@rave.wien
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=Europe/Vienna:20261202T230000
-DTEND;TZID=Europe/Vienna:20261203T040000
-SUMMARY:Rave am Mittwoch
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am 
- Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – lau
- t Veranstalter jede Woche harte Beats und lange Nächte\, Beginn 23 Uhr.
-  Frühere Ausgaben liefen mit Hardgroove und Techno\, Eintritt gegen fre
- iwillige Spende\, ohne Dresscode und mit Awareness-Team. Das Line-up die
- ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
- 12-02-rave-am-mittwoch
-URL:https://rave.wien/e/2026-12-02-rave-am-mittwoch
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-03-15-years-restless-album-release-party@rave.wien
 DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Vienna:20261203T200000
@@ -1505,12 +1472,14 @@ DTEND;TZID=Europe/Vienna:20261213T050000
 SUMMARY:KlangKuenstler
 LOCATION:Multiversum Schwechat\, Möhringgasse 2/4\, 2320 Schwechat Wien
 DESCRIPTION:KlangKuenstler\, SHDW\, Svetec\, Karolina\nVeranstalter: VOID
- \nEintritt: 55 €\n\nDer deutsche Techno-Produzent KlangKuenstler kehrt
-  nach Wien zurück – angekündigt als „eine der prägenden Kräfte d
- es modernen Techno“ – und spielt im Multiversum Schwechat. Dazu komm
- en SHDW\, Svetec und Karolina. Veranstalter ist laut RA void.vienna. 22:
- 00–05:00\, RA nennt 55 € (Tickets über Tickethead)\, ab 18.\n\nhttp
- s://rave.wien/e/2026-12-12-klangkuenstler
+ \nEintritt: 60 € (aktuelle Phase\; 49\,90 € und 55 € ausverkauft)\
+ n\nDer deutsche Techno-Produzent KlangKuenstler kehrt nach Wien zurück 
+ – angekündigt als „eine der prägenden Kräfte des modernen Techno
+ “ – und spielt im Multiversum Schwechat. Dazu kommen SHDW\, Svetec u
+ nd Karolina. Veranstalter ist laut RA void.vienna. 22:00–05:00\, Ticke
+ ts über Tickethead: die Phasen zu 49\,90 € und 55 € sind ausverkauf
+ t\, aktuell 60 €\, ab 18.\n\nhttps://rave.wien/e/2026-12-12-klangkuens
+ tler
 URL:https://rave.wien/e/2026-12-12-klangkuenstler
 END:VEVENT
 BEGIN:VEVENT
@@ -2240,6 +2209,23 @@ DESCRIPTION:Kirsch\, Siggatunez\, Marie Phi\, Chris Ku\nEintritt: 10–15
  le SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einl
  ass ab 18.\n\nhttps://rave.wien/e/2026-12-19-23xi-berlin
 URL:https://rave.wien/e/2026-12-19-23xi-berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-switch@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:SWITCH!
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:AC13\, Pythius\, Demased\, Splinta\, Concept One\, Mina\, Sch
+ at_Lag\, MC Word\nVeranstalter: Switch!\n\nDie Wiener Drum-&-Bass-Reihe 
+ Switch! ist wieder im Flex. Angekündigt sind AC13\, Pythius (britischer
+  Neurofunk-Produzent)\, Demased\, Splinta (Wien)\, Concept One\, Mina un
+ d Schat_Lag\, gehostet von MC Word\; für die Live-Visuals sorgt Moving 
+ Eyes. Einlass ab 23 Uhr\, Eintritt ab 16 Jahren. Tickets gibt es an der 
+ Abendkassa und im Vorverkauf über ticket.io\; einen Preis nennt das Fle
+ x noch nicht.\n\nhttps://rave.wien/e/2026-12-19-switch
+URL:https://rave.wien/e/2026-12-19-switch
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-drumworks-presents-geostatic@rave.wien
@@ -3192,6 +3178,22 @@ DESCRIPTION:Hybrid Minds\, Tempza\nVeranstalter: Contrast\nEintritt: 22
  2027-02-20-contrast-12th-anniversary-hybrid-minds-tempza
 URL:https://rave.wien/e/2027-02-20-contrast-12th-anniversary-hybrid-minds
  -tempza
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-zuckerwatt-w-laurent-garnier@rave.wien
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=Europe/Vienna:20270227T230000
+DTEND;TZID=Europe/Vienna:20270228T060000
+SUMMARY:Zuckerwatt w/ Laurent Garnier
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Laurent Garnier\nVeranstalter: Zuckerwatt\nEintritt: ab 20 
+ €\n\nDie Wiener Techno-Reihe Zuckerwatt holt Laurent Garnier wieder in
+  die Grelle Forelle – der französische Techno- und House-Pionier (F C
+ ommunications\, Pariser Rex Club) war in den vergangenen Jahren regelmä
+ ßig Gast bei Zuckerwatt. Weitere Acts und die Floor-Aufteilung sind noc
+ h nicht angekündigt. 23:00–06:00\, Vorverkauf über ticket.io ab 20 
+ €.\n\nhttps://rave.wien/e/2027-02-27-zuckerwatt-w-laurent-garnier
+URL:https://rave.wien/e/2027-02-27-zuckerwatt-w-laurent-garnier
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-max-cooper@rave.wien
@@ -29305,5 +29307,38 @@ DESCRIPTION:Harmont\, A_Phan\, FRNRKE\nEintritt: 15 €\n\nLive-Abend im
   Beginn 19:00\, Ende 23:00.\n\nhttps://rave.wien/e/2026-11-30-harmont-li
  ve-with-a-phan-frnrke
 URL:https://rave.wien/e/2026-11-30-harmont-live-with-a-phan-frnrke
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-tonic-walter-ii-tour-2026@rave.wien
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Vienna:20261202T190000
+DTEND;TZID=Europe/Vienna:20261203T000000
+SUMMARY:Tonic Walter – II Tour 2026
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Tonic Walter\nEintritt: VVK ab 31\,40 €\n\nDas Duo Tonic Wa
+ lter kommt mit seiner „II Tour 2026“ ins FLUCC und stellt dort sein 
+ zweites Album „II“ live vor. Die Show verbindet Melodic House und Te
+ chno mit Live-Band-Elementen\; 2025 tourte das Duo u. a. mit Tycho und F
+ ritz Kalkbrenner. Weitere Tourstopps sind Hamburg\, Berlin\, München un
+ d Köln. Beginn 20:00\; es handelt sich um ein Live-Konzert\, Support un
+ d Preis sind noch nicht bekannt.\n\nhttps://rave.wien/e/2026-12-02-tonic
+ -walter-ii-tour-2026
+URL:https://rave.wien/e/2026-12-02-tonic-walter-ii-tour-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-02-rave-am-mittwoch@rave.wien
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=Europe/Vienna:20261202T230000
+DTEND;TZID=Europe/Vienna:20261203T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am 
+ Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – lau
+ t Veranstalter jede Woche harte Beats und lange Nächte\, Beginn 23 Uhr.
+  Frühere Ausgaben liefen mit Hardgroove und Techno\, Eintritt gegen fre
+ iwillige Spende\, ohne Dresscode und mit Awareness-Team. Das Line-up die
+ ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
+ 12-02-rave-am-mittwoch
+URL:https://rave.wien/e/2026-12-02-rave-am-mittwoch
 END:VEVENT
 END:VCALENDAR
