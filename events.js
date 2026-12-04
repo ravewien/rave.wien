@@ -1237,6 +1237,12 @@ const CG={
  ],
  "Dystopia Rave": [
   "Techno"
+ ],
+ "Vitality Base": [
+  "Breakbeat",
+  "Drum & Bass",
+  "Tech House",
+  "House"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","Barracuda Music","BARVY","Baseline","Bass Cave","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","Bonkers","Booster Club","Bouncylicious","Buntergrund","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","Wien Modern","Wiener Mischung","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","Zyklop Audio"];
@@ -7036,6 +7042,17 @@ const CI={
    "https://soundcloud.com/non-funxion",
    "https://www.technoairlines.com/event/shuttle-service-by-non-funxion-b72-2026-12-11"
   ]
+ },
+ "Vitality Base": {
+  "de": "Veranstalter aus Wien-Simmering, der sonntägliche Day-Raves als Sober Rave organisiert: Wohnzimmer-Atmosphäre, elektronische Musik von Breakbeat bis Tech House, Live-Instrumente, Kakao-Bar und Chill-Area.",
+  "en": "Organiser from Vienna's Simmering district running Sunday day raves as sober raves: living-room atmosphere, electronic music from breakbeat to tech house, live instruments, a cacao bar and a chill area.",
+  "from": "Wien",
+  "noLogo": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "src": [
+   "https://www.eventbrite.com/o/vitality-base-121362412467",
+   "https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592"
+  ]
  }
 };
 const VI={
@@ -8305,7 +8322,12 @@ const VI={
   ],
   "src": [
    "https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592"
-  ]
+  ],
+  "de": "Veranstaltungsraum der Vitality Base in der Leberstraße in Simmering, Schauplatz von Sober Day-Raves mit 360°-DJ-Stage inmitten der Tanzenden.",
+  "en": "Event space of Vitality Base on Leberstraße in Simmering, home to sober day raves with a 360° DJ stage in the middle of the dancers.",
+  "noLogo": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "accChk": "2026-12-04"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -13143,7 +13165,8 @@ const AR={
  "Mina": {
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-04"
  },
  "maximo": {
   "img": "https://static.ra.co/images/profiles/square/maximilianfoit-at.jpg?dateUpdated=1682594057000",
@@ -25884,7 +25907,8 @@ const AR={
    "ra": "https://ra.co/dj/laurentgarnier",
    "sc": "https://soundcloud.com/laurent-garnier",
    "ig": "https://www.instagram.com/laurent_garnier",
-   "web": "https://www.laurentgarnier.com"
+   "web": "https://www.laurentgarnier.com",
+   "sp": "https://open.spotify.com/artist/3y1SoTOdrmRNTBVph5T0VZ"
   },
   "from": {
    "de": "Frankreich",
@@ -25913,7 +25937,23 @@ const AR={
    "https://ra.co/dj/laurentgarnier",
    "https://ra.co/news/37732"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "sets": [
+   {
+    "t": "Laurent Garnier – Boiler Room x Dekmantel DJ Set",
+    "u": "https://soundcloud.com/platform/laurent-garnier-55-min-boiler"
+   },
+   {
+    "t": "Laurent Garnier – Boiler Room Lyon DJ Set",
+    "u": "https://soundcloud.com/platform/laurent-garnier"
+   },
+   {
+    "t": "Laurent Garnier – Fuse DJ Set, Belgium (06.05.2000)",
+    "u": "https://soundcloud.com/laurent-garnier/laurent-garnier-fuse-dj-set"
+   }
+  ],
+  "setsChecked": "2026-12-04",
+  "spChk": "2026-12-04"
  },
  "Mcr-t": {
   "img": "https://static.ra.co/images/profiles/square/mcr-t.jpg?dateUpdated=1760451451733",
@@ -58508,6 +58548,200 @@ const AR={
    "https://ukf.com/artist/tonn-piper",
    "https://recentmusic.com/artist/7pS4GeVpAnMx1ZMUdPSLLQ/"
   ]
+ },
+ "Jakes": {
+  "from": {
+   "de": "Bristol, UK",
+   "en": "Bristol, UK"
+  },
+  "genres": [
+   "Dubstep",
+   "Drum & Bass"
+  ],
+  "bio": {
+   "de": "MC, Vokalist, DJ und Produzent aus Bristol. Bekannt als Stimme auf TC-Tracks wie „Deep“, „Drink“ und „Mindkiller“ und als Frontmann für Live-Acts wie TC, Pendulum und Ez Rollerz; Gründer der Bristoler Dubstep-Crew H.E.N.C.H. und Kopf des Labels Hench Recordings, mit eigener Show auf Rinse FM.",
+   "en": "MC, vocalist, DJ and producer from Bristol. Known as the voice on TC tracks such as “Deep”, “Drink” and “Mindkiller” and as front man for live acts including TC, Pendulum and Ez Rollerz; founder of the Bristol dubstep crew H.E.N.C.H. and head of the label Hench Recordings, with his own show on Rinse FM."
+  },
+  "labels": [
+   "Hench Recordings"
+  ],
+  "img": "https://images.ukfestivalguides.com/artist_images/jakes.jpg",
+  "links": {
+   "ra": "https://ra.co/dj/jakes",
+   "sc": "https://soundcloud.com/iamthajakes"
+  },
+  "sets": [
+   {
+    "t": "Hench Recordings w/ Jakes & N-Type – SWU.FM (17.07.2022)",
+    "u": "https://soundcloud.com/swufm/hench-recordings-w-jakes-17-1"
+   },
+   {
+    "t": "Hench Recordings w/ Jakes – SWU.FM (20.02.2022)",
+    "u": "https://soundcloud.com/swufm/hench-recordings-w-jakes-20"
+   }
+  ],
+  "setsChecked": "2026-12-04",
+  "spChk": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "src": [
+   "https://ra.co/dj/jakes",
+   "https://www.ukfestivalguides.com/artists/jakes/",
+   "https://www.rinse.fm/shows/jakes",
+   "https://ukf.com/artist/jakes"
+  ]
+ },
+ "Pythius": {
+  "from": {
+   "de": "Utrecht, Niederlande",
+   "en": "Utrecht, Netherlands"
+  },
+  "real": "Hylke Klazema",
+  "genres": [
+   "Drum & Bass",
+   "Neurofunk"
+  ],
+  "bio": {
+   "de": "Neurofunk-Produzent und DJ aus Utrecht, seit seiner „Abandon EP“ (2014) fest beim Label Blackout Music NL von Black Sun Empire. Bekannt für die Verbindung von Metal-Einflüssen und Live-Gitarren mit Drum & Bass; Alben „Descend“ und „Turmoil“, Auftritte u. a. bei Let It Roll und Sziget.",
+   "en": "Neurofunk producer and DJ from Utrecht, signed to Black Sun Empire's Blackout Music NL since his 2014 “Abandon EP”. Known for fusing metal influences and live guitars with drum & bass; albums “Descend” and “Turmoil”, with sets at Let It Roll, Sziget and more."
+  },
+  "labels": [
+   "Blackout Music NL"
+  ],
+  "albums": [
+   "Descend",
+   "Turmoil"
+  ],
+  "img": "https://ukf.com/wp-content/uploads/2024/02/Pythius-promo-pic_2023_hoch__8.jpg",
+  "links": {
+   "sc": "https://soundcloud.com/pythius",
+   "ig": "https://www.instagram.com/pythiusbreaks/",
+   "sp": "https://open.spotify.com/artist/0CRJK2gwHjs3IKm4uhjNTR"
+  },
+  "sets": [
+   {
+    "t": "Pythius – Bassrush Mix",
+    "u": "https://soundcloud.com/pythius/pythius-bassrush-mix"
+   },
+   {
+    "t": "Blackout Podcast 58 – Pythius",
+    "u": "https://soundcloud.com/blackoutmusicnl/blackout-podcast-58-pythius"
+   }
+  ],
+  "setsChecked": "2026-12-04",
+  "spChk": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "src": [
+   "https://goout.net/en/pythius/pzvatrf/",
+   "https://grayarea.co/magazine/d-and-b-in-focus-pythius",
+   "https://www.darkdnb.com/pythius",
+   "https://ukf.com/read/catching-up-with-pythius"
+  ]
+ },
+ "AC13": {
+  "from": {
+   "de": "Bristol, UK",
+   "en": "Bristol, UK"
+  },
+  "genres": [
+   "Drum & Bass"
+  ],
+  "bio": {
+   "de": "Junger Drum-&-Bass-Produzent mit Sitz in Bristol, seit 2019 aktiv und mit Tourneen u. a. in Neuseeland und Kanada. Betreibt das eigene Label Alpha Circuit (Debüt mit seinem Track „FAFO“); Releases auch auf Wobbles & Waffles.",
+   "en": "Young Bristol-based drum & bass producer, active since 2019, with tours including New Zealand and Canada. Runs his own label Alpha Circuit (launched with his track “FAFO”); releases also on Wobbles & Waffles."
+  },
+  "labels": [
+   "Alpha Circuit",
+   "Wobbles & Waffles"
+  ],
+  "img": "https://volumo.com/img/size/1400x0/80d98276-529a-4ef6-8596-7cd2ac84faa5.jpg",
+  "links": {
+   "ra": "https://ra.co/dj/ac13",
+   "sc": "https://soundcloud.com/adamten",
+   "ig": "https://www.instagram.com/ac13official",
+   "sp": "https://open.spotify.com/artist/2JckSanHaR24IYLgQv60zn"
+  },
+  "sets": [
+   {
+    "t": "AC13 – DnB Allstars Festival 2023 (Live from London)",
+    "u": "https://soundcloud.com/dnballstars/ac13-dnb-allstars-festival-2023-live-from-london-dj-set"
+   },
+   {
+    "t": "AC13 – Remote Mix 001 (Onyx Recordings)",
+    "u": "https://soundcloud.com/onyx-recordings/remote-mix-001-ac13"
+   }
+  ],
+  "setsChecked": "2026-12-04",
+  "spChk": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "src": [
+   "https://ra.co/dj/ac13",
+   "https://volumo.com/de/artist/37547-ac13/about",
+   "https://www.ticketfairy.com/word/2025/06/09/the-ac13-blueprint-of-the-emphatic-drum-bass-sound"
+  ]
+ },
+ "Victoria Marx": {
+  "genres": [
+   "Breakbeat",
+   "Drum & Bass",
+   "Tech House"
+  ],
+  "noImg": "2026-12-04",
+  "noLinks": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "spChk": "2026-12-04",
+  "src": [
+   "https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592"
+  ]
+ },
+ "Ion Mikado": {
+  "genres": [
+   "Breakbeat",
+   "Drum & Bass",
+   "Tech House"
+  ],
+  "noImg": "2026-12-04",
+  "noLinks": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "spChk": "2026-12-04",
+  "src": [
+   "https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592"
+  ]
+ },
+ "Demased": {
+  "genres": [
+   "Drum & Bass"
+  ],
+  "noImg": "2026-12-04",
+  "noLinks": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "spChk": "2026-12-04"
+ },
+ "Concept One": {
+  "genres": [
+   "Drum & Bass"
+  ],
+  "noImg": "2026-12-04",
+  "noLinks": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "spChk": "2026-12-04"
+ },
+ "Schat_Lag": {
+  "genres": [
+   "Drum & Bass"
+  ],
+  "noImg": "2026-12-04",
+  "noLinks": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "spChk": "2026-12-04"
+ },
+ "MC Word": {
+  "genres": [
+   "Drum & Bass"
+  ],
+  "noImg": "2026-12-04",
+  "noLinks": "2026-12-04",
+  "infoChk": "2026-12-04",
+  "spChk": "2026-12-04"
  }
 };
 

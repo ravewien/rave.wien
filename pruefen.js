@@ -1149,5 +1149,27 @@ window.PRUEF=[
    "https://www.eventworld.com/dominik-eulberg-wien-tickets-12-03-2027/event/485560"
   ],
   "karten": []
+ },
+ {
+  "id": "link-art-demased-links-sc",
+  "ts": "2026-12-04",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "Demased: SoundCloud-Kandidat demasedat",
+  "text": "SoundCloud-Profil „DEMASED“ (demasedat) mit Liquid-Drum-&-Bass-Mixes gefunden; Endung „at“ deutet auf Österreich, Wien-Bezug aber nicht belegt.",
+  "links": [
+   "https://soundcloud.com/demasedat",
+   "https://soundcloud.com/demasedat/liquid-drum-and-bass-mix"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Demased",
+   "title": "SoundCloud für Demased",
+   "data": {
+    "links.sc": "https://soundcloud.com/demasedat"
+   }
+  }
  }
 ];
