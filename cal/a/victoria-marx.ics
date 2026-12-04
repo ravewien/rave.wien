@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Victoria Marx · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-13-dayrave-christmas-birthday-celebration@rave.wien
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Vienna:20261213T120000
+DTEND;TZID=Europe/Vienna:20261213T170000
+SUMMARY:Dayrave – Christmas & Birthday Celebration
+LOCATION:Vitality Base\, Leberstraße 118A\, 1110 Wien
+DESCRIPTION:Victoria Marx\, Ion Mikado\nVeranstalter: Vitality Base\nEint
+ ritt: Freie Spende\n\nSonntäglicher Day-Rave der Vitality Base in Simme
+ ring zum Jahresabschluss\, zugleich Geburtstagsfeier von Gastgeberin Vic
+ . Das Format versteht sich als Sober Rave mitten am Tag: fünf Stunden W
+ ohnzimmer-Atmosphäre mit elektronischer Musik\, damit man abends zufrie
+ den ins Bett fällt und ohne Kater in die Woche startet. Victoria Marx u
+ nd Ion Mikado legen auf einer 360°-DJ-Stage inmitten der Tanzenden auf\
+ , dazu kommen Live-Instrumente und Vocals. Die angekündigte Musikreise 
+ reicht von Breakbeat und Drum & Bass über Melodic Techno\, Tribal und f
+ unky House bis Tech House\, Progressive Psy und Bouncy Techno. Außerdem
+  gibt es eine Energy-Shot- und Kakao-Bar sowie eine Chill-&-Cuddle-Area\
+ ; Eintritt gegen freie Spende (Anmeldung über Eventbrite).\n\nhttps://r
+ ave.wien/e/2026-12-13-dayrave-christmas-birthday-celebration
+URL:https://rave.wien/e/2026-12-13-dayrave-christmas-birthday-celebration
+END:VEVENT
+END:VCALENDAR
