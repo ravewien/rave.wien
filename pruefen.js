@@ -1124,5 +1124,30 @@ window.PRUEF=[
    "https://www.songkick.com/metro-areas/26771-austria-vienna/genre/electronic"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-2026-12-19-sometimes-we-need-help-rhiz-genres",
+  "ts": "2026-12-04",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "2026-12-19 Sometimes We Need Help (Rhiz) – Genres",
+  "text": "Weder Techno Airlines noch Suchtreffer nennen Genres für den Abend mit Ybsole; über den DJ ist nichts zu finden.",
+  "links": [
+   "https://www.technoairlines.com/events/vienna/2026-12"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-2027-03-12-dominik-eulberg-live-im-simm-city-festsaal",
+  "ts": "2026-12-04",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2027-03-12 Dominik Eulberg live im Simm City Festsaal",
+  "text": "Songkick führte Dominik Eulberg zuerst in der Szene Wien, inzwischen im Simm City Festsaal (Zentrum Simmering). Elektronischer Live-Act, aber Konzertsaal – nicht eingetragen. Bei Bedarf manuell aufnehmen.",
+  "links": [
+   "https://www.regioactive.de/show/dominik-eulberg-simm-city-festsaal-wien-2027-03-12-tickets-9dr894086C",
+   "https://www.eventworld.com/dominik-eulberg-wien-tickets-12-03-2027/event/485560"
+  ],
+  "karten": []
  }
 ];
