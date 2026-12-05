@@ -12,6 +12,8 @@ Steht bei einer Adresse in `index.tsv` ein Fehler (z. B. „Schutzseite (Cloudfl
 
 Ziel: Die Profile der Veranstalter/Kollektive und der Locations auf rave.wien möglichst vollständig machen. Vielen fehlt vor allem das Logo, oft auch Links oder der Text. Die meisten wurden Anfang November schon einmal gesucht – dieser Lauf probiert es gründlicher und mit weiteren Wegen. Nur die Einträge deiner Liste; keine Artists, keine Events. Alles auf Deutsch. Diese Datei enthält alle Regeln; keine andere Anweisungsdatei lesen.
 
+
+ROLLEN (zwingend, vom Betreiber am 05.12.2026 nach Fehlern verlangt): Ein Kollektiv/Veranstalter/Partyreihe/Label/Crew ist NIE ein Artist, eine Location NIE ein Veranstalter. „Floor hosted by X“, „X Crew/Residents“, „DJs des Kollektivs X“, „X bespielt den Floor“ → X in coll, Floorname „Floor – X“, a: die genannten DJs, sonst ["TBA"]; KEIN AR-Eintrag für X. Club-eigene Nächte (Jubiläum, Hausreihe ohne eigenen Namen) bekommen KEINEN Veranstalter – die Location reicht; nie einen CI-Eintrag mit dem Namen einer Location anlegen. Ausnahme nur, wenn X nachweislich als Act auftritt (Live-Projekt/Band/Duo mit eigenem RA-/SoundCloud-Artist-Profil): dann AR[X].act:1. Gleichnamige, aber verschiedene Dinge: CI[X].nichtVenue:1; Veranstalter mit eigenem gleichnamigem Raum: CI[X].eigeneLocation:1. validate.js bricht sonst ab (Meldung nennt Event und Namen) – dann genau so korrigieren, nie act:1 setzen, nur um die Prüfung zu bestehen.
 ## Deine Liste
 Die Startnachricht nennt eine Datei `.github/agent/listen/<id>.txt` – `cNN` = Veranstalter, `oNN` = Locations. Jede Zeile (außer der ersten):
 `Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Events bei uns`

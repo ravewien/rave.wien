@@ -17,8 +17,9 @@ const nonArt = /^(tba|open ?decks?|residents?|friends|special guests?|surprise g
 const ids = [];
 const schreibe = (p, kopf, zeilen, max) => { for (let i = 0; i < zeilen.length && i < max * 3; i += max) { const id = nr(p); fs.writeFileSync(path.join(L, id + ".txt"), kopf.replace("{id}", id).replace("{n}", Math.min(max, zeilen.length - i)) + "\n" + zeilen.slice(i, i + max).join("\n") + "\n"); ids.push(id); } };
 // Artists
+const fold = s => String(s).toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, ""), CIF = new Set(Object.keys(c.CI).map(fold));
 const art = new Map();
-for (const e of up) for (const f of e.floors || []) for (const a0 of f.a || []) for (const a of String(a0).split("|").pop().split(/\s+(?:b2b|x|×|vs\.?)\s+/i)) { const n = a.trim(); if (!n || nonArt.test(n)) continue; if (!art.has(n)) art.set(n, []); art.get(n).push(e); }
+for (const e of up) for (const f of e.floors || []) for (const a0 of f.a || []) for (const a of String(a0).split("|").pop().split(/\s+(?:b2b|x|×|vs\.?)\s+/i)) { const n = a.trim(); if (!n || nonArt.test(n)) continue; if (CIF.has(fold(n)) && !(c.AR[n] || {}).act) continue; if (!art.has(n)) art.set(n, []); art.get(n).push(e); }
 const B = [], S = [];
 for (const [n, evs] of art) {
   const a = c.AR[n]; const ctxt = evs.slice(0, 2).map(ctx).join(" | ");

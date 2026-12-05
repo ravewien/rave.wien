@@ -48,5 +48,25 @@ if (c.PAST !== undefined) {
   });
 }
 
+// Rollen-Verwechslung (vom Betreiber am 05.12.2026 verlangt): Kollektive sind keine Artists, Locations keine Veranstalter.
+//  - Lineup-Name = Veranstalter/Kollektiv (CI) → Fehler, außer AR[Name].act:1 (Live-Act/Band, die als Act auftritt).
+//  - AR-Eintrag mit CI- oder Location-Namen → Fehler (außer act:1).
+//  - coll enthält eine Location → Fehler, außer CI[Name].eigeneLocation:1 (Veranstalter mit eigenem, gleichnamigem Raum).
+//  - CI-Name = Location-Name → Fehler, außer eigeneLocation:1 oder nichtVenue:1 (nur Namensgleichheit, anderer Ort).
+{
+  const fold = s => String(s).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/^(the|club|der|die|das)\s+/, "").replace(/[^a-z0-9]/g, "");
+  const CI = c.CI || {}, AR = c.AR || {}, ciF = new Map(Object.keys(CI).map(k => [fold(k), k]));
+  const venF = new Map([...Object.keys(c.VI || {}), ...Object.keys(c.V || {})].filter(k => !/^(tba|secret location)$/i.test(k)).map(k => [fold(k), k]));
+  const act = n => { const a = AR[n]; return a && a.act; };
+  const ok = k => CI[k] && (CI[k].eigeneLocation || CI[k].nichtVenue);
+  for (const k of Object.keys(CI)) if (venF.has(fold(k)) && !ok(k)) note("Location als Veranstalter (CI-Eintrag löschen; Club-eigene Nächte brauchen keinen Veranstalter)", "CI", k);
+  for (const k of Object.keys(AR)) if (!act(k) && (ciF.has(fold(k)) || venF.has(fold(k)))) note("Kollektiv/Location als Artist-Profil (AR-Eintrag löschen; nur Live-Acts mit act:1)", "AR", k);
+  (c.RAW || []).forEach((e, i) => {
+    const w = `RAW[${i}] ${e.d} ${e.title}`;
+    for (const x of e.coll || []) { const ck = ciF.get(fold(x)) || x; if (fold(x) === fold(e.venue || "") && !(CI[ck] && CI[ck].eigeneLocation)) note("Location als Veranstalter in coll (entfernen)", w, x); }
+    for (const f of e.floors || []) for (const a0 of f.a || []) { const a = String(a0).split("|").pop().trim(); const ck = ciF.get(fold(a)); if (ck && !act(a)) note("Kollektiv als Artist im Lineup (in coll eintragen, Floor z. B. „Floorname – " + ck + "“ mit a:[\"TBA\"] bzw. die genannten DJs)", w, a); if (venF.has(fold(a)) && !act(a)) note("Location als Artist im Lineup", w, a); }
+  });
+}
+
 if (bad.length) { console.log("Daten-Prüfung fehlgeschlagen:\n" + bad.join("\n")); process.exit(1); }
 console.log(`Daten in Ordnung (${n} Texte geprüft).`);

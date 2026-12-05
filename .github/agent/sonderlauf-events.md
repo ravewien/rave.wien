@@ -20,6 +20,8 @@ Steht bei einer Adresse in `index.tsv` ein Fehler (z. B. „Schutzseite (Cloudfl
 
 Ziel: Für jedes Event deiner Liste die Lücken aus dem Dossier schließen und zusammenführen. KEINE Suche nach neuen Events, keine Artist-/Veranstalter-/Location-Profile, kein Archiv. Alles auf Deutsch. Diese Datei enthält alle Regeln; keine andere Anweisungsdatei lesen.
 
+
+ROLLEN (zwingend, vom Betreiber am 05.12.2026 nach Fehlern verlangt): Ein Kollektiv/Veranstalter/Partyreihe/Label/Crew ist NIE ein Artist, eine Location NIE ein Veranstalter. „Floor hosted by X“, „X Crew/Residents“, „DJs des Kollektivs X“, „X bespielt den Floor“ → X in coll, Floorname „Floor – X“, a: die genannten DJs, sonst ["TBA"]; KEIN AR-Eintrag für X. Club-eigene Nächte (Jubiläum, Hausreihe ohne eigenen Namen) bekommen KEINEN Veranstalter – die Location reicht; nie einen CI-Eintrag mit dem Namen einer Location anlegen. Ausnahme nur, wenn X nachweislich als Act auftritt (Live-Projekt/Band/Duo mit eigenem RA-/SoundCloud-Artist-Profil): dann AR[X].act:1. Gleichnamige, aber verschiedene Dinge: CI[X].nichtVenue:1; Veranstalter mit eigenem gleichnamigem Raum: CI[X].eigeneLocation:1. validate.js bricht sonst ab (Meldung nennt Event und Namen) – dann genau so korrigieren, nie act:1 setzen, nur um die Prüfung zu bestehen.
 ## Deine Liste
 Die Startnachricht nennt eine Datei `.github/agent/listen/<id>.txt` (e01 … e08). Jede Zeile (außer der ersten):
 `Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen`

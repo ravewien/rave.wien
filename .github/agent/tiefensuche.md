@@ -4,6 +4,8 @@ Zweck: Prüfen, ob die tägliche Suche (Abruf-Kopien + Kandidaten) Events übers
 wie in den ersten Wochen – quer über Genres, Monate und Quellenarten – und jeden Treffer mit events.js abgleichen.
 Vom Betreiber am 02.12.2026 beauftragt.
 
+
+ROLLEN (zwingend, vom Betreiber am 05.12.2026 nach Fehlern verlangt): Ein Kollektiv/Veranstalter/Partyreihe/Label/Crew ist NIE ein Artist, eine Location NIE ein Veranstalter. „Floor hosted by X“, „X Crew/Residents“, „DJs des Kollektivs X“, „X bespielt den Floor“ → X in coll, Floorname „Floor – X“, a: die genannten DJs, sonst ["TBA"]; KEIN AR-Eintrag für X. Club-eigene Nächte (Jubiläum, Hausreihe ohne eigenen Namen) bekommen KEINEN Veranstalter – die Location reicht; nie einen CI-Eintrag mit dem Namen einer Location anlegen. Ausnahme nur, wenn X nachweislich als Act auftritt (Live-Projekt/Band/Duo mit eigenem RA-/SoundCloud-Artist-Profil): dann AR[X].act:1. Gleichnamige, aber verschiedene Dinge: CI[X].nichtVenue:1; Veranstalter mit eigenem gleichnamigem Raum: CI[X].eigeneLocation:1. validate.js bricht sonst ab (Meldung nennt Event und Namen) – dann genau so korrigieren, nie act:1 setzen, nur um die Prüfung zu bestehen.
 ## Ablauf
 1. Repo und Kopien wie im Event-Update holen (`node .github/scripts/abruf-holen.js`) – die Kopien nur zum Nachlesen einzelner Treffer.
 2. Mindestens 20 WebSearch-Abfragen (mode "extended" erlaubt), jeweils mehrere gleichzeitig in EINER Antwort. Pflicht-Themen:
