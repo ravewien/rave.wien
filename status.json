@@ -1,0 +1,158 @@
+{
+ "zeit": "2026-12-05T05:40:44.568Z",
+ "adressen": 575,
+ "ok": 419,
+ "fehler": 156,
+ "hosts": {
+  "de.ra.co": {
+   "n": 7,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "flucc.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "linktr.ee": {
+   "n": 6,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "loop.co.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "mahlwerkmoves.com": {
+   "n": 6,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "ra.co": {
+   "n": 82,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "shop.o-klub.at": {
+   "n": 9,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "theinnercircle.at": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.euphonic.de": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.eventbrite.at": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.eventim-light.com": {
+   "n": 10,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.eventim.de": {
+   "n": 1,
+   "grund": [
+    "Zeitüberschreitung"
+   ]
+  },
+  "www.flucc.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.grelleforelle.com": {
+   "n": 11,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.hallmann-dome.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.hausgemacht.org": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.himmel.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.libelle.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.musicaustria.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.oeticket.com": {
+   "n": 4,
+   "grund": [
+    "Zeitüberschreitung"
+   ]
+  },
+  "www.regioactive.de": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.songkick.com": {
+   "n": 5,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "www.theloft.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.ttbb.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.zorro-azul.com": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  }
+ }
+}
