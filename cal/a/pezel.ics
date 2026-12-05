@@ -26,6 +26,28 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-10-deep-cut-22@rave.wien
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Vienna:20261210T235900
+DTEND;TZID=Europe/Vienna:20261211T040000
+SUMMARY:deep cut 22
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Tatjana Sünder\, pezel\nVeranstalter: deep cut\nEintritt fre
+ i\n\n22. Ausgabe von deep cut\, der Wiener Reihe für hypnotischen und D
+ eep Techno\, diesmal im Kramladen. Gast ist Tatjana alias Xnone108 bzw. 
+ SNDR_Xone\, die seit über 20 Jahren auflegt – u. a. im Berliner Treso
+ r und Sisyphos\, beim Feel Festival sowie im FLUCC und Flex – und mit 
+ ihrem Projekt „techNOage“ seit 2023 zeigt\, wie inklusive Clubkultur
+  aussehen kann\; angekündigt ist eine Geschichte aus „smooth industri
+ alism“ und wilden\, treibenden Drops. Ab 2 Uhr übernimmt deep-cut-Res
+ ident pezel und schließt die Nacht bis 4 Uhr mit „früh-winterlicher 
+ Hypnose“. Eintritt frei\; die Reihe setzt auf Consent und null Toleran
+ z gegenüber Diskriminierung.\n\nhttps://rave.wien/e/2026-12-10-deep-cut
+ -22
+URL:https://rave.wien/e/2026-12-10-deep-cut-22
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-vvax-vinyl-only-techno-1-year-anniversary@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T233000

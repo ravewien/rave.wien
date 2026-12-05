@@ -26,64 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-03-15-years-restless-album-release-party@rave.wien
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Vienna:20261203T200000
-DTEND;TZID=Europe/Vienna:20261204T020000
-SUMMARY:15 Years Restless – Album Release Party
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Little Beat More\, Chrisfader\, Testa\, D.b.h\nVeranstalter: 
- Restless\nEintritt: 5 € (nur Abendkasse)\n\nRESTLESS feiert 15 Jahre g
- emeinsames Musikmachen und die Veröffentlichung des fünften Albums „
- V“ mit einer Reihe von Partys\; diese findet auf dem FLUCC Deck statt.
-  Angekündigt ist eine Nacht mit Beats\, Cuts und Global Grooves. An den
-  Decks stehen Little Beat More\, Chrisfader\, Testa und d.b.h\, dazu kom
- men ungenannte Special Guests und Freund:innen aus 15 Jahren. Es gibt ei
- nen limitierten Vinyl- und Merch-Verkauf. Eintritt 5 €\, nur Abendkass
- e.\n\nhttps://rave.wien/e/2026-12-03-15-years-restless-album-release-par
- ty
-URL:https://rave.wien/e/2026-12-03-15-years-restless-album-release-party
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-donnerstag-nacht@rave.wien
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Vienna:20261203T230000
-DTEND;TZID=Europe/Vienna:20261204T060000
-SUMMARY:Donnerstag Nacht
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:OMIZS\, Coco Love\, Rope\nEintritt: 10–15 € / Studierende
-  0–5 €\n\nDonnerstag Nacht im SASS Music Club von 23 bis 6 Uhr – l
- aut SASS „ein Wiener Herz\, ein Pariser Sonnenstrahl und ein Belgrader
-  Kraftpaket“. OMIZS aus Paris ist seit über sechs Jahren in Clubs und
-  auf Festivals von Ibiza über London bis Los Angeles unterwegs\, hat di
- e OMIZS-Party erfunden\, ist künstlerischer Leiter des Pariser Clubs Pa
- mela und hat 2025 das Solum mit 1.500 Leuten ausverkauft. Die Wienerin C
- oco Love spielt nach dem Motto „Music for the dancers“ und ist auch 
- als Veranstalterin aktiv. Rope legt seit 2016 auf\, hat in Belgrad die C
- rew KRШ mitgegründet und spielt dort u. a. im Drugstore\, Para und Kar
- makoma. Eintritt regulär 10–15 € inklusive Willkommensgetränk\, St
- udierende 0–5 €. Alle SASS-Veranstaltungen werden von einem Awarenes
- s-Team begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nh
- ttps://rave.wien/e/2026-12-03-donnerstag-nacht
-URL:https://rave.wien/e/2026-12-03-donnerstag-nacht
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-fifi-rave@rave.wien
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Vienna:20261203T233000
-DTEND;TZID=Europe/Vienna:20261204T050000
-SUMMARY:FIFI RAVE
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:ARX\, Adam19\, Dunik\, Michkx\nVeranstalter: Fifi\nEintritt f
- rei\n\nFIFI RAVE kehrt für eine weitere Hardgroove-Nacht in den Kramlad
- en zurück („Hardgroove All Night“). Laut Timetable eröffnet ARX um
-  00:00\, ab 01:30 spielt Adam19\, ab 03:00 folgen Dunik und Michkx back 
- to back. Einlass ab 23:30\, Ende 05:00\, Eintritt frei\, ab 18\; RA tagg
- t Techno und Minimal Techno.\n\nhttps://rave.wien/e/2026-12-03-fifi-rave
-URL:https://rave.wien/e/2026-12-03-fifi-rave
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-coffee-rave-krampus-special@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T170000
@@ -722,13 +664,14 @@ DTEND;TZID=Europe/Vienna:20261206T060000
 SUMMARY:Anna Ullrich pres. Achterbahn w/ ANDATA
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
 DESCRIPTION:ANDATA\, Anna Ullrich\, DJ Wolle\, Dimitrios\nVeranstalter: A
- chterbahn\nEintritt: 15 €\n\nNeue Ausgabe von Achterbahn\, der Trance-
-  und Techno-Reihe der Wiener DJ Anna Ullrich im PRST (Club Praterstraße
- ). Als Gast ist ANDATA angekündigt\, dazu spielen Gastgeberin Anna Ullr
- ich\, DJ Wolle und Dimitrios. Beginn 23:00\; Preis\, Ende und Flyer sind
-  noch nicht veröffentlicht – die Ticketseite des PRST war beim Abruf 
- nicht lesbar.\n\nhttps://rave.wien/e/2026-12-05-anna-ullrich-pres-achter
- bahn-w-andata
+ chterbahn\nEintritt: ab 18 € (VVK)\n\nNeue Ausgabe von Achterbahn\, de
+ r Trance- und Techno-Reihe der Wiener DJ Anna Ullrich im PRST (Club Prat
+ erstraße). Als Gast ist ANDATA angekündigt\, dazu spielen Gastgeberin 
+ Anna Ullrich\, DJ Wolle und Dimitrios. Beginn 23:00\; im Ticketshop des 
+ PRST sind Tickets aktuell ab 18 € erhältlich (die günstigere Stufe u
+ m 15 € ist vergriffen). Ende und Flyer sind noch nicht veröffentlicht
+ .\n\nhttps://rave.wien/e/2026-12-05-anna-ullrich-pres-achterbahn-w-andat
+ a
 URL:https://rave.wien/e/2026-12-05-anna-ullrich-pres-achterbahn-w-andata
 END:VEVENT
 BEGIN:VEVENT
@@ -854,21 +797,21 @@ SUMMARY:Feuchte Träume – Roses & Thorns
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Mainfloor: MoBama\, NHDT\, Piz Nadjini\, Replicah\nKitchen: B
  luest\, Frau Hofmann\, Karolina\, Miklei\nVeranstalter: Feuchte Träume\
- nEintritt: 44\,64–47\,46 € / Member 35\,71 €\n\nZwölfte Ausgabe (
- FT 12) der sexpositiven Partyreihe Feuchte Träume\, die elektronische M
- usik mit feministischer\, antirassistischer Clubkultur verbindet – die
- smal unter dem Motto „Roses & Thorns“ rund um Lust und Schmerz\, Sch
- önheit und Wildheit\, Kontrolle geben und nehmen. Am Mainfloor der Grel
- le Forelle spielen MoBama\, NHDT\, Piz Nadjini und Replicah\, in der Kit
- chen Bluest\, Frau Hofmann\, Karolina und Miklei (Lineup laut Grelle For
- elle). 21:00–06:00\, in der Nacht vor dem Feiertag. Einlass nur mit an
- genommener Online-Bewerbung und personalisiertem Vorverkaufsticket\, kei
- ne Abendkassa\; Early Bird und Phase 1 sind ausverkauft\, aktuell Phase 
- 2 um 44\,64 €\, Final Release 47\,46 €\, Mitglieder 35\,71 €. Dres
- scode: kreativer Ausdruck der eigenen Identität oder Sexualität\, kein
- e Alltagskleidung\; Handykameras werden abgeklebt\, ein Awareness-Team i
- st vor Ort und es gilt Consent first.\n\nhttps://rave.wien/e/2026-12-07-
- feuchte-traume-roses-thorns
+ nEintritt: 47\,46 € (Final Release) / Member 35\,71 €\n\nZwölfte Au
+ sgabe (FT 12) der sexpositiven Partyreihe Feuchte Träume\, die elektron
+ ische Musik mit feministischer\, antirassistischer Clubkultur verbindet 
+ – diesmal unter dem Motto „Roses & Thorns“ rund um Lust und Schmer
+ z\, Schönheit und Wildheit\, Kontrolle geben und nehmen. Am Mainfloor d
+ er Grelle Forelle spielen MoBama\, NHDT\, Piz Nadjini und Replicah\, in 
+ der Kitchen Bluest\, Frau Hofmann\, Karolina und Miklei (Lineup laut Gre
+ lle Forelle). 21:00–06:00\, in der Nacht vor dem Feiertag. Einlass nur
+  mit angenommener Online-Bewerbung und personalisiertem Vorverkaufsticke
+ t\, keine Abendkassa\; Early Bird\, Phase 1 und Phase 2 sind ausverkauft
+ \, erhältlich ist nur noch der Final Release um 47\,46 €\, Mitglieder
+  35\,71 €. Dresscode: kreativer Ausdruck der eigenen Identität oder S
+ exualität\, keine Alltagskleidung\; Handykameras werden abgeklebt\, ein
+  Awareness-Team ist vor Ort und es gilt Consent first.\n\nhttps://rave.w
+ ien/e/2026-12-07-feuchte-traume-roses-thorns
 URL:https://rave.wien/e/2026-12-07-feuchte-traume-roses-thorns
 END:VEVENT
 BEGIN:VEVENT
@@ -1199,6 +1142,28 @@ DESCRIPTION:Mike Momburg\, Domenik Deckert\n\n„Klang“ im Club Praters
  nde sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-10-k
  lang-with-909-racing-team
 URL:https://rave.wien/e/2026-12-10-klang-with-909-racing-team
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-deep-cut-22@rave.wien
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Vienna:20261210T235900
+DTEND;TZID=Europe/Vienna:20261211T040000
+SUMMARY:deep cut 22
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Tatjana Sünder\, pezel\nVeranstalter: deep cut\nEintritt fre
+ i\n\n22. Ausgabe von deep cut\, der Wiener Reihe für hypnotischen und D
+ eep Techno\, diesmal im Kramladen. Gast ist Tatjana alias Xnone108 bzw. 
+ SNDR_Xone\, die seit über 20 Jahren auflegt – u. a. im Berliner Treso
+ r und Sisyphos\, beim Feel Festival sowie im FLUCC und Flex – und mit 
+ ihrem Projekt „techNOage“ seit 2023 zeigt\, wie inklusive Clubkultur
+  aussehen kann\; angekündigt ist eine Geschichte aus „smooth industri
+ alism“ und wilden\, treibenden Drops. Ab 2 Uhr übernimmt deep-cut-Res
+ ident pezel und schließt die Nacht bis 4 Uhr mit „früh-winterlicher 
+ Hypnose“. Eintritt frei\; die Reihe setzt auf Consent und null Toleran
+ z gegenüber Diskriminierung.\n\nhttps://rave.wien/e/2026-12-10-deep-cut
+ -22
+URL:https://rave.wien/e/2026-12-10-deep-cut-22
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-11-forbidden-frequency-am-wurstelstand@rave.wien
@@ -1955,12 +1920,15 @@ DTSTART;TZID=Europe/Vienna:20261218T230000
 DTEND;TZID=Europe/Vienna:20261219T060000
 SUMMARY:RITUAL x YN w/ Chris Liebing
 LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Chris Liebing\nVeranstalter: YN Collective\, Ritual\nEintritt
- : VVK 16 €\n\nDie Reihen RITUAL und YN holen Chris Liebing in den Club
-  Exil in Vösendorf. Beginn 23:00\, Vorverkauf 16 € über den Ticketsh
- op des Exil. Ein weiteres Lineup ist laut Programm der Location noch nic
- ht genannt.\n\nhttps://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebin
- g
+DESCRIPTION:Mainfloor – Big Hall: Chris Liebing\, Sutter Cane\nMaschine
+ nraum: YN Collective\nVeranstalter: YN Collective\, Ritual\nEintritt: VV
+ K 16 €\n\nDie Reihen RITUAL und YN holen Chris Liebing in den Club Exi
+ l in Vösendorf – zwei Floors „pure techno“ mit strikter No-Phone-
+ Policy. Im Mainfloor (Big Hall) spielt Chris Liebing\, der deutsche Tech
+ no-Pionier und Gründer des Labels CLR\, ein Extended Set\; das Warm-up 
+ übernimmt Sutter Cane. Den Maschinenraum bespielt das Wiener YN Collect
+ ive. Beginn 23:00\, Vorverkauf über den Ticketshop des Exil.\n\nhttps:/
+ /rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
 URL:https://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
 END:VEVENT
 BEGIN:VEVENT
@@ -1970,20 +1938,20 @@ DTSTART;TZID=Europe/Vienna:20261218T230000
 DTEND;TZID=Europe/Vienna:20261219T040000
 SUMMARY:PRST invites The Trip
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:The Trip\nEintritt: Early Bird 12 €\n\nDie PRST holt im Rah
- men ihrer Reihe „PRST invites“ The Trip in den Club in der Praterstr
- aße\; The Trip war bereits im Februar 2026 Gast einer gleichnamigen Nac
- ht. Beginn ist um 23 Uhr. Im PRST-Ticketshop sind bisher nur Early-Bird-
- Tickets zu 12 € erhältlich\; weitere Acts\, Ende und Beschreibung sin
- d noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst-inv
- ites-the-trip
+DESCRIPTION:The Trip\nEintritt: ab 15 € (Early Bird 12 € vergriffen)\
+ n\nDie PRST holt im Rahmen ihrer Reihe „PRST invites“ The Trip in de
+ n Club in der Praterstraße\; The Trip war bereits im Februar 2026 Gast 
+ einer gleichnamigen Nacht. Beginn ist um 23 Uhr. Im PRST-Ticketshop gibt
+  es Tickets inzwischen ab 15 €\, die Early-Bird-Tickets zu 12 € sind
+  vergriffen\; weitere Acts\, Ende und Beschreibung sind noch nicht verö
+ ffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst-invites-the-trip
 URL:https://rave.wien/e/2026-12-18-prst-invites-the-trip
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-december-transmission@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T040000
+DTEND;TZID=Europe/Vienna:20261219T060000
 SUMMARY:December-Transmission
 LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
 DESCRIPTION:Eintritt: 8–12 € / Stage-Ticket 49 €\n\nMonatliche „T
@@ -2250,6 +2218,24 @@ DESCRIPTION:AC13\, Pythius\, Demased\, Splinta\, Concept One\, Mina\, Sch
  Abendkassa und im Vorverkauf über ticket.io\; einen Preis nennt das Fle
  x noch nicht.\n\nhttps://rave.wien/e/2026-12-19-switch
 URL:https://rave.wien/e/2026-12-19-switch
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-red-groove-social-club-presents-christmas-homecom@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:Red Groove Social Club presents: Christmas Homecoming
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:RED GROOVE SYSTEM\, It’s George\, Techno Ganoven\nVeranstal
+ ter: Red Groove Social Club\n\nWeihnachtsausgabe der Reihe Red Groove So
+ cial Club im PRST (Club Praterstraße) als „Christmas Homecoming“: Z
+ urück hinter den Decks sind die Red-Groove-Residents – das Red Groove
+  System\, It’s George und Techno Ganoven –\, die für House und Disc
+ o stehen. Beginn 23:00\; Preis\, Ende und Flyer sind noch nicht veröffe
+ ntlicht.\n\nhttps://rave.wien/e/2026-12-19-red-groove-social-club-presen
+ ts-christmas-homecom
+URL:https://rave.wien/e/2026-12-19-red-groove-social-club-presents-christ
+ mas-homecom
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-drumworks-presents-geostatic@rave.wien
@@ -2879,6 +2865,21 @@ DESCRIPTION:Wolfram\nEintritt: ab 12 €\n\nDisco-Nacht „Disco Ball“
  ectro steht. Tickets gibt es ab 12 € im PRST-Ticketshop.\n\nhttps://ra
  ve.wien/e/2027-01-22-disco-ball-w-wolfram
 URL:https://rave.wien/e/2027-01-22-disco-ball-w-wolfram
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T233000
+DTEND;TZID=Europe/Vienna:20270124T043000
+SUMMARY:Tanzinstanz – RAW Edition
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:NooK\, TONKS\nVeranstalter: Klanggerecht\n\n„RAW Edition“
+  der Reihe Tanzinstanz des Wiener Kollektivs Klanggerecht\, das sonst Ab
+ ende zwischen Tech House\, Minimal\, Progressive House und Hardgroove ve
+ ranstaltet – diesmal im Club Lucia. Angekündigt sind NooK und TONKS. 
+ Beginn 23:30\; Preis\, Ende und Flyer sind noch nicht veröffentlicht.\n
+ \nhttps://rave.wien/e/2027-01-23-tanzinstanz-raw-edition
+URL:https://rave.wien/e/2027-01-23-tanzinstanz-raw-edition
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-between-us-x-emdb@rave.wien
@@ -29364,5 +29365,63 @@ DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am
  ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
  12-02-rave-am-mittwoch
 URL:https://rave.wien/e/2026-12-02-rave-am-mittwoch
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-15-years-restless-album-release-party@rave.wien
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Vienna:20261203T200000
+DTEND;TZID=Europe/Vienna:20261204T020000
+SUMMARY:15 Years Restless – Album Release Party
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Little Beat More\, Chrisfader\, Testa\, D.b.h\nVeranstalter: 
+ Restless\nEintritt: 5 € (nur Abendkasse)\n\nRESTLESS feiert 15 Jahre g
+ emeinsames Musikmachen und die Veröffentlichung des fünften Albums „
+ V“ mit einer Reihe von Partys\; diese findet auf dem FLUCC Deck statt.
+  Angekündigt ist eine Nacht mit Beats\, Cuts und Global Grooves. An den
+  Decks stehen Little Beat More\, Chrisfader\, Testa und d.b.h\, dazu kom
+ men ungenannte Special Guests und Freund:innen aus 15 Jahren. Es gibt ei
+ nen limitierten Vinyl- und Merch-Verkauf. Eintritt 5 €\, nur Abendkass
+ e.\n\nhttps://rave.wien/e/2026-12-03-15-years-restless-album-release-par
+ ty
+URL:https://rave.wien/e/2026-12-03-15-years-restless-album-release-party
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-donnerstag-nacht@rave.wien
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Vienna:20261203T230000
+DTEND;TZID=Europe/Vienna:20261204T060000
+SUMMARY:Donnerstag Nacht
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:OMIZS\, Coco Love\, Rope\nEintritt: 10–15 € / Studierende
+  0–5 €\n\nDonnerstag Nacht im SASS Music Club von 23 bis 6 Uhr – l
+ aut SASS „ein Wiener Herz\, ein Pariser Sonnenstrahl und ein Belgrader
+  Kraftpaket“. OMIZS aus Paris ist seit über sechs Jahren in Clubs und
+  auf Festivals von Ibiza über London bis Los Angeles unterwegs\, hat di
+ e OMIZS-Party erfunden\, ist künstlerischer Leiter des Pariser Clubs Pa
+ mela und hat 2025 das Solum mit 1.500 Leuten ausverkauft. Die Wienerin C
+ oco Love spielt nach dem Motto „Music for the dancers“ und ist auch 
+ als Veranstalterin aktiv. Rope legt seit 2016 auf\, hat in Belgrad die C
+ rew KRШ mitgegründet und spielt dort u. a. im Drugstore\, Para und Kar
+ makoma. Eintritt regulär 10–15 € inklusive Willkommensgetränk\, St
+ udierende 0–5 €. Alle SASS-Veranstaltungen werden von einem Awarenes
+ s-Team begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nh
+ ttps://rave.wien/e/2026-12-03-donnerstag-nacht
+URL:https://rave.wien/e/2026-12-03-donnerstag-nacht
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-fifi-rave@rave.wien
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Vienna:20261203T233000
+DTEND;TZID=Europe/Vienna:20261204T050000
+SUMMARY:FIFI RAVE
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:ARX\, Adam19\, Dunik\, Michkx\nVeranstalter: Fifi\nEintritt f
+ rei\n\nFIFI RAVE kehrt für eine weitere Hardgroove-Nacht in den Kramlad
+ en zurück („Hardgroove All Night“). Laut Timetable eröffnet ARX um
+  00:00\, ab 01:30 spielt Adam19\, ab 03:00 folgen Dunik und Michkx back 
+ to back. Einlass ab 23:30\, Ende 05:00\, Eintritt frei\, ab 18\; RA tagg
+ t Techno und Minimal Techno.\n\nhttps://rave.wien/e/2026-12-03-fifi-rave
+URL:https://rave.wien/e/2026-12-03-fifi-rave
 END:VEVENT
 END:VCALENDAR

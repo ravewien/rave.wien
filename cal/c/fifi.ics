@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-03-fifi-rave@rave.wien
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Vienna:20261203T233000
-DTEND;TZID=Europe/Vienna:20261204T050000
-SUMMARY:FIFI RAVE
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:ARX\, Adam19\, Dunik\, Michkx\nVeranstalter: Fifi\nEintritt f
- rei\n\nFIFI RAVE kehrt für eine weitere Hardgroove-Nacht in den Kramlad
- en zurück („Hardgroove All Night“). Laut Timetable eröffnet ARX um
-  00:00\, ab 01:30 spielt Adam19\, ab 03:00 folgen Dunik und Michkx back 
- to back. Einlass ab 23:30\, Ende 05:00\, Eintritt frei\, ab 18\; RA tagg
- t Techno und Minimal Techno.\n\nhttps://rave.wien/e/2026-12-03-fifi-rave
-URL:https://rave.wien/e/2026-12-03-fifi-rave
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-25-rave-am-mittwoch-special@rave.wien
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Vienna:20261225T230000
@@ -123,5 +107,21 @@ DESCRIPTION:Scheibenwischer\, GØVI\, Adam19\, Farbod\, Rui de Janeiro\,
  5 €\; ab 18. In der Wanne ist eine Awareness-Person vor Ort.\n\nhttps:
  //rave.wien/e/2026-11-14-fifi-x-schrodinger-s-groove
 URL:https://rave.wien/e/2026-11-14-fifi-x-schrodinger-s-groove
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-fifi-rave@rave.wien
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Vienna:20261203T233000
+DTEND;TZID=Europe/Vienna:20261204T050000
+SUMMARY:FIFI RAVE
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:ARX\, Adam19\, Dunik\, Michkx\nVeranstalter: Fifi\nEintritt f
+ rei\n\nFIFI RAVE kehrt für eine weitere Hardgroove-Nacht in den Kramlad
+ en zurück („Hardgroove All Night“). Laut Timetable eröffnet ARX um
+  00:00\, ab 01:30 spielt Adam19\, ab 03:00 folgen Dunik und Michkx back 
+ to back. Einlass ab 23:30\, Ende 05:00\, Eintritt frei\, ab 18\; RA tagg
+ t Techno und Minimal Techno.\n\nhttps://rave.wien/e/2026-12-03-fifi-rave
+URL:https://rave.wien/e/2026-12-03-fifi-rave
 END:VEVENT
 END:VCALENDAR

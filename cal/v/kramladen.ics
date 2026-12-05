@@ -26,20 +26,26 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-03-fifi-rave@rave.wien
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Vienna:20261203T233000
-DTEND;TZID=Europe/Vienna:20261204T050000
-SUMMARY:FIFI RAVE
+UID:2026-12-10-deep-cut-22@rave.wien
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Vienna:20261210T235900
+DTEND;TZID=Europe/Vienna:20261211T040000
+SUMMARY:deep cut 22
 LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
  ien
-DESCRIPTION:ARX\, Adam19\, Dunik\, Michkx\nVeranstalter: Fifi\nEintritt f
- rei\n\nFIFI RAVE kehrt für eine weitere Hardgroove-Nacht in den Kramlad
- en zurück („Hardgroove All Night“). Laut Timetable eröffnet ARX um
-  00:00\, ab 01:30 spielt Adam19\, ab 03:00 folgen Dunik und Michkx back 
- to back. Einlass ab 23:30\, Ende 05:00\, Eintritt frei\, ab 18\; RA tagg
- t Techno und Minimal Techno.\n\nhttps://rave.wien/e/2026-12-03-fifi-rave
-URL:https://rave.wien/e/2026-12-03-fifi-rave
+DESCRIPTION:Tatjana Sünder\, pezel\nVeranstalter: deep cut\nEintritt fre
+ i\n\n22. Ausgabe von deep cut\, der Wiener Reihe für hypnotischen und D
+ eep Techno\, diesmal im Kramladen. Gast ist Tatjana alias Xnone108 bzw. 
+ SNDR_Xone\, die seit über 20 Jahren auflegt – u. a. im Berliner Treso
+ r und Sisyphos\, beim Feel Festival sowie im FLUCC und Flex – und mit 
+ ihrem Projekt „techNOage“ seit 2023 zeigt\, wie inklusive Clubkultur
+  aussehen kann\; angekündigt ist eine Geschichte aus „smooth industri
+ alism“ und wilden\, treibenden Drops. Ab 2 Uhr übernimmt deep-cut-Res
+ ident pezel und schließt die Nacht bis 4 Uhr mit „früh-winterlicher 
+ Hypnose“. Eintritt frei\; die Reihe setzt auf Consent und null Toleran
+ z gegenüber Diskriminierung.\n\nhttps://rave.wien/e/2026-12-10-deep-cut
+ -22
+URL:https://rave.wien/e/2026-12-10-deep-cut-22
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-acidic-juice-x-notyourordinary-live@rave.wien
@@ -2294,5 +2300,21 @@ DESCRIPTION:Leen Tilt\, MORASS\, DYMINIX\, DJ Ecoton\nVeranstalter: Xperi
  infos sind nicht angegeben.\n\nhttps://rave.wien/e/2026-11-28-xperiment-
  nights
 URL:https://rave.wien/e/2026-11-28-xperiment-nights
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-fifi-rave@rave.wien
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Vienna:20261203T233000
+DTEND;TZID=Europe/Vienna:20261204T050000
+SUMMARY:FIFI RAVE
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:ARX\, Adam19\, Dunik\, Michkx\nVeranstalter: Fifi\nEintritt f
+ rei\n\nFIFI RAVE kehrt für eine weitere Hardgroove-Nacht in den Kramlad
+ en zurück („Hardgroove All Night“). Laut Timetable eröffnet ARX um
+  00:00\, ab 01:30 spielt Adam19\, ab 03:00 folgen Dunik und Michkx back 
+ to back. Einlass ab 23:30\, Ende 05:00\, Eintritt frei\, ab 18\; RA tagg
+ t Techno und Minimal Techno.\n\nhttps://rave.wien/e/2026-12-03-fifi-rave
+URL:https://rave.wien/e/2026-12-03-fifi-rave
 END:VEVENT
 END:VCALENDAR

@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-03-15-years-restless-album-release-party@rave.wien
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Vienna:20261203T200000
-DTEND;TZID=Europe/Vienna:20261204T020000
-SUMMARY:15 Years Restless – Album Release Party
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Little Beat More\, Chrisfader\, Testa\, D.b.h\nVeranstalter: 
- Restless\nEintritt: 5 € (nur Abendkasse)\n\nRESTLESS feiert 15 Jahre g
- emeinsames Musikmachen und die Veröffentlichung des fünften Albums „
- V“ mit einer Reihe von Partys\; diese findet auf dem FLUCC Deck statt.
-  Angekündigt ist eine Nacht mit Beats\, Cuts und Global Grooves. An den
-  Decks stehen Little Beat More\, Chrisfader\, Testa und d.b.h\, dazu kom
- men ungenannte Special Guests und Freund:innen aus 15 Jahren. Es gibt ei
- nen limitierten Vinyl- und Merch-Verkauf. Eintritt 5 €\, nur Abendkass
- e.\n\nhttps://rave.wien/e/2026-12-03-15-years-restless-album-release-par
- ty
-URL:https://rave.wien/e/2026-12-03-15-years-restless-album-release-party
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-booster-club@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T230000
@@ -4018,5 +3999,24 @@ DESCRIPTION:Tonic Walter\nEintritt: VVK ab 31\,40 €\n\nDas Duo Tonic Wa
  d Preis sind noch nicht bekannt.\n\nhttps://rave.wien/e/2026-12-02-tonic
  -walter-ii-tour-2026
 URL:https://rave.wien/e/2026-12-02-tonic-walter-ii-tour-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-03-15-years-restless-album-release-party@rave.wien
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Vienna:20261203T200000
+DTEND;TZID=Europe/Vienna:20261204T020000
+SUMMARY:15 Years Restless – Album Release Party
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Little Beat More\, Chrisfader\, Testa\, D.b.h\nVeranstalter: 
+ Restless\nEintritt: 5 € (nur Abendkasse)\n\nRESTLESS feiert 15 Jahre g
+ emeinsames Musikmachen und die Veröffentlichung des fünften Albums „
+ V“ mit einer Reihe von Partys\; diese findet auf dem FLUCC Deck statt.
+  Angekündigt ist eine Nacht mit Beats\, Cuts und Global Grooves. An den
+  Decks stehen Little Beat More\, Chrisfader\, Testa und d.b.h\, dazu kom
+ men ungenannte Special Guests und Freund:innen aus 15 Jahren. Es gibt ei
+ nen limitierten Vinyl- und Merch-Verkauf. Eintritt 5 €\, nur Abendkass
+ e.\n\nhttps://rave.wien/e/2026-12-03-15-years-restless-album-release-par
+ ty
+URL:https://rave.wien/e/2026-12-03-15-years-restless-album-release-party
 END:VEVENT
 END:VCALENDAR

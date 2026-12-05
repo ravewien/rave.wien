@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T233000
+DTEND;TZID=Europe/Vienna:20270124T043000
+SUMMARY:Tanzinstanz – RAW Edition
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:NooK\, TONKS\nVeranstalter: Klanggerecht\n\n„RAW Edition“
+  der Reihe Tanzinstanz des Wiener Kollektivs Klanggerecht\, das sonst Ab
+ ende zwischen Tech House\, Minimal\, Progressive House und Hardgroove ve
+ ranstaltet – diesmal im Club Lucia. Angekündigt sind NooK und TONKS. 
+ Beginn 23:30\; Preis\, Ende und Flyer sind noch nicht veröffentlicht.\n
+ \nhttps://rave.wien/e/2027-01-23-tanzinstanz-raw-edition
+URL:https://rave.wien/e/2027-01-23-tanzinstanz-raw-edition
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-20-kollektiv-klanggerecht-presents-tanzinstanz-raw-e@rave.wien
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Vienna:20261120T220000
