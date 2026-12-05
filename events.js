@@ -26434,7 +26434,8 @@ const AR={
    "https://ra.co/dj/itsgeorge!"
   ],
   "infoChk": "2026-11-03",
-  "act": 1
+  "act": 1,
+  "spChk": "2026-12-05"
  },
  "Techno Ganoven": {
   "alias": [
@@ -26463,7 +26464,8 @@ const AR={
    "https://ra.co/dj/technoganoven",
    "https://traumschallplatten.de/traum/v296.html"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-05"
  },
  "Kl:Ra": {
   "infoChk": "2026-11-03",
