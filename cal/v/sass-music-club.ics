@@ -171,13 +171,13 @@ DTSTART;TZID=Europe/Vienna:20261213T060000
 DTEND;TZID=Europe/Vienna:20261213T110000
 SUMMARY:Morgengymnastik × Entrance
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:entrance\nVeranstalter: Morgengymnastik\, Entrance\nEintritt:
-  15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\,
-  wird von 6 bis 11 Uhr von den DJs des Wiener Kollektivs Entrance übern
- ommen. Eine nähere Beschreibung ist noch nicht veröffentlicht. Eintrit
- t 15 €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begl
- eitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nhttps://rave
- .wien/e/2026-12-13-morgengymnastik-entrance
+DESCRIPTION:Veranstalter: Morgengymnastik\, Entrance\nEintritt: 15 €\n\
+ nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\, wird von 
+ 6 bis 11 Uhr von den DJs des Wiener Kollektivs Entrance übernommen. Ein
+ e nähere Beschreibung ist noch nicht veröffentlicht. Eintritt 15 €. 
+ Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Ei
+ nlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nhttps://rave.wien/e/20
+ 26-12-13-morgengymnastik-entrance
 URL:https://rave.wien/e/2026-12-13-morgengymnastik-entrance
 END:VEVENT
 BEGIN:VEVENT
@@ -254,14 +254,14 @@ DTSTART;TZID=Europe/Vienna:20261224T230000
 DTEND;TZID=Europe/Vienna:20261225T060000
 SUMMARY:Donnerstag Nacht – Ho Ho Housetiere
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Housetiere\, Reinhard Zach\nVeranstalter: Housetiere\nEintrit
- t: 10–15 € / Studierende 0–5 €\n\nHeiligabend im SASS Music Club
- : Die Donnerstag Nacht wird zu „Ho Ho Housetiere“ – laut Club wird
-  der Heilige Abend „housy“. Es spielen Housetiere und Reinhard Zach\
- , von 23 bis 6 Uhr. Eintritt regulär 10–15 € inklusive Willkommensg
- etränk\, Studierende 0–5 €. Alle SASS-Veranstaltungen werden von ei
- nem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/202
- 6-12-24-donnerstag-nacht-ho-ho-housetiere
+DESCRIPTION:Reinhard Zach\nVeranstalter: Housetiere\nEintritt: 10–15 
+ € / Studierende 0–5 €\n\nHeiligabend im SASS Music Club: Die Donne
+ rstag Nacht wird zu „Ho Ho Housetiere“ – laut Club wird der Heilig
+ e Abend „housy“. Es spielen Housetiere und Reinhard Zach\, von 23 bi
+ s 6 Uhr. Eintritt regulär 10–15 € inklusive Willkommensgetränk\, S
+ tudierende 0–5 €. Alle SASS-Veranstaltungen werden von einem Awarene
+ ss-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026-12-24-don
+ nerstag-nacht-ho-ho-housetiere
 URL:https://rave.wien/e/2026-12-24-donnerstag-nacht-ho-ho-housetiere
 END:VEVENT
 BEGIN:VEVENT
