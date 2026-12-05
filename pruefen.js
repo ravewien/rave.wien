@@ -1171,5 +1171,40 @@ window.PRUEF=[
     "links.sc": "https://soundcloud.com/demasedat"
    }
   }
+ },
+ {
+  "id": "genre-genres-fehlen-yolo-taxi-with-candela-vaito-layla-jawhara-12-12-2026",
+  "ts": "2026-12-05",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres fehlen: Yolo Taxi with Candela & Vaito & Layla Jawhara (12.12.2026)",
+  "text": "Weder Techno Airlines noch Websuche nennen Genres für diese Funkhaus-Nacht; auch die Reihe Yolo Taxi hat kein Genre-Profil (CG). Bitte Genres ergänzen, falls bekannt.",
+  "links": [
+   "https://www.technoairlines.com/event/yolo-taxi-with-candela-vaito-layla-jawhara-funkhaus-wien-2026-12-12"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-genres-fehlen-ashida-park-x-underworld-nye-2027-31-12-2026",
+  "ts": "2026-12-05",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres fehlen: Ashida Park x Underworld NYE 2027 (31.12.2026)",
+  "text": "Silvesternacht im Opera Club; Quellen (Techno Airlines, Websuche) nennen weder Lineup noch Genres. Bitte Genres ergänzen, falls bekannt.",
+  "links": [],
+  "karten": []
+ },
+ {
+  "id": "hinweis-05-12-2026-club-camp-schikaneder-nicht-eingetragen",
+  "ts": "2026-12-05",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "05.12.2026 CLUB CAMP (Schikaneder) – nicht eingetragen",
+  "text": "Techno Airlines führt „CLUB CAMP“ im Schikaneder Future Cinema (Sa 05.12., 22:00, RA-Event 2600595), aber ohne Lineup oder Genre; FALTER listet „Club Camp“ nur als Party ohne Details. Nicht eingetragen, da elektronischer Bezug unklar.",
+  "links": [
+   "https://www.technoairlines.com/event/club-camp-schikaneder-future-cinema-2026-12-05",
+   "https://www.falter.at/event/1087280/club-camp"
+  ],
+  "karten": []
  }
 ];
