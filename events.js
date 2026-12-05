@@ -2784,7 +2784,10 @@ const CI={
   "ig": "https://www.instagram.com/littlebeatmore/",
   "sc": "https://soundcloud.com/littlebeatmore",
   "logo": "https://f4.bcbits.com/img/0022677354_10.jpg",
-  "lt": "https://linktr.ee/littlebeatmore"
+  "lt": "https://linktr.ee/littlebeatmore",
+  "links": {
+   "mc": "https://www.mixcloud.com/littlebeatmore/"
+  }
  },
  "created-on-earth": {
   "infoChk": "2026-11-15",
@@ -4718,7 +4721,8 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
   "ig": "https://www.instagram.com/redivideredivider/",
-  "logo": "https://rave.wien/logos/ig/redivideredivider.jpg"
+  "logo": "https://rave.wien/logos/ig/redivideredivider.jpg",
+  "sc": "https://soundcloud.com/redividervienna"
  },
  "Park It Here": {
   "de": "Wiener Reihe für UK-Sound: UK Garage, Bassline, Grime und Drum & Bass. Events u. a. im PRST, SASS Music Club und in der Pratersauna.",
@@ -5499,7 +5503,8 @@ const CI={
    "https://ra.co/events/978301"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "nichtVenue": 1
  },
  "[kju:t]": {
   "infoChk": "2026-11-15",
@@ -6644,19 +6649,6 @@ const CI={
    "https://ra.co/events/2136044"
   ]
  },
- "Grelle Forelle": {
-  "from": "Wien",
-  "founded": "2011",
-  "de": "Techno-Club an der Spittelauer Lände in Wien (seit 2011), der auch eigene Clubnächte veranstaltet, etwa im Dezember 2026 das Jubiläum „15YRS Grelle Forelle“.",
-  "en": "Techno club on Spittelauer Lände in Vienna (since 2011) that also hosts its own club nights, such as the '15YRS Grelle Forelle' anniversary in December 2026.",
-  "web": "https://www.grelleforelle.com/",
-  "ig": "https://www.instagram.com/grelle_forelle/",
-  "logo": "https://www.grelleforelle.com/wp-content/uploads/2016/08/cropped-favicon-270x270.png",
-  "infoChk": "2026-11-18",
-  "src": [
-   "https://www.grelleforelle.com/"
-  ]
- },
  "PURRR": {
   "noLogo": "2026-11-18",
   "infoChk": "2026-11-18",
@@ -7052,7 +7044,8 @@ const CI={
   "src": [
    "https://www.eventbrite.com/o/vitality-base-121362412467",
    "https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592"
-  ]
+  ],
+  "eigeneLocation": 1
  }
 };
 const VI={
@@ -13713,7 +13706,8 @@ const AR={
    "https://www.ctm-festival.de/festival-2026/programme/artists/n/nexus",
    "https://jokkoo.bandcamp.com/album/proto-nexus",
    "https://www.artexplora.org/en/festival/performance/jokkoo-collective---dj-set"
-  ]
+  ],
+  "act": 1
  },
  "SAMI": {
   "infoChk": "2026-11-02",
@@ -14288,18 +14282,6 @@ const AR={
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03"
- },
- "Soularium": {
-  "links": {
-   "sc": "https://soundcloud.com/soularium-club"
-  },
-  "src": [
-   "https://soundcloud.com/soularium-club",
-   "https://soundcloud.com/callshopradio/soularium-101124",
-   "https://ra.co/events/1926527"
-  ],
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03"
  },
  "Kasho Chualan": {
   "infoChk": "2026-11-04",
@@ -15119,44 +15101,6 @@ const AR={
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
   "infoChk": "2026-11-03"
- },
- "Café Mondo": {
-  "noImg": "2026-11-03",
-  "links": {
-   "sc": "https://soundcloud.com/cafe-mondo",
-   "ig": "https://www.instagram.com/cafe_mondo_/"
-  },
-  "bio": {
-   "de": "Café Mondo ist eine Wiener Partyreihe bzw. ein DJ-Kollektiv, das Abende u. a. im Funkhaus und im Tagada Club veranstaltet und dazu internationale Gäste einlädt. Im Jänner 2026 feierte Café Mondo sein dreijähriges Bestehen. Mixe von Café Mondo liefen u. a. bei Callshop Radio, Res.Radio und Tropical Thunder.",
-   "en": "Café Mondo is a Vienna party series / DJ collective hosting nights at venues such as Funkhaus and Tagada Club, inviting international guests. In January 2026 Café Mondo celebrated its third anniversary. Café Mondo mixes have aired on Callshop Radio, Res.Radio and Tropical Thunder."
-  },
-  "src": [
-   "https://ra.co/events/2568365",
-   "https://termine.orf.at/fm4/veranstaltung/3-years-caf-mondo-107856",
-   "https://soundcloud.com/cafe-mondo",
-   "https://soundcloud.com/callshopradio/cafe-mondo-190125",
-   "https://soundcloud.com/resradio/sets/cafe-mondo",
-   "https://soundcloud.com/tropicalthundervienna/cafe-mondo",
-   "https://ra.co/promoters/196602",
-   "https://soundcloud.com/callshopradio/cafe-mondo-081224"
-  ],
-  "infoChk": "2026-11-03",
-  "sets": [
-   {
-    "t": "Café Mondo 19.01.25 (Callshop Radio)",
-    "u": "https://soundcloud.com/callshopradio/cafe-mondo-190125"
-   },
-   {
-    "t": "Cafe Mondo 08.12.24 (Callshop Radio)",
-    "u": "https://soundcloud.com/callshopradio/cafe-mondo-081224"
-   }
-  ],
-  "setsChecked": "2026-11-02",
-  "from": {
-   "de": "Wien",
-   "en": "Vienna"
-  },
-  "lt": "https://linktr.ee/cafe.mondo"
  },
  "AudioDevice": {
   "noImg": "2026-11-03",
@@ -16242,7 +16186,8 @@ const AR={
  "Jah Power Sound": {
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "act": 1
  },
  "Kobermann": {
   "img": "https://static.ra.co/images/profiles/kobermann.jpg?dateUpdated=1583343662000",
@@ -16466,29 +16411,6 @@ const AR={
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
   "infoChk": "2026-11-03"
- },
- "Redivider": {
-  "links": {
-   "sc": "https://soundcloud.com/redividervienna",
-   "ig": "https://www.instagram.com/redivideredivider"
-  },
-  "src": [
-   "https://ntry.at/redividerpresvel?l=en",
-   "https://ntry.at/redividerpresDINA?l=es",
-   "https://ntry.at/redividerpresspfdj?l=en",
-   "https://ntry.at/redividerpresbambounou?l=es"
-  ],
-  "noImg": "2026-11-03",
-  "infoChk": "2026-11-03",
-  "setsChecked": "2026-11-02",
-  "from": {
-   "de": "Wien",
-   "en": "Vienna"
-  },
-  "bio": {
-   "de": "Redivider ist eine Wiener Techno-Reihe, veranstaltet vom Kulturverein Atlantis. Unter „Redivider pres.“ holte sie Gäste wie Vel, DINA, SPFDJ und Bambounou, etwa zur „Double Action“ im September 2025 mit Open Air im Porto Pollo und Nacht im PRST.",
-   "en": "Redivider is a Vienna techno series run by Kulturverein Atlantis. Under the \"Redivider pres.\" banner it has brought guests such as Vel, DINA, SPFDJ and Bambounou, for example the \"Double Action\" in September 2025 with an open air at Porto Pollo followed by a night at PRST."
-  }
  },
  "FESH": {
   "noImg": "2026-11-03",
@@ -22484,7 +22406,8 @@ const AR={
  "MEIOSISS": {
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "act": 1
  },
  "MØCK": {
   "infoChk": "2026-11-03",
@@ -26510,7 +26433,8 @@ const AR={
   "src": [
    "https://ra.co/dj/itsgeorge!"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "act": 1
  },
  "Techno Ganoven": {
   "alias": [
@@ -33999,7 +33923,8 @@ const AR={
  "Kaisa Bodega": {
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "act": 1
  },
  "Parham Rostam Abadi": {
   "infoChk": "2026-11-03",
@@ -35259,11 +35184,6 @@ const AR={
    "https://soundcloud.com/juanforteuk/truant-juan005-promo-mix"
   ],
   "infoChk": "2026-11-04"
- },
- "Off The Grid": {
-  "infoChk": "2026-11-04",
-  "noImg": "2026-11-04",
-  "noLinks": "2026-11-04"
  },
  "Mike Vinyl": {
   "img": "https://static.ra.co/images/profiles/mikevinyl.jpg?dateUpdated=1297292548000",
@@ -49703,7 +49623,8 @@ const AR={
    "https://ra.co/events/2523805"
   ],
   "noImg": "2026-11-04",
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "act": 1
  },
  "COIDO": {
   "links": {
@@ -50507,40 +50428,6 @@ const AR={
   },
   "spChk": "2026-11-15"
  },
- "Little Beat More": {
-  "links": {
-   "sc": "https://soundcloud.com/littlebeatmore",
-   "mc": "https://www.mixcloud.com/littlebeatmore/",
-   "ig": "https://www.instagram.com/littlebeatmore/",
-   "bc": "https://littlebeatmore.bandcamp.com"
-  },
-  "from": {
-   "de": "Wien",
-   "en": "Vienna"
-  },
-  "bio": {
-   "de": "Unabhängiges Wiener Plattenlabel, betrieben vom italienischen DJ und Produzenten Woxow – ein Schmelztiegel von Sounds und Einflüssen aus aller Welt (Motto „We Dance We Think“).",
-   "en": "Independent Vienna record label run by Italian DJ/producer Woxow – a melting pot of sounds and influences from around the world (motto 'We Dance We Think')."
-  },
-  "noImg": "2026-11-15",
-  "infoChk": "2026-11-15",
-  "src": [
-   "https://littlebeatmore.bandcamp.com"
-  ],
-  "setsChecked": "2026-11-15",
-  "spChk": "2026-11-15",
-  "sets": [
-   {
-    "t": "Little Beat More #2 on Radio Alhara",
-    "u": "https://soundcloud.com/littlebeatmore/little-beat-more-2-on-radio-alhara"
-   },
-   {
-    "t": "Obolo Music Session #3 - Woxow (Little Beat More)",
-    "u": "https://www.mixcloud.com/littlebeatmore/obolo-music-session-3-woxow-little-beat-more/"
-   }
-  ],
-  "lt": "https://linktr.ee/littlebeatmore"
- },
  "WESH": {
   "noImg": "2026-11-15",
   "noLinks": "2026-11-15",
@@ -50701,18 +50588,6 @@ const AR={
   "infoChk": "2026-11-15",
   "spChk": "2026-11-15"
  },
- "Booster Club": {
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
-  "infoChk": "2026-11-15",
-  "spChk": "2026-11-15"
- },
- "Soundbüglerei": {
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
-  "infoChk": "2026-11-15",
-  "spChk": "2026-11-15"
- },
  "Initiative 21": {
   "noImg": "2026-11-15",
   "noLinks": "2026-11-15",
@@ -50836,11 +50711,6 @@ const AR={
   "infoChk": "2026-11-15",
   "setsChecked": "2026-11-09",
   "spChk": "2026-11-15"
- },
- "Kann&Will": {
-  "infoChk": "2026-11-10",
-  "noImg": "2026-11-10",
-  "noLinks": "2026-11-10"
  },
  "Alex Skorin": {
   "infoChk": "2026-11-10",
@@ -52523,7 +52393,8 @@ const AR={
   "infoChk": "2026-11-12",
   "setsChecked": "2026-11-15",
   "spChk": "2026-11-15",
-  "lt": "https://linktr.ee/acidicjuice"
+  "lt": "https://linktr.ee/acidicjuice",
+  "act": 1
  },
  "NOTYOURORDINARY": {
   "links": {
@@ -52543,7 +52414,8 @@ const AR={
   "infoChk": "2026-11-15",
   "noImg": "2026-11-15",
   "noLinks": "2026-11-12",
-  "spChk": "2026-11-15"
+  "spChk": "2026-11-15",
+  "act": 1
  },
  "Chakabalara": {
   "links": {
@@ -53049,12 +52921,6 @@ const AR={
   "src": [
    "https://ra.co/events/2389882"
   ]
- },
- "Patches": {
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
-  "spChk": "2026-11-15"
  },
  "Luv Affair on Air": {
   "infoChk": "2026-11-15",
@@ -57544,12 +57410,6 @@ const AR={
   "infoChk": "2026-11-26",
   "spChk": "2026-11-26"
  },
- "entrance": {
-  "noImg": "2026-11-26",
-  "noLinks": "2026-11-26",
-  "infoChk": "2026-11-26",
-  "spChk": "2026-11-26"
- },
  "Ben Parker 030": {
   "noImg": "2026-11-26",
   "noLinks": "2026-11-26",
@@ -57865,7 +57725,8 @@ const AR={
   "setsChecked": "2026-11-27",
   "src": [
    "https://ra.co/dj/audio303"
-  ]
+  ],
+  "act": 1
  },
  "Schmorrn": {
   "noImg": "2026-11-27",
@@ -58079,22 +57940,7 @@ const AR={
   "infoChk": "2026-11-28",
   "spChk": "2026-11-28"
  },
- "Tribal Vibes": {
-  "noImg": "2026-11-28",
-  "noLinks": "2026-11-28",
-  "infoChk": "2026-11-28",
-  "spChk": "2026-11-28"
- },
  "Contrast Residents": {
-  "noImg": "2026-11-28",
-  "noLinks": "2026-11-28",
-  "infoChk": "2026-11-28",
-  "spChk": "2026-11-28"
- },
- "Housetiere": {
-  "genres": [
-   "House"
-  ],
   "noImg": "2026-11-28",
   "noLinks": "2026-11-28",
   "infoChk": "2026-11-28",
@@ -58869,7 +58715,7 @@ const RAW=[
 {"d":"2026-12-05","s":"16:00","e":"04:00","title":"Du Tanzt Mich Mal – Winter Open Air: Punsch Rave (Day & Night)","venue":"Club U","coll":["Du Tanzt Mich Mal"],"genres":["Minimal","House","Techno"],"sound":{"de":"Lambda Labs Soundsystem","en":"Lambda Labs sound system","src":"https://www.dutanztmichmal.at/events"},"src":[["dtm","https://www.dutanztmichmal.at/events"]],"chk":"2026-12-05","price":"15 €","io":["Indoor","Outdoor"],"flyer":"https://static.wixstatic.com/media/851965_779666af4d6d46449a245e9212a3d96e~mv2.jpeg","na":["floors","lineup","tickets"],"note":{"de":"Day & Night-Ausgabe der Winter-Open-Air-Reihe „Punsch Rave“ von Du Tanzt Mich Mal: ab 16 Uhr Open Air am Karlsplatz, danach drinnen im Club U bis 4 Uhr – zwei Floors mit Minimal, House und Techno auf dem Lambda-Labs-Soundsystem, dazu Punsch, Glühwein und Tacos von Tacos Hermanos. Lineup noch nicht veröffentlicht.","en":"Day & night edition of Du Tanzt Mich Mal's 'Punsch Rave' winter open-air series: open air at Karlsplatz from 4 pm, then indoors at Club U until 4 am – two floors of minimal, house and techno on a Lambda Labs sound system, plus punch, mulled wine and tacos from Tacos Hermanos. Lineup not yet announced."},"srcChk":"2026-12-04"},
 {"d":"2026-12-05","s":"18:00","e":"15:00","title":"HOUSETIERE × VG+ Weekender","venue":"Tagada","coll":["Housetiere","VG+"],"genres":["House"],"floors":[{"f":"","a":["MESROD","PJPJPJ","Julani","Lilosh","Fliize","Duplikate","Hanno","Louk","Krueger"]}],"note":{"de":"Weekender der Wiener Reihen Housetiere und VG+, die gemeinsam den französischen DJ MESROD (Shotgun Imprint) einladen – laut Ankündigung sein Wien-Debüt, er spielt in der Nacht und bei der After. Das Programm läuft über drei Räume: Tagada-Hof 18–22 Uhr, Tagada Club 22–04 Uhr und anschließend die Soulkitchen von 05 bis 15 Uhr am Sonntag. Dazu spielen Duplikate, Hanno, Julani, PJPJPJ, Fliize und Linlokers (Lilosh & Wonkers) sowie Louk und Krueger; Set-Zeiten sind nicht veröffentlicht. Preise wurden bisher nicht angegeben.","en":"Weekender by the Vienna series Housetiere and VG+, who jointly invite French DJ MESROD (Shotgun Imprint) – announced as his Vienna debut, playing both the night and the afterhours. The programme runs across three rooms: Tagada courtyard 18:00–22:00, Tagada Club 22:00–04:00, followed by Soulkitchen from 05:00 to 15:00 on Sunday. Also playing are Duplikate, Hanno, Julani, PJPJPJ, Fliize and Linlokers (Lilosh & Wonkers) plus Louk and Krueger; set times have not been published. Prices have not been announced yet."},"src":[["ra","https://ra.co/events/2567885"],["ft","https://frey-tag.at/kalender/housetiere-x-vg?s=65Q45wDeI"],["ta","https://www.technoairlines.com/event/housetiere-x-vg-weekender-tagada-2026-12-05"]],"chk":"2026-12-05","head":["MESROD"],"srcChk":"2026-12-04","na":["price","flyer"],"tickets":"https://ra.co/events/2567885"},
 {"d":"2026-12-05","s":"18:00","title":"Sonic Grounds Ed. 5","venue":"Funkhaus","floors":[{"f":"","a":["TBA"]}],"tickets":"https://ra.co/events/2580055","note":{"de":"Fünfte Ausgabe von Sonic Grounds im Funkhaus Wien. Laut music austria ist Sonic Grounds ein experimentelles Format aus ortsspezifischen Konzerten, Performances und offenen Studios im Funkhaus, kuratiert von Dror Binder mit Artists aus dem NeverAtHome-Umfeld; jede Ausgabe reagiert auf die Architektur des Gebäudes. Techno Airlines führt den Abend als Club Night ab 19:00 Uhr. Ein Lineup ist noch nicht veröffentlicht – eher Experimental- und Live-Format als klassische Clubnacht.","en":"Fifth edition of Sonic Grounds at Funkhaus Wien. According to music austria, Sonic Grounds is an experimental format of site-specific concerts, performances and open studios at the Funkhaus, curated by Dror Binder with artists from the NeverAtHome circle; each edition responds to the building's architecture. Techno Airlines lists the night as a club night from 19:00. No line-up has been published yet – closer to an experimental live format than a classic club night."},"src":[["ta","https://www.technoairlines.com/event/sonic-grounds-ed-5-funkhaus-wien-2026-12-05"],["ra","https://ra.co/events/2580055"],["mua","https://www.musicaustria.at/veranstaltungen/sonic-grounds-3/"]],"na":["e","price","flyer","lineup"],"chk":"2026-12-05","srcChk":"2026-12-04","genres":["Experimental"],"gAuto":1},
-{"d":"2026-12-05","s":"20:00","e":"07:00","title":"Tribal Vibes meets Exil","venue":"Club Exil","coll":["Tribal Vibes"],"genres":["Psytrance","Trance","Downtempo"],"floors":[{"f":"","a":["Braincell","Boom Shankar","Egorythmia","Arnab","Karam","Psynonima","Tsubi","Tündérke","Alezzaro","Bornvoyage","Caban","Cam Sis","Insano","Entheon","Hamelin","Kayara","Tribal Vibes","Urklang"]}],"price":"19,65–24,75 € (Super Early Bird / Early Bird)","age":"18+","src":[["ra","https://ra.co/events/2560058"],["ex","https://club-exil.at/"],["ex","https://www.club-exil.at/en"],["ta","https://www.technoairlines.com/event/tribal-vibes-meets-exil-club-exil-2026-12-05"],["ta","https://www.technoairlines.com/events/vienna/2026-12"],["gb","https://www.goabase.net/de/party/tribal-vibes-meets-exil/117899"]],"chk":"2026-12-05","tickets":"https://shop.eventjet.at/53c0ad62-32dc-48f4-9305-1708f1f05a00/event/4875f25a-4f08-43cf-acb6-3e4893ce5e20","vok":1,"flyer":"https://dzorzunietucjdmyskzn.supabase.co/storage/v1/object/public/flyers/tribal-vibes-2026-12-05-v1.jpg","note":{"de":"Die Psytrance-Reihe Tribal Vibes ist für eine lange Nacht im Club Exil zu Gast. Von 20:00 bis 07:00 Uhr laufen Psytrance, Trance und Downtempo. Auf dem Lineup stehen unter anderem Braincell, Boom Shankar, Egorythmia, Arnab, Karam, Psynonima, Tsubi, Tündérke und Alezzaro sowie Bornvoyage, Caban, Cam Sis, Insano, Entheon, Hamelin, Kayara, Urklang und die Tribal-Vibes-Crew. Tickets gibt es über Eventjet, die Stufen Super Early Bird und Early Bird kosten 19,65–24,75 €. Einlass ab 18 Jahren.","en":"The psytrance series Tribal Vibes takes over Club Exil for a long night. Psytrance, trance and downtempo run from 20:00 to 07:00. The lineup includes Braincell, Boom Shankar, Egorythmia, Arnab, Karam, Psynonima, Tsubi, Tündérke and Alezzaro, plus Bornvoyage, Caban, Cam Sis, Insano, Entheon, Hamelin, Kayara, Urklang and the Tribal Vibes crew. Tickets are sold via Eventjet, with Super Early Bird and Early Bird tiers at €19.65–24.75. Entry 18+."},"srcChk":"2026-12-04"},
+{"d":"2026-12-05","s":"20:00","e":"07:00","title":"Tribal Vibes meets Exil","venue":"Club Exil","coll":["Tribal Vibes"],"genres":["Psytrance","Trance","Downtempo"],"floors":[{"f":"","a":["Braincell","Boom Shankar","Egorythmia","Arnab","Karam","Psynonima","Tsubi","Tündérke","Alezzaro","Bornvoyage","Caban","Cam Sis","Insano","Entheon","Hamelin","Kayara","Urklang"]}],"price":"19,65–24,75 € (Super Early Bird / Early Bird)","age":"18+","src":[["ra","https://ra.co/events/2560058"],["ex","https://club-exil.at/"],["ex","https://www.club-exil.at/en"],["ta","https://www.technoairlines.com/event/tribal-vibes-meets-exil-club-exil-2026-12-05"],["ta","https://www.technoairlines.com/events/vienna/2026-12"],["gb","https://www.goabase.net/de/party/tribal-vibes-meets-exil/117899"]],"chk":"2026-12-05","tickets":"https://shop.eventjet.at/53c0ad62-32dc-48f4-9305-1708f1f05a00/event/4875f25a-4f08-43cf-acb6-3e4893ce5e20","vok":1,"flyer":"https://dzorzunietucjdmyskzn.supabase.co/storage/v1/object/public/flyers/tribal-vibes-2026-12-05-v1.jpg","note":{"de":"Die Psytrance-Reihe Tribal Vibes ist für eine lange Nacht im Club Exil zu Gast. Von 20:00 bis 07:00 Uhr laufen Psytrance, Trance und Downtempo. Auf dem Lineup stehen unter anderem Braincell, Boom Shankar, Egorythmia, Arnab, Karam, Psynonima, Tsubi, Tündérke und Alezzaro sowie Bornvoyage, Caban, Cam Sis, Insano, Entheon, Hamelin, Kayara, Urklang und die Tribal-Vibes-Crew. Tickets gibt es über Eventjet, die Stufen Super Early Bird und Early Bird kosten 19,65–24,75 €. Einlass ab 18 Jahren.","en":"The psytrance series Tribal Vibes takes over Club Exil for a long night. Psytrance, trance and downtempo run from 20:00 to 07:00. The lineup includes Braincell, Boom Shankar, Egorythmia, Arnab, Karam, Psynonima, Tsubi, Tündérke and Alezzaro, plus Bornvoyage, Caban, Cam Sis, Insano, Entheon, Hamelin, Kayara, Urklang and the Tribal Vibes crew. Tickets are sold via Eventjet, with Super Early Bird and Early Bird tiers at €19.65–24.75. Entry 18+."},"srcChk":"2026-12-04"},
 {"d":"2026-12-05","s":"20:00","e":"23:00","title":"Rooftop Series at Mariatrink","venue":"Jaz in the City","genres":["Progressive House"],"floors":[{"f":"","a":["Fede Frostl"]}],"price":"Eintritt frei","flyer":"https://images.ra.co/959fc26fe583ab4598d6c8082948295c3ea932be.jpg","note":{"de":"Weitere Ausgabe der Rooftop Series in der Mariatrink, der Dachbar des Hotels Jaz in the City in der Windmühlgasse 28 im 6. Bezirk. Die Reihe wird laut Resident Advisor von Jaz in the City getragen und versteht sich als Musikreihe über den Dächern der Stadt mit Panoramablick und Stimmung vom Sonnenuntergang bis in die Nacht. Am Pult steht DJ Fede Frostl, der die Reihe betreut und Progressive House spielt. Beginn 20:00, Ende 23:00, Eintritt frei.","en":"Another edition of the Rooftop Series at Mariatrink, the rooftop bar of the Jaz in the City hotel at Windmühlgasse 28 in the 6th district. According to Resident Advisor the series is powered by Jaz in the City and presents itself as a music series above the city with panoramic views and a sunset-to-night atmosphere. DJ Fede Frostl, who runs the series, plays progressive house. Starts 20:00, ends 23:00, free entry."},"src":[["ra","https://ra.co/events/2527349"],["ta","https://www.technoairlines.com/event/rooftop-series-at-mariatrink-jaz-in-the-city-2026-12-05"],["ta","https://www.technoairlines.com/events/vienna/2026-12"]],"na":["age"],"chk":"2026-12-05","srcChk":"2026-12-04"},
 {"d":"2026-12-05","s":"21:00","title":"Ungeniert Vol. 5","venue":"Libelle","sexpos":1,"src":[["sp","https://sexpositives.com/en/events/ungeniert-vol-5-wien-2026-12-05/"],["un","https://ungeniert.org/"],["un","https://ungeniert.org"],["li","https://www.libelle.at/events/ungeniert-vol-5/"],["un","https://ungeniert.org/events/"],["li","https://www.libelle.at/events/ungeniert-vol-5-save-the-date"],["un","https://ungeniert.org/events/ungeniert-vol-5/"]],"nophoto":1,"price":"€29","note":{"de":"Fünfte Ausgabe der sexpositiven Nacht Ungeniert in der Libelle (Tellgasse 25, 15. Bezirk), Wiens erster sexpositiver Location. Geboten werden Séparées, Ruhebereiche, ein versteckter K*nky Playroom für BDSM-Spiel, eine Bar und ein Dancefloor. Am Mainfloor legen die Residents DJ Moses (ab 22:00) und DJ Serotania (ab 00:30) auf; um 22:00 gibt es einen Impact-Workshop im K*nky Room, um Mitternacht eine Krampus-Performance mit Miss Felidae und Empress Theresia. Einlass 21:00 bis 00:00, Eintritt 29 €, keine Abendkassa, Teilnahme nur nach Anmeldung und Freischaltung. Dresscode (Leder, Spitze, Latex, Fantasie – kein Alltag), Awareness-Team, an der Bar nur Kartenzahlung.","en":"Fifth edition of the sex-positive night Ungeniert at Libelle (Tellgasse 25, 15th district), Vienna's first sex-positive venue. Expect private séparées, chill-out areas, a hidden K*nky playroom for BDSM play, a bar and a dancefloor. Residents DJ Moses (from 22:00) and DJ Serotania (from 00:30) play the main floor; there is an impact workshop in the K*nky Room at 22:00 and a Krampus performance with Miss Felidae and Empress Theresia at midnight. Entry 21:00 to 00:00, 29 €, no box office, attendance only after registration and approval. Dress code (leather, lace, latex, fantasy – nothing everyday), awareness team, card payment only at the bar."},"tickets":"https://event.ungeniert.org/app/1-user-signup-first-step/set-language-68dc311688bd5a4f8ca56aee","vok":1,"chk":"2026-12-05","age":"21+","aw":1,"flyer":"https://www.libelle.at/wp-content/uploads/2026/10/Ungeniert-V.5-3.webp","coll":["Ungeniert"],"na":["e"],"srcChk":"2026-12-04","genres":["Electronic"],"gAuto":1,"floors":[{"f":"","a":["22:00|DJ Moses","00:30|DJ Serotania"]}]},
 {"d":"2026-12-05","s":"21:00","title":"Elektro Guzzi & Special Guests – Palazzo Festival","venue":"WUK","coll":["Palazzo Recordings"],"genres":["Techno"],"floors":[{"f":"","a":["Elektro Guzzi","WaqWaq Kingdom","Catu Diosis","Fingers of God"]}],"head":["Elektro Guzzi"],"price":"30,50 € (Eventim, zzgl. Gebühr)","tickets":"https://www.wuk.at/nc/wuk-online-shop/?ej-event-id=dcd609b1-0e70-4b53-b53d-523b2fc015ef&event-slug=wukmusik&cHash=1f05707f9820d315febf7ab7c480831b","flyer":"https://www.wuk.at/fileadmin/_processed_/3/9/csm_Elektro-Guzzi-2021-001_by_Klaus_Pichler__7bc10a54f7.jpg","note":{"de":"Das Wiener Trio Elektro Guzzi bringt sein Label Palazzo Recordings für einen Abend mit Clubkultur und Live-Energie in den Saal des WUK (Eingang C). Elektro Guzzi spielen Techno live mit Gitarre, Bass und Schlagzeug, ohne Computer oder Looper, und sind auf vielen europäischen und internationalen Dance-Festivals und in Clubs aufgetreten; Palazzo Recordings versteht sich als DIY-Plattform für rauere Sounds und bildende Künstler:innen. Dazu kommen ein internationaler Live-Act (WaqWaq Kingdom) und DJs auf zwei Floors, genannt sind außerdem Catu Diosis und Fingers of God. Einlass 21:00, Beginn 22:00. Veranstalter ist die Spoon Agency; der Preis stammt von Eventim (Stehplatz), Tickets auch im WUK-Onlineshop, bei oeticket und an der Abendkassa.","en":"Vienna trio Elektro Guzzi brings its label Palazzo Recordings to the WUK Saal (entrance C) for a night of club culture and live energy. Elektro Guzzi play techno live on guitar, bass and drums without computers or loopers and have performed at many European and international dance festivals and clubs; Palazzo Recordings is a DIY platform for rougher sounds and visual artists. The bill adds an international live act (WaqWaq Kingdom) and DJs across two floors, with Catu Diosis and Fingers of God also named. Doors 21:00, start 22:00. Promoted by Spoon Agency; the price is from Eventim (standing), tickets also via the WUK online shop, oeticket and the box office."},"vok":1,"na":["age"],"src":[["wuk","https://www.wuk.at/programm/elektro-guzzi-palazzo-festival/"],["ta","https://www.technoairlines.com/event/palazzo-festival-wuk-2026-12-05"],["evm","https://www.eventim.de/en/event/elektro-guzzi-wuk-21874254/"],["sk","https://www.songkick.com/de/concerts/43300146-elektro-guzzi-at-werkstatten-and-kulturhaus"],["ra","https://ra.co/events/2580457"]],"chk":"2026-12-05","srcChk":"2026-12-04","e":"03:00"},
@@ -58933,7 +58779,7 @@ const RAW=[
 {"venue":"SASS Music Club","vok":1,"age":"18+","aw":1,"chk":"2026-12-05","srcChk":"2026-12-02","d":"2026-12-12","s":"23:00","e":"05:00","title":"Samso Night","floors":[{"f":"","a":["Seba","Alice","Emina"]}],"price":"10–15 €","na":["tickets","flyer"],"note":{"de":"Samstagnacht („Samso Night“) im SASS Music Club von 23 bis 5 Uhr mit Seba, Alice und Emina. Eine nähere Beschreibung ist noch nicht veröffentlicht. Eintritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet; Einlass ab 18 mit Ausweis- und Taschenkontrolle.","en":"Saturday night (\"Samso Night\") at SASS Music Club from 11 pm to 5 am with Seba, Alice and Emina. No further description has been published yet. Entry 10–15 € incl. welcome drink. All SASS events are accompanied by an awareness team; entry 18+ with ID and bag check."},"src":[["sa","https://sassvienna.com/en/events"],["sa","https://sassvienna.com/en/events/event/samstag_nacht"]],"genres":["House"],"gAuto":1},
 {"d":"2026-12-12","s":"23:30","title":"4girls1deck x Lucia Fest","venue":"Club Lucia","floors":[{"f":"","a":["TBA"]}],"tickets":"https://ra.co/events/2598089","note":{"de":"Clubnacht „4girls1deck x Lucia Fest“ im Club Lucia am Lerchenfelder Gürtel ab 23:30. Der Titel verweist auf ein Format, bei dem vier DJs gemeinsam an einem Pult auflegen, kombiniert mit dem Lucia-Fest des Clubs. Lineup, Genres und Preis waren beim Eintragen noch nicht veröffentlicht; Tickets laufen über Resident Advisor.","en":"Club night “4girls1deck x Lucia Fest” at Club Lucia on the Lerchenfelder Gürtel from 23:30. The title points to a format in which four DJs share one set of decks, combined with the club's Lucia Fest. Line-up, genres and price had not been announced yet; tickets are sold via Resident Advisor."},"na":["lineup","price","flyer"],"chk":"2026-12-05","srcChk":"2026-12-02","src":[["ta","https://www.technoairlines.com/event/4girls1deck-x-lucia-fest-club-lucia-2026-12-12"],["ta","https://www.technoairlines.com/club/club-lucia-vienna"],["ra","https://ra.co/events/2598089"]],"genres":["Techno"],"gAuto":1},
 {"d":"2026-12-12","s":"23:59","e":"04:00","title":"Bird house","venue":"Loop","coll":["Kollektiv Birdhouse"],"floors":[{"f":"","a":["Avespectrum","Fede Frostl"]}],"price":"Freie Spende","vok":1,"chk":"2026-12-05","srcChk":"2026-12-05","note":{"de":"Neue Ausgabe von „Bird house“ des Wiener Kollektivs Birdhouse in der Loop Bar in den U6-Bögen am Gürtel, von Mitternacht bis 4 Uhr. Die Loop führt für denselben Abend (Beginn 23:55) zusätzlich den Eintrag „Innermotion“ des Kollektivs Birdhouse mit Progressive House von Avespectrum und Fede Fröstl – vermutlich das Motto bzw. Lineup dieser Ausgabe. Das Kollektiv steht für eine der langlebigsten alternativen Clubnächte Wiens mit Electroclash, Indie Dance und Underground-Beats. Eintritt gegen freie Spende.","en":"A new edition of \"Bird house\" by Vienna collective Birdhouse at Loop Bar in the U6 arches on the Gürtel, from midnight to 4 am. For the same night (from 23:55) Loop also lists \"Innermotion\" by the Birdhouse collective with progressive house by Avespectrum and Fede Fröstl – most likely the theme and line-up of this edition. The collective is behind one of Vienna's longest-running alternative club nights, with electroclash, indie dance and underground beats. Entry by voluntary donation."},"src":[["lp","https://loop.co.at/event/bird-house_12_12_26/"],["lp","https://loop.co.at/events/kategorie/club/"],["lp","https://loop.co.at/event/innermotion_12_12_26/"]],"genres":["Progressive House"],"flyer":"https://loop.co.at/wp-content/uploads/2026/11/Innermotion_12_12_26.jpg"},
-{"venue":"SASS Music Club","vok":1,"age":"18+","aw":1,"chk":"2026-12-05","srcChk":"2026-12-02","d":"2026-12-13","s":"06:00","e":"11:00","title":"Morgengymnastik × Entrance","coll":["Morgengymnastik","Entrance"],"floors":[{"f":"","a":["entrance"]}],"price":"15 €","na":["tickets","flyer"],"note":{"de":"Morgengymnastik, die Sonntags-Afterhour im SASS Music Club, wird von 6 bis 11 Uhr von den DJs des Wiener Kollektivs Entrance übernommen. Eine nähere Beschreibung ist noch nicht veröffentlicht. Eintritt 15 €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet; Einlass ab 18 mit Ausweis- und Taschenkontrolle.","en":"Morgengymnastik, the Sunday-morning afterhour at SASS Music Club, is taken over by the DJs of Vienna collective Entrance from 6 to 11 am. No further description has been published yet. Entry 15 €. All SASS events are accompanied by an awareness team; entry 18+ with ID and bag check."},"src":[["sa","https://sassvienna.com/en/events"],["sa","https://sassvienna.com/en/events/event/morgengymnastik-175"]],"genres":["House","Dub Techno","Techno"],"gAuto":1},
+{"venue":"SASS Music Club","vok":1,"age":"18+","aw":1,"chk":"2026-12-05","srcChk":"2026-12-02","d":"2026-12-13","s":"06:00","e":"11:00","title":"Morgengymnastik × Entrance","coll":["Morgengymnastik","Entrance"],"floors":[{"f":"Entrance-Crew","a":["TBA"]}],"price":"15 €","na":["tickets","flyer"],"note":{"de":"Morgengymnastik, die Sonntags-Afterhour im SASS Music Club, wird von 6 bis 11 Uhr von den DJs des Wiener Kollektivs Entrance übernommen. Eine nähere Beschreibung ist noch nicht veröffentlicht. Eintritt 15 €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet; Einlass ab 18 mit Ausweis- und Taschenkontrolle.","en":"Morgengymnastik, the Sunday-morning afterhour at SASS Music Club, is taken over by the DJs of Vienna collective Entrance from 6 to 11 am. No further description has been published yet. Entry 15 €. All SASS events are accompanied by an awareness team; entry 18+ with ID and bag check."},"src":[["sa","https://sassvienna.com/en/events"],["sa","https://sassvienna.com/en/events/event/morgengymnastik-175"]],"genres":["House","Dub Techno","Techno"],"gAuto":1},
 {"d":"2026-12-13","s":"12:00","e":"17:00","title":"Dayrave – Christmas & Birthday Celebration","venue":"Vitality Base","coll":["Vitality Base"],"genres":["Breakbeat","Drum & Bass","Melodic Techno","Tech House","House","Progressive Psytrance","Bounce"],"floors":[{"f":"","a":["Victoria Marx","Ion Mikado"]}],"price":"Freie Spende","note":{"de":"Sonntäglicher Day-Rave der Vitality Base in Simmering zum Jahresabschluss, zugleich Geburtstagsfeier von Gastgeberin Vic. Das Format versteht sich als Sober Rave mitten am Tag: fünf Stunden Wohnzimmer-Atmosphäre mit elektronischer Musik, damit man abends zufrieden ins Bett fällt und ohne Kater in die Woche startet. Victoria Marx und Ion Mikado legen auf einer 360°-DJ-Stage inmitten der Tanzenden auf, dazu kommen Live-Instrumente und Vocals. Die angekündigte Musikreise reicht von Breakbeat und Drum & Bass über Melodic Techno, Tribal und funky House bis Tech House, Progressive Psy und Bouncy Techno. Außerdem gibt es eine Energy-Shot- und Kakao-Bar sowie eine Chill-&-Cuddle-Area; Eintritt gegen freie Spende (Anmeldung über Eventbrite).","en":"Sunday day rave at Vitality Base in Simmering to close out the year, doubling as host Vic's birthday celebration. The format is a sober rave in the middle of the day: five hours of living-room atmosphere and electronic music, so you can go to bed happy and start the week hangover-free. Victoria Marx and Ion Mikado play on a 360° DJ stage in the middle of the dancers, joined by live instruments and vocals. The announced musical journey runs from breakbeat and drum & bass through melodic techno, tribal and funky house to tech house, progressive psy and bouncy techno. There is also an energy-shot and cacao bar and a chill & cuddle area; entry by free donation (registration via Eventbrite)."},"tickets":"https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592","src":[["eb","https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592"],["eb","https://www.eventbrite.at/d/austria--wien/techno/"]],"ook":1,"chk":"2026-12-05","srcChk":"2026-12-04"},
 {"d":"2026-12-13","title":"FLUT x Callshop Radio – Week 50","venue":"FLUCC","coll":["Callshop Radio","Spumante Records"],"floors":[{"f":"Deck","a":["TBA"]}],"note":{"de":"Sonntags-DJ-Session der Reihe FLUT (FLUCC Transmitter) auf dem FLUCC Deck, 14:00–20:00, Eintritt frei. FLUT entsteht in Kooperation mit Callshop Radio und wird inzwischen von Spumante Records aus Wien kuratiert; gestreamt wird über Stream 2 von Callshop Radio. Während des Streams ist die Deck-Bar geöffnet, das DJ-Lineup ist noch nicht angekündigt.","en":"Sunday DJ session of the FLUT (FLUCC Transmitter) series on the FLUCC Deck, 14:00–20:00, free entry. FLUT is produced in cooperation with Callshop Radio and is now curated by Vienna's Spumante Records; it streams via Callshop Radio's Stream 2. The Deck bar is open during the stream; the DJ lineup has not been announced yet."},"vok":1,"src":[["fl","https://flucc.at/musik/"],["fl","https://www.flucc.at/"],["fl","https://flucc.at/events/idmHn6-flut-x-callshop-radio-week-50-26/"],["fl","https://www.flucc.at/events/idmHn6-flut-x-callshop-radio-week-50-26/"]],"chk":"2026-12-05","srcChk":"2026-12-02","s":"14:00","price":"Eintritt frei","e":"20:00","genres":["Electronic"],"gAuto":1,"flyer":"https://assets-flucc-at.fra1.digitaloceanspaces.com/flucc-at-uploads/images/Flucc_Transmitter8.max-1200x800.png","na":["lineup","tickets"]},
 {"d":"2026-12-16","s":"19:00","title":"sama recordings pres. schweben","venue":"Westbahn Studios","coll":["sama recordings"],"floors":[{"f":"","a":["balans","Grubi"]}],"note":{"de":"Ausgabe der Reihe s c h w e b e n des Wiener Labels sama recordings an einem Mittwochabend in den Westbahn Studios, 19:00–23:00. Seit 2020 widmet sich die Reihe den eng verwobenen Feldern zwischen Avantgarde-Pop, elektronischer Clubmusik und experimentellen Strömungen. Diesmal spielen zwei Live-Acts: das Ljubljaner Bunkerpop-/Art-Punk-Duo balans (Andrej Pervanje und Kristin Čona, seit 2013), das auf seinem achten Album zu seinen rohen Anfängen zurückkehrt, sowie Grubi aus Wien, ein vom Solo-Projekt zum Bandkollektiv gewachsener Act mit basslastigem Post-Punk. Tickets über KUPFticket in drei Stufen (Supporter 20 €, Regular 15 €, Social 10 €); die Veranstalter dulden kein diskriminierendes Verhalten.","en":"Edition of the s c h w e b e n series by Viennese label sama recordings on a Wednesday evening at Westbahn Studios, 19:00–23:00. Since 2020 the series has explored the closely interwoven fields of avant-garde pop, electronic club music and experimental currents. This time two live acts play: Ljubljana bunkerpop/art-punk duo balans (Andrej Pervanje and Kristin Čona, since 2013), returning to their raw beginnings on their eighth album, and Vienna's Grubi, a solo project grown into a band collective playing bass-heavy post-punk. Tickets via KUPFticket in three tiers (supporter €20, regular €15, social €10); the organisers do not tolerate discriminatory behaviour."},"src":[["ta","https://www.technoairlines.com/event/sama-recordings-pres-s-c-h-w-e-b-e-n-westbahnstudios-2026-12-16"],["ta","https://www.technoairlines.com/events/vienna/2026-12"],["ra","https://ra.co/events/2564506"],["kt","https://kupfticket.com/en/events/s-c-h-w-e-b-e-n-16-12-26-westbahnstudios"],["kt","https://kupfticket.com/en/shops/samarecordings"]],"chk":"2026-12-04","srcChk":"2026-11-20","flyer":"https://images.ra.co/017ca947168ed56734b2229989fe9ddf71b88efc.jpg","e":"23:00","genres":["Experimental","Electronica"],"gAuto":1,"price":"15–20 € / Sozialticket 10 €","tickets":"https://kupfticket.com/en/events/s-c-h-w-e-b-e-n-16-12-26-westbahnstudios","ook":1},
@@ -58949,7 +58795,7 @@ const RAW=[
 {"d":"2026-12-18","s":"22:00","e":"04:00","title":"Noir D´Orient","venue":"Palais Auersperg","genres":["Afro House"],"floors":[{"f":"","a":["Gwen de Lien","Hakan Işık","Edis Araç"]}],"head":["Gwen de Lien"],"price":"ab 22,50 €","tickets":"https://stagedates.com/events/noir-dorient-palais-auersrperg-20261218-0Pc8M","flyer":"https://storage.googleapis.com/stdts-prod-cdn-bucket/events/UOiNuYr40GkR-thumbnail.webp","note":{"de":"„The Oriental Afrohouse Experience“: Das Palais Auersperg in der Josefstadt wird für eine Nacht zur Kulisse für orientalische Klänge und Afro-House-Beats. Headlinerin ist Gwen de Lien, dazu spielen Hakan Işık und Edis Araç – angekündigt ist ein Mix aus hypnotischen Rhythmen, orientalischen Einflüssen und modernen Sounds. Von 22 bis 4 Uhr, Tickets über stagedates ab 22,50 €.","en":"“The Oriental Afrohouse Experience”: Palais Auersperg in Josefstadt becomes the setting for a night of oriental sounds and Afro house beats. Gwen de Lien headlines, joined by Hakan Işık and Edis Araç – promising a mix of hypnotic rhythms, oriental influences and modern sounds. From 10 pm to 4 am, tickets via stagedates from €22.50."},"chk":"2026-12-03","srcChk":"2026-12-03","src":[["edm","https://electronicdancemusic.at/kalender/wien/"],["std","https://stagedates.com/events/noir-dorient-palais-auersrperg-20261218-0Pc8M"]]},
 {"d":"2026-12-18","s":"23:00","title":"HERZFREQUENZ WEEKENDER: DAY 1","venue":"Das Werk","coll":["Herzfrequenz"],"floors":[{"f":"","a":["Joey","Kø:lab","carlo kalu","HNAS","Kat Ze","Crystal O","Ben Parker 030","YØNDER","Grafus","JO Trauner","keha"]}],"tickets":"https://ra.co/events/2382541","note":{"de":"Auftakt des zweitägigen HERZFREQUENZ Weekenders im Werk (Tag 1, ab 23:00). Angekündigt sind Joey, Kø:lab, carlo kalu, HNAS, Kat Ze, Crystal O, YØNDER, Grafus, JO Trauner und keha; am Folgetag (19.12.) geht der Weekender mit Joey und Amøn weiter. Preise sind noch nicht veröffentlicht, Tickets über Resident Advisor. Laut Ticketshop eine „Shirts off“-Nacht mit Hard Bounce, Hard Techno und Drag-Kunst, gefeiert werden die Geburtstage von Joey und Crystal O; Dresscode „Come as you are“.","en":"Opening night of the two-day HERZFREQUENZ Weekender at Das Werk (day 1, from 23:00). Announced are Joey, Kø:lab, carlo kalu, HNAS, Kat Ze, Crystal O, YØNDER, Grafus, JO Trauner and keha; the weekender continues the next day (19 Dec) with Joey and Amøn. Prices have not been published yet; tickets via Resident Advisor. According to the ticket shop a \"shirts off\" night combining hard bounce, hard techno and drag, celebrating the birthdays of Joey and Crystal O; dress code \"come as you are\"."},"ook":1,"src":[["ta","https://www.technoairlines.com/events/vienna/2026-12"],["ta","https://www.technoairlines.com/event/herzfrequenz-das-werk-2026-12-18"],["ra","https://ra.co/events/2382541"],["ev","https://events.at/event/herzfrequenz-weekender"],["evl","https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6af85cd3eda4243a70da183e"]],"chk":"2026-12-02","srcChk":"2026-11-27","flyer":"https://images.ra.co/51db52291850a6991d048baa0006d9364cf733f6.jpg","genres":["Hard Techno","Trance","Techno","Hard Bounce"],"gAuto":1,"price":"20 € (Friday Ticket, Limited Presale)","e":"06:00"},
 {"d":"2026-12-18","s":"23:00","title":"CYBERTRIBE pres. CLUB GSPUSI","venue":"The Loft","coll":["Cybertribe"],"floors":[{"f":"Oben","a":["Who is Ela¿","MARØ","Aschenbrenner","Suitside","DizzyDray"]},{"f":"Unten","a":["AVO2X","ENJA","Goldi","WO.IZZY","Scheibenwischer","DJ Backstage"]}],"price":"10–15 €","vok":1,"note":{"de":"Das Wiener Kollektiv Cybertribe präsentiert „Club Gspusi“ im Loft – angekündigt als „deine neue Lieblingsbekanntschaft mit einer Schwäche für schnelle Musik“. Oben läuft Trance und Bounce mit Who is Ela¿ b2b maro, Aschenbrenner b2b Suitside sowie DizzyDray b2b Who is Ela¿. Unten gibt es House und Speed Garage mit AVO2X b2b ENJA, Goldi b2b WO.IZZY und Scheibenwischer b2b DJ Backstage. Beginn 23:00, Eintritt 10–15 €, ab 18; der Loft betont einen sicheren, inklusiven Dancefloor ohne Diskriminierung.","en":"Viennese collective Cybertribe presents “Club Gspusi” at The Loft – billed as “your new favourite acquaintance with a weakness for fast music”. Upstairs plays trance and bounce with Who is Ela¿ b2b maro, Aschenbrenner b2b Suitside and DizzyDray b2b Who is Ela¿. Downstairs features house and speed garage with AVO2X b2b ENJA, Goldi b2b WO.IZZY and Scheibenwischer b2b DJ Backstage. Starts 23:00, entry €10–15, 18+; The Loft stresses a safe, inclusive dancefloor free of discrimination."},"chk":"2026-12-05","srcChk":"2026-12-05","src":[["lo","https://www.theloft.at/programm/"],["lo","https://www.theloft.at/cybertribe-pres-club-gspusi/"]],"age":"18+","genres":["Trance","Bounce","House","Speed Garage"],"na":["flyer","tickets","e"]},
-{"d":"2026-12-18","s":"23:00","title":"RITUAL x YN w/ Chris Liebing","venue":"Club Exil","coll":["YN Collective","Ritual"],"floors":[{"f":"Mainfloor – Big Hall","a":["Chris Liebing","Sutter Cane"]},{"f":"Maschinenraum","a":["YN Collective"]}],"head":["Chris Liebing"],"price":"VVK 16 €","tickets":"https://exil.ticket.io/ZmV6yZRu/","vok":1,"note":{"de":"Die Reihen RITUAL und YN holen Chris Liebing in den Club Exil in Vösendorf – zwei Floors „pure techno“ mit strikter No-Phone-Policy. Im Mainfloor (Big Hall) spielt Chris Liebing, der deutsche Techno-Pionier und Gründer des Labels CLR, ein Extended Set; das Warm-up übernimmt Sutter Cane. Den Maschinenraum bespielt das Wiener YN Collective. Beginn 23:00, Vorverkauf über den Ticketshop des Exil.","en":"The series RITUAL and YN bring Chris Liebing to Club Exil in Vösendorf – two floors of 'pure techno' with a strict no-phone policy. In the main floor (Big Hall) Chris Liebing, the German techno pioneer and founder of the CLR label, plays an extended set, with Sutter Cane on warm-up duty. The Maschinenraum is hosted by Vienna's YN Collective. Starts 23:00, presale via Exil's ticket shop."},"chk":"2026-12-05","srcChk":"2026-11-12","src":[["ex","https://www.club-exil.at/en"],["ra","https://ra.co/events/2587053"]],"flyer":"https://images.ra.co/b2bb56890e4ed8eb5fcc5197081039d3f2dc27c4.png","e":"06:00","genres":["Techno"],"gAuto":1,"nophoto":1},
+{"d":"2026-12-18","s":"23:00","title":"RITUAL x YN w/ Chris Liebing","venue":"Club Exil","coll":["YN Collective","Ritual"],"floors":[{"f":"Mainfloor – Big Hall","a":["Chris Liebing","Sutter Cane"]},{"f":"Maschinenraum – YN Collective","a":["TBA"]}],"head":["Chris Liebing"],"price":"VVK 16 €","tickets":"https://exil.ticket.io/ZmV6yZRu/","vok":1,"note":{"de":"Die Reihen RITUAL und YN holen Chris Liebing in den Club Exil in Vösendorf – zwei Floors „pure techno“ mit strikter No-Phone-Policy. Im Mainfloor (Big Hall) spielt Chris Liebing, der deutsche Techno-Pionier und Gründer des Labels CLR, ein Extended Set; das Warm-up übernimmt Sutter Cane. Den Maschinenraum bespielt das Wiener YN Collective. Beginn 23:00, Vorverkauf über den Ticketshop des Exil.","en":"The series RITUAL and YN bring Chris Liebing to Club Exil in Vösendorf – two floors of 'pure techno' with a strict no-phone policy. In the main floor (Big Hall) Chris Liebing, the German techno pioneer and founder of the CLR label, plays an extended set, with Sutter Cane on warm-up duty. The Maschinenraum is hosted by Vienna's YN Collective. Starts 23:00, presale via Exil's ticket shop."},"chk":"2026-12-05","srcChk":"2026-11-12","src":[["ex","https://www.club-exil.at/en"],["ra","https://ra.co/events/2587053"]],"flyer":"https://images.ra.co/b2bb56890e4ed8eb5fcc5197081039d3f2dc27c4.png","e":"06:00","genres":["Techno"],"gAuto":1,"nophoto":1},
 {"d":"2026-12-18","s":"23:00","title":"PRST invites The Trip","venue":"PRST","floors":[{"f":"","a":["The Trip"]}],"head":["The Trip"],"price":"ab 15 € (Early Bird 12 € vergriffen)","tickets":"https://prst.ticket.io/WiuDDHau/","flyer":"https://cdn.ticket.io/companies/s0DwsOAX/events/WiuDDHau/img/holder-1080.jpg?bd93e145","vok":1,"note":{"de":"Die PRST holt im Rahmen ihrer Reihe „PRST invites“ The Trip in den Club in der Praterstraße; The Trip war bereits im Februar 2026 Gast einer gleichnamigen Nacht. Beginn ist um 23 Uhr. Im PRST-Ticketshop gibt es Tickets inzwischen ab 15 €, die Early-Bird-Tickets zu 12 € sind vergriffen; weitere Acts, Ende und Beschreibung sind noch nicht veröffentlicht.","en":"PRST brings The Trip to the club on Praterstraße as part of its 'PRST invites' series; The Trip already headlined a night of the same name in February 2026. Doors at 11 pm. PRST's ticket shop now sells tickets from €15, the €12 early-bird tickets are gone; further acts, end time and description have not been published yet."},"chk":"2026-12-05","srcChk":"2026-11-20","src":[["pr","https://prst.ticket.io/WiuDDHau/"],["pr","https://prst.ticket.io/"]],"na":["e"],"genres":["Tech House"],"gAuto":1},
 {"d":"2026-12-18","s":"23:00","title":"December-Transmission","venue":"O der Klub","genres":["Melodic House","Techno"],"floors":[{"f":"Core","a":["TBA"]},{"f":"Orbit","a":["TBA"]},{"f":"Konsulat","a":["TBA"]}],"price":"8–12 € / Stage-Ticket 49 €","tickets":"https://shop.o-klub.at/shop/registrations?event_id=81a5a2cd-1739-49d3-9f0f-5540ce4d546e","flyer":"https://o-klub.at/wp-content/uploads/2026/11/1812_feed-web.jpg","note":{"de":"Monatliche „Transmission“-Nacht im O – der Klub unter dem Motto „Three floors, one night“: Core mit Hits & Classics, Orbit mit Melodic House & Techno und das Konsulat mit Hip-Hop & Urban. DJs sind noch nicht genannt. Beginn 23:00, Tickets 8–12 €, Dresscode casual chic.","en":"Monthly 'Transmission' night at O – der Klub under the motto 'Three floors, one night': Core with hits & classics, Orbit with melodic house & techno and the Konsulat with hip-hop & urban. No DJs announced yet. Starts 23:00, tickets €8–12, dress code casual chic."},"vok":1,"na":["lineup"],"src":[["ok","https://o-klub.at/events/december-transmission-2/"],["ok","https://o-klub.at/event-type/transmission/"],["ok","https://o-klub.at/events/"],["edm","https://electronicdancemusic.at/kalender/wien/"]],"chk":"2026-12-05","srcChk":"2026-12-02","e":"06:00"},
 {"d":"2026-12-18","s":"23:00","title":"Joyce Muniz im Wohnzimmer","venue":"SASS Music Club","coll":["Wohnzimmer"],"floors":[{"f":"","a":["Joyce Muniz","Joules"]}],"head":["Joyce Muniz"],"note":{"de":"Joyce Muniz kehrt mit ihrer Reihe „im Wohnzimmer“ in den SASS Music Club zurück (23:00–06:00). Die in Brasilien geborene und in Wien aufgewachsene DJ, Produzentin, Sängerin und FM4-Moderatorin lebte zehn Jahre in Berlin und ist heute in Lissabon zu Hause; begonnen hat sie als DJ und MC im Flex. Sie veröffentlicht u. a. auf Kompakt, Exploited, Get Physical und Permanent Vacation, war fünf Jahre Resident auf Rinse FM und landete mit „Beats & Lines“ auf Platz 1 der Beatport-Charts; mit dem Album „Zeitkapsel“ gründete sie ihr eigenes Label, zuletzt erschien die EP „Switch On“ mit VNSSA auf PETS Recordings. Außerdem spielt Joules. Eintritt 10–15 € inklusive Willkommensgetränk, ein Awareness-Team begleitet den Abend.","en":"Joyce Muniz returns to SASS Music Club with her series “im Wohnzimmer” (23:00–06:00). Born in Brazil and raised in Vienna, the DJ, producer, singer and FM4 host spent ten years in Berlin and now lives in Lisbon; she started out as a DJ and MC at Flex. She has released on Kompakt, Exploited, Get Physical and Permanent Vacation, was a Rinse FM resident for five years and topped the Beatport charts with “Beats & Lines”; she founded her own label with the album “Zeitkapsel”, and her latest EP “Switch On” with VNSSA came out on PETS Recordings. Joules also plays. Entry 10–15 € including a welcome drink; an awareness team is present."},"src":[["ta","https://www.technoairlines.com/events/vienna/2026-12"],["ra","https://ra.co/events/2589371"],["sa","https://sassvienna.com/en/events"],["sa","https://sassvienna.com/en/events/event/joyce-muniz-dezember-sass"]],"flyer":"https://images.ra.co/7fbd210f304050d6535992938e7fa368a7312254.jpg","e":"06:00","chk":"2026-12-03","srcChk":"2026-11-24","age":"18+","price":"10–15 €","genres":["House"],"vok":1,"tickets":"https://ra.co/events/2589371","aw":1},
@@ -58963,7 +58809,7 @@ const RAW=[
 {"d":"2026-12-19","title":"sama recordings pres. schweben","venue":"Celeste","coll":["sama recordings"],"floors":[{"f":"","a":["Grelka","Georg Stögermayer","Captain of None","Ssnurssla","Ambient Animal","Meka Drina","Tanja Turner"]}],"note":{"de":"Weitere Ausgabe der Reihe s c h w e b e n des Wiener Labels sama recordings, diesmal im Celeste (21:00–06:00). Live spielen Grelka mit der Live-Premiere und Release-Präsentation seines Tapes „2 Grelka“ (analoger Sound zwischen Vaporwave, New Wave und Downtempo) und der Wiener Gitarrist Georg Stögermayer mit seinem Solodebüt „Valley of Mirrors“ (zwischen Jazz, Blues, Ambient und Pop). DJ-Sets kommen von Captain of None (DE, Wien-Premiere, Leftfield und Ambient), Ssnurssla (CZ, Gründer des AVA kolektiv in Brno), Labelchef Ambient Animal, Meka Drina (Bassmusik, Show „Balkan Revelry“) und Tanja Turner. Tickets bei KUPFticket: regulär 10 €, Supporter 15 €, Social 7 €; die Reihe hat einen Code of Conduct gegen diskriminierendes Verhalten.","en":"Another edition of the s c h w e b e n series by Vienna label sama recordings, this time at Celeste (21:00–06:00). Live acts are Grelka with the live premiere and release presentation of his tape '2 Grelka' (analogue sound between vaporwave, new wave and downtempo) and Vienna guitarist Georg Stögermayer with his solo debut 'Valley of Mirrors' (between jazz, blues, ambient and pop). DJ sets come from Captain of None (DE, Vienna premiere, leftfield and ambient), Ssnurssla (CZ, founder of AVA kolektiv in Brno), label head Ambient Animal, Meka Drina (bass music, show 'Balkan Revelry') and Tanja Turner. Tickets via KUPFticket: regular €10, supporter €15, social €7; the series has a code of conduct against discriminatory behaviour."},"chk":"2026-12-03","srcChk":"2026-11-23","src":[["ta","https://www.technoairlines.com/events/vienna/2026-12"],["ta","https://www.technoairlines.com/event/sama-recordings-pres-s-c-h-w-e-b-e-n-celeste-2026-12-19"],["ra","https://ra.co/events/2564517"],["kt","https://kupfticket.com/en/events/s-c-h-w-e-b-e-n-19-12-26-celeste"]],"s":"21:00","flyer":"https://images.ra.co/ac9217975d630640ed647ed889a41bb1a38f4795.jpg","e":"06:00","genres":["Experimental","Electronica"],"gAuto":1,"price":"10–15 € / Social 7 €","tickets":"https://kupfticket.com/en/events/s-c-h-w-e-b-e-n-19-12-26-celeste"},
 {"d":"2026-12-19","s":"22:00","title":"traveling without moving","venue":"Funkhaus","floors":[{"f":"","a":["Muallem","PARAMIDA","vince"]}],"tickets":"https://ra.co/events/2547416","note":{"de":"Weitere Ausgabe von „traveling without moving“ von created-on-earth im Funkhaus, kurz vor Weihnachten. 22:00–06:00, ab 18. Lineup und Preis sind noch nicht angekündigt.","en":"Another edition of 'traveling without moving' by created-on-earth at Funkhaus, just before Christmas. 22:00–06:00, 18+. Line-up and price not announced yet."},"chk":"2026-12-02","srcChk":"2026-12-02","src":[["ra","https://ra.co/events/2547416"],["ta","https://www.technoairlines.com/event/traveling-without-moving-funkhaus-2026-12-19"],["ta","https://www.technoairlines.com/events/vienna/2026-12"]],"flyer":"https://images.ra.co/7ccdcc8832fe9e9c11b7870a884d932ff4a853bf.png","e":"06:00","age":"18+","na":["price","lineup"],"genres":["House"],"gAuto":1},
 {"d":"2026-12-19","s":"23:00","title":"HERZFREQUENZ WEEKENDER: DAY 2","venue":"Das Werk","coll":["Herzfrequenz"],"floors":[{"f":"","a":["Joey","Amøn"]}],"note":{"de":"Das Herzfrequenz Weekender geht im Werk über zwei Nächte, Day 2 startet am Samstag um 23:00 Uhr. Im Mittelpunkt steht Joey, der österreichische DJ Johannes Turpel, der auf den Labels The Finest Techno und HERZFREQUENZ vertreten ist und unter dem Motto „Loud & Louder. Hard & Harder.“ für harten, lauten Techno steht. Dazu spielt Amøn. Bereits am Vorabend (18.12.) läuft Day 1 mit Joey, Kø:lab, carlo kalu, HNAS und weiteren Acts.","en":"The Herzfrequenz Weekender takes over Das Werk for two nights, with Day 2 starting Saturday at 23:00. At its centre is Joey, the Austrian DJ Johannes Turpel, who appears on the labels The Finest Techno and HERZFREQUENZ and stands for loud, hard techno under the motto 'Loud & Louder. Hard & Harder.' He is joined by Amøn. Day 1 runs the night before (18 Dec) with Joey, Kø:lab, carlo kalu, HNAS and more."},"chk":"2026-12-02","src":[["ta","https://www.technoairlines.com/events/vienna/2026-12"],["ta","https://www.technoairlines.com/event/herzfrequenz-das-werk-2026-12-18"],["ta","https://www.technoairlines.com/event/herzfrequenz-weekender-day-2-das-werk-2026-12-19"],["ra","https://ra.co/dj/joey-2"],["ra","https://ra.co/events/2579466"],["ev","https://events.at/event/herzfrequenz-weekender"],["evl","https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22"],["evl","https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6af85d2cdb74f9e6038e202a"]],"flyer":"https://images.ra.co/30b4f387181aa6117b2762cd0044ef0b42d84c8f.jpg","srcChk":"2026-11-27","e":"06:00","genres":["Hard Techno","Trance"],"gAuto":1,"ook":1,"tickets":"https://ra.co/events/2579466","price":"20 € (Saturday Ticket, Limited Presale)"},
-{"d":"2026-12-19","s":"23:00","title":"15YRS Grelle Forelle | MALUGI","venue":"Grelle Forelle","coll":["Grelle Forelle"],"floors":[{"f":"Mainfloor","a":["Malugi","Vivienna","Aschenbrenner"]},{"f":"Kitchen","a":["Chiara Allnutt","MARØ","Tonks"]}],"head":["Malugi"],"tickets":"https://www.eventim-light.com/at/a/69284c91e54d302ec82b2635/e/6afc255081d0c0f1b1fd8d49","flyer":"https://www.grelleforelle.com/wp-content/uploads/2026/11/15YRS_web.jpg","note":{"de":"Die Grelle Forelle feiert ihr 15-jähriges Bestehen mit einer Clubnacht auf beiden Floors, Headliner am Mainfloor ist MALUGI. Der in Deutschland ansässige DJ spielt schnellen, UK-beeinflussten House, wurde von BBC Radio 1 zum Future Star 2025 gekürt und veröffentlichte u. a. auf Club Heart Broken und SNC Recs. Dazu spielen die Wiener DJ Vivienna (hypnotischer, groovy Techno) und Forelle-Resident Aschenbrenner. In der Kitchen legen Chiara Allnutt (groovy Uptempo-Techno), MARØ (Techno, Trance, Hardgroove und Breakbeats) und Tonks auf. Von 23:00 bis 06:00 (letzter Einlass 04:00); Vorverkauf über Eventim Light, aktuell Phase Three um 30 € (Early Bird, Phase One und Two nicht mehr verfügbar).","en":"Grelle Forelle celebrates its 15th anniversary with a club night on both floors, headlined on the mainfloor by MALUGI. The Germany-based DJ plays fast, UK-influenced house, was named a BBC Radio 1 Future Star 2025 and has released on Club Heart Broken and SNC Recs., among others. He is joined by Vienna-based DJ Vivienna (hypnotic, groovy techno) and Forelle resident Aschenbrenner. In the Kitchen, Chiara Allnutt (groovy uptempo techno), MARØ (techno, trance, hardgroove and breakbeats) and Tonks play. From 23:00 to 06:00 (last entry 04:00); presale via Eventim Light, currently phase three at €30 (early bird, phase one and two no longer available)."},"vok":1,"chk":"2026-12-03","srcChk":"2026-11-23","src":[["gf","https://www.grelleforelle.com/programm/"],["gf","https://www.grelleforelle.com/project/1912-15yrs-grelle-forelle-malugi/"],["ev","https://events.at/event/15-yrs-grelle-forelle-malugi"],["evl","https://www.eventim-light.com/at/a/69284c91e54d302ec82b2635/e/6afc255081d0c0f1b1fd8d49"]],"genres":["House","UK Garage","Techno"],"gAuto":1,"ook":1,"price":"VVK 30 € (Phase Three)","e":"06:00"},
+{"d":"2026-12-19","s":"23:00","title":"15YRS Grelle Forelle | MALUGI","venue":"Grelle Forelle","floors":[{"f":"Mainfloor","a":["Malugi","Vivienna","Aschenbrenner"]},{"f":"Kitchen","a":["Chiara Allnutt","MARØ","Tonks"]}],"head":["Malugi"],"tickets":"https://www.eventim-light.com/at/a/69284c91e54d302ec82b2635/e/6afc255081d0c0f1b1fd8d49","flyer":"https://www.grelleforelle.com/wp-content/uploads/2026/11/15YRS_web.jpg","note":{"de":"Die Grelle Forelle feiert ihr 15-jähriges Bestehen mit einer Clubnacht auf beiden Floors, Headliner am Mainfloor ist MALUGI. Der in Deutschland ansässige DJ spielt schnellen, UK-beeinflussten House, wurde von BBC Radio 1 zum Future Star 2025 gekürt und veröffentlichte u. a. auf Club Heart Broken und SNC Recs. Dazu spielen die Wiener DJ Vivienna (hypnotischer, groovy Techno) und Forelle-Resident Aschenbrenner. In der Kitchen legen Chiara Allnutt (groovy Uptempo-Techno), MARØ (Techno, Trance, Hardgroove und Breakbeats) und Tonks auf. Von 23:00 bis 06:00 (letzter Einlass 04:00); Vorverkauf über Eventim Light, aktuell Phase Three um 30 € (Early Bird, Phase One und Two nicht mehr verfügbar).","en":"Grelle Forelle celebrates its 15th anniversary with a club night on both floors, headlined on the mainfloor by MALUGI. The Germany-based DJ plays fast, UK-influenced house, was named a BBC Radio 1 Future Star 2025 and has released on Club Heart Broken and SNC Recs., among others. He is joined by Vienna-based DJ Vivienna (hypnotic, groovy techno) and Forelle resident Aschenbrenner. In the Kitchen, Chiara Allnutt (groovy uptempo techno), MARØ (techno, trance, hardgroove and breakbeats) and Tonks play. From 23:00 to 06:00 (last entry 04:00); presale via Eventim Light, currently phase three at €30 (early bird, phase one and two no longer available)."},"vok":1,"chk":"2026-12-03","srcChk":"2026-11-23","src":[["gf","https://www.grelleforelle.com/programm/"],["gf","https://www.grelleforelle.com/project/1912-15yrs-grelle-forelle-malugi/"],["ev","https://events.at/event/15-yrs-grelle-forelle-malugi"],["evl","https://www.eventim-light.com/at/a/69284c91e54d302ec82b2635/e/6afc255081d0c0f1b1fd8d49"]],"genres":["House","UK Garage","Techno"],"gAuto":1,"ook":1,"price":"VVK 30 € (Phase Three)","e":"06:00"},
 {"venue":"SASS Music Club","vok":1,"age":"18+","aw":1,"chk":"2026-12-05","srcChk":"2026-12-05","na":["tickets","flyer"],"d":"2026-12-19","s":"23:00","e":"06:00","title":"23XI Berlin","floors":[{"f":"","a":["Kirsch","Siggatunez","Marie Phi","Chris Ku"]}],"price":"10–15 €","note":{"de":"„23XI Berlin“ im SASS Music Club unter dem Motto „Berlin meets Wien“, von 23 bis 6 Uhr. Es spielen Kirsch, Siggatunez, Marie Phi und Chris Ku. Eintritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet; Einlass ab 18.","en":"'23XI Berlin' at SASS Music Club under the motto 'Berlin meets Wien', from 11 pm to 6 am. Kirsch, Siggatunez, Marie Phi and Chris Ku play. Entry 10–15 € incl. welcome drink. All SASS events are accompanied by an awareness team; entry 18+."},"src":[["sa","https://sassvienna.com/de/programm"],["sa","https://sassvienna.com/de/programm/event/23XI-Berlin"]],"genres":["House","Techno"],"gAuto":1},
 {"d":"2026-12-19","s":"23:00","title":"SWITCH!","venue":"Flex","coll":["Switch!"],"genres":["Drum & Bass"],"floors":[{"f":"","a":["AC13","Pythius","Demased","Splinta","Concept One","Mina","Schat_Lag","MC Word"]}],"head":["Pythius"],"age":"16+","tickets":"https://switch.ticket.io/","flyer":"https://flex.at/wp-content/uploads/2026/12/931576536_1708509864619298_2932329710033291464_n.jpg","note":{"de":"Die Wiener Drum-&-Bass-Reihe Switch! ist wieder im Flex. Angekündigt sind AC13, Pythius (britischer Neurofunk-Produzent), Demased, Splinta (Wien), Concept One, Mina und Schat_Lag, gehostet von MC Word; für die Live-Visuals sorgt Moving Eyes. Einlass ab 23 Uhr, Eintritt ab 16 Jahren. Tickets gibt es an der Abendkassa und im Vorverkauf über ticket.io; einen Preis nennt das Flex noch nicht.","en":"Vienna's drum & bass series Switch! returns to Flex. Announced are AC13, Pythius (UK neurofunk producer), Demased, Splinta (Vienna), Concept One, Mina and Schat_Lag, hosted by MC Word; live visuals by Moving Eyes. Doors at 11 pm, entry from age 16. Tickets at the door and in presale via ticket.io; Flex has not listed a price yet."},"src":[["flex","https://flex.at/event/switch/"],["flex","https://flex.at/"]],"vok":1,"chk":"2026-12-04","srcChk":"2026-12-04","na":["price"]},
 {"d":"2026-12-19","s":"23:00","title":"Red Groove Social Club presents: Christmas Homecoming","venue":"PRST","coll":["Red Groove Social Club"],"floors":[{"f":"","a":["RED GROOVE SYSTEM","It’s George","Techno Ganoven"]}],"note":{"de":"Weihnachtsausgabe der Reihe Red Groove Social Club im PRST (Club Praterstraße) als „Christmas Homecoming“: Zurück hinter den Decks sind die Red-Groove-Residents – das Red Groove System, It’s George und Techno Ganoven –, die für House und Disco stehen. Beginn 23:00; Preis, Ende und Flyer sind noch nicht veröffentlicht.","en":"Christmas edition of the Red Groove Social Club series at PRST (Club Praterstraße), billed as 'Christmas Homecoming': the Red Groove residents – Red Groove System, It's George and Techno Ganoven, known for house and disco – return to the decks. Starts 23:00; price, end time and flyer have not been published yet."},"chk":"2026-12-05","srcChk":"2026-12-05","na":["price","flyer","tickets"],"src":[["ta","https://www.technoairlines.com/event/red-groove-social-club-presents-christmas-homecoming-prst-2026-12-19"]],"genres":["House","Disco","Melodic House","Techno"],"gAuto":1},
@@ -58972,7 +58818,7 @@ const RAW=[
 {"d":"2026-12-21","s":"20:00","title":"Ventil Records pres. Eardrum Residency w/ Mariam Rezaei","venue":"Westbahn Studios","coll":["Ventil Records"],"genres":["Experimental"],"floors":[{"f":"","a":["Mariam Rezaei"]}],"head":["Mariam Rezaei"],"note":{"de":"Abschlussabend der Eardrum-Residency, des Artist-in-Residence-Programms von Ventil Records und den Westbahnstudios: Internationale Artists arbeiten einige Tage in den Studios an neuen Projekten und zeigen die Ergebnisse danach live. Diesmal ist die britisch-iranische experimentelle Turntablistin und Komponistin Mariam Rezaei zu Gast. Zu erwarten ist laute, experimentelle Elektronik zwischen Turntablism und Noise. Weitere Acts, Preis und Ende sind noch nicht bekannt.","en":"Closing night of the Eardrum residency, the artist-in-residence programme of Ventil Records and Westbahnstudios: international artists spend several days developing new projects at the studios and then present the results live. This time the guest is British-Iranian experimental turntablist and composer Mariam Rezaei. Expect loud, experimental electronics between turntablism and noise. Further acts, price and end time are not yet known."},"na":["price"],"chk":"2026-12-02","src":[["ta","https://www.technoairlines.com/events/vienna/2026-12"],["esel","https://www.esel.at/de/event/eardrum--02xgY75yWgbIT0j7somKQc"],["ra","https://ra.co/events/2567108"],["wmm","https://wasmachma.at/event/1150-rudolfsheim-fuenfhaus/ventil-records-pres-eardrum-residency-w-mariam-rezaie-10549043"],["ta","https://www.technoairlines.com/event/ventil-records-pres-eardrum-residency-w-mariam-rezaie-westbahnstudios-2026-12-21"]],"srcChk":"2026-12-02","flyer":"https://images.ra.co/7f7c7805573065439b4d350b955cce825bbb2882.png","e":"23:00","ook":1,"tickets":"https://ra.co/events/2567108"},
 {"d":"2026-12-24","s":"22:00","e":"06:00","title":"Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psytrance Night","venue":"Weberknecht","coll":["Bassproduction","Nasty Connexion"],"genres":["Psytrance"],"floors":[{"f":"","a":["Nasty","Lee U Mash","Cougar","Fullip","Serex","Oblix"]}],"note":{"de":"Erste Nacht des zweitägigen „Christmas Psytrance & Hi-Tech Experience“-Wochenendes im Weberknecht (Lerchenfelder Gürtel 47–49), veranstaltet von Bassproduction mit Nasty Connexion – der Termin lief zuvor als Weihnachtsausgabe von Out of Space. Am Heiligabend gibt es eine Psytrance-Nacht ab 22 Uhr mit einem rein lokalen Line-up: Nasty (Pixan Record), Lee U Mash (NachtAktiv Vienna), Cougar (Spirit Base) sowie Fullip, Serex und Oblix von Psytrance Universe Vienna. Die Deko kommt von Deeprog. Eintritt 10 € inklusive Welcome Shot; am 25. Dezember folgt eine Hi-Tech-Nacht am selben Ort.","en":"First night of the two-day 'Christmas Psytrance & Hi-Tech Experience' weekend at Weberknecht (Lerchenfelder Gürtel 47–49), hosted by Bassproduction with Nasty Connexion – the date was previously listed as the Christmas edition of Out of Space. On Christmas Eve there is a psytrance night from 22:00 with an all-local line-up: Nasty (Pixan Record), Lee U Mash (NachtAktiv Vienna), Cougar (Spirit Base) and Fullip, Serex and Oblix of Psytrance Universe Vienna. Decoration by Deeprog. Entry €10 including a welcome shot; a hi-tech night follows at the same venue on 25 December."},"src":[["gb","https://www.goabase.net/party/bass-productioin-christmas-psytrance-hi-tech-experience/118541"],["gb","https://www.goabase.net/api/party/json/118541"]],"na":["tickets"],"chk":"2026-12-02","srcChk":"2026-12-02","price":"10 € (inkl. Welcome Shot)","flyer":"https://img.goabase.net/images/flyer/large/20261224_christmas-psytrance-hi-tech-experience_20261129223654.jpg","ook":1},
 {"d":"2026-12-24","s":"23:00","e":"06:00","title":"YULEMORPH – Awakening the Long Night","venue":"The Chamber","coll":["Unstoppable Organizerteam"],"genres":["Darkpsy","Forest"],"floors":[{"f":"","a":["Baltazar","Askeladd","Attrick","Bahosh","Gatodelic"]}],"head":["Baltazar"],"age":"18+","flyer":"https://img.goabase.net/images/flyer/full/20261224_yulemorph_20261119195541.jpg","note":{"de":"Eine Nacht zur Wintersonnenwende mit dunklem Psytrance und Forest-Sounds im Chamber. Hauptact ist Baltazar aus Brno, der dort die Reihe „Night of Dark Tales“ betreibt; dazu spielen Askeladd, Attrick, Bahosh und Gatodelic. Es gibt Welcome-Shots und, solange der Vorrat reicht, hausgemachten Eierlikör. Das Team setzt auf null Toleranz gegenüber Diskriminierung und hat eine zertifizierte, vor Ort erkennbare Awareness-Person. Einlass ab 18.","en":"A winter-solstice night of dark psytrance and forest sounds at the Chamber. Main act is Baltazar from Brno, who runs the 'Night of Dark Tales' series there; Askeladd, Attrick, Bahosh and Gatodelic join him. There are welcome shots and, while stocks last, homemade egg liqueur. The team has zero tolerance for discrimination and a certified, identifiable awareness person on site. Entry 18+."},"aw":1,"ook":1,"chk":"2026-12-02","srcChk":"2026-12-02","na":["price","tickets"],"src":[["gb","https://www.goabase.net/party/yulemorph/118724"],["gb","https://www.goabase.net/api/party/json/118724"]]},
-{"venue":"SASS Music Club","vok":1,"age":"18+","aw":1,"chk":"2026-12-02","srcChk":"2026-12-02","na":["tickets","flyer"],"d":"2026-12-24","s":"23:00","e":"06:00","title":"Donnerstag Nacht – Ho Ho Housetiere","coll":["Housetiere"],"floors":[{"f":"","a":["Housetiere","Reinhard Zach"]}],"price":"10–15 € / Studierende 0–5 €","genres":["House"],"note":{"de":"Heiligabend im SASS Music Club: Die Donnerstag Nacht wird zu „Ho Ho Housetiere“ – laut Club wird der Heilige Abend „housy“. Es spielen Housetiere und Reinhard Zach, von 23 bis 6 Uhr. Eintritt regulär 10–15 € inklusive Willkommensgetränk, Studierende 0–5 €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet; Einlass ab 18.","en":"Christmas Eve at SASS Music Club: Donnerstag Nacht becomes 'Ho Ho Housetiere' – according to the club Christmas Eve goes 'housy'. Housetiere and Reinhard Zach play from 11 pm to 6 am. Regular entry 10–15 € incl. welcome drink, students 0–5 €. All SASS events are accompanied by an awareness team; entry 18+."},"src":[["sa","https://sassvienna.com/de/programm"],["sa","https://sassvienna.com/de/programm/event/donnerstag-nacht-58"]]},
+{"venue":"SASS Music Club","vok":1,"age":"18+","aw":1,"chk":"2026-12-02","srcChk":"2026-12-02","na":["tickets","flyer"],"d":"2026-12-24","s":"23:00","e":"06:00","title":"Donnerstag Nacht – Ho Ho Housetiere","coll":["Housetiere"],"floors":[{"f":"","a":["Reinhard Zach"]},{"f":"Housetiere-Crew","a":["TBA"]}],"price":"10–15 € / Studierende 0–5 €","genres":["House"],"note":{"de":"Heiligabend im SASS Music Club: Die Donnerstag Nacht wird zu „Ho Ho Housetiere“ – laut Club wird der Heilige Abend „housy“. Es spielen Housetiere und Reinhard Zach, von 23 bis 6 Uhr. Eintritt regulär 10–15 € inklusive Willkommensgetränk, Studierende 0–5 €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet; Einlass ab 18.","en":"Christmas Eve at SASS Music Club: Donnerstag Nacht becomes 'Ho Ho Housetiere' – according to the club Christmas Eve goes 'housy'. Housetiere and Reinhard Zach play from 11 pm to 6 am. Regular entry 10–15 € incl. welcome drink, students 0–5 €. All SASS events are accompanied by an awareness team; entry 18+."},"src":[["sa","https://sassvienna.com/de/programm"],["sa","https://sassvienna.com/de/programm/event/donnerstag-nacht-58"]]},
 {"d":"2026-12-25","s":"23:00","title":"AR GANG XMAS PARTY w/ Malice, Sickmode, The Straikerz & Levenkhan","venue":"Prater Dome","coll":["AR Gang"],"genres":["Hardstyle"],"floors":[{"f":"Main Floor","a":["Malice","Sickmode","The Straikerz","Levenkhan","Outlined"]},{"f":"Classics Floor","a":["Dave Defender"]}],"head":["Malice","Sickmode","The Straikerz","Levenkhan"],"price":"AK 30 €","age":"18+","tickets":"https://www.praterdome.at/events/ar-gang-xmas-party-w-malice-sickmode-the-straikerz-levenkhan-25-12-2026","vok":1,"chk":"2026-12-03","srcChk":"2026-11-26","na":["e"],"flyer":"https://prater-dome.disco2app.com/media/cache/web/events/464/image/72361.webp?datetime=1795607147","note":{"de":"Christtags-Party für Harder-Styles-Fans im Prater DOME: Die Crew AR GANG will „in einer Szene, in der alles ernst und standardisiert wirkt“, etwas Albernheit auf die Tanzfläche bringen. Auf dem Main Floor läuft der AR-GANG-Takeover mit Malice, Sickmode und Levenkhan, Special Guest sind The Straikerz, Support kommt von Outlined. Dazu gibt es den Classics Floor mit Party-Classics von Dave Defender und die Rooftop-Area mit Chill-out-Beats. Einlass ab 23 Uhr, ab 18, Abendkassa 30 €.","en":"Christmas Day party for harder styles fans at Prater DOME: the AR GANG crew wants to bring some goofiness to the dancefloor \"in a scene where everything feels serious and standardized\". The Main Floor hosts the AR GANG takeover with Malice, Sickmode and Levenkhan, special guest The Straikerz and support from Outlined. There is also the Classics Floor with party classics by Dave Defender and the rooftop area with chill-out beats. Doors 23:00, 18+, box office €30."},"src":[["pd","https://www.praterdome.at/events/ar-gang-xmas-party-w-malice-sickmode-the-straikerz-levenkhan-25-12-2026"],["pd","https://www.praterdome.at/"]]},
 {"d":"2026-12-25","s":"23:00","title":"Rave am Mittwoch Special","venue":"Das Werk","coll":["Rave am Mittwoch","Fifi"],"floors":[{"f":"","a":["Adam19","Huebl","Meril Fox"]}],"note":{"de":"Weihnachtsausgabe („RAM X-MAS Edition“) des wöchentlichen Rave am Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – diese Ausgabe findet ausnahmsweise am Christtag (Freitag, 25.12.) statt und wird von Fifi gehostet. Es spielen Adam19, Huebl und Meril Fox sowie die Gewinnerin bzw. der Gewinner eines DJ-Contests. Beginn 23 Uhr, Limited Presale 8 €, Vorverkauf 12 €, Abendkassa 15 €; kein Dresscode („come as you are“), Awareness-Team vor Ort. Frühere Ausgaben liefen mit Hardgroove und Techno.","en":"Christmas edition ('RAM X-MAS Edition') of the weekly Rave am Mittwoch (RAM) at Das Werk under the motto 'Recharge Wednesdays' – this edition exceptionally takes place on Christmas Day (Friday 25 Dec) and is hosted by Fifi. Adam19, Huebl and Meril Fox play, plus the winner of a DJ contest. Starts 23:00, limited presale €8, presale €12, box office €15; no dress code ('come as you are'), awareness team on site. Previous editions featured hardgroove and techno."},"vok":1,"chk":"2026-12-03","srcChk":"2026-12-02","src":[["dw","https://www.daswerk.org/program?page=2"],["dw","https://www.daswerk.org/program"],["evl","https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6b0d63fd99c7aa9c022f6585"],["evl","https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22"]],"genres":["Hardgroove","Techno"],"gAuto":1,"price":"VVK 8–12 € (Limited Presale 8 €, danach 12 €) / AK 15 €","tickets":"https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6b0d63fd99c7aa9c022f6585","aw":1,"na":["flyer","e"]},
 {"venue":"SASS Music Club","vok":1,"age":"18+","aw":1,"chk":"2026-12-02","srcChk":"2026-12-02","na":["tickets","flyer"],"d":"2026-12-25","s":"23:00","e":"06:00","title":"Lampenfieber","floors":[{"f":"","a":["Nunø","Klamauk","PAUNA"]}],"price":"10–15 €","note":{"de":"„Lampenfieber“ am Christtag im SASS Music Club – laut Club wird auch am Weihnachtstag die Nacht zum Tag gemacht. Es spielen Nunø, Klamauk und Pauna, von 23 bis 6 Uhr. Eintritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet; Einlass ab 18.","en":"'Lampenfieber' on Christmas Day at SASS Music Club – according to the club, night turns into day on Christmas too. Nunø, Klamauk and Pauna play from 11 pm to 6 am. Entry 10–15 € incl. welcome drink. All SASS events are accompanied by an awareness team; entry 18+."},"src":[["sa","https://sassvienna.com/de/programm"],["sa","https://sassvienna.com/de/programm/event/lampenfieber"]],"genres":["House","Techno"],"gAuto":1},
