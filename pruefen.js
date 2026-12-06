@@ -1230,5 +1230,53 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/donnersdub-christmas-special-club-u-2026-12-11"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-ra-solarium-winter-edition-a-house-music-journey-datum-ort-unbekannt",
+  "ts": "2026-12-06",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "RA: „Solarium Winter Edition – A House Music Journey“ – Datum/Ort unbekannt",
+  "text": "Tiefensuche 06.12.: RA-Event 2599266 taucht bei Suchen nach House in Wien auf, ist aber weder bei uns noch auf Techno Airlines/Club-Seiten. Datum und Location ließen sich nur über die gesperrte RA-Seite klären – bitte kurz ansehen, ob es ein Wiener Termin ist.",
+  "links": [
+   "https://de.ra.co/events/2599266"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-ra-trance-euphoria-chris-element-ori-uplift-wien",
+  "ts": "2026-12-06",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "RA: „Trance Euphoria – Chris Element & Ori Uplift“ – Wien?",
+  "text": "Tiefensuche 06.12.: RA-Event 2600091 erscheint bei der Suche „Trance Euphoria Wien“, sonst keine Quelle. Ort und Datum nicht belegbar (RA gesperrt) – prüfen, ob es in Wien stattfindet.",
+  "links": [
+   "https://de.ra.co/events/2600091"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-chemical-brothers-metastadt-open-air-09-07-2027-aufnehmen",
+  "ts": "2026-12-06",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "Chemical Brothers @ METAStadt Open Air, 09.07.2027 – aufnehmen?",
+  "text": "Steht bei Songkick (Kandidat „neu“ im Abruf). Elektronischer Live-Act, Open Air in der METAStadt (keine Konzerthalle) – bisher nicht eingetragen. Entscheiden, ob es als Rave/Open Air zählt.",
+  "links": [
+   "https://www.songkick.com/concerts/43526281-chemical-brothers-at-metastadt-open-air"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-flex-silvester-the-hive-nye-2026-noch-nicht-angekundigt",
+  "ts": "2026-12-06",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "Flex Silvester (The Hive NYE) 2026 noch nicht angekündigt",
+  "text": "The Hive spielt laut wien.info jedes Jahr Silvester im Flex (Drum & Bass, 2 Floors). Für 31.12.2026 gibt es noch keine Ankündigung auf flex.at – im Auge behalten.",
+  "links": [
+   "https://www.wien.info/en/lifestyle-scene/new-years-eve-parties"
+  ],
+  "karten": []
  }
 ];
