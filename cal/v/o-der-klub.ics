@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-december-transmission@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T230000
-DTEND;TZID=Europe/Vienna:20261205T060000
-SUMMARY:December-Transmission
-LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:Eintritt: 8–12 € / Stage-Ticket 49 €\n\nMonatliche „T
- ransmission“-Nacht im O – der Klub unter dem Motto „Three floors\,
-  one night“\, jeder Floor mit eigenem Sound: Core mit Hits & Classics\
- , Orbit mit Melodic House & Techno und das Konsulat mit Hip-Hop & Urban.
-  Namen von DJs sind noch nicht genannt. Beginn 23:00\, Tickets 8–12 
- €\, Dresscode casual chic\; Tischreservierung mit VIP-Eingang und Bott
- le-Service möglich. Die Meta-Beschreibung der Seite verweist noch auf e
- ine frühere Ausgabe („2. Jänner“\, „Free entry“)\, der Eventte
- xt nennt aber den 4.12. und Ticketpreise.\n\nhttps://rave.wien/e/2026-12
- -04-december-transmission
-URL:https://rave.wien/e/2026-12-04-december-transmission
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-07-monday-transmission@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T230000
@@ -298,5 +279,24 @@ DESCRIPTION:Eintritt: 8–12 € (je nach Einlasszeit) / AK 20 € / Stag
  er Eventtext nennt aber den 27.11. und Ticketpreise.\n\nhttps://rave.wie
  n/e/2026-11-27-november-transmission
 URL:https://rave.wien/e/2026-11-27-november-transmission
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-december-transmission@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T230000
+DTEND;TZID=Europe/Vienna:20261205T060000
+SUMMARY:December-Transmission
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Eintritt: 8–12 € / Stage-Ticket 49 €\n\nMonatliche „T
+ ransmission“-Nacht im O – der Klub unter dem Motto „Three floors\,
+  one night“\, jeder Floor mit eigenem Sound: Core mit Hits & Classics\
+ , Orbit mit Melodic House & Techno und das Konsulat mit Hip-Hop & Urban.
+  Namen von DJs sind noch nicht genannt. Beginn 23:00\, Tickets 8–12 
+ €\, Dresscode casual chic\; Tischreservierung mit VIP-Eingang und Bott
+ le-Service möglich. Die Meta-Beschreibung der Seite verweist noch auf e
+ ine frühere Ausgabe („2. Jänner“\, „Free entry“)\, der Eventte
+ xt nennt aber den 4.12. und Ticketpreise.\n\nhttps://rave.wien/e/2026-12
+ -04-december-transmission
+URL:https://rave.wien/e/2026-12-04-december-transmission
 END:VEVENT
 END:VCALENDAR

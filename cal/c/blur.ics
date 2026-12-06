@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-blur-with-doudou-md@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T230000
-DTEND;TZID=Europe/Vienna:20261205T050000
-SUMMARY:BLUR with Doudou MD
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Doudou MD\, Chris Freud\, David Radi\, Matthias Kaiser\nVeran
- stalter: BLUR\n\nAusgabe der Reihe BLUR im PRST mit Doudou MD als Gast\,
-  Beginn 23:00. Außerdem stehen Chris Freud\, David Radi und Matthias Ka
- iser im Lineup. Bisher nur über die Monatsliste von Techno Airlines bel
- egt\; Preis\, Ende und Ticketlink sind noch offen.\n\nhttps://rave.wien/
- e/2026-12-04-blur-with-doudou-md
-URL:https://rave.wien/e/2026-12-04-blur-with-doudou-md
-END:VEVENT
-BEGIN:VEVENT
 UID:2025-06-14-blur-with-alci@rave.wien
 DTSTAMP:20250614T000000Z
 DTSTART;VALUE=DATE:20250614
@@ -135,5 +120,20 @@ SUMMARY:BLUR
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
 DESCRIPTION:Veranstalter: BLUR\n\nhttps://rave.wien/e/2026-09-05-blur
 URL:https://rave.wien/e/2026-09-05-blur
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-blur-with-doudou-md@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T230000
+DTEND;TZID=Europe/Vienna:20261205T050000
+SUMMARY:BLUR with Doudou MD
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Doudou MD\, Chris Freud\, David Radi\, Matthias Kaiser\nVeran
+ stalter: BLUR\n\nAusgabe der Reihe BLUR im PRST mit Doudou MD als Gast\,
+  Beginn 23:00. Außerdem stehen Chris Freud\, David Radi und Matthias Ka
+ iser im Lineup. Bisher nur über die Monatsliste von Techno Airlines bel
+ egt\; Preis\, Ende und Ticketlink sind noch offen.\n\nhttps://rave.wien/
+ e/2026-12-04-blur-with-doudou-md
+URL:https://rave.wien/e/2026-12-04-blur-with-doudou-md
 END:VEVENT
 END:VCALENDAR

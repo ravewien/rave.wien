@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-12-soundbuglerei-w-nicht-die-orchideen@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T210000
+DTEND;TZID=Europe/Vienna:20261213T060000
+SUMMARY:Soundbüglerei w/ Nicht die Orchideen
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Nicht die Orchideen\, Anna Soto\, Grusel Gunther\, Kanal 73\,
+  BastvanKrust\, Jöhm\nVeranstalter: Soundbüglerei\n\nNeue Ausgabe der 
+ Soundbüglerei\, der Reihe rund um die DJ Anna Soto\, im Celeste von 21 
+ bis 6 Uhr. Live spielt Nicht die Orchideen\, danach legen Anna Soto\, Gr
+ usel Gunther\, Kanal 73\, BastvanKrust und Jöhm auf. Frühere Soundbüg
+ lerei-Nächte liefen u. a. im SASS\, Tagada und FLUCC mit House und Dub 
+ Techno. Preis und Flyer sind noch nicht veröffentlicht.\n\nhttps://rave
+ .wien/e/2026-12-12-soundbuglerei-w-nicht-die-orchideen
+URL:https://rave.wien/e/2026-12-12-soundbuglerei-w-nicht-die-orchideen
+END:VEVENT
+BEGIN:VEVENT
 UID:2025-10-11-cardio-cult-w-andi-britz-anna-soto@rave.wien
 DTSTAMP:20251011T000000Z
 DTSTART;VALUE=DATE:20251011

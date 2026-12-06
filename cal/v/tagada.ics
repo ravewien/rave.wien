@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-off-the-grid-x-acid-lambada@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T220000
-DTEND;TZID=Europe/Vienna:20261205T040000
-SUMMARY:Off The Grid x Acid Lambada
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:B.Ranks\, Claromor\, DJ Odd\, LNKMN\, Peletronic\, Rapha Read
- y\nVeranstalter: Off The Grid\, Acid Lambada\n\nDie Crews Off The Grid u
- nd Acid Lambada führen ihre gemeinsame Party-Tradition im Tagada fort. 
- Beide teilen laut Ankündigung die Liebe zu House\, UK Garage\, Breaks u
- nd Electro und haben noch viele andere Sounds in den Plattenkisten. Es s
- pielen B.Ranks\, Claromor\, DJ Odd\, LNKMN\, Peletronic und Rapha Ready\
- , von 22 bis 4 Uhr. Eintritt nicht angegeben.\n\nhttps://rave.wien/e/202
- 6-12-04-off-the-grid-x-acid-lambada
-URL:https://rave.wien/e/2026-12-04-off-the-grid-x-acid-lambada
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-housetiere-vg-weekender@rave.wien
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Vienna:20261205T180000
@@ -61,6 +44,19 @@ DESCRIPTION:MESROD\, PJPJPJ\, Julani\, Lilosh\, Fliize\, Duplikate\, Hann
   bisher nicht angegeben.\n\nhttps://rave.wien/e/2026-12-05-housetiere-vg
  -weekender
 URL:https://rave.wien/e/2026-12-05-housetiere-vg-weekender
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-sexy-metallwerkstatt@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T230000
+DTEND;TZID=Europe/Vienna:20261213T040000
+SUMMARY:Sexy Metallwerkstatt
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:\nClubnacht „Sexy Metallwerkstatt“ im Tagada\, Beginn 23 
+ Uhr\, gelistet auf Resident Advisor bzw. Techno Airlines. Line-up\, Prei
+ s und Ende sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
+ 12-12-sexy-metallwerkstatt
+URL:https://rave.wien/e/2026-12-12-sexy-metallwerkstatt
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-progressive@rave.wien
@@ -99,6 +95,28 @@ DESCRIPTION:POSI FLO\, PJPJPJ\, Julani\, j.around\nVeranstalter: Housetie
   und Mindestalter waren noch nicht angegeben.\n\nhttps://rave.wien/e/202
  6-12-18-housetiere-with-posi-flo
 URL:https://rave.wien/e/2026-12-18-housetiere-with-posi-flo
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-blvze-pres-anti-space-tour-w-d-enigma-yunis-azale@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T030000
+SUMMARY:BLVZE pres. ANTI SPACE Tour w/ D:Enigma\, Yunis\, Azaleh & Echo M
+ ap
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:D:Enigma\, Yunis\, Azaleh\, Echo Map\, Succubus\nVeranstalter
+ : BLVZE\nEintritt: VVK 10 € / AK 14 €\n\nBLVZE präsentiert die ANTI
+  SPACE Tour im Tagada: ein audiovisueller Abend aus Musik und Film\, der
+  vom audiovisuellen Opening über die Live-Performance von D:Enigma zu d
+ en clubtauglichen Sounds von Yunis führt\, begleitet von Visuals von AR
+ CHIVE 42. Als letzter Live-Act spielen Azaleh & Echo Map eine Mischung a
+ us treibenden Grooves\, cineastischen Klangwelten\, Live-Keyboard\, Brea
+ kbeats und druckvollen Basslines. Support und musikalisches Opening komm
+ en vom BLVZE-DJ und Kurator Succubus. Vorverkauf 10 €\, Abendkasse 14 
+ €.\n\nhttps://rave.wien/e/2026-12-19-blvze-pres-anti-space-tour-w-d-en
+ igma-yunis-azale
+URL:https://rave.wien/e/2026-12-19-blvze-pres-anti-space-tour-w-d-enigma-
+ yunis-azale
 END:VEVENT
 BEGIN:VEVENT
 UID:2024-05-24-private-sessions-w-stefan-obermaier-b2b-theo-meie@rave.wien
@@ -1115,5 +1133,22 @@ DESCRIPTION:Philo_\, Dr. Schick\, Meander\, dj ayran\, Tursa\, Peter Spie
  ilian Weber\; Eintritt laut RA 5 €\, 22:00 bis 04:30.\n\nhttps://rave.
  wien/e/2026-11-28-patches
 URL:https://rave.wien/e/2026-11-28-patches
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-off-the-grid-x-acid-lambada@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T220000
+DTEND;TZID=Europe/Vienna:20261205T040000
+SUMMARY:Off The Grid x Acid Lambada
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:B.Ranks\, Claromor\, DJ Odd\, LNKMN\, Peletronic\, Rapha Read
+ y\nVeranstalter: Off The Grid\, Acid Lambada\n\nDie Crews Off The Grid u
+ nd Acid Lambada führen ihre gemeinsame Party-Tradition im Tagada fort. 
+ Beide teilen laut Ankündigung die Liebe zu House\, UK Garage\, Breaks u
+ nd Electro und haben noch viele andere Sounds in den Plattenkisten. Es s
+ pielen B.Ranks\, Claromor\, DJ Odd\, LNKMN\, Peletronic und Rapha Ready\
+ , von 22 bis 4 Uhr. Eintritt nicht angegeben.\n\nhttps://rave.wien/e/202
+ 6-12-04-off-the-grid-x-acid-lambada
+URL:https://rave.wien/e/2026-12-04-off-the-grid-x-acid-lambada
 END:VEVENT
 END:VCALENDAR

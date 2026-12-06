@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-blur-with-doudou-md@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T230000
-DTEND;TZID=Europe/Vienna:20261205T050000
-SUMMARY:BLUR with Doudou MD
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Doudou MD\, Chris Freud\, David Radi\, Matthias Kaiser\nVeran
- stalter: BLUR\n\nAusgabe der Reihe BLUR im PRST mit Doudou MD als Gast\,
-  Beginn 23:00. Außerdem stehen Chris Freud\, David Radi und Matthias Ka
- iser im Lineup. Bisher nur über die Monatsliste von Techno Airlines bel
- egt\; Preis\, Ende und Ticketlink sind noch offen.\n\nhttps://rave.wien/
- e/2026-12-04-blur-with-doudou-md
-URL:https://rave.wien/e/2026-12-04-blur-with-doudou-md
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-anna-ullrich-pres-achterbahn-w-andata@rave.wien
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Vienna:20261205T230000
@@ -79,6 +64,21 @@ DESCRIPTION:DBBD\, Who is Ela¿\, AVO2X\, ENJA\, Spud Bencer\, DJ Backsta
  nd Transphobie\, Antisemitismus\, Ableismus und jede Diskriminierung.\n\
  nhttps://rave.wien/e/2026-12-07-cybertribe-11-years-w-dbbd
 URL:https://rave.wien/e/2026-12-07-cybertribe-11-years-w-dbbd
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-superfly-christmas-special@rave.wien
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Vienna:20261210T200000
+DTEND;TZID=Europe/Vienna:20261211T010000
+SUMMARY:Superfly Christmas Special
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Nigel Hayes\, Deep Down & Discofield\, Altroy Jerome\nEintrit
+ t frei\n\nWeihnachts-Special von Superfly in der Club Praterstraße (PRS
+ T)\, Beginn 20 Uhr\, Eintritt frei. Laut frey-tag legen Nigel Hayes\, da
+ s Duo Deep Down & Discofield und Altroy Jerome auf\; frey-tag ordnet den
+  Abend unter Techno/Party ein. Ende und Flyer sind nicht angegeben.\n\nh
+ ttps://rave.wien/e/2026-12-10-superfly-christmas-special
+URL:https://rave.wien/e/2026-12-10-superfly-christmas-special
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-10-klang-with-909-racing-team@rave.wien
@@ -3524,5 +3524,20 @@ DESCRIPTION:Nick Curly\, KILL.DB\, RED GROOVE SYSTEM\nVeranstalter: Red G
  0 Jahren\; veranstaltet von It's George.\n\nhttps://rave.wien/e/2026-11-
  28-red-groove-social-club-with-nick-curly
 URL:https://rave.wien/e/2026-11-28-red-groove-social-club-with-nick-curly
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-blur-with-doudou-md@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T230000
+DTEND;TZID=Europe/Vienna:20261205T050000
+SUMMARY:BLUR with Doudou MD
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Doudou MD\, Chris Freud\, David Radi\, Matthias Kaiser\nVeran
+ stalter: BLUR\n\nAusgabe der Reihe BLUR im PRST mit Doudou MD als Gast\,
+  Beginn 23:00. Außerdem stehen Chris Freud\, David Radi und Matthias Ka
+ iser im Lineup. Bisher nur über die Monatsliste von Techno Airlines bel
+ egt\; Preis\, Ende und Ticketlink sind noch offen.\n\nhttps://rave.wien/
+ e/2026-12-04-blur-with-doudou-md
+URL:https://rave.wien/e/2026-12-04-blur-with-doudou-md
 END:VEVENT
 END:VCALENDAR

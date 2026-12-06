@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-bravo-invites@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T220000
-DTEND;TZID=Europe/Vienna:20261205T030000
-SUMMARY:Bravo invites
-LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:André Dancekowski\, Tanja Turner\, Felix Wolfs\n\n„Bravo i
- nvites“ im Funkhaus ab 22 Uhr: Eingeladen sind André Dancekowski und 
- die Wiener DJ und Kuratorin Tanja Turner\, deren Sets zwischen introspek
- tiv-düster und verspielt-energetisch pendeln. Techno Airlines und RA li
- sten die Nacht\; Preis\, Ende und weitere Details sind bisher nicht ver
- öffentlicht.\n\nhttps://rave.wien/e/2026-12-04-bravo-invites
-URL:https://rave.wien/e/2026-12-04-bravo-invites
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-sonic-grounds-ed-5@rave.wien
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Vienna:20261205T180000
@@ -374,5 +359,20 @@ DESCRIPTION:Veranstalter: Apartment Acht\nEintritt: 15–25 € (Shop-Tic
  ndys\, keine Fotos\, die Tanzfläche ist zum Tanzen da.\n\nhttps://rave.
  wien/e/2026-11-28-apartment-acht-birthday-rave
 URL:https://rave.wien/e/2026-11-28-apartment-acht-birthday-rave
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-bravo-invites@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T220000
+DTEND;TZID=Europe/Vienna:20261205T030000
+SUMMARY:Bravo invites
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:André Dancekowski\, Tanja Turner\, Felix Wolfs\n\n„Bravo i
+ nvites“ im Funkhaus ab 22 Uhr: Eingeladen sind André Dancekowski und 
+ die Wiener DJ und Kuratorin Tanja Turner\, deren Sets zwischen introspek
+ tiv-düster und verspielt-energetisch pendeln. Techno Airlines und RA li
+ sten die Nacht\; Preis\, Ende und weitere Details sind bisher nicht ver
+ öffentlicht.\n\nhttps://rave.wien/e/2026-12-04-bravo-invites
+URL:https://rave.wien/e/2026-12-04-bravo-invites
 END:VEVENT
 END:VCALENDAR

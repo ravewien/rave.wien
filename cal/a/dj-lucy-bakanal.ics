@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-08-29-doll@rave.wien
+DTSTAMP:20260829T000000Z
+DTSTART;TZID=Europe/Vienna:20260829T220000
+DTEND;TZID=Europe/Vienna:20260830T054500
+SUMMARY:DOLL$
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:anxxxious_t\, DJ Lucy Bakanal\, Sa4a\, Mika\, BaZx\, Thea\, M
+ adame Lea\, Virago\, venusasaboy\, Gabi\nEintritt: Freie Spende (10–15
+  € empfohlen)\n\nDrag-\, Tanz- und Pole-Dance-Performances\n\nhttps://
+ rave.wien/e/2026-08-29-doll
+URL:https://rave.wien/e/2026-08-29-doll
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-04-booster-club@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T230000
@@ -44,18 +57,5 @@ DESCRIPTION:Yero\, DJ Lucy Bakanal\, gute ausländerin\, Kontaminierungsa
  Der Termin stand zuvor als „Tanz oder gar nicht“ im Programm.\n\nhtt
  ps://rave.wien/e/2026-12-04-booster-club
 URL:https://rave.wien/e/2026-12-04-booster-club
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-08-29-doll@rave.wien
-DTSTAMP:20260829T000000Z
-DTSTART;TZID=Europe/Vienna:20260829T220000
-DTEND;TZID=Europe/Vienna:20260830T054500
-SUMMARY:DOLL$
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:anxxxious_t\, DJ Lucy Bakanal\, Sa4a\, Mika\, BaZx\, Thea\, M
- adame Lea\, Virago\, venusasaboy\, Gabi\nEintritt: Freie Spende (10–15
-  € empfohlen)\n\nDrag-\, Tanz- und Pole-Dance-Performances\n\nhttps://
- rave.wien/e/2026-08-29-doll
-URL:https://rave.wien/e/2026-08-29-doll
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ASH · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-11-oya-x-krachklub@rave.wien
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Vienna:20261211T210000
+DTEND;TZID=Europe/Vienna:20261212T060000
+SUMMARY:OYA! x Krachklub
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Moody\, Willma\, Yelus\, ASH\, mercY\, Krawallbarbie\, Teufli
+ ng\, DJ Bissick\, S7IVER\, Bitchrate\n\nOYA! und Krachklub teilen sich e
+ ine Nacht im Celeste\, von 21 bis 6 Uhr. Laut Programm der Location gibt
+  es Live-Sets von Moody\, Willma\, Yelus\, ASH und mercY\, danach übern
+ ehmen die DJs Krawallbarbie\, Teufling\, DJ Bissick\, S7IVER und Bitchra
+ te. Krawallbarbie ist eine Wiener DJ der harten Techno-Szene. Preis und 
+ Flyer sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-11
+ -oya-x-krachklub
+URL:https://rave.wien/e/2026-12-11-oya-x-krachklub
+END:VEVENT
+END:VCALENDAR

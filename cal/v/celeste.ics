@@ -26,6 +26,40 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-11-oya-x-krachklub@rave.wien
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Vienna:20261211T210000
+DTEND;TZID=Europe/Vienna:20261212T060000
+SUMMARY:OYA! x Krachklub
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Moody\, Willma\, Yelus\, ASH\, mercY\, Krawallbarbie\, Teufli
+ ng\, DJ Bissick\, S7IVER\, Bitchrate\n\nOYA! und Krachklub teilen sich e
+ ine Nacht im Celeste\, von 21 bis 6 Uhr. Laut Programm der Location gibt
+  es Live-Sets von Moody\, Willma\, Yelus\, ASH und mercY\, danach übern
+ ehmen die DJs Krawallbarbie\, Teufling\, DJ Bissick\, S7IVER und Bitchra
+ te. Krawallbarbie ist eine Wiener DJ der harten Techno-Szene. Preis und 
+ Flyer sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-11
+ -oya-x-krachklub
+URL:https://rave.wien/e/2026-12-11-oya-x-krachklub
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-soundbuglerei-w-nicht-die-orchideen@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T210000
+DTEND;TZID=Europe/Vienna:20261213T060000
+SUMMARY:Soundbüglerei w/ Nicht die Orchideen
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Nicht die Orchideen\, Anna Soto\, Grusel Gunther\, Kanal 73\,
+  BastvanKrust\, Jöhm\nVeranstalter: Soundbüglerei\n\nNeue Ausgabe der 
+ Soundbüglerei\, der Reihe rund um die DJ Anna Soto\, im Celeste von 21 
+ bis 6 Uhr. Live spielt Nicht die Orchideen\, danach legen Anna Soto\, Gr
+ usel Gunther\, Kanal 73\, BastvanKrust und Jöhm auf. Frühere Soundbüg
+ lerei-Nächte liefen u. a. im SASS\, Tagada und FLUCC mit House und Dub 
+ Techno. Preis und Flyer sind noch nicht veröffentlicht.\n\nhttps://rave
+ .wien/e/2026-12-12-soundbuglerei-w-nicht-die-orchideen
+URL:https://rave.wien/e/2026-12-12-soundbuglerei-w-nicht-die-orchideen
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-sama-recordings-pres-schweben@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T210000

@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-step-forward-pres-eargasm-god@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T230000
-DTEND;TZID=Europe/Vienna:20261205T060000
-SUMMARY:Step Forward pres. Eargasm God
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Eargasm God\, Who is Ela¿\, Distorgina\, Anna Ull
- rich\nVeranstalter: Step Forward\, Mahlwerk\nEintritt: VVK 15\,20–23\,
- 20 €\n\nStep Forward holt Eargasm God erneut in die Grelle Forelle –
-  nach den Step-Forward-Nächten im November 2024 und 2025 die nächste A
- usgabe. Die Grelle Forelle kündigt eine Techno-Nacht an\, bei der Earga
- sm God\, der online eine große Reichweite hat\, besonders mit seinem Li
- ve-Set beworben wird. Am Mainfloor spielen außerdem Who is Ela¿ und Di
- storgina\, die Kitchen wird vom Kollektiv Mahlwerk gehostet (Lineup laut
-  Grelle Forelle weiterhin offen). Einlass und Abendkassa ab 23:00\, Vorv
- erkauf über Tickettailor\; Preise sind auf der Location-Seite nicht ang
- egeben.\n\nhttps://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
-URL:https://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
-END:VEVENT
-BEGIN:VEVENT
 UID:2024-06-22-step-forward-pres-partiboi69@rave.wien
 DTSTAMP:20240622T000000Z
 DTSTART;VALUE=DATE:20240622
@@ -208,5 +188,25 @@ DESCRIPTION:SHOKI287\, pengg\, Anna Ullrich\, DizzyDray\, Paul Mile\, Van
  gibt es an der Abendkasse.\n\nhttps://rave.wien/e/2026-10-30-step-forwar
  d-pres-shoki
 URL:https://rave.wien/e/2026-10-30-step-forward-pres-shoki
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-step-forward-pres-eargasm-god@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T230000
+DTEND;TZID=Europe/Vienna:20261205T060000
+SUMMARY:Step Forward pres. Eargasm God
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Eargasm God\, Who is Ela¿\, Distorgina\, Anna Ullrich\nVeran
+ stalter: Step Forward\, Mahlwerk\nEintritt: VVK 15\,20–23\,20 €\n\nS
+ tep Forward holt Eargasm God erneut in die Grelle Forelle – nach den S
+ tep-Forward-Nächten im November 2024 und 2025 die nächste Ausgabe. Die
+  Grelle Forelle kündigt eine Techno-Nacht an\, bei der Eargasm God\, de
+ r online eine große Reichweite hat\, besonders mit seinem Live-Set bewo
+ rben wird. Am Mainfloor spielen außerdem Who is Ela¿ und Distorgina\, 
+ die Kitchen wird vom Kollektiv Mahlwerk gehostet (Lineup laut Grelle For
+ elle weiterhin offen). Einlass und Abendkassa ab 23:00\, Vorverkauf übe
+ r Tickettailor\; Preise sind auf der Location-Seite nicht angegeben.\n\n
+ https://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
+URL:https://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
 END:VEVENT
 END:VCALENDAR

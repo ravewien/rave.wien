@@ -26,6 +26,26 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-31-mit-fortuna-im-freudentaumel-new-years-eve-day-14@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T140000
+SUMMARY:Mit Fortuna im Freudentaumel – New Years Eve & Day 14h
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Wanne: Nya Nyx\, David Phoenix\, Esmaeili\, Eren Duman\nVeran
+ stalter: Im Freudentaumel\nEintritt: Early Bird 14 €\n\n14-stündige S
+ ilvesterparty von Im Freudentaumel im FLUCC: Um 0:01 Uhr öffnet die Wan
+ ne (bis 8:59)\, im Laufe des Morgens zieht die Party zu „kuschligerem 
+ Sound“ aufs Deck (5:59 bis 14 Uhr). Angekündigt sind Nya Nyx\, David 
+ Phoenix\, Esmaeili\, Eren Duman\, das Kollektiv Sheesh „& many more“
+ \; wie bei den Freudentaumel-Nächten gibt es Deko und „Missionen“ m
+ it Secco. Motto: Come as you are – alle sind willkommen\, solange nett
+  und respektvoll. Early Bird 14 €.\n\nhttps://rave.wien/e/2026-12-31-m
+ it-fortuna-im-freudentaumel-new-years-eve-day-14
+URL:https://rave.wien/e/2026-12-31-mit-fortuna-im-freudentaumel-new-years
+ -eve-day-14
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-06-21-im-freudentaumel-mit-krawalle-liebe-nugi-kollekti@rave.wien
 DTSTAMP:20240621T000000Z
 DTSTART;VALUE=DATE:20240621

@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-empyreon-vol-iv@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T220000
-DTEND;TZID=Europe/Vienna:20261205T060000
-SUMMARY:Empyreon – Vol. IV
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:Robert Maslach\, Fede Frostl\, The Wash\, Edictum\nVeranstalt
- er: Empyreon\, Kollektiv Birdhouse\nEintritt: Freie Spende\n\nVierte Aus
- gabe von Empyreon im Wohnzimmer des Loft: Gastgeber Kollektiv Birdhouse 
- will in Wien eine Progressive-House-Underground-Szene aufbauen und setzt
-  auf ein internationales Lineup und DJ-Handwerk. Die Sets sind als Bogen
-  geplant – von deepen Grooves über treibende\, melodische und emotion
- ale Sounds bis zu dunklen\, technoiden\, hypnotischen Rhythmen. Es spiel
- en Robert Maslach\, Fede Fröstl\, The Wash und Edictum (Edictum war sch
- on bei Vol. III dabei)\; Set-Zeiten sind noch nicht veröffentlicht. Ein
- tritt gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-04-empyreon-vol
- -iv
-URL:https://rave.wien/e/2026-12-04-empyreon-vol-iv
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-07-glitch-vienna-pres-stef-davidse@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T230000
@@ -463,5 +443,25 @@ DESCRIPTION:Andrew Ahmed\, Sluzy\, PartyPauli\, maro\, Arman Shadow\, Lea
  und Mindestalter nennt die Location nicht.\n\nhttps://rave.wien/e/2026-1
  1-27-bassbussi-allstars-3-years-anniversary
 URL:https://rave.wien/e/2026-11-27-bassbussi-allstars-3-years-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-empyreon-vol-iv@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T220000
+DTEND;TZID=Europe/Vienna:20261205T060000
+SUMMARY:Empyreon – Vol. IV
+LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
+DESCRIPTION:Robert Maslach\, Fede Frostl\, The Wash\, Edictum\nVeranstalt
+ er: Empyreon\, Kollektiv Birdhouse\nEintritt: Freie Spende\n\nVierte Aus
+ gabe von Empyreon im Wohnzimmer des Loft: Gastgeber Kollektiv Birdhouse 
+ will in Wien eine Progressive-House-Underground-Szene aufbauen und setzt
+  auf ein internationales Lineup und DJ-Handwerk. Die Sets sind als Bogen
+  geplant – von deepen Grooves über treibende\, melodische und emotion
+ ale Sounds bis zu dunklen\, technoiden\, hypnotischen Rhythmen. Es spiel
+ en Robert Maslach\, Fede Fröstl\, The Wash und Edictum (Edictum war sch
+ on bei Vol. III dabei)\; Set-Zeiten sind noch nicht veröffentlicht. Ein
+ tritt gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-04-empyreon-vol
+ -iv
+URL:https://rave.wien/e/2026-12-04-empyreon-vol-iv
 END:VEVENT
 END:VCALENDAR

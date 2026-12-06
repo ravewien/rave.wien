@@ -26,47 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-booster-club@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T230000
-DTEND;TZID=Europe/Vienna:20261205T050000
-SUMMARY:Booster Club
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Yero\, DJ Lucy Bakanal\, gute ausländerin\, Kontaminierungsa
- larm\, Flo\nVeranstalter: Tanz oder gar nicht\, Booster Club\nEintritt: 
- 0–20 € (Spende\, nur AK)\n\n„F+ck die Welt“ – Fundraiser-Party
-  des Kollektivs Booster Club im FLUCC Deck von 23 bis 5 Uhr. Der Erlös 
- unterstützt eine queere geflüchtete Person aus dem Freundeskreis\, die
-  wegen Arbeitslosigkeit\, gesundheitlicher Probleme und Sprachhürden Mi
- ete und Rechnungen derzeit nicht zahlen kann. Es legen Yero\, DJ Lucy Ba
- kanal\, gute ausländerin\, Kontaminierungsalarm und Flo auf. Eintritt g
- egen Spende nach eigenem Ermessen (0–20 €)\, nur an der Abendkasse. 
- Der Termin stand zuvor als „Tanz oder gar nicht“ im Programm.\n\nhtt
- ps://rave.wien/e/2026-12-04-booster-club
-URL:https://rave.wien/e/2026-12-04-booster-club
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-basstrace@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T230000
-DTEND;TZID=Europe/Vienna:20261205T060000
-SUMMARY:Basstrace
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:NINA\, Montaha\, Sequent\, Nadin x Nobody\, Dotworks x Schuec
- hner\, Scooped x Vege\nVeranstalter: Basstrace\nEintritt: VVK 16 €\n\n
- 67. Ausgabe von Basstrace in der FLUCC Wanne\, von 23 bis 6 Uhr. Der Wie
- ner Kulturverein Basstrace widmet sich seit 2015 als gemeinnütziges Kol
- lektiv den Wurzeln von Dubstep – mit Fokus auf Soundsystem-Kultur\, ti
- efem Bass und als Alternative zum Mainstream. Headlinerin ist NINA aus G
- roßbritannien\, dazu spielen Montaha und Sequent aus Österreich\; unte
- rstützt werden sie von Nadin x Nobody\, Dotworks x Schuechner und Scoop
- ed x Vege. Tickets gibt es im KUPFticket-Shop von Basstrace\, Kulturpass
- -Inhaber:innen zahlen freie Spende. Ein Awareness-Team ist die ganze Nac
- ht vor Ort\, es gilt null Toleranz gegenüber Rassismus\, Sexismus und 
- Ähnlichem.\n\nhttps://rave.wien/e/2026-12-04-basstrace
-URL:https://rave.wien/e/2026-12-04-basstrace
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-05-panzerschokolade@rave.wien
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Vienna:20261205T220000
@@ -241,6 +200,23 @@ DESCRIPTION:AZ-USA\, DJ Keshi\, DVD\, Francesca Bambi\, MZTAY\, ri$i\nVer
 URL:https://rave.wien/e/2026-12-18-hypertrash-loud-queer-annoying
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-20-sonntag-sdisco-vol-30@rave.wien
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Vienna:20261220T200000
+DTEND;TZID=Europe/Vienna:20261220T235900
+SUMMARY:Sonntag'sdisco Vol. 30
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:popsch\, Drehli Robnik\nEintritt: Freie Spende\n\nLetzte Ausg
+ abe der Sonntag'sdisco am FLUCC Deck – nach 30 Ausgaben in drei Jahren
+  ist Schluss („Nuff is Nuff!“). Live spielt popsch\, angekündigt al
+ s „Synthiepop wie er muss: grell\, schnell\, sexuell\, soziologisch“
+  (mit NDW-Einschlag). Drehli Robnik legt wie gewohnt viel Vinyl auf\, da
+ zu gibt es Merch. Von 20 Uhr bis Mitternacht\, Eintritt gegen freie (zwe
+ istellige) Spende.\n\nhttps://rave.wien/e/2026-12-20-sonntag-sdisco-vol-
+ 30
+URL:https://rave.wien/e/2026-12-20-sonntag-sdisco-vol-30
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-flut-x-callshop-radio-week-52@rave.wien
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Vienna:20261227T140000
@@ -253,6 +229,26 @@ DESCRIPTION:Veranstalter: Callshop Radio\, Spumante Records\nEintritt fre
  eginn 14:00\, der Eintritt ist frei. Ein Lineup ist noch nicht veröffen
  tlicht.\n\nhttps://rave.wien/e/2026-12-27-flut-x-callshop-radio-week-52
 URL:https://rave.wien/e/2026-12-27-flut-x-callshop-radio-week-52
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-mit-fortuna-im-freudentaumel-new-years-eve-day-14@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T140000
+SUMMARY:Mit Fortuna im Freudentaumel – New Years Eve & Day 14h
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Wanne: Nya Nyx\, David Phoenix\, Esmaeili\, Eren Duman\nVeran
+ stalter: Im Freudentaumel\nEintritt: Early Bird 14 €\n\n14-stündige S
+ ilvesterparty von Im Freudentaumel im FLUCC: Um 0:01 Uhr öffnet die Wan
+ ne (bis 8:59)\, im Laufe des Morgens zieht die Party zu „kuschligerem 
+ Sound“ aufs Deck (5:59 bis 14 Uhr). Angekündigt sind Nya Nyx\, David 
+ Phoenix\, Esmaeili\, Eren Duman\, das Kollektiv Sheesh „& many more“
+ \; wie bei den Freudentaumel-Nächten gibt es Deko und „Missionen“ m
+ it Secco. Motto: Come as you are – alle sind willkommen\, solange nett
+  und respektvoll. Early Bird 14 €.\n\nhttps://rave.wien/e/2026-12-31-m
+ it-fortuna-im-freudentaumel-new-years-eve-day-14
+URL:https://rave.wien/e/2026-12-31-mit-fortuna-im-freudentaumel-new-years
+ -eve-day-14
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-twocolors-under-my-skin-live-2027@rave.wien
@@ -4018,5 +4014,46 @@ DESCRIPTION:Little Beat More\, Chrisfader\, Testa\, D.b.h\nVeranstalter:
  e.\n\nhttps://rave.wien/e/2026-12-03-15-years-restless-album-release-par
  ty
 URL:https://rave.wien/e/2026-12-03-15-years-restless-album-release-party
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-booster-club@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T230000
+DTEND;TZID=Europe/Vienna:20261205T050000
+SUMMARY:Booster Club
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Yero\, DJ Lucy Bakanal\, gute ausländerin\, Kontaminierungsa
+ larm\, Flo\nVeranstalter: Tanz oder gar nicht\, Booster Club\nEintritt: 
+ 0–20 € (Spende\, nur AK)\n\n„F+ck die Welt“ – Fundraiser-Party
+  des Kollektivs Booster Club im FLUCC Deck von 23 bis 5 Uhr. Der Erlös 
+ unterstützt eine queere geflüchtete Person aus dem Freundeskreis\, die
+  wegen Arbeitslosigkeit\, gesundheitlicher Probleme und Sprachhürden Mi
+ ete und Rechnungen derzeit nicht zahlen kann. Es legen Yero\, DJ Lucy Ba
+ kanal\, gute ausländerin\, Kontaminierungsalarm und Flo auf. Eintritt g
+ egen Spende nach eigenem Ermessen (0–20 €)\, nur an der Abendkasse. 
+ Der Termin stand zuvor als „Tanz oder gar nicht“ im Programm.\n\nhtt
+ ps://rave.wien/e/2026-12-04-booster-club
+URL:https://rave.wien/e/2026-12-04-booster-club
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-04-basstrace@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T230000
+DTEND;TZID=Europe/Vienna:20261205T060000
+SUMMARY:Basstrace
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:NINA\, Montaha\, Sequent\, Nadin x Nobody\, Dotworks x Schuec
+ hner\, Scooped x Vege\nVeranstalter: Basstrace\nEintritt: VVK 16 €\n\n
+ 67. Ausgabe von Basstrace in der FLUCC Wanne\, von 23 bis 6 Uhr. Der Wie
+ ner Kulturverein Basstrace widmet sich seit 2015 als gemeinnütziges Kol
+ lektiv den Wurzeln von Dubstep – mit Fokus auf Soundsystem-Kultur\, ti
+ efem Bass und als Alternative zum Mainstream. Headlinerin ist NINA aus G
+ roßbritannien\, dazu spielen Montaha und Sequent aus Österreich\; unte
+ rstützt werden sie von Nadin x Nobody\, Dotworks x Schuechner und Scoop
+ ed x Vege. Tickets gibt es im KUPFticket-Shop von Basstrace\, Kulturpass
+ -Inhaber:innen zahlen freie Spende. Ein Awareness-Team ist die ganze Nac
+ ht vor Ort\, es gilt null Toleranz gegenüber Rassismus\, Sexismus und 
+ Ähnlichem.\n\nhttps://rave.wien/e/2026-12-04-basstrace
+URL:https://rave.wien/e/2026-12-04-basstrace
 END:VEVENT
 END:VCALENDAR

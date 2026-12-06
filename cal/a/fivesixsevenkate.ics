@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:FIVESIXSEVENKATE · rave.wien
+X-WR-CALNAME:fivesixsevenkate · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,19 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-07-18-du-tanzt-mich-mal-open-air-karlsplatz-afterparty@rave.wien
-DTSTAMP:20260718T000000Z
-DTSTART;TZID=Europe/Vienna:20260718T160000
-DTEND;TZID=Europe/Vienna:20260718T220000
-SUMMARY:Du Tanzt Mich Mal Open Air Karlsplatz + Afterparty
-LOCATION:Club U\, Karlsplatz\, 1010 Wien
-DESCRIPTION:Feuerdrache\, Adrian Tronic\, Frankov\, FIVESIXSEVENKATE\nVer
- anstalter: Du Tanzt Mich Mal\nEintritt: 10 €\n\nHouse-Open-Air am Karl
- splatz (Club U)\, danach Afterparty im Vestibül des Burgtheaters (22–
- 6 Uhr\, 10 €) mit Frankov\, Artemuse\, Adrian Tronic und Gandolph Rome
- o\, im Rahmen von ImPulsTanz.\n\nhttps://rave.wien/e/2026-07-18-du-tanzt
- -mich-mal-open-air-karlsplatz-afterparty
-URL:https://rave.wien/e/2026-07-18-du-tanzt-mich-mal-open-air-karlsplatz-
- afterparty
+UID:2026-12-31-zirkus-neujahr@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T050000
+SUMMARY:Zirkus Neujahr
+LOCATION:WUK\, Währinger Straße 59\, 1090 Wien
+DESCRIPTION:Nhoah\, Lulu Schmidt\, fivesixsevenkate\, winterladie\, Ina V
+ iola\nEintritt: 25–35 €\n\nSilvester-Clubnacht „Zirkus Neujahr“ 
+ im WUK\, ab 23 Uhr bis 5 Uhr früh. Angekündigt ist NHOAH – in Berlin
+  geborener Produzent\, Komponist und DJ\, der in Berlin und Wien lebt un
+ d das Label R.O.T Records betreibt\; er spielte in Wien u. a. bei Techno
+  am Wasser und beim Wild Gemischt Festival. Dazu kommen Live-Sets von Lu
+ lu Schmidt\, winterladie und Ina Viola sowie ein DJ-Set von fivesixseven
+ kate. Mary Mae Nightshade steuert eine Performance bei\, Iwona Lewicka d
+ ie Visuals und STAAB das Licht. Tickets 25\, 30 bzw. 35 € (gestaffelt)
+  über Wien Ticket\, die Kapazität ist begrenzt.\n\nhttps://rave.wien/e
+ /2026-12-31-zirkus-neujahr
+URL:https://rave.wien/e/2026-12-31-zirkus-neujahr
 END:VEVENT
 END:VCALENDAR

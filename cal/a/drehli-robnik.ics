@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-20-sonntag-sdisco-vol-30@rave.wien
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Vienna:20261220T200000
+DTEND;TZID=Europe/Vienna:20261220T235900
+SUMMARY:Sonntag'sdisco Vol. 30
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:popsch\, Drehli Robnik\nEintritt: Freie Spende\n\nLetzte Ausg
+ abe der Sonntag'sdisco am FLUCC Deck – nach 30 Ausgaben in drei Jahren
+  ist Schluss („Nuff is Nuff!“). Live spielt popsch\, angekündigt al
+ s „Synthiepop wie er muss: grell\, schnell\, sexuell\, soziologisch“
+  (mit NDW-Einschlag). Drehli Robnik legt wie gewohnt viel Vinyl auf\, da
+ zu gibt es Merch. Von 20 Uhr bis Mitternacht\, Eintritt gegen freie (zwe
+ istellige) Spende.\n\nhttps://rave.wien/e/2026-12-20-sonntag-sdisco-vol-
+ 30
+URL:https://rave.wien/e/2026-12-20-sonntag-sdisco-vol-30
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-08-sonntag-sdisco-vol-28-w-the-res@rave.wien
 DTSTAMP:20261108T000000Z
 DTSTART;TZID=Europe/Vienna:20261108T200000
