@@ -1,0 +1,134 @@
+{
+ "zeit": "2026-12-06T05:40:21.512Z",
+ "adressen": 520,
+ "ok": 380,
+ "fehler": 140,
+ "hosts": {
+  "de.ra.co": {
+   "n": 7,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "linktr.ee": {
+   "n": 11,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "loop.co.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "mahlwerkmoves.com": {
+   "n": 6,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "ra.co": {
+   "n": 68,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "shop.o-klub.at": {
+   "n": 9,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "theinnercircle.at": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.euphonic.de": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.eventbrite.at": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.eventim-light.com": {
+   "n": 9,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.grelleforelle.com": {
+   "n": 11,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.hallmann-dome.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.hausgemacht.org": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.himmel.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.libelle.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.oeticket.com": {
+   "n": 4,
+   "grund": [
+    "Zeitüberschreitung"
+   ]
+  },
+  "www.regioactive.de": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.songkick.com": {
+   "n": 3,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "www.theloft.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.ttbb.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.zorro-azul.com": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  }
+ }
+}
