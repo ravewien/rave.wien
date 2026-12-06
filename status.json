@@ -1,0 +1,14 @@
+{
+ "zeit": "2026-12-06T13:29:21.994Z",
+ "adressen": 3,
+ "ok": 2,
+ "fehler": 1,
+ "hosts": {
+  "phuturecollective.com": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  }
+ }
+}
