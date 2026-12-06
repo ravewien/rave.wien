@@ -1206,5 +1206,29 @@ window.PRUEF=[
    "https://www.falter.at/event/1087280/club-camp"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-aircraft-cafe-carina-9-12-nicht-eingetragen",
+  "ts": "2026-12-06",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Aircraft @ Café Carina (9.12.) nicht eingetragen",
+  "text": "Auf RA/Techno Airlines als 'Aircraft comes back to Vienna!' gelistet (19 Uhr, Café Carina). Unklar, ob elektronischer Act oder Band – daher nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/aircraft-comes-back-to-vienna-cafe-carina-9-december-2026-cafe-carina-2026-12-09"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-donnersdub-christmas-special-11-12-club-u-nicht-eingetragen",
+  "ts": "2026-12-06",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Donnersdub Christmas Special (11.12., Club U) nicht eingetragen",
+  "text": "Dub-Soundsystem-Nacht im Club U (RA 2601947), keine Details. Als Dub/Reggae nicht aufgenommen – bitte entscheiden.",
+  "links": [
+   "https://www.technoairlines.com/event/donnersdub-christmas-special-club-u-2026-12-11"
+  ],
+  "karten": []
  }
 ];
