@@ -1244,6 +1244,11 @@ const CG={
   "Drum & Bass",
   "Tech House",
   "House"
+ ],
+ "BLVZE": [
+  "Drum & Bass",
+  "Dubstep",
+  "Bass"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","Barracuda Music","BARVY","Baseline","Bass Cave","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","Wien Modern","Wiener Mischung","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","Zyklop Audio"];
@@ -7047,6 +7052,23 @@ const CI={
    "https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592"
   ],
   "eigeneLocation": 1
+ },
+ "BLVZE": {
+  "de": "Wiener Bass-Music-Reihe, die seit rund zehn Jahren Drum-&-Bass-, Dubstep- und Bass-Nächte veranstaltet – u. a. im FLUCC, Club U und Tagada, mit Gästen wie Mala, Sam Binga oder Scratchclart.",
+  "en": "Vienna bass music series running drum & bass, dubstep and bass nights for around ten years – at FLUCC, Club U and Tagada, among others, with guests like Mala, Sam Binga and Scratchclart.",
+  "founded": "2016",
+  "foundedNote": 1,
+  "from": "Wien",
+  "tix": "https://eventfrog.at/blvze-tagada",
+  "noLogo": "2026-12-06",
+  "infoChk": "2026-12-06",
+  "src": [
+   "https://warda.at/events/10-years-of-blvze/",
+   "https://eventfrog.at/blvze-tagada",
+   "https://ra.co/events/2536078",
+   "https://ra.co/events/1207086",
+   "https://www.facebook.com/blazevienna/"
+  ]
  }
 };
 const VI={
@@ -8325,8 +8347,22 @@ const VI={
  },
  "Soulkitchen": {
   "src": [
-   "https://rausgegangen.de/en/locations/soulkitchen-vienna/"
-  ]
+   "https://rausgegangen.de/en/locations/soulkitchen-vienna/",
+   "https://theviennareview.at/food-drink/10940/soulkitchen-by-bits-bites"
+  ],
+  "alias": [
+   "Soulkitchen Vienna",
+   "Bits & Bites Soul Kitchen"
+  ],
+  "de": "Eventlocation und Lokal im 3. Bezirk an der Vorderen Zollamtsstraße mit internationaler Küche sowie Innen- und Außenbereich; neben Lunch und privaten Feiern finden hier auch Partys statt.",
+  "en": "Event venue and restaurant in Vienna's 3rd district on Vordere Zollamtsstraße with international cuisine and indoor and outdoor areas; besides lunch and private parties it also hosts club nights.",
+  "io": [
+   "Indoor",
+   "Outdoor"
+  ],
+  "infoChk": "2026-12-06",
+  "accChk": "2026-12-06",
+  "noLogo": "2026-12-06"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -32490,7 +32526,8 @@ const AR={
  "FIVESIXSEVENKATE": {
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "spChk": "2026-12-06"
  },
  "bk.west": {
   "infoChk": "2026-11-03",
@@ -58602,6 +58639,357 @@ const AR={
   "noLinks": "2026-12-04",
   "infoChk": "2026-12-04",
   "spChk": "2026-12-04"
+ },
+ "Nigel Hayes": {
+  "links": {
+   "ra": "https://ra.co/dj/nigelhayes"
+  },
+  "img": "https://media.ntslive.co.uk/crop/770x770/4f0a253d-a3a4-49e7-90a6-59071475be10_1554249600.jpeg",
+  "genres": [
+   "House",
+   "Deep House",
+   "Funk"
+  ],
+  "bio": {
+   "de": "Nigel Hayes legt seit seiner Jugend auf und startete früh seine wöchentliche Jazz-Funk- und Rare-Groove-Party Tasty Jam mit Gästen wie Gilles Peterson, Norman Jay und Nicky Holloway. Danach spielte er u. a. in Rimini (Blue Note, Cellophane); Tracks von ihm liefen auf NTS, etwa in der Show von Prosumer.",
+   "en": "Nigel Hayes began DJing as a teenager and soon launched his weekly jazz-funk/rare groove party Tasty Jam, featuring guests such as Gilles Peterson, Norman Jay and Nicky Holloway. A stint in Rimini followed (Blue Note, Cellophane); his music has been played on NTS, including Prosumer's show."
+  },
+  "infoChk": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://ra.co/dj/nigelhayes",
+   "https://www.nts.live/artists/395-nigel-hayes"
+  ]
+ },
+ "Deep Down & Discofield": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "Moody": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "Willma": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "Yelus": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "ASH": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "mercY": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "Teufling": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "S7IVER": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "Bitchrate": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "Nicht die Orchideen": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "Grusel Gunther": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "Kanal 73": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "BastvanKrust": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "Jöhm": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
+ },
+ "D:Enigma": {
+  "links": {
+   "sc": "https://soundcloud.com/denigmayo"
+  },
+  "genres": [
+   "Bass"
+  ],
+  "bio": {
+   "de": "d:enigma ist ein Live-Act, der mit der ANTI SPACE Tour von BLVZE unterwegs ist. Auf SoundCloud veröffentlicht d:enigma eigene Tracks wie „Bad Slander“, Remixes (u. a. für emjulate „Pestilence“) und ANTI SPACE-Remixe.",
+   "en": "d:enigma is a live act touring with BLVZE's ANTI SPACE Tour. On SoundCloud d:enigma releases original tracks such as \"Bad Slander\", remixes (e.g. for emjulate's \"Pestilence\") and ANTI SPACE remixes."
+  },
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "setsChecked": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://soundcloud.com/denigmayo/sets/antispace-remix-001",
+   "https://frey-tag.at/kalender/blvze-1?s=9wvq92CIW"
+  ]
+ },
+ "Yunis": {
+  "from": {
+   "de": "Berlin",
+   "en": "Berlin"
+  },
+  "links": {
+   "ig": "https://www.instagram.com/yunisbeats/"
+  },
+  "img": "https://www.musicboard-berlin.de/wp-content/uploads/2022/01/yunis_press_Sofia-Bava_website.jpg",
+  "genres": [
+   "Bass",
+   "Juke",
+   "Grime"
+  ],
+  "labels": [
+   "20/20 LDN Recordings",
+   "Mad Lab Audio",
+   "Neosignal",
+   "Saturate Records",
+   "YUKU"
+  ],
+  "bio": {
+   "de": "yunis ist ein Bass-Music-Produzent aus Berlin mit dunkler, genreübergreifender Klangpalette zwischen Trap, Juke, Grime und Halfstep. Releases erschienen u. a. auf 20/20 LDN Recordings, Mad Lab Audio, Neosignal, Saturate Records und YUKU; 2023 erhielt er ein Stipendium des Musicboard Berlin.",
+   "en": "yunis is a Berlin-based bass music producer with a dark, genre-fluid palette spanning trap, juke, grime and halfstep. He has released on 20/20 LDN Recordings, Mad Lab Audio, Neosignal, Saturate Records and YUKU, and received a Musicboard Berlin grant in 2023."
+  },
+  "infoChk": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://www.musicboard-berlin.de/en/yunis/",
+   "https://eventfrog.at/blvze-tagada"
+  ]
+ },
+ "Azaleh": {
+  "from": {
+   "de": "Leipzig",
+   "en": "Leipzig"
+  },
+  "links": {
+   "sc": "https://soundcloud.com/azaleh"
+  },
+  "genres": [
+   "Bass",
+   "Techno",
+   "Electronica",
+   "Ambient"
+  ],
+  "labels": [
+   "Inspected"
+  ],
+  "bio": {
+   "de": "Azaleh ist ein elektronischer Künstler aus Leipzig, der atmosphärische Bass Music mit Elementen aus Techno, Electronica und Ambient zu harmonischen Klanglandschaften verbindet. Gemeinsam mit Echo Map erschienen u. a. „Feather“ und „Nightfall“ auf Inspected sowie die EP „A Deeper Blue“.",
+   "en": "Azaleh is a Leipzig-based electronic artist creating atmospheric bass music that blends techno, electronica and ambient into harmony-driven soundscapes. Joint releases with Echo Map include \"Feather\" and \"Nightfall\" on Inspected and the EP \"A Deeper Blue\"."
+  },
+  "sets": [
+   {
+    "t": "Echo Map & Azaleh present 'A Deeper Blue' (STUDIO Mix)",
+    "u": "https://soundcloud.com/wearestudio/studio-influences-full-mix"
+   }
+  ],
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "setsChecked": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://eventfrog.at/blvze-tagada",
+   "https://inspected.bandcamp.com/album/feather"
+  ]
+ },
+ "Echo Map": {
+  "alias": [
+   "Echomap"
+  ],
+  "from": {
+   "de": "Trier",
+   "en": "Trier"
+  },
+  "links": {
+   "sc": "https://soundcloud.com/echomap"
+  },
+  "genres": [
+   "Bass",
+   "Techno"
+  ],
+  "labels": [
+   "Inspected"
+  ],
+  "bio": {
+   "de": "Echo Map ist ein elektronischer Künstler aus Trier, der tiefe, progressive Stücke aus Bass Music, Techno, Jazz und neoklassischen Einflüssen mit aufwendigem Sounddesign und Live-Instrumenten baut. Mit Azaleh veröffentlichte er u. a. „Feather“ und „Nightfall“ auf Inspected.",
+   "en": "Echo Map is an electronic artist from Trier crafting deep, progressive pieces from bass music, techno, jazz and neo-classical influences, with intricate sound design and live instrumentation. With Azaleh he has released \"Feather\" and \"Nightfall\" on Inspected."
+  },
+  "sets": [
+   {
+    "t": "Echo Map & Azaleh present 'A Deeper Blue' (STUDIO Mix)",
+    "u": "https://soundcloud.com/wearestudio/studio-influences-full-mix"
+   }
+  ],
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "setsChecked": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://eventfrog.at/blvze-tagada",
+   "https://inspected.bandcamp.com/album/feather"
+  ]
+ },
+ "Succubus": {
+  "links": {
+   "ra": "https://ra.co/dj/succubus"
+  },
+  "genres": [
+   "Drum & Bass",
+   "Bass"
+  ],
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "bio": {
+   "de": "Succubus ist DJ und Kurator*in der Wiener Bass-Music-Reihe BLVZE und eröffnet deren Abende, etwa die ANTI SPACE Tour im Tagada.",
+   "en": "Succubus is a DJ and curator of Vienna's bass music series BLVZE, opening its nights such as the ANTI SPACE Tour at Tagada."
+  },
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://frey-tag.at/kalender/blvze-1?s=9wvq92CIW",
+   "https://ra.co/dj/succubus"
+  ]
+ },
+ "popsch": {
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "links": {
+   "bc": "https://popsch-band.bandcamp.com",
+   "ig": "https://www.instagram.com/popsch_band/"
+  },
+  "img": "https://f4.bcbits.com/img/0043822238_10.jpg",
+  "genres": [
+   "Synth-Pop",
+   "New Wave",
+   "NDW",
+   "Punk"
+  ],
+  "labels": [
+   "Fullmax Recordings"
+  ],
+  "bio": {
+   "de": "popsch ist eine queere Wiener Band zwischen Electropop, New Wave, NDW und Punk – laut, glitzernd und politisch. Das zweite Album „Gay Propaganda“ erschien im März 2026 auf Fullmax Recordings.",
+   "en": "popsch is a queer Vienna band blending electropop, new wave, NDW and punk – loud, glittering and political. Their second album \"Gay Propaganda\" came out in March 2026 on Fullmax Recordings."
+  },
+  "infoChk": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://popsch-band.bandcamp.com",
+   "https://flucc.at/events/25vkiL-sonntagsdisco-vol-30/"
+  ]
+ },
+ "Lulu Schmidt": {
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "links": {
+   "bc": "https://luluschmidt.bandcamp.com",
+   "sc": "https://soundcloud.com/lulu_schmidt",
+   "sp": "https://open.spotify.com/artist/46zBK603nyDr4IYP2ytJtC",
+   "ig": "https://www.instagram.com/luluschmidtberlin/"
+  },
+  "img": "https://f4.bcbits.com/img/0016603372_23.jpg",
+  "genres": [
+   "Electronic",
+   "Pop",
+   "Experimental"
+  ],
+  "bio": {
+   "de": "Lulu Schmidt ist ein Wiener One-Woman-Orchester mit Gesang, Klavier, Geige, Elektronik sowie interaktiven Sensoren und Wearables. Ihre Musik schlägt Brücken von Klassik über Elektronik und Pop bis zu Noise; live trat sie u. a. mit NHOAH auf der Fusion auf.",
+   "en": "Lulu Schmidt is a Vienna-based one-woman orchestra using vocals, piano, violin, electronics and interactive sensors and wearables. Her music bridges classical, electronic and pop all the way to noise; she has performed live with NHOAH at Fusion, among others."
+  },
+  "sets": [
+   {
+    "t": "NHOAH ft. Lulu Schmidt – Live @ Fusion Festival 2023 (Tanzwüste)",
+    "u": "https://soundcloud.com/nhoah/fusion-festival-2023-live-set-tanzwuste-2130-2300-feat-lulu-schmidt"
+   }
+  ],
+  "infoChk": "2026-12-06",
+  "setsChecked": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://www.musicexport.at/artist/lulu-schmidt/",
+   "https://luluschmidt.bandcamp.com/",
+   "https://www.wuk.at/programm/zirkus-neujahr/"
+  ]
+ },
+ "winterladie": {
+  "links": {
+   "ig": "https://www.instagram.com/winterladie/"
+  },
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://www.wuk.at/programm/zirkus-neujahr/"
+  ]
+ },
+ "Ina Viola": {
+  "links": {
+   "sc": "https://soundcloud.com/inaviola",
+   "ra": "https://ra.co/dj/inaviola"
+  },
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "setsChecked": "2026-12-06",
+  "spChk": "2026-12-06",
+  "src": [
+   "https://ra.co/dj/inaviola",
+   "https://www.wuk.at/programm/zirkus-neujahr/"
+  ]
+ },
+ "Esmaeili": {
+  "infoChk": "2026-12-06",
+  "noImg": "2026-12-06",
+  "noLinks": "2026-12-06",
+  "spChk": "2026-12-06"
  }
 };
 

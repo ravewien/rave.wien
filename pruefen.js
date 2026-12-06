@@ -1278,5 +1278,129 @@ window.PRUEF=[
    "https://www.wien.info/en/lifestyle-scene/new-years-eve-parties"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-ina-viola-links-sp",
+  "ts": "2026-12-06",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Ina Viola – Spotify-Profil?",
+  "text": "Spotify-Artist „Ina Viola“ (u. a. mit TANGOWERK) gefunden; Seite selbst nicht lesbar, Zuordnung zur Wiener Live-Künstlerin (WUK Zirkus Neujahr) nicht belegt.",
+  "links": [
+   "https://open.spotify.com/artist/3Nb68Xm9Qb2t165c34WOnu",
+   "https://soundcloud.com/inaviola"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Ina Viola",
+   "title": "Ina Viola",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/3Nb68Xm9Qb2t165c34WOnu"
+   }
+  }
+ },
+ {
+  "id": "spotify-art-carlo-kalu-links-sp",
+  "ts": "2026-12-06",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Carlo Kalu – Spotify-Profil?",
+  "text": "Spotify-Artist „carlo kalu“ im Suchtreffer neben Techno-Tracks; Seite nicht lesbar, daher nicht sicher belegt.",
+  "links": [
+   "https://open.spotify.com/artist/61eJlXhlpWtRN2dlihnrnG",
+   "https://ra.co/dj/carlokalu"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Carlo Kalu",
+   "title": "Carlo Kalu",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/61eJlXhlpWtRN2dlihnrnG"
+   }
+  }
+ },
+ {
+  "id": "spotify-art-yunis-links-sp",
+  "ts": "2026-12-06",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Yunis – Spotify-Profil?",
+  "text": "Suchtreffer „yunis on Spotify“ bei Suche nach Berliner Bass-Artist (20/20 LDN); Seite nicht lesbar.",
+  "links": [
+   "https://open.spotify.com/artist/7mwowsRa7r8SLzx93Xqc0g",
+   "https://www.musicboard-berlin.de/en/yunis/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Yunis",
+   "title": "Yunis",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/7mwowsRa7r8SLzx93Xqc0g"
+   }
+  }
+ },
+ {
+  "id": "link-art-yunis-links-ra-links-sc",
+  "ts": "2026-12-06",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "Yunis – RA/SoundCloud?",
+  "text": "RA-Profil ra.co/dj/yunis und SoundCloud soundcloud.com/yunis gefunden; beide nicht lesbar, Zuordnung zum Berliner yunis (yunisbeats) wahrscheinlich, aber nicht belegt.",
+  "links": [
+   "https://ra.co/dj/yunis",
+   "https://soundcloud.com/yunis"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Yunis",
+   "title": "Yunis",
+   "data": {
+    "links.ra": "https://ra.co/dj/yunis",
+    "links.sc": "https://soundcloud.com/yunis"
+   }
+  }
+ },
+ {
+  "id": "lineup-2026-12-19-red-groove-social-club-red-groove-system-ist-wohl-die-crew",
+  "ts": "2026-12-06",
+  "lauf": "profil-lauf",
+  "typ": "lineup",
+  "titel": "2026-12-19 Red Groove Social Club – „RED GROOVE SYSTEM“ ist wohl die Crew",
+  "text": "„RED GROOVE SYSTEM“ steht als Artist im Lineup; frühere Sets heißen „RED GROOVE (Soundsystem) Live @PRST“ (It’s George). Vermutlich die Resident-Crew der Reihe, kein eigener Act – Floor/Lineup prüfen.",
+  "links": [
+   "https://www.technoairlines.com/event/red-groove-social-club-presents-christmas-homecoming-prst-2026-12-19",
+   "https://soundcloud.com/derschorsch/red-groove-soundsystem-live"
+  ],
+  "karten": []
+ },
+ {
+  "id": "bild-col-blvze-logo",
+  "ts": "2026-12-06",
+  "lauf": "profil-lauf",
+  "typ": "bild",
+  "titel": "BLVZE – Logo nur auf Eventfrog",
+  "text": "Logo-Bild von BLVZE gefunden, aber nur im Eventfrog-Ticketshop (keine eigene Website/RA-Seite), daher noLogo gesetzt.",
+  "links": [
+   "https://res.eventfrog.net/production_res_public/blvze-logo-1c-EE2PFC6W-AQYXH2SG.webp?_=1783352031000",
+   "https://eventfrog.at/blvze-tagada"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "col",
+   "op": "edit",
+   "key": "BLVZE",
+   "title": "BLVZE",
+   "data": {
+    "logo": "https://res.eventfrog.net/production_res_public/blvze-logo-1c-EE2PFC6W-AQYXH2SG.webp?_=1783352031000"
+   }
+  }
  }
 ];
