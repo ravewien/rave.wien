@@ -1402,5 +1402,39 @@ window.PRUEF=[
     "logo": "https://res.eventfrog.net/production_res_public/blvze-logo-1c-EE2PFC6W-AQYXH2SG.webp?_=1783352031000"
    }
   }
+ },
+ {
+  "id": "genre-genres-fehlen-sometimes-we-need-help-19-12-rhiz",
+  "ts": "2026-12-07",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres fehlen: Sometimes We Need Help (19.12., Rhiz)",
+  "text": "Nur DJ Ybsole bekannt, keine Genre-Angabe gefunden.",
+  "links": [
+   "https://www.technoairlines.com/event/sometimes-we-need-help-rhiz-2026-12-19"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-genres-fehlen-semmelweisklinik-open-decks-22-01",
+  "ts": "2026-12-07",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres fehlen: Semmelweisklinik Open Decks (22.01.)",
+  "text": "Abgeleiteter Regeltermin, Open Decks mit wechselnden DJs – kein Genre angegeben.",
+  "links": [],
+  "karten": []
+ },
+ {
+  "id": "hinweis-lounge-noire-19-12-no-limits-sexpositive-party-mit-dark-electronic",
+  "ts": "2026-12-07",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Lounge Noire (19.12., No Limits) – sexpositive Party mit Dark Electronic?",
+  "text": "sexpositives.com: „Lounge Noire. Dance & Play“ im No Limits, 21–4 Uhr, dunkle elektronische Musik auf dem Dancefloor plus Play-Areas, Dresscode Goth/Latex/Mesh. Kein Lineup, Location nicht in unserer Liste – aufnehmen?",
+  "links": [
+   "https://sexpositives.com/en/events/lounge-noire-wien-2026-12-19/"
+  ],
+  "karten": []
  }
 ];
