@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-66UeQRTagg1VegoKabPUO0XCFM76ekRrT7JMMz5oFmw=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-YjHN0SO2J/7/q9mYx9Xxen4N+1kj8Pth+Loy6/YI9Hc=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Alle Techno-, House- und Rave-Events in Wien auf einen Blick: Lineups, Timetables, Preise, Locations, Kollektive und Artists – täglich aktualisiert.">
 <meta property="og:site_name" content="rave.wien">
@@ -197,6 +197,7 @@ body.vw-loc{--accent:var(--c-ven);--accent-fg:#06140a;--sel:#173f20}
 .srcwarn{margin:0 0 12px;padding:9px 12px;border:1px solid rgba(255,190,80,.45);background:rgba(255,190,80,.10);border-radius:3px;font-size:13.5px;line-height:1.4;color:var(--fg)}
 .srcwarn b{color:#ffcf7a;font-weight:700}
 .tag{display:inline-flex;align-items:center;gap:0;border-radius:3px;padding:1px 7px 1px 6px;border:1px solid var(--line);background:var(--panel2);color:var(--fg);font-family:var(--f-display);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:11.5px;white-space:nowrap;line-height:1.5}
+#out [data-tov],#out [data-toc]{cursor:inherit}#out [data-tov] .tx,#out [data-toc] .tx{cursor:pointer}
 .row.tk .tag.ve{max-width:100%;white-space:normal;text-align:left;line-height:1.25}
 .tag .ii{margin-right:5px}
 .tag.co,.chip.co{color:var(--c-col);border-color:rgba(255,140,26,.55);background:rgba(255,140,26,.10)}
@@ -1733,7 +1734,7 @@ function rowHTML(e){
   const tk=timeK(e);
   return `<button class="row tk tod-${tk}${isFav("e",e.id)?" isfav":""}" data-id="${e.id}" aria-current="${st.sel===e.id}">${rstar("e",e.id)}${coverHTML(e)}<span class="cflags">${(w=>w?w+'<i class="wxbr"></i>':"")(wxHTML(e))}${flagHTML(e,1)}</span><span class="main"><span class="c1">
     <span class="head"><span class="ti">${esc(e.title)}</span>${vchk(e)}</span>
-    <span class="tags vtags">${venTag(e.venue,st.v.has(e.venue))}${e.coll.map(c=>`<span class="tag co${st.c.has(c)?" on":""}" data-toc="${esc(c)}">${ICOL}${esc(c)}</span>`).join("")}</span>
+    <span class="tags vtags">${venTag(e.venue,st.v.has(e.venue))}${e.coll.map(colTag).join("")}</span>
     ${why.length?`<small class="why">★ ${esc(why.join(" · "))}</small>`:""}</span>
     ${e.artists.length?`<small class="arts">${e.artists.slice(0,6).map(a=>e.headSet.has(a)?`<b class="hl">${esc(a)}</b>`:esc(a)).join(", ")}${e.artists.length>6?" …":""}</small>`:""}
     <span class="gf">${gcl(e.genres)}${(w=>w?`<span class="flags wxf">${w}</span>`:"")(wxHTML(e))}${flagHTML(e,1)}</span><span class="iocol">${e.ioK&&e.ioK.length?`<span class="flags">${ioTags(e.ioK,1)}</span>`:""}${wxHTML(e)}</span></span>${stubHTML(e.s,e.e,e.age,e.price,tk)}</button>`;
@@ -1761,8 +1762,8 @@ function logoTile(n,cls,info,kind){const vi=info||VINFO[n]||{};const lu=vi.logo|
   return `<span class="lgt${cls?" "+cls:""}${vi.img&&!vi.logo?" ph":""}" aria-hidden="true"${bg&&ok?` style="background:${bg}"`:""}${ok?` data-flyer="${esc(lu)}" data-ft="${esc(n)}"`:""}>${kind==="a"?IPERSON:kind==="c"?IGROUP:esc(initials(n))}${ok?`<img src="${esc(lu)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"${fit?` style="${fit.st}"`:""}>`:""}</span>`}
 const akaH=(k,n)=>{const a=aliasOf(k,n);return a.length?`<div class="aka">${L().aka} ${a.map(esc).join(" · ")}</div>`:""};
 const noVen=v=>!v||v==="TBA"||v==="Secret Location";
-const venTag=(v,on)=>noVen(v)?`<span class="tag ve na">${IPIN}${esc(v||"TBA")}</span>`:`<span class="tag ve${on?" on":""}" data-tov="${esc(v)}">${IPIN}${esc(v)}</span>`;
-const colTag=c=>`<span class="tag co${st.c.has(c)?" on":""}" data-toc="${esc(c)}">${ICOL}${esc(c)}</span>`;
+const venTag=(v,on)=>noVen(v)?`<span class="tag ve na">${IPIN}${esc(v||"TBA")}</span>`:`<span class="tag ve${on?" on":""}" data-tov="${esc(v)}">${IPIN}<span class="tx">${esc(v)}</span></span>`;
+const colTag=c=>`<span class="tag co${st.c.has(c)?" on":""}" data-toc="${esc(c)}">${ICOL}<span class="tx">${esc(c)}</span></span>`;
 function bestSrc(e){const L0=(e.src||[]).filter(([k,u])=>k!=="man"&&/^https?:\/\//.test(u||""));if(!L0.length)return "";
   const dom=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(_){return ""}};const vw=dom(((VINFO||{})[e.venue]||{}).web||"");
   return ((vw&&L0.find(([k,u])=>dom(u)===vw))||L0.find(([k])=>SORG.includes(k))||(e.vok&&L0[0])||L0.find(([k])=>k==="ra")||L0[0])[1]}
@@ -2584,7 +2585,7 @@ document.addEventListener("click",ev=>{
   const cd=ev.target.closest("[data-cday]");
   if(cd){const ds=cd.dataset.cday,mo=ds.slice(0,7);if(mo!==st.month&&calMonths().includes(mo))st.month=mo;if(ds.slice(0,7)===st.month){st.calDay=ds;renderList();const nc=document.querySelector('.cell[data-cday="'+ds+'"]');if(nc&&document.activeElement===document.body)nc.focus({preventScroll:true});return}}
   const xsb=ev.target.closest("#out [data-xs]");if(xsb){const b=xsb.dataset.xs;XS=XS.by===b&&b!=="name"?{by:b,dir:-XS.dir}:{by:b,dir:1};try{localStorage.setItem("rw-xsort",JSON.stringify(XS))}catch(_){}render();return}
-  const tov=ev.target.closest("#out [data-tov],#out [data-toc]");if(tov){ev.preventDefault();ev.stopPropagation();if(tov.dataset.tov)openCard("ven",tov.dataset.tov);else openCard("col",tov.dataset.toc);return}
+  const tov=ev.target.closest("#out [data-tov] .tx,#out [data-toc] .tx")?.parentElement;if(tov){ev.preventDefault();ev.stopPropagation();if(tov.dataset.tov)openCard("ven",tov.dataset.tov);else openCard("col",tov.dataset.toc);return}
   const tf=ev.target.closest("#out [data-tf]");if(tf){const k=tf.dataset.tf,n=tf.dataset.n;st.x[k].delete(n);if(st[k].has(n))st[k].delete(n);else st[k].add(n);render();return}
   const pg=ev.target.closest("[data-pin]");if(pg){st.pin=st.pin===pg.dataset.pin?null:pg.dataset.pin;renderList();return}
   const tb=ev.target.closest("button,a");
