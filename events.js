@@ -1292,7 +1292,11 @@ const CI={
   "type": [
    "Kollektiv"
   ],
-  "man": 1
+  "man": 1,
+  "rules": {
+   "aw": 1
+  },
+  "infoChk": "2026-12-07"
  },
  "Techno Vienna": {
   "web": "https://technovienna.com/",
@@ -9417,7 +9421,8 @@ const AR={
     "u": "https://soundcloud.com/ponyhof_official/riverrave1-2-11-09-25-16-08"
    }
   ],
-  "man": 1
+  "man": 1,
+  "spChk": "2026-12-07"
  },
  "Benjamin Di Bora": {
   "img": "https://ponyhof-official.at/wp-content/themes/ponyhof/assets/img/jockeys/benjamindibora.webp",
@@ -9500,7 +9505,8 @@ const AR={
     "u": "https://soundcloud.com/ponyhof_official/grelleforellekitchenzuckerwatt-megamietzi-reaching-the-peak"
    }
   ],
-  "man": 1
+  "man": 1,
+  "spChk": "2026-12-07"
  },
  "Nira": {
   "img": "https://ponyhof-official.at/wp-content/themes/ponyhof/assets/img/jockeys/nira.webp",
@@ -9610,7 +9616,9 @@ const AR={
    "https://ponyhof-official.at/en/"
   ],
   "setsChecked": "2026-10-27",
-  "man": 1
+  "man": 1,
+  "noLinks": "2026-12-07",
+  "spChk": "2026-12-07"
  },
  "Kormos": {
   "links": {
@@ -14349,7 +14357,18 @@ const AR={
    "https://ra.co/dj/techflex/biography"
   ],
   "infoChk": "2026-10-31",
-  "spChk": "2026-11-22"
+  "spChk": "2026-11-22",
+  "sets": [
+   {
+    "t": "Apollo Live Podcast 183 – Techflex",
+    "u": "https://soundcloud.com/l-a-p-255577431/apollo-live-podcast-183-techflex"
+   },
+   {
+    "t": "BatCave Podcast 076 by Techflex",
+    "u": "https://soundcloud.com/batcavepodcast/batcave-podcast-076-by"
+   }
+  ],
+  "setsChecked": "2026-12-07"
  },
  "Mike Mystik": {
   "img": "https://static.ra.co/images/profiles/square/mikemystik.jpg?dateUpdated=1789204766220",
@@ -15874,7 +15893,8 @@ const AR={
   "src": [
    "https://ra.co/dj/hetum",
    "https://soundcloud.com/hetum"
-  ]
+  ],
+  "spChk": "2026-12-07"
  },
  "Roton": {
   "img": "https://static.ra.co/images/profiles/square/roton.jpg?dateUpdated=1792759218327",
@@ -15897,7 +15917,9 @@ const AR={
   "src": [
    "https://ra.co/dj/roton"
   ],
-  "infoChk": "2026-11-01"
+  "infoChk": "2026-11-01",
+  "setsChecked": "2026-12-07",
+  "spChk": "2026-12-07"
  },
  "adrialin": {
   "img": "https://static.ra.co/images/profiles/square/adrialin.jpg?dateUpdated=1708339086000",
@@ -58868,7 +58890,9 @@ const AR={
    "en": "Berlin"
   },
   "links": {
-   "ig": "https://www.instagram.com/yunisbeats/"
+   "ig": "https://www.instagram.com/yunisbeats/",
+   "sc": "https://soundcloud.com/yunis",
+   "bc": "https://yunis.bandcamp.com"
   },
   "img": "https://www.musicboard-berlin.de/wp-content/uploads/2022/01/yunis_press_Sofia-Bava_website.jpg",
   "genres": [
@@ -58891,8 +58915,16 @@ const AR={
   "spChk": "2026-12-06",
   "src": [
    "https://www.musicboard-berlin.de/en/yunis/",
-   "https://eventfrog.at/blvze-tagada"
-  ]
+   "https://eventfrog.at/blvze-tagada",
+   "https://yunis.bandcamp.com"
+  ],
+  "sets": [
+   {
+    "t": "Yunis – Exclusive Mix – Beat Lab Radio 116",
+    "u": "https://soundcloud.com/beatlabradio/yunis-exclusive-mix-beat-lab-radio-116"
+   }
+  ],
+  "setsChecked": "2026-12-07"
  },
  "Azaleh": {
   "from": {
@@ -58998,7 +59030,8 @@ const AR={
   },
   "links": {
    "bc": "https://popsch-band.bandcamp.com",
-   "ig": "https://www.instagram.com/popsch_band/"
+   "ig": "https://www.instagram.com/popsch_band/",
+   "sc": "https://soundcloud.com/popsch"
   },
   "img": "https://f4.bcbits.com/img/0043822238_10.jpg",
   "genres": [
@@ -59018,8 +59051,10 @@ const AR={
   "spChk": "2026-12-06",
   "src": [
    "https://popsch-band.bandcamp.com",
-   "https://flucc.at/events/25vkiL-sonntagsdisco-vol-30/"
-  ]
+   "https://flucc.at/events/25vkiL-sonntagsdisco-vol-30/",
+   "https://soundcloud.com/popsch"
+  ],
+  "setsChecked": "2026-12-07"
  },
  "Lulu Schmidt": {
   "from": {
@@ -59066,7 +59101,8 @@ const AR={
   "spChk": "2026-12-06",
   "src": [
    "https://www.wuk.at/programm/zirkus-neujahr/"
-  ]
+  ],
+  "noLinks": "2026-12-07"
  },
  "Ina Viola": {
   "links": {
