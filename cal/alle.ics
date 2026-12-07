@@ -301,16 +301,16 @@ DTSTART;TZID=Europe/Vienna:20261207T230000
 DTEND;TZID=Europe/Vienna:20261208T060000
 SUMMARY:Monday-Transmission
 LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:Eintritt: 8–12 €\n\nSonderausgabe der „Transmission“-
- Nacht im O – der Klub an einem Montag\, da der folgende Tag (8. Dezemb
- er) ein Feiertag ist. Drei Floors unter der Oper mit je eigenem Sound: C
- ore mit Hits & Classics\, Orbit mit Melodic House & Techno und das Konsu
- lat mit Hip-Hop & Urban. Namen von DJs sind noch nicht genannt. Beginn 2
- 3:00\, Tickets 8–12 €\, Dresscode casual chic\; Tischreservierung mi
- t VIP-Eingang und Bottle-Service möglich. Die Seite nennt fälschlich 
- „Friday\, 7 December“ und in der Meta-Beschreibung noch eine früher
- e Ausgabe („2. Jänner“).\n\nhttps://rave.wien/e/2026-12-07-monday-t
- ransmission
+DESCRIPTION:Eintritt: 8–12 € (je nach Einlasszeit) / Stage-Ticket 49 
+ €\n\nSonderausgabe der „Transmission“-Nacht im O – der Klub an e
+ inem Montag\, da der folgende Tag (8. Dezember) ein Feiertag ist. Drei F
+ loors unter der Oper mit je eigenem Sound: Core mit Hits & Classics\, Or
+ bit mit Melodic House & Techno und das Konsulat mit Hip-Hop & Urban. Nam
+ en von DJs sind noch nicht genannt. Beginn 23:00\, Tickets 8–12 €\, 
+ Dresscode casual chic\; Tischreservierung mit VIP-Eingang und Bottle-Ser
+ vice möglich. Die Seite nennt fälschlich „Friday\, 7 December“ und
+  in der Meta-Beschreibung noch eine frühere Ausgabe („2. Jänner“).
+ \n\nhttps://rave.wien/e/2026-12-07-monday-transmission
 URL:https://rave.wien/e/2026-12-07-monday-transmission
 END:VEVENT
 BEGIN:VEVENT
@@ -369,7 +369,7 @@ BEGIN:VEVENT
 UID:2026-12-07-hit-it-hard-hosted-by-gdn@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T230000
-DTEND;TZID=Europe/Vienna:20261208T040000
+DTEND;TZID=Europe/Vienna:20261208T060000
 SUMMARY:Hit it Hard hosted by GDN
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:LUZZT\, Audio 303\, Trugbild\, DJ Wolle\nVeranstalter: GDN\nE
@@ -717,13 +717,17 @@ BEGIN:VEVENT
 UID:2026-12-11-dyst-pia-rave@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T230000
-DTEND;TZID=Europe/Vienna:20261212T040000
+DTEND;TZID=Europe/Vienna:20261212T060000
 SUMMARY:DYSTØPIA RAVE
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Dystopia Rave\n\nNeue Ausgabe von DYSTØPIA RAV
- E\, der Techno-Reihe im Werk\, Beginn 23 Uhr. Das Werk führt die Nacht 
- im Programm\; Line-up\, Preis und Ende sind noch nicht veröffentlicht.\
- n\nhttps://rave.wien/e/2026-12-11-dyst-pia-rave
+DESCRIPTION:Veranstalter: Dystopia Rave\nEintritt: Early Bats 10\,80 € 
+ (inkl. Gebühr)\n\nNeue Ausgabe von DYSTØPIA RAVE\, der Techno-Reihe vo
+ n Hidden Society im Werk\, von 23 bis 6 Uhr. Laut Ticketshop treten 9 Ac
+ ts auf 2 Floors auf\; das vollständige Line-up veröffentlicht der Vera
+ nstalter auf Instagram. Early-Bats-Tickets kosten 10\,80 € inkl. Gebü
+ hr. Hinweise des Veranstalters: auf sich achten\, genug trinken (Wassers
+ pender an der Bar)\, kostenloser Gehörschutz an der Bar.\n\nhttps://rav
+ e.wien/e/2026-12-11-dyst-pia-rave
 URL:https://rave.wien/e/2026-12-11-dyst-pia-rave
 END:VEVENT
 BEGIN:VEVENT
@@ -1808,7 +1812,7 @@ BEGIN:VEVENT
 UID:2026-12-25-rave-am-mittwoch-special@rave.wien
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Vienna:20261225T230000
-DTEND;TZID=Europe/Vienna:20261226T040000
+DTEND;TZID=Europe/Vienna:20261226T060000
 SUMMARY:Rave am Mittwoch Special
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Adam19\, Huebl\, Meril Fox\nVeranstalter: Rave am Mittwoch\, 
@@ -2897,15 +2901,15 @@ DTSTART;TZID=Europe/Vienna:20270402T230000
 DTEND;TZID=Europe/Vienna:20270403T060000
 SUMMARY:Alarico b2b Kenji Hina All Night Long
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Alarico\, Kenji Hina\nEintritt: VVK 20 € (Phase One\; Early
-  Bird 16 € vergriffen)\n\nAll-Night-Long-Set von Alarico b2b Kenji Hin
- a in der Grelle Forelle in der Nacht von 2. auf 3. April 2027. Alarico i
- st ein Techno-DJ und Produzent aus Mailand\, bekannt für rohen\, nach v
- orne gerichteten Techno mit 90er-Einflüssen und schnellen Tempi. Einlas
- s ab 23:00\, Ende 06:00. Vorverkauf über den Ticketshop der Grelle Fore
- lle (Eventim Light\, Phase One 20 €\; Early Bird 16 € vergriffen) un
- d oeticket.\n\nhttps://rave.wien/e/2027-04-02-alarico-b2b-kenji-hina-all
- -night-long
+DESCRIPTION:Alarico\, Kenji Hina\nEintritt: VVK 25 € (Phase Three\; Ear
+ ly Bird 16 €\, Phase One 20 € und Phase Two 23 € vergriffen)\n\nAl
+ l-Night-Long-Set von Alarico b2b Kenji Hina in der Grelle Forelle in der
+  Nacht von 2. auf 3. April 2027. Alarico ist ein Techno-DJ und Produzent
+  aus Mailand\, bekannt für rohen\, nach vorne gerichteten Techno mit 90
+ er-Einflüssen und schnellen Tempi. Einlass ab 23:00\, Ende 06:00. Vorve
+ rkauf über den Ticketshop der Grelle Forelle (Eventim Light\, Phase One
+  20 €\; Early Bird 16 € vergriffen) und oeticket.\n\nhttps://rave.wi
+ en/e/2027-04-02-alarico-b2b-kenji-hina-all-night-long
 URL:https://rave.wien/e/2027-04-02-alarico-b2b-kenji-hina-all-night-long
 END:VEVENT
 BEGIN:VEVENT

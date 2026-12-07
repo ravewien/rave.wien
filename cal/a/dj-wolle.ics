@@ -29,7 +29,7 @@ BEGIN:VEVENT
 UID:2026-12-07-hit-it-hard-hosted-by-gdn@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T230000
-DTEND;TZID=Europe/Vienna:20261208T040000
+DTEND;TZID=Europe/Vienna:20261208T060000
 SUMMARY:Hit it Hard hosted by GDN
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:LUZZT\, Audio 303\, Trugbild\, DJ Wolle\nVeranstalter: GDN\nE

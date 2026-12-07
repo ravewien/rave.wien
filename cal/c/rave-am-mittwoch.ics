@@ -61,7 +61,7 @@ BEGIN:VEVENT
 UID:2026-12-25-rave-am-mittwoch-special@rave.wien
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Vienna:20261225T230000
-DTEND;TZID=Europe/Vienna:20261226T040000
+DTEND;TZID=Europe/Vienna:20261226T060000
 SUMMARY:Rave am Mittwoch Special
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Adam19\, Huebl\, Meril Fox\nVeranstalter: Rave am Mittwoch\, 

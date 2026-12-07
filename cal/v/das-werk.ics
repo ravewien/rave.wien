@@ -29,7 +29,7 @@ BEGIN:VEVENT
 UID:2026-12-07-hit-it-hard-hosted-by-gdn@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T230000
-DTEND;TZID=Europe/Vienna:20261208T040000
+DTEND;TZID=Europe/Vienna:20261208T060000
 SUMMARY:Hit it Hard hosted by GDN
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:LUZZT\, Audio 303\, Trugbild\, DJ Wolle\nVeranstalter: GDN\nE
@@ -65,13 +65,17 @@ BEGIN:VEVENT
 UID:2026-12-11-dyst-pia-rave@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T230000
-DTEND;TZID=Europe/Vienna:20261212T040000
+DTEND;TZID=Europe/Vienna:20261212T060000
 SUMMARY:DYSTØPIA RAVE
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Dystopia Rave\n\nNeue Ausgabe von DYSTØPIA RAV
- E\, der Techno-Reihe im Werk\, Beginn 23 Uhr. Das Werk führt die Nacht 
- im Programm\; Line-up\, Preis und Ende sind noch nicht veröffentlicht.\
- n\nhttps://rave.wien/e/2026-12-11-dyst-pia-rave
+DESCRIPTION:Veranstalter: Dystopia Rave\nEintritt: Early Bats 10\,80 € 
+ (inkl. Gebühr)\n\nNeue Ausgabe von DYSTØPIA RAVE\, der Techno-Reihe vo
+ n Hidden Society im Werk\, von 23 bis 6 Uhr. Laut Ticketshop treten 9 Ac
+ ts auf 2 Floors auf\; das vollständige Line-up veröffentlicht der Vera
+ nstalter auf Instagram. Early-Bats-Tickets kosten 10\,80 € inkl. Gebü
+ hr. Hinweise des Veranstalters: auf sich achten\, genug trinken (Wassers
+ pender an der Bar)\, kostenloser Gehörschutz an der Bar.\n\nhttps://rav
+ e.wien/e/2026-12-11-dyst-pia-rave
 URL:https://rave.wien/e/2026-12-11-dyst-pia-rave
 END:VEVENT
 BEGIN:VEVENT
@@ -151,7 +155,7 @@ BEGIN:VEVENT
 UID:2026-12-25-rave-am-mittwoch-special@rave.wien
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Vienna:20261225T230000
-DTEND;TZID=Europe/Vienna:20261226T040000
+DTEND;TZID=Europe/Vienna:20261226T060000
 SUMMARY:Rave am Mittwoch Special
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Adam19\, Huebl\, Meril Fox\nVeranstalter: Rave am Mittwoch\, 
