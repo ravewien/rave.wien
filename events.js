@@ -1526,7 +1526,10 @@ const CI={
    "Herzfrequenz Techno"
   ],
   "logo": "https://i1.sndcdn.com/avatars-em5BoupVXCSqpqft-huNbtg-t500x500.jpg",
-  "lt": "https://linktr.ee/herzfrequenz.techno"
+  "lt": "https://linktr.ee/herzfrequenz.techno",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Contrast": {
   "founded": "2015",
@@ -1674,7 +1677,10 @@ const CI={
   ],
   "ig": "https://www.instagram.com/rave_am_mittwoch/",
   "man": 1,
-  "logo": "https://rave.wien/logos/ig/rave_am_mittwoch.jpg"
+  "logo": "https://rave.wien/logos/ig/rave_am_mittwoch.jpg",
+  "rules": {
+   "aw": 1
+  }
  },
  "Euphoria": {
   "founded": "2022",
@@ -1778,7 +1784,10 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/kenclub.vienna/",
-  "logo": "https://rave.wien/logos/ig/kenclub.vienna.jpg"
+  "logo": "https://rave.wien/logos/ig/kenclub.vienna.jpg",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Gaze": {
   "founded": "2021",
@@ -1801,7 +1810,10 @@ const CI={
   "ig": "https://www.instagram.com/gaze.wien/",
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/gaze.wien.jpg"
+  "logo": "https://rave.wien/logos/ig/gaze.wien.jpg",
+  "rules": {
+   "aw": 1
+  }
  },
  "Basstrace": {
   "founded": "2015",
@@ -1908,7 +1920,10 @@ const CI={
   "ig": "https://www.instagram.com/hyp3rtr4sh/",
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/hyp3rtr4sh.jpg"
+  "logo": "https://rave.wien/logos/ig/hyp3rtr4sh.jpg",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Fuelized": {
   "founded": "2023",
@@ -2088,7 +2103,8 @@ const CI={
   "de": "Sexpositive Fetisch-Partyreihe von DJ Jan Ehret, die in vielen deutschen Städten (u. a. Berlin, München, Stuttgart, Köln) stattfindet und in Wien im Club Exil gastiert: Techno und Electro, Performances und Shows, Awareness-Team.",
   "en": "Sex-positive fetish party series by DJ Jan Ehret, held in many German cities (including Berlin, Munich, Stuttgart and Cologne) and visiting Vienna at Club Exil: techno and electro, performances and shows, awareness team.",
   "rules": {
-   "sexpos": 1
+   "sexpos": 1,
+   "aw": 1
   },
   "type": [
    "Reihe"
@@ -2172,7 +2188,8 @@ const CI={
  },
  "Pole Circle": {
   "rules": {
-   "sexpos": 1
+   "sexpos": 1,
+   "lgbtq": 1
   },
   "man": 1,
   "infoChk": "2026-11-02",
@@ -2366,7 +2383,10 @@ const CI={
   "type": [
    "Kollektiv"
   ],
-  "logo": "https://rave.wien/logos/ig/ravenbogen.jpg"
+  "logo": "https://rave.wien/logos/ig/ravenbogen.jpg",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Hardline": {
   "noLogo": "2026-11-15",
@@ -2855,7 +2875,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/serve.ddd.jpg"
+  "logo": "https://rave.wien/logos/ig/serve.ddd.jpg",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Harmony Rec.": {
   "de": "Label und Kollektiv aus Prag (heute Berlin & Prag), das seit 2014 ortsspezifische audiovisuelle Events veranstaltet und seit 2017 Platten veröffentlicht.",
@@ -3010,7 +3033,10 @@ const CI={
    "https://www.tickettailor.com/events/klubhalal/1852704"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/klubhalal.jpg"
+  "logo": "https://rave.wien/logos/ig/klubhalal.jpg",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Habibi Party": {
   "from": "Wien",
@@ -3089,7 +3115,10 @@ const CI={
   ],
   "infoChk": "2026-11-02",
   "ig": "https://www.instagram.com/queertactics.at/",
-  "logo": "https://queertactics.at/wp-content/uploads/2025/10/queertactics_schriftzug_rot-scaled.png"
+  "logo": "https://queertactics.at/wp-content/uploads/2025/10/queertactics_schriftzug_rot-scaled.png",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "50 Herz": {
   "noLogo": "2026-11-15",
@@ -3291,7 +3320,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "de": "Präsentierte im November 2026 gemeinsam mit Pingpaya Fenty Savage den Ballroom-Abend „Once in a Blue Moon Kiki Ball“ samt Afterparty im Funkhaus Wien, mit Walks, Looks und Performances.",
-  "en": "Presented the ballroom night 'Once in a Blue Moon Kiki Ball' with afterparty at Funkhaus Vienna in November 2026, together with Pingpaya Fenty Savage, featuring walks, looks and performances."
+  "en": "Presented the ballroom night 'Once in a Blue Moon Kiki Ball' with afterparty at Funkhaus Vienna in November 2026, together with Pingpaya Fenty Savage, featuring walks, looks and performances.",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Pingpaya Fenty Savage": {
   "noLogo": "2026-11-15",
@@ -3300,7 +3332,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "de": "Präsentierte im November 2026 gemeinsam mit Kaisa Bodega den Ballroom-Abend „Once in a Blue Moon Kiki Ball“ samt Afterparty im Funkhaus Wien, mit Walks, Looks und Performances.",
-  "en": "Presented the ballroom night 'Once in a Blue Moon Kiki Ball' with afterparty at Funkhaus Vienna in November 2026, together with Kaisa Bodega, featuring walks, looks and performances."
+  "en": "Presented the ballroom night 'Once in a Blue Moon Kiki Ball' with afterparty at Funkhaus Vienna in November 2026, together with Kaisa Bodega, featuring walks, looks and performances.",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "VLAN": {
   "de": "VLAN („Vienna Local Area Network“) ist ein Wiener Internetradio für zeitgenössische (Nicht-)Club-Musik mit Fokus auf die Stärkung marginalisierter Gruppen; veranstaltet u. a. die Reihe HEAVY LISTENING mit Ambient, Dub und experimenteller Elektronik.",
@@ -3781,7 +3816,10 @@ const CI={
    "https://www.soul-events.at/",
    "https://sexpositives.com/en/events/soul-utopia-wild-things-wien-2026-11-13/"
   ],
-  "infoChk": "2026-11-02"
+  "infoChk": "2026-11-02",
+  "rules": {
+   "sexpos": 1
+  }
  },
  "Tanz oder gar nicht": {
   "de": "Wiener Techno-Partyreihe, u. a. im FLUCC Deck; veranstaltete im Oktober 2026 gemeinsam mit Sorry Mom die Nacht „TOGAther“ im Kramladen.",
@@ -4023,7 +4061,11 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/gesindel_der_nacht.jpg"
+  "logo": "https://rave.wien/logos/ig/gesindel_der_nacht.jpg",
+  "rules": {
+   "aw": 1,
+   "nophoto": 1
+  }
  },
  "Impulse": {
   "de": "Techno-Reihe in der Wiener Grelle Forelle mit nummerierten „Rounds“ (2025 Round VII) und Gästen wie Dax J, DJ Rush, Somewhen, CLTX oder Johannes Schuster (All Night Long); veranstaltet von Kevin Primus.",
@@ -4187,7 +4229,10 @@ const CI={
    "https://de.ra.co/events/2163897",
    "https://ra.co/events/1571062"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "rules": {
+   "aw": 1
+  }
  },
  "Soundlabs": {
   "de": "Soundlabs ist ein Wiener Veranstalter mit eigenen Residents, bekannt für den kostenlosen Open-Air „ressel:rave“ im Resselpark am Karlsplatz (seit 2024). Clubnächte mit Techno und basslastigen Sounds gibt es u. a. im FLUCC, in The Loft und in der Grelle Forelle.",
@@ -4260,7 +4305,11 @@ const CI={
   "infoChk": "2026-11-03",
   "man": 1,
   "logo": "https://i1.sndcdn.com/avatars-tI6579ZhFiA8pAKI-UgHJMQ-t500x500.jpg",
-  "sc": "https://soundcloud.com/yn_collective"
+  "sc": "https://soundcloud.com/yn_collective",
+  "rules": {
+   "aw": 1,
+   "nophoto": 1
+  }
  },
  "CIVIC": {
   "de": "CIVIC (Civic Collective) ist ein Wiener Kollektiv für Bounce und Hard Techno, das sich im August 2025 mit „Introducing CIVIC“ im Loop vorstellte. Seither veranstaltet es u. a. die Reihe „Body Control“ im FLUCC sowie DnB-Ausgaben im Club Lucia.",
@@ -4408,7 +4457,10 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/kissen.vienna/",
-  "logo": "https://rave.wien/logos/ig/kissen.vienna.jpg"
+  "logo": "https://rave.wien/logos/ig/kissen.vienna.jpg",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Mixed": {
   "de": "MIXED Vienna ist eine Wiener Partyreihe, die vor allem in der Grelle Forelle stattfindet, dazu Open Airs wie im Gleis19. Gespielt werden vor allem House und Trance, u. a. bei einer Kollaboration mit HÖR Berlin.",
@@ -4516,7 +4568,11 @@ const CI={
   "src": [
    "https://de.ra.co/events/2109983"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "rules": {
+   "aw": 1,
+   "nophoto": 1
+  }
  },
  "Female Pleasure": {
   "noLogo": "2026-11-15",
@@ -5132,7 +5188,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "bc": "https://herrensauna.bandcamp.com"
+  "bc": "https://herrensauna.bandcamp.com",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Symbiotikka": {
   "de": "Berliner Fetisch-Technoparty mit Heimat im KitKatClub, laut Veranstaltern seit über sechs Jahren (Stand 2023), mit international bekannten DJs und Dresscode in Richtung Fetisch (Latex, Leder, Gummi). 2023 Gastspiel im Amnesia auf Ibiza, im Dezember 2025 zu Gast in der Wiener Pratersauna.",
@@ -5147,7 +5206,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-04",
-  "logo": "https://dv7zfk0hwmxgu.cloudfront.net/sites/default/files/styles/logo_200_200/public/promoter-images/139686/logo-1691685252.png"
+  "logo": "https://dv7zfk0hwmxgu.cloudfront.net/sites/default/files/styles/logo_200_200/public/promoter-images/139686/logo-1691685252.png",
+  "rules": {
+   "sexpos": 1
+  }
  },
  "Techno Komet": {
   "de": "Wiener Techno-Veranstalter mit Events seit mindestens 2021 an wechselnden Orten – Usus am Wasser, Ottakringer Brauerei, Pratersauna und Grelle Forelle – und Gästen wie Umek, Annika Stein und Kim She; dazu das Format „Female Authority“ mit rein weiblichen Line-ups.",
@@ -5224,7 +5286,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/schere3000.jpg"
+  "logo": "https://rave.wien/logos/ig/schere3000.jpg",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Dualism": {
   "de": "Berliner Partyreihe (DUALISM Berlin) für Trance und Techno, u. a. mit dem 50-stündigen „Dualism Weekender“ im ://about blank. In Wien gastierte Dualism im Club Exil – angekündigt mit „bouncy trance, happy vibes“.",
@@ -5393,7 +5458,10 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/spectrum.vie.jpg"
+  "logo": "https://rave.wien/logos/ig/spectrum.vie.jpg",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Club Fatale": {
   "alias": [
@@ -5442,7 +5510,10 @@ const CI={
    "https://ra.co/events/2027525"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "rules": {
+   "lgbtq": 1
+  }
  },
  "Groove Operators": {
   "infoChk": "2026-11-15",
@@ -5559,7 +5630,10 @@ const CI={
   "en": "Party series at Vienna’s SASS Music Club featuring the DJs of the Klanggerecht collective: playful, driving vinyl sets ranging from minimal to breaky, trancey grooves, hard house and 90s/00s house. The nights are supported by an awareness team.",
   "src": [
    "https://ra.co/events/2515320"
-  ]
+  ],
+  "rules": {
+   "aw": 1
+  }
  },
  "Danza Obscura": {
   "infoChk": "2026-11-15",
@@ -5587,7 +5661,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/vertigo.vienna.jpg"
+  "logo": "https://rave.wien/logos/ig/vertigo.vienna.jpg",
+  "rules": {
+   "aw": 1
+  }
  },
  "fm.einfamilienhaus": {
   "infoChk": "2026-11-15",
@@ -6352,7 +6429,10 @@ const CI={
    "https://ra.co/events/2311188"
   ],
   "logo": "https://i1.sndcdn.com/avatars-AAgmOTeL5LQnMiAw-WYSVMg-t500x500.jpg",
-  "sc": "https://soundcloud.com/kann_und_will"
+  "sc": "https://soundcloud.com/kann_und_will",
+  "rules": {
+   "aw": 1
+  }
  },
  "Acidic Juice": {
   "noLogo": "2026-11-10",
