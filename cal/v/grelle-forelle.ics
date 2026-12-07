@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-techno-entgleist-w-nakadia-boho@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T060000
-SUMMARY:Techno Entgleist w/ Nakadia & BOHO
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Hauptbahnhof: Nakadia\, BOHO\, VIBECHEN\nSpeisewagen: DANLOE\
- , TONY V\, TRÈS JULIE\nVeranstalter: Techno Entgleist\, LSH\nEintritt: 
- VVK 18 € (Phase 1\; Super Early Bird und Early Bird ausverkauft)\n\nTe
- chno Entgleist holt Nakadia nach zehn Jahren zurück nach Wien. Die Kün
- stlerin ist seit über 20 Jahren international aktiv und spielte u. a. a
- uf der Love Parade\, beim Tomorrowland und am Sziget. Dazu kommt BOHO au
- s Berlin auf dem Floor 'Hauptbahnhof'. Im 'VIBECHEN Speisewagen' legen D
- ANLOE\, TONY V und TRÈS JULIE auf. Veranstaltet von Les Suspects Habitu
- els\, Einlass ab 21.\n\nhttps://rave.wien/e/2026-12-05-techno-entgleist-
- w-nakadia-boho
-URL:https://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-07-feuchte-traume-roses-thorns@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T210000
@@ -53,7 +34,7 @@ SUMMARY:Feuchte Träume – Roses & Thorns
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Mainfloor: MoBama\, NHDT\, Piz Nadjini\, Replicah\nKitchen: B
  luest\, Frau Hofmann\, Karolina\, Miklei\nVeranstalter: Feuchte Träume\
- nEintritt: 47\,46 € (Final Release) / Member 35\,71 €\n\nZwölfte Au
+ nEintritt: 47\,46 € (Final Release) / Member 37\,97 €\n\nZwölfte Au
  sgabe (FT 12) der sexpositiven Partyreihe Feuchte Träume\, die elektron
  ische Musik mit feministischer\, antirassistischer Clubkultur verbindet 
  – diesmal unter dem Motto „Roses & Thorns“ rund um Lust und Schmer
@@ -64,7 +45,7 @@ DESCRIPTION:Mainfloor: MoBama\, NHDT\, Piz Nadjini\, Replicah\nKitchen: B
   mit angenommener Online-Bewerbung und personalisiertem Vorverkaufsticke
  t\, keine Abendkassa\; Early Bird\, Phase 1 und Phase 2 sind ausverkauft
  \, erhältlich ist nur noch der Final Release um 47\,46 €\, Mitglieder
-  35\,71 €. Dresscode: kreativer Ausdruck der eigenen Identität oder S
+  37\,97 €. Dresscode: kreativer Ausdruck der eigenen Identität oder S
  exualität\, keine Alltagskleidung\; Handykameras werden abgeklebt\, ein
   Awareness-Team ist vor Ort und es gilt Consent first.\n\nhttps://rave.w
  ien/e/2026-12-07-feuchte-traume-roses-thorns
@@ -3839,5 +3820,23 @@ DESCRIPTION:Eargasm God\, Who is Ela¿\, Distorgina\, Anna Ullrich\nVeran
  r Tickettailor\; Preise sind auf der Location-Seite nicht angegeben.\n\n
  https://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
 URL:https://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-techno-entgleist-w-nakadia-boho@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T230000
+DTEND;TZID=Europe/Vienna:20261206T060000
+SUMMARY:Techno Entgleist w/ Nakadia & BOHO
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Nakadia\, BOHO\, VIBECHEN\, DANLOE\, TONY V\, TRÈS JULIE\nVe
+ ranstalter: Techno Entgleist\, LSH\nEintritt: VVK 18 € (Phase 1\; Supe
+ r Early Bird und Early Bird ausverkauft)\n\nTechno Entgleist holt Nakadi
+ a nach zehn Jahren zurück nach Wien. Die Künstlerin ist seit über 20 
+ Jahren international aktiv und spielte u. a. auf der Love Parade\, beim 
+ Tomorrowland und am Sziget. Dazu kommt BOHO aus Berlin auf dem Floor 'Ha
+ uptbahnhof'. Im 'VIBECHEN Speisewagen' legen DANLOE\, TONY V und TRÈS J
+ ULIE auf. Veranstaltet von Les Suspects Habituels\, Einlass ab 21.\n\nht
+ tps://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
+URL:https://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
 END:VEVENT
 END:VCALENDAR

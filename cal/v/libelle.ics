@@ -26,27 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-ungeniert-vol-5@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T210000
-DTEND;TZID=Europe/Vienna:20261206T020000
-SUMMARY:Ungeniert Vol. 5
-LOCATION:Libelle\, Tellgasse 25/1\, 1150 Wien
-DESCRIPTION:DJ Moses\, DJ Serotania\nVeranstalter: Ungeniert\nEintritt: 
- €29\n\nFünfte Ausgabe der sexpositiven Nacht Ungeniert in der Libelle
-  (Tellgasse 25\, 15. Bezirk)\, Wiens erster sexpositiver Location. Gebot
- en werden Séparées\, Ruhebereiche\, ein versteckter K*nky Playroom fü
- r BDSM-Spiel\, eine Bar und ein Dancefloor. Am Mainfloor legen die Resid
- ents DJ Moses (ab 22:00) und DJ Serotania (ab 00:30) auf\; um 22:00 gibt
-  es einen Impact-Workshop im K*nky Room\, um Mitternacht eine Krampus-Pe
- rformance mit Miss Felidae und Empress Theresia. Einlass 21:00 bis 00:00
- \, Eintritt 29 €\, keine Abendkassa\, Teilnahme nur nach Anmeldung und
-  Freischaltung. Dresscode (Leder\, Spitze\, Latex\, Fantasie – kein Al
- ltag)\, Awareness-Team\, an der Bar nur Kartenzahlung.\n\nhttps://rave.w
- ien/e/2026-12-05-ungeniert-vol-5
-URL:https://rave.wien/e/2026-12-05-ungeniert-vol-5
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-07-sxxplicit-pop-up-club@rave.wien
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Vienna:20261107T180000
@@ -89,5 +68,26 @@ DESCRIPTION:Veranstalter: STRICT!\nEintritt: €30\n\nSTRICT! lädt zur P
  –23 Uhr\, Ende 04:00.\n\nhttps://rave.wien/e/2026-11-14-strict-the-dar
  k-circus
 URL:https://rave.wien/e/2026-11-14-strict-the-dark-circus
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-ungeniert-vol-5@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T210000
+DTEND;TZID=Europe/Vienna:20261206T020000
+SUMMARY:Ungeniert Vol. 5
+LOCATION:Libelle\, Tellgasse 25/1\, 1150 Wien
+DESCRIPTION:DJ Moses\, DJ Serotania\nVeranstalter: Ungeniert\nEintritt: 
+ €29\n\nFünfte Ausgabe der sexpositiven Nacht Ungeniert in der Libelle
+  (Tellgasse 25\, 15. Bezirk)\, Wiens erster sexpositiver Location. Gebot
+ en werden Séparées\, Ruhebereiche\, ein versteckter K*nky Playroom fü
+ r BDSM-Spiel\, eine Bar und ein Dancefloor. Am Mainfloor legen die Resid
+ ents DJ Moses (ab 22:00) und DJ Serotania (ab 00:30) auf\; um 22:00 gibt
+  es einen Impact-Workshop im K*nky Room\, um Mitternacht eine Krampus-Pe
+ rformance mit Miss Felidae und Empress Theresia. Einlass 21:00 bis 00:00
+ \, Eintritt 29 €\, keine Abendkassa\, Teilnahme nur nach Anmeldung und
+  Freischaltung. Dresscode (Leder\, Spitze\, Latex\, Fantasie – kein Al
+ ltag)\, Awareness-Team\, an der Bar nur Kartenzahlung.\n\nhttps://rave.w
+ ien/e/2026-12-05-ungeniert-vol-5
+URL:https://rave.wien/e/2026-12-05-ungeniert-vol-5
 END:VEVENT
 END:VCALENDAR

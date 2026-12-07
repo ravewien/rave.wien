@@ -26,47 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-panzerschokolade@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T220000
-DTEND;TZID=Europe/Vienna:20261206T030000
-SUMMARY:Panzerschokolade
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Bibi & Tina\, emr miranda\, faz og\, mister bellini\, pazzo\,
-  Abraham wurstkessel\nVeranstalter: Panzerschokolade\nEintritt: Freie Sp
- ende\n\nPanzerschokolade im FLUCC Deck ab 22:00 Uhr. Laut FLUCC reicht d
- ie Bandbreite der Nacht von Electro\, Ghetto\, Hard House und Juke über
-  Jungle und Gabber bis zu Hardcore\, Speedcore und Noise. Im Lineup steh
- en Bibi & Tina\, emr miranda\, faz og\, mister bellini\, pazzo und Abrah
- am wurstkessel. Preis und Ende sind noch nicht veröffentlicht.\n\nhttps
- ://rave.wien/e/2026-12-05-panzerschokolade
-URL:https://rave.wien/e/2026-12-05-panzerschokolade
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-fsk-atzig-bassbehorde-x-sachsentrance-showcase@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T060000
-SUMMARY:FSK Atzig – Bassbehörde x Sachsentrance Showcase
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Bobbery\, Ibu600\, Tekkida\, The Jakob Sister\, Sabu\, Fredda
- \nVeranstalter: Bassbehörde\, Sachsentrance\nEintritt: 15 € (bis 00:0
- 0) / 18 € (ab 00:00)\n\n„FSK Atzig“ ist ein Showcase der Wiener Cr
- ew Bassbehörde gemeinsam mit Sachsentrance in der FLUCC Wanne von 23:00
-  bis 06:00. Das Motto ist augenzwinkernd „atzig“: Vor Ort gibt es To
- oth Gems von Glitzerfresse\, atziges Kinderschminken und eine Beauty-Sta
- tion mit Fake-Piercings und Klebetattoos. Timetable: Bobbery b2b Ibu600 
- (23:00–00:30)\, Tekkida (00:30–01:30)\, The Jakob Sister (01:30–03
- :00)\, Sabu! (03:00–04:30) und Fredda zum Abschluss (04:30–06:00). D
- ie Veranstalter betonen einen respektvollen\, diskriminierungsfreien Rau
- m\; ein Awareness-Team ist vor Ort (erkennbar an Lichterketten). Eintrit
- t nur an der Abendkasse: 15 € bis Mitternacht\, danach 18 €.\n\nhttp
- s://rave.wien/e/2026-12-05-fsk-atzig-bassbehorde-x-sachsentrance-showcas
- e
-URL:https://rave.wien/e/2026-12-05-fsk-atzig-bassbehorde-x-sachsentrance-
- showcase
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-07-expedition-im-traumtempo-by-garten-von-eben-unloc@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T180000
@@ -4055,5 +4014,46 @@ DESCRIPTION:NINA\, Montaha\, Sequent\, Nadin x Nobody\, Dotworks x Schuec
  ht vor Ort\, es gilt null Toleranz gegenüber Rassismus\, Sexismus und 
  Ähnlichem.\n\nhttps://rave.wien/e/2026-12-04-basstrace
 URL:https://rave.wien/e/2026-12-04-basstrace
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-panzerschokolade@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T220000
+DTEND;TZID=Europe/Vienna:20261206T030000
+SUMMARY:Panzerschokolade
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Bibi & Tina\, emr miranda\, faz og\, mister bellini\, pazzo\,
+  Abraham wurstkessel\nVeranstalter: Panzerschokolade\nEintritt: Freie Sp
+ ende\n\nPanzerschokolade im FLUCC Deck ab 22:00 Uhr. Laut FLUCC reicht d
+ ie Bandbreite der Nacht von Electro\, Ghetto\, Hard House und Juke über
+  Jungle und Gabber bis zu Hardcore\, Speedcore und Noise. Im Lineup steh
+ en Bibi & Tina\, emr miranda\, faz og\, mister bellini\, pazzo und Abrah
+ am wurstkessel. Preis und Ende sind noch nicht veröffentlicht.\n\nhttps
+ ://rave.wien/e/2026-12-05-panzerschokolade
+URL:https://rave.wien/e/2026-12-05-panzerschokolade
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-fsk-atzig-bassbehorde-x-sachsentrance-showcase@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T230000
+DTEND;TZID=Europe/Vienna:20261206T060000
+SUMMARY:FSK Atzig – Bassbehörde x Sachsentrance Showcase
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Bobbery\, Ibu600\, Tekkida\, The Jakob Sister\, Sabu\, Fredda
+ \nVeranstalter: Bassbehörde\, Sachsentrance\nEintritt: 15 € (bis 00:0
+ 0) / 18 € (ab 00:00)\n\n„FSK Atzig“ ist ein Showcase der Wiener Cr
+ ew Bassbehörde gemeinsam mit Sachsentrance in der FLUCC Wanne von 23:00
+  bis 06:00. Das Motto ist augenzwinkernd „atzig“: Vor Ort gibt es To
+ oth Gems von Glitzerfresse\, atziges Kinderschminken und eine Beauty-Sta
+ tion mit Fake-Piercings und Klebetattoos. Timetable: Bobbery b2b Ibu600 
+ (23:00–00:30)\, Tekkida (00:30–01:30)\, The Jakob Sister (01:30–03
+ :00)\, Sabu! (03:00–04:30) und Fredda zum Abschluss (04:30–06:00). D
+ ie Veranstalter betonen einen respektvollen\, diskriminierungsfreien Rau
+ m\; ein Awareness-Team ist vor Ort (erkennbar an Lichterketten). Eintrit
+ t nur an der Abendkasse: 15 € bis Mitternacht\, danach 18 €.\n\nhttp
+ s://rave.wien/e/2026-12-05-fsk-atzig-bassbehorde-x-sachsentrance-showcas
+ e
+URL:https://rave.wien/e/2026-12-05-fsk-atzig-bassbehorde-x-sachsentrance-
+ showcase
 END:VEVENT
 END:VCALENDAR

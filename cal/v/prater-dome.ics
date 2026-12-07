@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-ian-asher-pres-by-prater-dome@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T060000
-SUMMARY:IAN ASHER pres. by Prater DOME
-LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
-DESCRIPTION:Main Floor: Ian Asher\, LEVEX\, LUC\nSecond Floor: BREEZY\nCl
- assics Floor: BURNHARD\nEintritt: VVK 16\,35–17\,93 € / Fast Lane 26
- \,92 €\n\nIan Asher gibt am 5. Dezember sein Debüt im Prater DOME. De
- r Produzent ist für Hits wie „Desire“\, „Makeba“\, „Black Out
-  Days (Stay Away)“ und „Runaway (U & I)“ bekannt und bringt laut P
- rater DOME seinen typischen House-Sound erstmals nach Wien. Am Main Floo
- r (EDM\, Clubtunes) spielen außerdem LEVEX und LUC als Support. Dazu ko
- mmen der Second Floor mit HipHop und Black Music (BREEZY)\, der Classics
-  Floor (BURNHARD) und die Rooftop-Area mit Chill-out-Beats. Einlass ab 2
- 3:00\, ab 18 Jahren\; Abendkassa laut Prater DOME noch TBA.\n\nhttps://r
- ave.wien/e/2026-12-05-ian-asher-pres-by-prater-dome
-URL:https://rave.wien/e/2026-12-05-ian-asher-pres-by-prater-dome
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-25-ar-gang-xmas-party-w-malice-sickmode-the-straiker@rave.wien
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Vienna:20261225T230000
@@ -129,5 +109,25 @@ DESCRIPTION:KSHMR\, MEDUN\, WESH\, MYKAL\, RICKY\nEintritt: VVK 18\,46–
  ut Prater DOME noch TBA.\n\nhttps://rave.wien/e/2026-11-28-kshmr-pres-by
  -prater-dome
 URL:https://rave.wien/e/2026-11-28-kshmr-pres-by-prater-dome
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-ian-asher-pres-by-prater-dome@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T230000
+DTEND;TZID=Europe/Vienna:20261206T060000
+SUMMARY:IAN ASHER pres. by Prater DOME
+LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
+DESCRIPTION:Ian Asher\, LEVEX\, LUC\, BREEZY\, BURNHARD\nEintritt: VVK 16
+ \,35–17\,93 € / Fast Lane 26\,92 €\n\nIan Asher gibt am 5. Dezembe
+ r sein Debüt im Prater DOME. Der Produzent ist für Hits wie „Desire
+ “\, „Makeba“\, „Black Out Days (Stay Away)“ und „Runaway (U 
+ & I)“ bekannt und bringt laut Prater DOME seinen typischen House-Sound
+  erstmals nach Wien. Am Main Floor (EDM\, Clubtunes) spielen außerdem L
+ EVEX und LUC als Support. Dazu kommen der Second Floor mit HipHop und Bl
+ ack Music (BREEZY)\, der Classics Floor (BURNHARD) und die Rooftop-Area 
+ mit Chill-out-Beats. Einlass ab 23:00\, ab 18 Jahren\; Abendkassa laut P
+ rater DOME noch TBA.\n\nhttps://rave.wien/e/2026-12-05-ian-asher-pres-by
+ -prater-dome
+URL:https://rave.wien/e/2026-12-05-ian-asher-pres-by-prater-dome
 END:VEVENT
 END:VCALENDAR

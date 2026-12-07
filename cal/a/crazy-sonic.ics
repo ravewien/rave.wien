@@ -26,27 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-karotte-im-wohnzimmer@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T050000
-SUMMARY:Karotte im Wohnzimmer
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:DJ Karotte\, Crazy Sonic\, Joro & Joabo\nEintritt: 18 €\n\n
- Ausgabe der SASS-Reihe „Im Wohnzimmer“\, bei der der Club für eine 
- Nacht zum Wohnzimmer wird – diesmal mit Peter Cornely alias DJ Karotte
-  als Gast. Karotte legt seit Ende der 1980er auf und ist auf Dancefloors
-  weltweit bekannt\; genannt werden seine Residencies im Cocoon Club (Fra
- nkfurt) und im Harry Klein (München)\, Kollaborationen mit Gregor Tresh
- er und Kaiserdisco sowie seine Radioshow „Karotte’s Kitchen“. Ange
- kündigt sind vielseitige\, energiegeladene Sets über mehrere Stunden\;
-  dazu spielen Crazy Sonic und Joro & Joabo. Eintritt 18 € inklusive Wi
- llkommensgetränk\, ab 18 Jahren\; ein Awareness-Team ist vor Ort\, beim
-  Einlass gibt es Ausweis- und Taschenkontrolle.\n\nhttps://rave.wien/e/2
- 026-12-05-karotte-im-wohnzimmer
-URL:https://rave.wien/e/2026-12-05-karotte-im-wohnzimmer
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11-zuckerwatt-w-ellen-allien@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T230000
@@ -82,5 +61,26 @@ DESCRIPTION:Carl Haze\, Crazy Sonic\, Joro & Joabo\, Kristof Grandits\, R
  -wasser-x-flashback-free-open-air-specia
 URL:https://rave.wien/e/2026-06-20-techno-am-wasser-x-flashback-free-open
  -air-specia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-karotte-im-wohnzimmer@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T230000
+DTEND;TZID=Europe/Vienna:20261206T050000
+SUMMARY:Karotte im Wohnzimmer
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:DJ Karotte\, Crazy Sonic\, Joro & Joabo\nEintritt: 18 €\n\n
+ Ausgabe der SASS-Reihe „Im Wohnzimmer“\, bei der der Club für eine 
+ Nacht zum Wohnzimmer wird – diesmal mit Peter Cornely alias DJ Karotte
+  als Gast. Karotte legt seit Ende der 1980er auf und ist auf Dancefloors
+  weltweit bekannt\; genannt werden seine Residencies im Cocoon Club (Fra
+ nkfurt) und im Harry Klein (München)\, Kollaborationen mit Gregor Tresh
+ er und Kaiserdisco sowie seine Radioshow „Karotte’s Kitchen“. Ange
+ kündigt sind vielseitige\, energiegeladene Sets über mehrere Stunden\;
+  dazu spielen Crazy Sonic und Joro & Joabo. Eintritt 18 € inklusive Wi
+ llkommensgetränk\, ab 18 Jahren\; ein Awareness-Team ist vor Ort\, beim
+  Einlass gibt es Ausweis- und Taschenkontrolle.\n\nhttps://rave.wien/e/2
+ 026-12-05-karotte-im-wohnzimmer
+URL:https://rave.wien/e/2026-12-05-karotte-im-wohnzimmer
 END:VEVENT
 END:VCALENDAR

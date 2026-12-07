@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DANLOE · rave.wien
+X-WR-CALNAME:Danloe · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,22 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-techno-entgleist-w-nakadia-boho@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T060000
-SUMMARY:Techno Entgleist w/ Nakadia & BOHO
+UID:2025-05-23-8-yrs-techno-entgleist-open-air-indoor@rave.wien
+DTSTAMP:20250523T000000Z
+DTSTART;VALUE=DATE:20250523
+DTEND;VALUE=DATE:20250524
+SUMMARY:8 YRS TECHNO ENTGLEIST | Open Air & Indoor
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Hauptbahnhof: Nakadia\, BOHO\, VIBECHEN\nSpeisewagen: DANLOE\
- , TONY V\, TRÈS JULIE\nVeranstalter: Techno Entgleist\, LSH\nEintritt: 
- VVK 18 € (Phase 1\; Super Early Bird und Early Bird ausverkauft)\n\nTe
- chno Entgleist holt Nakadia nach zehn Jahren zurück nach Wien. Die Kün
- stlerin ist seit über 20 Jahren international aktiv und spielte u. a. a
- uf der Love Parade\, beim Tomorrowland und am Sziget. Dazu kommt BOHO au
- s Berlin auf dem Floor 'Hauptbahnhof'. Im 'VIBECHEN Speisewagen' legen D
- ANLOE\, TONY V und TRÈS JULIE auf. Veranstaltet von Les Suspects Habitu
- els\, Einlass ab 21.\n\nhttps://rave.wien/e/2026-12-05-techno-entgleist-
- w-nakadia-boho
-URL:https://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
+DESCRIPTION:Mimosa\, Epicuro\, Tomagan\, Alexis Hera\, Danloe\, Anni Herz
+ er\, Smuf\, Vibechen\, Max Wagner\, Tony V\nVeranstalter: Techno Entglei
+ st\n\nhttps://rave.wien/e/2025-05-23-8-yrs-techno-entgleist-open-air-ind
+ oor
+URL:https://rave.wien/e/2025-05-23-8-yrs-techno-entgleist-open-air-indoor
 END:VEVENT
 END:VCALENDAR

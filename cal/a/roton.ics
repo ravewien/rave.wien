@@ -26,6 +26,26 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-18-technolog-special-with-techflex@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:technolog SPECIAL with Techflex
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Roton\, Techflex\, Hetum\nVeranstalter: technolog\nEintritt f
+ rei\n\nDas Wiener DJ-Kollektiv technolog lädt zu einem „technolog SPE
+ CIAL“ in den Kramladen am Gürtel und hat dafür Techflex als Gast ein
+ geladen – der Wiener DJ und Produzent ist mit den Labels Shadow State 
+ und Naked Lunch verbunden. Timetable: Roton (AT)\, DJ\, Produzent und Te
+ il von technolog mit rohem\, hypnotischem Techno\, eröffnet von 23:45 b
+ is 02:00\, danach spielt Techflex von 02:00 bis 04:00\, Hetum schließt 
+ von 04:00 bis 06:00. Das Kollektiv steht für Techno von tief-harmonisch
+  bis dunkel-industriell. Einlass ab 23:00\, Ende 06:00\, Eintritt frei.\
+ n\nhttps://rave.wien/e/2026-12-18-technolog-special-with-techflex
+URL:https://rave.wien/e/2026-12-18-technolog-special-with-techflex
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-07-technolog-special-with-michel-lauriola-arg@rave.wien
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Vienna:20261107T230000

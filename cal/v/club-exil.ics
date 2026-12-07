@@ -26,27 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-tribal-vibes-meets-exil@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T200000
-DTEND;TZID=Europe/Vienna:20261206T070000
-SUMMARY:Tribal Vibes meets Exil
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Braincell\, Boom Shankar\, Egorythmia\, Arnab\, Karam\, Psyno
- nima\, Tsubi\, Tündérke\, Alezzaro\, Bornvoyage\, Caban\, Cam Sis\, In
- sano\, Entheon\, Hamelin\, Kayara\, Urklang\nVeranstalter: Tribal Vibes\
- nEintritt: 19\,65–24\,75 € (Super Early Bird / Early Bird)\n\nDie Ps
- ytrance-Reihe Tribal Vibes ist für eine lange Nacht im Club Exil zu Gas
- t. Von 20:00 bis 07:00 Uhr laufen Psytrance\, Trance und Downtempo. Auf 
- dem Lineup stehen unter anderem Braincell\, Boom Shankar\, Egorythmia\, 
- Arnab\, Karam\, Psynonima\, Tsubi\, Tündérke und Alezzaro sowie Bornvo
- yage\, Caban\, Cam Sis\, Insano\, Entheon\, Hamelin\, Kayara\, Urklang u
- nd die Tribal-Vibes-Crew. Tickets gibt es über Eventjet\, die Stufen Su
- per Early Bird und Early Bird kosten 19\,65–24\,75 €. Einlass ab 18 
- Jahren.\n\nhttps://rave.wien/e/2026-12-05-tribal-vibes-meets-exil
-URL:https://rave.wien/e/2026-12-05-tribal-vibes-meets-exil
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-daytime-rav@rave.wien
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Vienna:20261208T140000
@@ -94,21 +73,20 @@ DTEND;TZID=Europe/Vienna:20261220T030000
 SUMMARY:ZusammenKommen 16
 LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
 DESCRIPTION:Main Floor: Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\n
- Maschinenraum: Ferdinand Schwarz\, Frühwerk\, MA!A\, Traumata\nTunnel: 
- The Red Fox\, GauTrance\, lexyz0\nVeranstalter: hausgemacht\n\nSexpositi
- ve Techno-Party von hausgemacht im Club Exil zum Jahresausklang\, gedach
- t als SafeR Space\, in dem Konsens und gegenseitiger Respekt an erster S
- telle stehen. Auf drei Floors (Main Floor\, Maschinenraum\, Tunnel) spie
- len u. a. Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\, Ferdinand Sc
- hwarz\, Frühwerk\, MA!A\, Traumata\, The Red Fox\, GauTrance und lexyz0
- . Dazu gibt es Workshops und Specials wie Embodied Desires\, Sensual Bod
- y und eine Foto-Ecke sowie ganztägig vegetarisches und veganes Essen. T
- ickets nur im Vorverkauf nach Bewerbung\, mit verbindlichem Zeitslot\; l
- etzter Einlass 21:00\, kein Wiedereinlass\, strenge Türpolitik\, Dressc
- ode verpflichtend\, Fotoverbot (Handykameras werden abgeklebt)\, Awarene
- ss-Team vor Ort. Ab 18 mit Lichtbildausweis\; ein begrenztes Kontingent 
- an Sozialtickets ist per Mail anfragbar.\n\nhttps://rave.wien/e/2026-12-
- 19-zusammenkommen-16
+ Maschinenraum: Saint A\, Frühwerk\, MA!A\, Traumata\nTunnel: lexyz0\, G
+ auTrance\, The Red Fox\nVeranstalter: hausgemacht\n\nSexpositive Techno-
+ Party von hausgemacht im Club Exil zum Jahresausklang\, gedacht als Safe
+ R Space\, in dem Konsens und gegenseitiger Respekt an erster Stelle steh
+ en. Auf drei Floors (Main Floor\, Maschinenraum\, Tunnel) spielen u. a. 
+ Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\, Saint A\, Frühwerk\, 
+ MA!A\, Traumata\, The Red Fox\, GauTrance und lexyz0. Dazu gibt es Works
+ hops und Specials wie Embodied Desires\, Sensual Body und eine Foto-Ecke
+  sowie ganztägig vegetarisches und veganes Essen. Tickets nur im Vorver
+ kauf nach Bewerbung\, mit verbindlichem Zeitslot\; letzter Einlass 21:00
+ \, kein Wiedereinlass\, strenge Türpolitik\, Dresscode verpflichtend\, 
+ Fotoverbot (Handykameras werden abgeklebt)\, Awareness-Team vor Ort. Ab 
+ 18 mit Lichtbildausweis\; ein begrenztes Kontingent an Sozialtickets ist
+  per Mail anfragbar.\n\nhttps://rave.wien/e/2026-12-19-zusammenkommen-16
 URL:https://rave.wien/e/2026-12-19-zusammenkommen-16
 END:VEVENT
 BEGIN:VEVENT
@@ -626,5 +604,26 @@ DESCRIPTION:Mozey\, Delta Heavy\, Black Sun Empire\, Mandidextrous\nVeran
  em hüpfenden Jump-up-Stil mischt\, und für seinen Cowboyhut.\n\nhttps:
  //rave.wien/e/2026-12-04-let-it-roll-on-tour-vienna
 URL:https://rave.wien/e/2026-12-04-let-it-roll-on-tour-vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-tribal-vibes-meets-exil@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T200000
+DTEND;TZID=Europe/Vienna:20261206T070000
+SUMMARY:Tribal Vibes meets Exil
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Braincell\, Boom Shankar\, Egorythmia\, Arnab\, Karam\, Psyno
+ nima\, Tsubi\, Tündérke\, Alezzaro\, Bornvoyage\, Caban\, Cam Sis\, In
+ sano\, Entheon\, Hamelin\, Kayara\, Urklang\nVeranstalter: Tribal Vibes\
+ nEintritt: 19\,65–24\,75 € (Super Early Bird / Early Bird)\n\nDie Ps
+ ytrance-Reihe Tribal Vibes ist für eine lange Nacht im Club Exil zu Gas
+ t. Von 20:00 bis 07:00 Uhr laufen Psytrance\, Trance und Downtempo. Auf 
+ dem Lineup stehen unter anderem Braincell\, Boom Shankar\, Egorythmia\, 
+ Arnab\, Karam\, Psynonima\, Tsubi\, Tündérke und Alezzaro sowie Bornvo
+ yage\, Caban\, Cam Sis\, Insano\, Entheon\, Hamelin\, Kayara\, Urklang u
+ nd die Tribal-Vibes-Crew. Tickets gibt es über Eventjet\, die Stufen Su
+ per Early Bird und Early Bird kosten 19\,65–24\,75 €. Einlass ab 18 
+ Jahren.\n\nhttps://rave.wien/e/2026-12-05-tribal-vibes-meets-exil
+URL:https://rave.wien/e/2026-12-05-tribal-vibes-meets-exil
 END:VEVENT
 END:VCALENDAR

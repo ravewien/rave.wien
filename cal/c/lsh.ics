@@ -26,47 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-techno-entgleist-w-nakadia-boho@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T060000
-SUMMARY:Techno Entgleist w/ Nakadia & BOHO
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Hauptbahnhof: Nakadia\, BOHO\, VIBECHEN\nSpeisewagen: DANLOE\
- , TONY V\, TRÈS JULIE\nVeranstalter: Techno Entgleist\, LSH\nEintritt: 
- VVK 18 € (Phase 1\; Super Early Bird und Early Bird ausverkauft)\n\nTe
- chno Entgleist holt Nakadia nach zehn Jahren zurück nach Wien. Die Kün
- stlerin ist seit über 20 Jahren international aktiv und spielte u. a. a
- uf der Love Parade\, beim Tomorrowland und am Sziget. Dazu kommt BOHO au
- s Berlin auf dem Floor 'Hauptbahnhof'. Im 'VIBECHEN Speisewagen' legen D
- ANLOE\, TONY V und TRÈS JULIE auf. Veranstaltet von Les Suspects Habitu
- els\, Einlass ab 21.\n\nhttps://rave.wien/e/2026-12-05-techno-entgleist-
- w-nakadia-boho
-URL:https://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-05-techno-obscene-36-nine-o-nine-x-lsh@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T060000
-SUMMARY:TECHNO OBSCENE #36 – NINE O NINE x LSH
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Laster Floor: Albin Brezlan\, Dimitri Cooman\, Serena\nLuster
-  Floor: Invda\, Huebl\, Schwarzmarct\nVeranstalter: Nine O Nine\, LSH\, 
- Techno Obscene\nEintritt: 10–15 € (1. Welle 9\,09 €)\n\nDie 36. Au
- sgabe der Reihe TECHNO OBSCENE von NINE O NINE und LSH bringt rohen\, dr
- eckigen Techno auf zwei Floors ins Werk. Im Laster Floor („Rave“: Ra
- w\, Hardtechno) spielen Albin Brezlan\, Dimitri Cooman (NL) und Serena\,
-  im Luster Floor („Groove“: Detroit\, Hypnotic\, Hardgroove) Invda\,
-  Huebl und Schwarzmarct. Die Veranstalter versprechen einen Raum ohne La
- bels und Urteile. Es gilt Null-Toleranz gegenüber Homophobie\, Sexismus
- \, Rassismus und Hass\, dazu eine No-Photo-Policy und ‚No Shirt\, No P
- arty‘. Vorverkauf bei Eventim Light: Early Bird 10\,50 €\, Regular 1
- 2\,60 € (Kontingent um 9\,09 € vergriffen).\n\nhttps://rave.wien/e/2
- 026-12-05-techno-obscene-36-nine-o-nine-x-lsh
-URL:https://rave.wien/e/2026-12-05-techno-obscene-36-nine-o-nine-x-lsh
-END:VEVENT
-BEGIN:VEVENT
 UID:2024-01-06-techno-obscene-03-nine-o-nine-x-lsh@rave.wien
 DTSTAMP:20240106T000000Z
 DTSTART;VALUE=DATE:20240106
@@ -402,5 +361,45 @@ DESCRIPTION:Albin Brezlan\, Huebl\, Jayzo\, Vibechen\, Dana Melissa\, URB
  –06:00\, 10–15 € (First Wave 9\,09 €).\n\nhttps://rave.wien/e/20
  26-11-07-techno-obscene-35-3-year-anniversary
 URL:https://rave.wien/e/2026-11-07-techno-obscene-35-3-year-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-techno-entgleist-w-nakadia-boho@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T230000
+DTEND;TZID=Europe/Vienna:20261206T060000
+SUMMARY:Techno Entgleist w/ Nakadia & BOHO
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Nakadia\, BOHO\, VIBECHEN\, DANLOE\, TONY V\, TRÈS JULIE\nVe
+ ranstalter: Techno Entgleist\, LSH\nEintritt: VVK 18 € (Phase 1\; Supe
+ r Early Bird und Early Bird ausverkauft)\n\nTechno Entgleist holt Nakadi
+ a nach zehn Jahren zurück nach Wien. Die Künstlerin ist seit über 20 
+ Jahren international aktiv und spielte u. a. auf der Love Parade\, beim 
+ Tomorrowland und am Sziget. Dazu kommt BOHO aus Berlin auf dem Floor 'Ha
+ uptbahnhof'. Im 'VIBECHEN Speisewagen' legen DANLOE\, TONY V und TRÈS J
+ ULIE auf. Veranstaltet von Les Suspects Habituels\, Einlass ab 21.\n\nht
+ tps://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
+URL:https://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-techno-obscene-36-nine-o-nine-x-lsh@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T230000
+DTEND;TZID=Europe/Vienna:20261206T060000
+SUMMARY:TECHNO OBSCENE #36 – NINE O NINE x LSH
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Albin Brezlan\, Dimitri Cooman\, Serena\, Invda\, Huebl\, Sch
+ warzmarct\nVeranstalter: Nine O Nine\, LSH\, Techno Obscene\nEintritt: 1
+ 0–15 € (1. Welle 9\,09 €)\n\nDie 36. Ausgabe der Reihe TECHNO OBSC
+ ENE von NINE O NINE und LSH bringt rohen\, dreckigen Techno auf zwei Flo
+ ors ins Werk. Im Laster Floor („Rave“: Raw\, Hardtechno) spielen Alb
+ in Brezlan\, Dimitri Cooman (NL) und Serena\, im Luster Floor („Groove
+ “: Detroit\, Hypnotic\, Hardgroove) Invda\, Huebl und Schwarzmarct. Di
+ e Veranstalter versprechen einen Raum ohne Labels und Urteile. Es gilt N
+ ull-Toleranz gegenüber Homophobie\, Sexismus\, Rassismus und Hass\, daz
+ u eine No-Photo-Policy und ‚No Shirt\, No Party‘. Vorverkauf bei Eve
+ ntim Light: Early Bird 10\,50 €\, Regular 12\,60 € (Kontingent um 9\
+ ,09 € vergriffen).\n\nhttps://rave.wien/e/2026-12-05-techno-obscene-36
+ -nine-o-nine-x-lsh
+URL:https://rave.wien/e/2026-12-05-techno-obscene-36-nine-o-nine-x-lsh
 END:VEVENT
 END:VCALENDAR

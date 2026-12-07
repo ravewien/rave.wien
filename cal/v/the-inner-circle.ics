@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-allowed-to-drift@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T050000
-SUMMARY:allowed to drift
-LOCATION:The Inner Circle\, Altmannsdorfer Straße 144\, 1230 Wien
-DESCRIPTION:Gustuff\, Experimental\, Empat\n\nClubnacht „allowed to dri
- ft“ im The Inner Circle in Liesing\, ab 23 Uhr. Laut Techno Airlines u
- nd RA spielen Gustuff\, Experimental und Empat. Weitere Details wie Prei
- s und Ende sind bisher nicht bekannt.\n\nhttps://rave.wien/e/2026-12-05-
- allowed-to-drift
-URL:https://rave.wien/e/2026-12-05-allowed-to-drift
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-07-disconnected-from-the-present@rave.wien
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Vienna:20261107T230000
@@ -80,5 +66,19 @@ DESCRIPTION:chris deeper\, Dj Ritual Spirit\, 403Vorbidden\, Mike Mystik\
  rfeuer im Garten. Eintritt 13 €.\n\nhttps://rave.wien/e/2026-11-21-los
  t-or-unreachable
 URL:https://rave.wien/e/2026-11-21-lost-or-unreachable
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-allowed-to-drift@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T230000
+DTEND;TZID=Europe/Vienna:20261206T050000
+SUMMARY:allowed to drift
+LOCATION:The Inner Circle\, Altmannsdorfer Straße 144\, 1230 Wien
+DESCRIPTION:Gustuff\, Experimental\, Empat\n\nClubnacht „allowed to dri
+ ft“ im The Inner Circle in Liesing\, ab 23 Uhr. Laut Techno Airlines u
+ nd RA spielen Gustuff\, Experimental und Empat. Weitere Details wie Prei
+ s und Ende sind bisher nicht bekannt.\n\nhttps://rave.wien/e/2026-12-05-
+ allowed-to-drift
+URL:https://rave.wien/e/2026-12-05-allowed-to-drift
 END:VEVENT
 END:VCALENDAR

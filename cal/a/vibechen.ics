@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:VIBECHEN · rave.wien
+X-WR-CALNAME:Vibechen · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,22 +26,115 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-techno-entgleist-w-nakadia-boho@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T060000
-SUMMARY:Techno Entgleist w/ Nakadia & BOHO
+UID:2027-01-29-paradise-winter-festival-2027-nacht-1@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T210000
+DTEND;TZID=Europe/Vienna:20270130T060000
+SUMMARY:Paradise Winter Festival 2027 – Nacht 1
+LOCATION:BC Vienna Arena\, Gutheil-Schoder-Gasse 9\, 1100 Wien
+DESCRIPTION:Astrix\, Blastoyz\, Phaxe\, Faders\, Klopfgeister\, Sonic Spe
+ cies\, Misaya\, Exelog\, Serex\, Oblix\, Progtamin\, Fullip\, Marakame\,
+  Bornvoyage\, Vibechen\, Hanneken\, Tolaris\, PA_olo\, Romen Est Omen\, 
+ Cougar\, Anatol\, Auroria\, Kayara\, Cheddar Boyz\, Synaptikon\nVeransta
+ lter: FromDuskTillDawn\nEintritt: 69 €\n\nErste Nacht des Paradise Win
+ ter Festival 2027 in der BC Vienna Arena (ehemals Hallmann Dome\, Guthei
+ l-Schoder-Gasse 9\, 1100 Wien)\, veranstaltet von FromDuskTillDawn. Inte
+ rnational angekündigt sind Astrix\, Blastoyz\, Phaxe\, Faders\, Klopfge
+ ister und Sonic Species\, dazu rund 20 Acts aus Österreich\; auf welche
+  der beiden Nächte sie verteilt sind\, ist noch nicht veröffentlicht. 
+ Zwei Stages auf 2000 m² mit großem Mainfloor\, Chill-out-Bereichen und
+  einer zweiten Stage für Psytrance und Progressive\, außerdem Food Cor
+ ner und Shopping-Bereich. Beginn jeweils 21:00\, keine durchgehende Vera
+ nstaltung\; Loyalty- und Early-Bird-Pässe sind ausverkauft\, der regul
+ äre Wochenend-Festivalpass ist im Verkauf. Eintritt ab 18 (Ausweis mitn
+ ehmen).\n\nhttps://rave.wien/e/2027-01-29-paradise-winter-festival-2027-
+ nacht-1
+URL:https://rave.wien/e/2027-01-29-paradise-winter-festival-2027-nacht-1
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-paradise-winter-festival-2027-nacht-2@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T210000
+DTEND;TZID=Europe/Vienna:20270131T060000
+SUMMARY:Paradise Winter Festival 2027 – Nacht 2
+LOCATION:BC Vienna Arena\, Gutheil-Schoder-Gasse 9\, 1100 Wien
+DESCRIPTION:Astrix\, Blastoyz\, Phaxe\, Faders\, Klopfgeister\, Sonic Spe
+ cies\, Misaya\, Exelog\, Serex\, Oblix\, Progtamin\, Fullip\, Marakame\,
+  Bornvoyage\, Vibechen\, Hanneken\, Tolaris\, PA_olo\, Romen Est Omen\, 
+ Cougar\, Anatol\, Auroria\, Kayara\, Cheddar Boyz\, Synaptikon\nVeransta
+ lter: FromDuskTillDawn\n\nZweite Nacht des Paradise Winter Festival 2027
+  in der BC Vienna Arena (ehemals Hallmann Dome\, Gutheil-Schoder-Gasse 9
+ \, 1100 Wien)\, veranstaltet von FromDuskTillDawn. International angekü
+ ndigt sind Astrix\, Blastoyz\, Phaxe\, Faders\, Klopfgeister und Sonic S
+ pecies\, dazu rund 20 Acts aus Österreich\; auf welche der beiden Näch
+ te sie verteilt sind\, ist noch nicht veröffentlicht. Zwei Stages auf 2
+ 000 m² mit großem Mainfloor\, Chill-out-Bereichen und einer zweiten St
+ age für Psytrance und Progressive\, außerdem Food Corner und Shopping-
+ Bereich. Beginn jeweils 21:00\, keine durchgehende Veranstaltung\; Loyal
+ ty- und Early-Bird-Pässe sind ausverkauft\, der reguläre Wochenend-Fes
+ tivalpass ist im Verkauf. Eintritt ab 18 (Ausweis mitnehmen).\n\nhttps:/
+ /rave.wien/e/2027-01-30-paradise-winter-festival-2027-nacht-2
+URL:https://rave.wien/e/2027-01-30-paradise-winter-festival-2027-nacht-2
+END:VEVENT
+BEGIN:VEVENT
+UID:2024-03-01-techno-entgleist-bussis-aus-berlin@rave.wien
+DTSTAMP:20240301T000000Z
+DTSTART;TZID=Europe/Vienna:20240301T230000
+DTEND;TZID=Europe/Vienna:20240302T040000
+SUMMARY:TECHNO ENTGLEIST | BUSSIS AUS BERLIN
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Hauptbahnhof: Nakadia\, BOHO\, VIBECHEN\nSpeisewagen: DANLOE\
- , TONY V\, TRÈS JULIE\nVeranstalter: Techno Entgleist\, LSH\nEintritt: 
- VVK 18 € (Phase 1\; Super Early Bird und Early Bird ausverkauft)\n\nTe
- chno Entgleist holt Nakadia nach zehn Jahren zurück nach Wien. Die Kün
- stlerin ist seit über 20 Jahren international aktiv und spielte u. a. a
- uf der Love Parade\, beim Tomorrowland und am Sziget. Dazu kommt BOHO au
- s Berlin auf dem Floor 'Hauptbahnhof'. Im 'VIBECHEN Speisewagen' legen D
- ANLOE\, TONY V und TRÈS JULIE auf. Veranstaltet von Les Suspects Habitu
- els\, Einlass ab 21.\n\nhttps://rave.wien/e/2026-12-05-techno-entgleist-
- w-nakadia-boho
-URL:https://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
+DESCRIPTION:BOHO\, DOBé\, Louisa India\, Vibechen\, Manu Script\, Adrian
+  Tronic\, Epicuro\, Tomagan\nVeranstalter: Techno Entgleist\nEintritt: A
+ K only\, freiwilliger Beitrag ab 15 €\n\nhttps://rave.wien/e/2024-03-0
+ 1-techno-entgleist-bussis-aus-berlin
+URL:https://rave.wien/e/2024-03-01-techno-entgleist-bussis-aus-berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-03-22-techno-entgleist-x-du-tanzt-mich-mal@rave.wien
+DTSTAMP:20250322T000000Z
+DTSTART;VALUE=DATE:20250322
+DTEND;VALUE=DATE:20250323
+SUMMARY:TECHNO ENTGLEIST x DU TANZT MICH MAL
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Tomagan\, Vibechen\, Paul Boese\, LizN\, Adrian Tronic\, Manu
+  Script\, Reinhard Zach\nVeranstalter: Techno Entgleist\n\nhttps://rave.
+ wien/e/2025-03-22-techno-entgleist-x-du-tanzt-mich-mal
+URL:https://rave.wien/e/2025-03-22-techno-entgleist-x-du-tanzt-mich-mal
+END:VEVENT
+BEGIN:VEVENT
+UID:2025-05-23-8-yrs-techno-entgleist-open-air-indoor@rave.wien
+DTSTAMP:20250523T000000Z
+DTSTART;VALUE=DATE:20250523
+DTEND;VALUE=DATE:20250524
+SUMMARY:8 YRS TECHNO ENTGLEIST | Open Air & Indoor
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mimosa\, Epicuro\, Tomagan\, Alexis Hera\, Danloe\, Anni Herz
+ er\, Smuf\, Vibechen\, Max Wagner\, Tony V\nVeranstalter: Techno Entglei
+ st\n\nhttps://rave.wien/e/2025-05-23-8-yrs-techno-entgleist-open-air-ind
+ oor
+URL:https://rave.wien/e/2025-05-23-8-yrs-techno-entgleist-open-air-indoor
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-11-07-techno-obscene-35-3-year-anniversary@rave.wien
+DTSTAMP:20261107T000000Z
+DTSTART;TZID=Europe/Vienna:20261107T230000
+DTEND;TZID=Europe/Vienna:20261108T060000
+SUMMARY:Techno Obscene #35 – 3 Year Anniversary
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Albin Brezlan\, Huebl\, Jayzo\, Vibechen\, Dana Melissa\, URB
+ ANIST\nVeranstalter: Nine O Nine\, LSH\, Techno Obscene\nEintritt: 10–
+ 15 € (1st wave 9\,09 €)\n\nTechno Obscene feiert mit der 35. Ausgabe
+  drei Jahre (Nine O Nine × LSH) im Werk und fragt\, was eigentlich „o
+ bszön“ ist und wer das entscheidet – vielleicht ist es das Obszöns
+ te\, in einer Welt voller Schubladen einfach man selbst zu sein. Verspro
+ chen wird roher\, dreckiger Techno in einem Safer Space für Selbstausdr
+ uck. Laster Floor (Rave\; Detroit\, Hardtechno): Albin Brezlan b2b Huebl
+ \, Jayzo und ein weiterer Act (TBA). Luster Floor (Groove\; Dub\, Hypnot
+ ic\, Hardgroove): Vibechen\, Dana Melissa und URBANIST. Come as you are\
+ , null Toleranz gegen Homophobie\, Sexismus\, Rassismus und Hass\, No-Ph
+ oto-Policy und „No Shirt\, No Party“ für alle Geschlechter\; 23:00
+ –06:00\, 10–15 € (First Wave 9\,09 €).\n\nhttps://rave.wien/e/20
+ 26-11-07-techno-obscene-35-3-year-anniversary
+URL:https://rave.wien/e/2026-11-07-techno-obscene-35-3-year-anniversary
 END:VEVENT
 END:VCALENDAR

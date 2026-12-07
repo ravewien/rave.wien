@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-anna-ullrich-pres-achterbahn-w-andata@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T230000
-DTEND;TZID=Europe/Vienna:20261206T060000
-SUMMARY:Anna Ullrich pres. Achterbahn w/ ANDATA
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:ANDATA\, Anna Ullrich\, DJ Wolle\, Dimitrios\nVeranstalter: A
- chterbahn\nEintritt: ab 18 € (VVK)\n\nNeue Ausgabe von Achterbahn\, de
- r Trance- und Techno-Reihe der Wiener DJ Anna Ullrich im PRST (Club Prat
- erstraße). Als Gast ist ANDATA angekündigt\, dazu spielen Gastgeberin 
- Anna Ullrich\, DJ Wolle und Dimitrios. Beginn 23:00\; im Ticketshop des 
- PRST sind Tickets aktuell ab 18 € erhältlich (die günstigere Stufe u
- m 15 € ist vergriffen). Ende und Flyer sind noch nicht veröffentlicht
- .\n\nhttps://rave.wien/e/2026-12-05-anna-ullrich-pres-achterbahn-w-andat
- a
-URL:https://rave.wien/e/2026-12-05-anna-ullrich-pres-achterbahn-w-andata
-END:VEVENT
-BEGIN:VEVENT
 UID:2024-02-02-fluffig-monster-anna-ullrich-sungdi@rave.wien
 DTSTAMP:20240202T000000Z
 DTSTART;VALUE=DATE:20240202
@@ -338,5 +320,23 @@ DESCRIPTION:Eargasm God\, Who is Ela¿\, Distorgina\, Anna Ullrich\nVeran
  r Tickettailor\; Preise sind auf der Location-Seite nicht angegeben.\n\n
  https://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
 URL:https://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-anna-ullrich-pres-achterbahn-w-andata@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T230000
+DTEND;TZID=Europe/Vienna:20261206T060000
+SUMMARY:Anna Ullrich pres. Achterbahn w/ ANDATA
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:ANDATA\, Anna Ullrich\, DJ Wolle\, Dimitrios\nVeranstalter: A
+ chterbahn\nEintritt: ab 18 € (VVK)\n\nNeue Ausgabe von Achterbahn\, de
+ r Trance- und Techno-Reihe der Wiener DJ Anna Ullrich im PRST (Club Prat
+ erstraße). Als Gast ist ANDATA angekündigt\, dazu spielen Gastgeberin 
+ Anna Ullrich\, DJ Wolle und Dimitrios. Beginn 23:00\; im Ticketshop des 
+ PRST sind Tickets aktuell ab 18 € erhältlich (die günstigere Stufe u
+ m 15 € ist vergriffen). Ende und Flyer sind noch nicht veröffentlicht
+ .\n\nhttps://rave.wien/e/2026-12-05-anna-ullrich-pres-achterbahn-w-andat
+ a
+URL:https://rave.wien/e/2026-12-05-anna-ullrich-pres-achterbahn-w-andata
 END:VEVENT
 END:VCALENDAR

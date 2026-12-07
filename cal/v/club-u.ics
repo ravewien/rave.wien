@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-du-tanzt-mich-mal-winter-open-air-punsch-rave-day@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T160000
-DTEND;TZID=Europe/Vienna:20261206T040000
-SUMMARY:Du Tanzt Mich Mal – Winter Open Air: Punsch Rave (Day & Night)
-LOCATION:Club U\, Karlsplatz\, 1010 Wien
-DESCRIPTION:Veranstalter: Du Tanzt Mich Mal\nEintritt: 15 €\n\nDay & Ni
- ght-Ausgabe der Winter-Open-Air-Reihe „Punsch Rave“ von Du Tanzt Mic
- h Mal: ab 16 Uhr Open Air am Karlsplatz\, danach drinnen im Club U bis 4
-  Uhr – zwei Floors mit Minimal\, House und Techno auf dem Lambda-Labs-
- Soundsystem\, dazu Punsch\, Glühwein und Tacos von Tacos Hermanos. Line
- up noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-05-du-tanz
- t-mich-mal-winter-open-air-punsch-rave-day
-URL:https://rave.wien/e/2026-12-05-du-tanzt-mich-mal-winter-open-air-puns
- ch-rave-day
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-19-du-tanzt-mich-mal-winter-open-air-punsch-rave@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T160000
@@ -173,5 +156,22 @@ DESCRIPTION:Duplikate\, Adrian Tronic\, Manu Script\, dRob\nVeranstalter:
  -mich-mal-winter-open-air-punsch-rave-ope
 URL:https://rave.wien/e/2026-11-21-du-tanzt-mich-mal-winter-open-air-puns
  ch-rave-ope
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-du-tanzt-mich-mal-winter-open-air-punsch-rave-day@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T160000
+DTEND;TZID=Europe/Vienna:20261206T040000
+SUMMARY:Du Tanzt Mich Mal – Winter Open Air: Punsch Rave (Day & Night)
+LOCATION:Club U\, Karlsplatz\, 1010 Wien
+DESCRIPTION:Veranstalter: Du Tanzt Mich Mal\nEintritt: 15 €\n\nDay & Ni
+ ght-Ausgabe der Winter-Open-Air-Reihe „Punsch Rave“ von Du Tanzt Mic
+ h Mal: ab 16 Uhr Open Air am Karlsplatz\, danach drinnen im Club U bis 4
+  Uhr – zwei Floors mit Minimal\, House und Techno auf dem Lambda-Labs-
+ Soundsystem\, dazu Punsch\, Glühwein und Tacos von Tacos Hermanos. Line
+ up noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-05-du-tanz
+ t-mich-mal-winter-open-air-punsch-rave-day
+URL:https://rave.wien/e/2026-12-05-du-tanzt-mich-mal-winter-open-air-puns
+ ch-rave-day
 END:VEVENT
 END:VCALENDAR

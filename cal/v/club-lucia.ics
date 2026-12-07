@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-krampus-rave-by-krawall@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T235900
-DTEND;TZID=Europe/Vienna:20261206T053000
-SUMMARY:KRAMPUS RAVE by KRAWALL
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:TONKS\, MARØ\, Elyante\, Schana\, Kippenhaus\, Jokkel\, Evi 
- B\, DJ Hueftschwung\nVeranstalter: KRAWALL\nEintritt: 10 € (AK)\n\nDas
-  Kölner Kollektiv KRAWALL gibt mit dem Krampus Rave sein internationale
- s Debüt im Club Lucia und bringt seine komplette Kölner Resident-Crew 
- (Elyante\, Schana\, Kippenhaus\, Jokkel\, Evi B\, DJ Hueftschwung) nach 
- Wien. Anlass sind vier Jahre KRAWALL-Partys mit elektronischer Musik. Al
- s lokale Unterstützung aus Wien sind TONKS und maro angekündigt. Motto
- : „Cologne meets Vienna. Same energy. New city.“ Laut RA Trance und 
- Techno\, ab 18 Jahren\; Eintritt 10 € an der Abendkassa. Beginn laut C
- lub Lucia 23:59 (RA nannte zuvor 22:00)\, Ende 05:30.\n\nhttps://rave.wi
- en/e/2026-12-05-krampus-rave-by-krawall
-URL:https://rave.wien/e/2026-12-05-krampus-rave-by-krawall
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-07-alert-a-x-exceso@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T235900
@@ -1158,5 +1138,25 @@ DESCRIPTION:Veranstalter: Discordia\nEintritt: ab 7 € (AK 8 €)\n\nClu
   sie am Herzen liegt. Abendkasse 8 €\; das Lineup ist noch nicht verö
  ffentlicht.\n\nhttps://rave.wien/e/2026-12-04-discordia
 URL:https://rave.wien/e/2026-12-04-discordia
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-05-krampus-rave-by-krawall@rave.wien
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Vienna:20261205T235900
+DTEND;TZID=Europe/Vienna:20261206T053000
+SUMMARY:KRAMPUS RAVE by KRAWALL
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:TONKS\, MARØ\, Elyante\, Schana\, Kippenhaus\, Jokkel\, Evi 
+ B\, DJ Hueftschwung\nVeranstalter: KRAWALL\nEintritt: 10 € (AK)\n\nDas
+  Kölner Kollektiv KRAWALL gibt mit dem Krampus Rave sein internationale
+ s Debüt im Club Lucia und bringt seine komplette Kölner Resident-Crew 
+ (Elyante\, Schana\, Kippenhaus\, Jokkel\, Evi B\, DJ Hueftschwung) nach 
+ Wien. Anlass sind vier Jahre KRAWALL-Partys mit elektronischer Musik. Al
+ s lokale Unterstützung aus Wien sind TONKS und maro angekündigt. Motto
+ : „Cologne meets Vienna. Same energy. New city.“ Laut RA Trance und 
+ Techno\, ab 18 Jahren\; Eintritt 10 € an der Abendkassa. Beginn laut C
+ lub Lucia 23:59 (RA nannte zuvor 22:00)\, Ende 05:30.\n\nhttps://rave.wi
+ en/e/2026-12-05-krampus-rave-by-krawall
+URL:https://rave.wien/e/2026-12-05-krampus-rave-by-krawall
 END:VEVENT
 END:VCALENDAR
