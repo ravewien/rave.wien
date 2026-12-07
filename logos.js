@@ -211,6 +211,7 @@ const LOGOBOX={
 "https://vorteilsclub.wien.at/file/vorteilsclub/partner/logo-image/logo-image_sass-music-club.5d005c62855e8d0243bdb2c27012cc61.jpeg":[768,768,121,238,679,473,"#ffffff"],
 "https://weberknecht.at/wp-content/uploads/2018/06/cropped-grunge-plus-1-270x270.png":[270,270,0,0,270,270,"#ffffff"],
 "https://weitsichtcobenzl.at/wp-content/uploads/2022/02/weitsichtcobenzl_logo_01.svg":[953,266,0,0,953,266,"#ffffff"],
+"https://weltraumbar.at/assets/logo.png":[1000,643,0,0,1000,643,"#000000"],
 "https://www.backbeat.at/wp-content/uploads/2022/01/Download.png":[225,225,21,28,207,187,"#000000"],
 "https://www.barracudamusic.at/wp-content/themes/barracudamusic-theme/assets/logo_footer.png":[460,310,52,13,408,298,"#000000"],
 "https://www.celeste.co.at/img/logosmall.png":[50,51,0,0,50,50,"#000000"],

@@ -1473,6 +1473,21 @@ URL:https://rave.wien/e/2026-12-19-du-tanzt-mich-mal-winter-open-air-puns
  ch-rave
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-19-ponyhof-vorweihnachtliches-zusammenkommen@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T163000
+DTEND;TZID=Europe/Vienna:20261219T213000
+SUMMARY:Ponyhof – Vorweihnachtliches Zusammenkommen
+LOCATION:Weltraum\, Heumühlgasse 14\, 1040 Wien
+DESCRIPTION:AliasElias\, Feni\, Megamietzi\nVeranstalter: Ponyhof\n\nKlei
+ nes vorweihnachtliches Zusammenkommen des Kollektivs Ponyhof in der Welt
+ raum Bar (Indoor)\, von 16:30 bis 21:30 Uhr – mit Punsch und Weihnacht
+ sstimmung. Es legen AliasElias\, Feni und Megamietzi auf.\n\nhttps://rav
+ e.wien/e/2026-12-19-ponyhof-vorweihnachtliches-zusammenkommen
+URL:https://rave.wien/e/2026-12-19-ponyhof-vorweihnachtliches-zusammenkom
+ men
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-zusammenkommen-16@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T180000
