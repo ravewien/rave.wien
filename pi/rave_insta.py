@@ -297,6 +297,11 @@ def hochladen(cl, paths, text):
 def publish(post, cl=None, state=None):
     paths = download(post)
     cl = cl or client()
+    if post.get("nur_story") is True and post["datum"].startswith("extra-"):
+        # Reine Story (z. B. „Nauti empfiehlt“): fertige 1080×1920-Bilder direkt als Story, ohne Feed-Post
+        for pa in paths[:STORY_MAX_BILDER]:
+            cl.photo_upload_to_story(pa.with_suffix(".jpg") if pa.suffix == ".mp4" else pa)
+        return f"https://www.instagram.com/stories/{load_config().get('IG_USER', '')}/"
     text = post["text"]
     media = hochladen(cl, paths, text)
     url = f"https://www.instagram.com/p/{media.code}/"
