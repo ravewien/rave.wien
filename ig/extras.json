@@ -1,5 +1,5 @@
 {
- "_info": "Zwischenposts außerhalb der Tagesposts. datum = eindeutige Kennung (extra-…), posten_ab = Zeitpunkt (Wiener Zeit, der Pi streut ±30 Min), story:false = nicht als Story teilen. story_alle:true = Story mit allen Bildern statt nur dem ersten; story_nach_min:[von,bis] = Story so viele Minuten nach dem Post (sonst 10–45).",
+ "_info": "Zwischenposts außerhalb der Tagesposts. datum = eindeutige Kennung (extra-…), posten_ab = Zeitpunkt (Wiener Zeit, der Pi streut ±30 Min), story:false = nicht als Story teilen. story_alle:true = Story mit allen Bildern statt nur dem ersten; story_nach_min:[von,bis] = Story so viele Minuten nach dem Post (sonst 10–45). nur_story:true = nur als Story posten (fertiges 1080×1920-Bild), kein Feed-Post.",
  "posts": [
   {
    "datum": "extra-gta",
@@ -44,6 +44,16 @@
     "ig/extra/plans/1.jpg"
    ],
    "text": "Noch kein Plan fürs Wochenende? Den findest du auf rave.wien 🖤\n\nAlle Raves in Wien auf einen Blick 🔗 Link in Bio\n\n#ravewien #techno #wien #vienna #rave #viennanightlife #clubbing #wienwochenende"
+  },
+  {
+   "datum": "extra-nauti-ponyhof",
+   "titel": "Story „Nauti empfiehlt“ – Punsch Rave im Weltraum",
+   "posten_ab": "2026-12-08T13:20:00+01:00",
+   "bilder": [
+    "ig/extra/nauti-ponyhof/1.jpg"
+   ],
+   "nur_story": true,
+   "text": "Nauti empfiehlt: Punsch Rave im Weltraum – Sa 19.12., 16:30–21:30, Weltraum Bar, Eintritt frei"
   },
   {
    "datum": "extra-neujahr",
