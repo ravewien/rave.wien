@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-06-morgengymnastik@rave.wien
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Vienna:20261206T060000
-DTEND;TZID=Europe/Vienna:20261206T110000
-SUMMARY:Morgengymnastik
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Mia Mia\, Anni Herzer\nVeranstalter: Morgengymnastik\nEintrit
- t: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club
- \, von 6 bis 11 Uhr mit zwei Wienerinnen: MIA MIA legt seit 2022 auf\, s
- ammelt leidenschaftlich Platten und gehört zum Wiener YN Collective (
- „for friends\, by friends“). Anni Herzer ist DJ und Veranstalterin m
- it eigener Eventreihe\; ihre treibenden Sets kennt man aus Clubs in Öst
- erreich\, Deutschland und England sowie von Festivals wie Paradies Garte
- n\, Lighthouse und Garbicz. Eintritt 15 €. Alle SASS-Veranstaltungen w
- erden von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- un
- d Taschenkontrolle.\n\nhttps://rave.wien/e/2026-12-06-morgengymnastik
-URL:https://rave.wien/e/2026-12-06-morgengymnastik
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-10-donnerstag-nacht-herzzz-weihnachtspunsch@rave.wien
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Vienna:20261210T230000
@@ -204,5 +185,24 @@ DESCRIPTION:Andre Zimmer\, Anni Herzer\, Valentin Zelz\nVeranstalter: Rad
  Tickets 13 € über ticket.io\, RA nennt 14 €. RA gibt als Mindestalt
  er 20+ an.\n\nhttps://rave.wien/e/2026-11-14-radio-rudina
 URL:https://rave.wien/e/2026-11-14-radio-rudina
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-morgengymnastik@rave.wien
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Vienna:20261206T060000
+DTEND;TZID=Europe/Vienna:20261206T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mia Mia\, Anni Herzer\nVeranstalter: Morgengymnastik\nEintrit
+ t: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club
+ \, von 6 bis 11 Uhr mit zwei Wienerinnen: MIA MIA legt seit 2022 auf\, s
+ ammelt leidenschaftlich Platten und gehört zum Wiener YN Collective (
+ „for friends\, by friends“). Anni Herzer ist DJ und Veranstalterin m
+ it eigener Eventreihe\; ihre treibenden Sets kennt man aus Clubs in Öst
+ erreich\, Deutschland und England sowie von Festivals wie Paradies Garte
+ n\, Lighthouse und Garbicz. Eintritt 15 €. Alle SASS-Veranstaltungen w
+ erden von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- un
+ d Taschenkontrolle.\n\nhttps://rave.wien/e/2026-12-06-morgengymnastik
+URL:https://rave.wien/e/2026-12-06-morgengymnastik
 END:VEVENT
 END:VCALENDAR

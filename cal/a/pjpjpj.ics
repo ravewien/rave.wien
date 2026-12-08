@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-06-housetiere-x-vg-invites-mesrod-afterparty@rave.wien
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Vienna:20261206T050000
-DTEND;TZID=Europe/Vienna:20261206T150000
-SUMMARY:Housetiere x VG+ invites Mesrod – Afterparty
-LOCATION:Soulkitchen\, Vordere Zollamtsstraße 5\, 1030 Wien
-DESCRIPTION:Hanno\, Julani\, PJPJPJ\nVeranstalter: Housetiere\, VG+\n\nAf
- terparty zum Housetiere-x-VG+-Weekender mit dem französischen DJ MESROD
-  (Shotgun Imprint): Nach Tagada-Hof (18–22 Uhr) und Tagada-Club (22–
- 4 Uhr) geht es am Sonntag von 5 bis 15 Uhr in der Soulkitchen an der Vor
- deren Zollamtsstraße weiter. Angekündigt sind die Wiener DJs Hanno\, J
- ulani und PJPJPJ – PJPJPJ ist Plattensammler und Produzent\, der seit 
- 2013 Platten gräbt. Ein Preis ist nicht angegeben.\n\nhttps://rave.wien
- /e/2026-12-06-housetiere-x-vg-invites-mesrod-afterparty
-URL:https://rave.wien/e/2026-12-06-housetiere-x-vg-invites-mesrod-afterpa
- rty
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-housetiere-with-posi-flo@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T220000
@@ -108,5 +90,23 @@ DESCRIPTION:MESROD\, PJPJPJ\, Julani\, Lilosh\, Fliize\, Duplikate\, Hann
   bisher nicht angegeben.\n\nhttps://rave.wien/e/2026-12-05-housetiere-vg
  -weekender
 URL:https://rave.wien/e/2026-12-05-housetiere-vg-weekender
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-housetiere-x-vg-invites-mesrod-afterparty@rave.wien
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Vienna:20261206T050000
+DTEND;TZID=Europe/Vienna:20261206T150000
+SUMMARY:Housetiere x VG+ invites Mesrod – Afterparty
+LOCATION:Soulkitchen\, Vordere Zollamtsstraße 5\, 1030 Wien
+DESCRIPTION:Hanno\, Julani\, PJPJPJ\nVeranstalter: Housetiere\, VG+\n\nAf
+ terparty zum Housetiere-x-VG+-Weekender mit dem französischen DJ MESROD
+  (Shotgun Imprint): Nach Tagada-Hof (18–22 Uhr) und Tagada-Club (22–
+ 4 Uhr) geht es am Sonntag von 5 bis 15 Uhr in der Soulkitchen an der Vor
+ deren Zollamtsstraße weiter. Angekündigt sind die Wiener DJs Hanno\, J
+ ulani und PJPJPJ – PJPJPJ ist Plattensammler und Produzent\, der seit 
+ 2013 Platten gräbt. Ein Preis ist nicht angegeben.\n\nhttps://rave.wien
+ /e/2026-12-06-housetiere-x-vg-invites-mesrod-afterparty
+URL:https://rave.wien/e/2026-12-06-housetiere-x-vg-invites-mesrod-afterpa
+ rty
 END:VEVENT
 END:VCALENDAR

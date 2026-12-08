@@ -26,62 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-06-housetiere-x-vg-invites-mesrod-afterparty@rave.wien
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Vienna:20261206T050000
-DTEND;TZID=Europe/Vienna:20261206T150000
-SUMMARY:Housetiere x VG+ invites Mesrod – Afterparty
-LOCATION:Soulkitchen\, Vordere Zollamtsstraße 5\, 1030 Wien
-DESCRIPTION:Hanno\, Julani\, PJPJPJ\nVeranstalter: Housetiere\, VG+\n\nAf
- terparty zum Housetiere-x-VG+-Weekender mit dem französischen DJ MESROD
-  (Shotgun Imprint): Nach Tagada-Hof (18–22 Uhr) und Tagada-Club (22–
- 4 Uhr) geht es am Sonntag von 5 bis 15 Uhr in der Soulkitchen an der Vor
- deren Zollamtsstraße weiter. Angekündigt sind die Wiener DJs Hanno\, J
- ulani und PJPJPJ – PJPJPJ ist Plattensammler und Produzent\, der seit 
- 2013 Platten gräbt. Ein Preis ist nicht angegeben.\n\nhttps://rave.wien
- /e/2026-12-06-housetiere-x-vg-invites-mesrod-afterparty
-URL:https://rave.wien/e/2026-12-06-housetiere-x-vg-invites-mesrod-afterpa
- rty
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-morgengymnastik@rave.wien
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Vienna:20261206T060000
-DTEND;TZID=Europe/Vienna:20261206T110000
-SUMMARY:Morgengymnastik
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Mia Mia\, Anni Herzer\nVeranstalter: Morgengymnastik\nEintrit
- t: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club
- \, von 6 bis 11 Uhr mit zwei Wienerinnen: MIA MIA legt seit 2022 auf\, s
- ammelt leidenschaftlich Platten und gehört zum Wiener YN Collective (
- „for friends\, by friends“). Anni Herzer ist DJ und Veranstalterin m
- it eigener Eventreihe\; ihre treibenden Sets kennt man aus Clubs in Öst
- erreich\, Deutschland und England sowie von Festivals wie Paradies Garte
- n\, Lighthouse und Garbicz. Eintritt 15 €. Alle SASS-Veranstaltungen w
- erden von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- un
- d Taschenkontrolle.\n\nhttps://rave.wien/e/2026-12-06-morgengymnastik
-URL:https://rave.wien/e/2026-12-06-morgengymnastik
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-06-untz-baby-untz-nikolo-im-funkhaus@rave.wien
-DTSTAMP:20261206T000000Z
-DTSTART;TZID=Europe/Vienna:20261206T130000
-DTEND;TZID=Europe/Vienna:20261206T180000
-SUMMARY:Untz Baby Untz – Nikolo im Funkhaus
-LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Max Wanderer\, Catlex\, SHIZZLE\nVeranstalter: Untz Baby Untz
- \nEintritt: 13 €\n\nUntz Baby Untz ist eine familien- und kinderfreund
- liche Day-Rave-Reihe\; die Nikolo-Ausgabe im Funkhaus ist laut Veranstal
- ter das erste Indoor-Event der Reihe. Von 13:00 bis 18:00 legen Max Wand
- erer\, Catlex und SHIZZLE Techno und House auf. Geplant sind außerdem e
- in Kinder-Yoga-Warm-up\, eine kreative Weihnachts-Bastelecke\, Essen und
-  Getränke sowie möglicherweise ein Special Guest. Tickets um 13 € gi
- bt es im Vorverkauf über Resident Advisor\; Kinder unter 16 haben ohne 
- Ticket freien Eintritt.\n\nhttps://rave.wien/e/2026-12-06-untz-baby-untz
- -nikolo-im-funkhaus
-URL:https://rave.wien/e/2026-12-06-untz-baby-untz-nikolo-im-funkhaus
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-07-melodic-monday-x-mas-dayparty-afro-tech-melodic-h@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T170000
@@ -1663,13 +1607,13 @@ DTEND;TZID=Europe/Vienna:20261220T040000
 SUMMARY:Red Groove Social Club presents: Christmas Homecoming
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
 DESCRIPTION:RED GROOVE SYSTEM\, It’s George\, Techno Ganoven\nVeranstal
- ter: Red Groove Social Club\n\nWeihnachtsausgabe der Reihe Red Groove So
- cial Club im PRST (Club Praterstraße) als „Christmas Homecoming“: Z
- urück hinter den Decks sind die Red-Groove-Residents – das Red Groove
-  System\, It’s George und Techno Ganoven –\, die für House und Disc
- o stehen. Beginn 23:00\; Preis\, Ende und Flyer sind noch nicht veröffe
- ntlicht.\n\nhttps://rave.wien/e/2026-12-19-red-groove-social-club-presen
- ts-christmas-homecom
+ ter: Red Groove Social Club\nEintritt: 15 €\n\nWeihnachtsausgabe der R
+ eihe Red Groove Social Club im PRST (Club Praterstraße) als „Christma
+ s Homecoming“: Zurück hinter den Decks sind die Red-Groove-Residents 
+ – das Red Groove System\, It’s George und Techno Ganoven –\, die f
+ ür House und Disco stehen. Beginn 23:00\, Tickets um 15 € im Ticketsh
+ op des PRST\; das Ende ist noch nicht veröffentlicht.\n\nhttps://rave.w
+ ien/e/2026-12-19-red-groove-social-club-presents-christmas-homecom
 URL:https://rave.wien/e/2026-12-19-red-groove-social-club-presents-christ
  mas-homecom
 END:VEVENT
@@ -2345,6 +2289,20 @@ DESCRIPTION:Wolfram\nEintritt: ab 12 €\n\nDisco-Nacht „Disco Ball“
 URL:https://rave.wien/e/2027-01-22-disco-ball-w-wolfram
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-alert-a@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:ALERT[A]
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: ALERT[A] Vienna\n\nNeue Ausgabe der Wiener Tech
+ no-Reihe ALERT[A]\, diesmal im FLUCC am Praterstern. Beginn 23 Uhr\; Lin
+ eup\, Floor\, Preis und Flyer sind noch nicht veröffentlicht – bisher
+  nur über Techno Airlines bzw. RA angekündigt.\n\nhttps://rave.wien/e/
+ 2027-01-22-alert-a
+URL:https://rave.wien/e/2027-01-22-alert-a
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
 DTSTAMP:20270123T000000Z
 DTSTART;TZID=Europe/Vienna:20270123T233000
@@ -2487,6 +2445,23 @@ DESCRIPTION:Astrix\, Blastoyz\, Phaxe\, Faders\, Klopfgeister\, Sonic Spe
  tivalpass ist im Verkauf. Eintritt ab 18 (Ausweis mitnehmen).\n\nhttps:/
  /rave.wien/e/2027-01-30-paradise-winter-festival-2027-nacht-2
 URL:https://rave.wien/e/2027-01-30-paradise-winter-festival-2027-nacht-2
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-zyklop-first-spin-with-gibs-jesus-genius-and-korm@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T230000
+DTEND;TZID=Europe/Vienna:20270131T040000
+SUMMARY:Zyklop: First Spin! with Gibs\, Jesus&Genius and Kormos
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Gibs\, Jesus&Genius\, Kormos\nVeranstalter: Zyklop Audio\n\nZ
+ yklop Audio\, die Wiener Crew um Kormos\, eröffnet ihr Jahr im SASS mit
+  „First Spin!“. Gast ist Gibs aus Indonesien\, dazu spielen Jesus&Ge
+ nius sowie Zyklop-Gründer Kormos\, der für hypnotischen Minimal und Mi
+ crohouse bekannt ist. Beginn 23 Uhr\; Preis und Flyer sind noch nicht ve
+ röffentlicht.\n\nhttps://rave.wien/e/2027-01-30-zyklop-first-spin-with-
+ gibs-jesus-genius-and-korm
+URL:https://rave.wien/e/2027-01-30-zyklop-first-spin-with-gibs-jesus-geni
+ us-and-korm
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-empyreon-vol-v@rave.wien
@@ -2823,12 +2798,12 @@ DTSTART;TZID=Europe/Vienna:20270313T230000
 DTEND;TZID=Europe/Vienna:20270314T040000
 SUMMARY:Andy C
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Andy C\, Tonn Piper\n\nDrum-&-Bass-Nacht in der Grelle Forell
- e mit Andy C\, dem britischen Pionier des Genres und Mitgründer von RAM
-  Records\, der seit den 1990ern zu den prägendsten DJs der Szene zählt
- . Dazu ist Tonn Piper angekündigt. Bisher nur über Songkick gelistet (
- Beginn 23 Uhr)\; Veranstalter\, Preis und Tickets sind noch offen.\n\nht
- tps://rave.wien/e/2027-03-13-andy-c
+DESCRIPTION:Andy C\, Tonn Piper\nVeranstalter: Contrast\n\nDrum-&-Bass-Na
+ cht der Reihe Contrast in der Grelle Forelle mit Andy C\, dem britischen
+  Pionier des Genres und Mitgründer von RAM Records\, der seit den 1990e
+ rn zu den prägendsten DJs der Szene zählt. Am Mikro begleitet ihn MC T
+ onn Piper. Beginn 23 Uhr\; Tickets gibt es über Eventbrite\, der Preis 
+ ist noch nicht bekannt.\n\nhttps://rave.wien/e/2027-03-13-andy-c
 URL:https://rave.wien/e/2027-03-13-andy-c
 END:VEVENT
 BEGIN:VEVENT
@@ -29584,5 +29559,61 @@ DESCRIPTION:TONKS\, MARØ\, Elyante\, Schana\, Kippenhaus\, Jokkel\, Evi
  lub Lucia 23:59 (RA nannte zuvor 22:00)\, Ende 05:30.\n\nhttps://rave.wi
  en/e/2026-12-05-krampus-rave-by-krawall
 URL:https://rave.wien/e/2026-12-05-krampus-rave-by-krawall
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-housetiere-x-vg-invites-mesrod-afterparty@rave.wien
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Vienna:20261206T050000
+DTEND;TZID=Europe/Vienna:20261206T150000
+SUMMARY:Housetiere x VG+ invites Mesrod – Afterparty
+LOCATION:Soulkitchen\, Vordere Zollamtsstraße 5\, 1030 Wien
+DESCRIPTION:Hanno\, Julani\, PJPJPJ\nVeranstalter: Housetiere\, VG+\n\nAf
+ terparty zum Housetiere-x-VG+-Weekender mit dem französischen DJ MESROD
+  (Shotgun Imprint): Nach Tagada-Hof (18–22 Uhr) und Tagada-Club (22–
+ 4 Uhr) geht es am Sonntag von 5 bis 15 Uhr in der Soulkitchen an der Vor
+ deren Zollamtsstraße weiter. Angekündigt sind die Wiener DJs Hanno\, J
+ ulani und PJPJPJ – PJPJPJ ist Plattensammler und Produzent\, der seit 
+ 2013 Platten gräbt. Ein Preis ist nicht angegeben.\n\nhttps://rave.wien
+ /e/2026-12-06-housetiere-x-vg-invites-mesrod-afterparty
+URL:https://rave.wien/e/2026-12-06-housetiere-x-vg-invites-mesrod-afterpa
+ rty
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-morgengymnastik@rave.wien
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Vienna:20261206T060000
+DTEND;TZID=Europe/Vienna:20261206T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mia Mia\, Anni Herzer\nVeranstalter: Morgengymnastik\nEintrit
+ t: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club
+ \, von 6 bis 11 Uhr mit zwei Wienerinnen: MIA MIA legt seit 2022 auf\, s
+ ammelt leidenschaftlich Platten und gehört zum Wiener YN Collective (
+ „for friends\, by friends“). Anni Herzer ist DJ und Veranstalterin m
+ it eigener Eventreihe\; ihre treibenden Sets kennt man aus Clubs in Öst
+ erreich\, Deutschland und England sowie von Festivals wie Paradies Garte
+ n\, Lighthouse und Garbicz. Eintritt 15 €. Alle SASS-Veranstaltungen w
+ erden von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- un
+ d Taschenkontrolle.\n\nhttps://rave.wien/e/2026-12-06-morgengymnastik
+URL:https://rave.wien/e/2026-12-06-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-06-untz-baby-untz-nikolo-im-funkhaus@rave.wien
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Vienna:20261206T130000
+DTEND;TZID=Europe/Vienna:20261206T180000
+SUMMARY:Untz Baby Untz – Nikolo im Funkhaus
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Max Wanderer\, Catlex\, SHIZZLE\nVeranstalter: Untz Baby Untz
+ \nEintritt: 13 €\n\nUntz Baby Untz ist eine familien- und kinderfreund
+ liche Day-Rave-Reihe\; die Nikolo-Ausgabe im Funkhaus ist laut Veranstal
+ ter das erste Indoor-Event der Reihe. Von 13:00 bis 18:00 legen Max Wand
+ erer\, Catlex und SHIZZLE Techno und House auf. Geplant sind außerdem e
+ in Kinder-Yoga-Warm-up\, eine kreative Weihnachts-Bastelecke\, Essen und
+  Getränke sowie möglicherweise ein Special Guest. Tickets um 13 € gi
+ bt es im Vorverkauf über Resident Advisor\; Kinder unter 16 haben ohne 
+ Ticket freien Eintritt.\n\nhttps://rave.wien/e/2026-12-06-untz-baby-untz
+ -nikolo-im-funkhaus
+URL:https://rave.wien/e/2026-12-06-untz-baby-untz-nikolo-im-funkhaus
 END:VEVENT
 END:VCALENDAR
