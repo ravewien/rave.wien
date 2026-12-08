@@ -2150,7 +2150,11 @@ const CI={
    "https://ra.co/events/2415115",
    "https://ra.co/promoters/158928"
   ],
-  "logo": "https://f4.bcbits.com/img/0047803878_100.png"
+  "logo": "https://f4.bcbits.com/img/0047803878_100.png",
+  "type": [
+   "Label"
+  ],
+  "infoChk": "2026-12-08"
  },
  "Mahlwerk": {
   "de": "Fünfköpfiges Wiener DJ-Kollektiv zwischen Hardgroove, Trance, Techno und Hardtechno, das mit eigenen Events, Hostings und Gastauftritten in Clubs wie Grelle Forelle, PRST, Pratersauna und Flex präsent ist.",
@@ -9668,7 +9672,8 @@ const AR={
   ],
   "img": "https://static.ra.co/images/profiles/square/kormos.jpg?dateUpdated=1784030459210",
   "linksOk": "2026-10-29",
-  "lt": "https://linktr.ee/kormos"
+  "lt": "https://linktr.ee/kormos",
+  "spChk": "2026-12-08"
  },
  "Anna Ullrich": {
   "links": {
@@ -59126,6 +59131,65 @@ const AR={
   "noImg": "2026-12-06",
   "noLinks": "2026-12-06",
   "spChk": "2026-12-06"
+ },
+ "Gibs": {
+  "real": "Gibran Wirjawan",
+  "from": {
+   "de": "Bali, Indonesien",
+   "en": "Bali, Indonesia"
+  },
+  "genres": [
+   "Minimal House",
+   "House"
+  ],
+  "bio": {
+   "de": "Gibs ist ein DJ und Produzent aus Bali, der seit 2016 in den USA auflegte und 2022 nach Bali zurückkehrte. Er ist Gründer von Dunia, einem Produktionshaus und Plattenlabel mit Partys auf Bali, und spielt vor allem Minimal und House, gern auch lange Vinyl-Sets. Auf dem Wiener Label Zyklop Audio ist er auf der EP „Eye Konnex“ (ZYKLOP002) vertreten.",
+   "en": "Gibs is a DJ and producer from Bali who honed his craft in the US from 2016 and returned to Bali in 2022. He founded Dunia, a production house and record label throwing parties in Bali, and mainly plays minimal and house, often in long vinyl sets. He appears on the Vienna label Zyklop Audio's 'Eye Konnex' EP (ZYKLOP002)."
+  },
+  "labels": [
+   "Dunia",
+   "Zyklop Audio"
+  ],
+  "eps": [
+   "Eye Konnex (Various Artists, Zyklop Audio)"
+  ],
+  "img": "https://i0.wp.com/thebeatbali.com/wp-content/uploads/2024/03/GIBS4.jpg?fit=800%2C800&ssl=1",
+  "links": {
+   "ig": "https://www.instagram.com/gibs.dnya/"
+  },
+  "infoChk": "2026-12-08",
+  "spChk": "2026-12-08",
+  "src": [
+   "https://thebeatbali.com/the-heart-beat/friday-qa-with-a-bali-resident-gibs/",
+   "https://mixmag.asia/read/jakarta-house-cartel-presents-dunia-with-gibs-events",
+   "https://zyklopaudio.bandcamp.com/"
+  ]
+ },
+ "Jesus&Genius": {
+  "alias": [
+   "Jesus & Genius"
+  ],
+  "genres": [
+   "Minimal House"
+  ],
+  "bio": {
+   "de": "Jesus&Genius produzierte gemeinsam mit Kormos die EP „Uber“, die erste Veröffentlichung des Wiener Vinyl-Labels Zyklop Audio (ZYKLOP001, mit einem Remix von Nick Hanzo).",
+   "en": "Jesus&Genius co-produced the 'Uber' EP with Kormos, the first release on Vienna vinyl label Zyklop Audio (ZYKLOP001, with a remix by Nick Hanzo)."
+  },
+  "labels": [
+   "Zyklop Audio"
+  ],
+  "eps": [
+   "Uber (mit Kormos, 2026)"
+  ],
+  "noImg": "2026-12-08",
+  "noLinks": "2026-12-08",
+  "infoChk": "2026-12-08",
+  "spChk": "2026-12-08",
+  "src": [
+   "https://zyklopaudio.bandcamp.com/album/kormos-and-jesus-genius-uber-ep-zyklop001",
+   "https://yoyaku.io/release/kormos-jesus-genius-uber-zyklop001/"
+  ]
  }
 };
 

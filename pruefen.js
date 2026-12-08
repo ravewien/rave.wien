@@ -1436,5 +1436,41 @@ window.PRUEF=[
    "https://sexpositives.com/en/events/lounge-noire-wien-2026-12-19/"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-kormos-links-sp",
+  "ts": "2026-12-08",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Kormos – Spotify-Kandidat",
+  "text": "Spotify-Artist „Kormos“ (Single „Guido“) gefunden; Seite konnte nicht abgerufen werden, daher nicht belegt, dass es der Wiener Kormos (Zyklop Audio) ist.",
+  "links": [
+   "https://open.spotify.com/artist/4B7AqkNaS7NOwqiDgfAkWi",
+   "https://open.spotify.com/album/5KHaTLhXxT2NhFZOBLnnzg"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Kormos",
+   "title": "Kormos",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/4B7AqkNaS7NOwqiDgfAkWi"
+   }
+  }
+ },
+ {
+  "id": "spotify-gibs-zwei-spotify-kandidaten",
+  "ts": "2026-12-08",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Gibs – zwei Spotify-Kandidaten",
+  "text": "„DUNIA 08 - EP by Gibs“ passt zu Gibs (Dunia, Bali); es gibt aber zwei Spotify-Artists „Gibs“ – welcher der richtige ist, ließ sich ohne Seitenabruf nicht klären.",
+  "links": [
+   "https://open.spotify.com/album/2nz7lraD7QROCCQdIpE14G",
+   "https://open.spotify.com/artist/6UEqUjzkCgVcEgJ5avKeFv",
+   "https://open.spotify.com/artist/2tfW4pM8q6Yu6BGsIPz35Q"
+  ],
+  "karten": []
  }
 ];
