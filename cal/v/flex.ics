@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-step-to-tek-9-years-anniversary@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T230000
-DTEND;TZID=Europe/Vienna:20261208T050000
-SUMMARY:Step to Tek 9 Years Anniversary
-LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
-DESCRIPTION:Veranstalter: Step to Tek\n\nDie Wiener Tekno-Reihe Step to T
- ek feiert ihr neunjähriges Bestehen am Vorabend des Feiertags im Flex 
- – auf zwei Floors\, von 23 bis 5 Uhr. Step to Tek steht für treibende
- n Tekno\, Hardtek\, Acid Tek und Underground-Sound\, mit Awareness-Team 
- und klarer Haltung gegen Diskriminierung. Das Lineup ist noch nicht ver
- öffentlicht.\n\nhttps://rave.wien/e/2026-12-07-step-to-tek-9-years-anni
- versary
-URL:https://rave.wien/e/2026-12-07-step-to-tek-9-years-anniversary
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-12-the-hive@rave.wien
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Vienna:20261212T230000
@@ -74,6 +58,26 @@ DESCRIPTION:AC13\, Pythius\, Demased\, Splinta\, Concept One\, Mina\, Sch
  Abendkassa und im Vorverkauf über ticket.io\; einen Preis nennt das Fle
  x noch nicht.\n\nhttps://rave.wien/e/2026-12-19-switch
 URL:https://rave.wien/e/2026-12-19-switch
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-drum-bassick-pres-tantrum-desire-ekko-sidetrack@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T230000
+DTEND;TZID=Europe/Vienna:20270131T040000
+SUMMARY:Drum & Bassick pres. Tantrum Desire & Ekko & Sidetrack
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Tantrum Desire\, Ekko & Sidetrack\nVeranstalter: Drum & Bassi
+ ck\n\nDie Wiener Drum-&-Bass-Reihe Drum & Bassick\, seit 2025 im Club Lu
+ cia und im Loop aktiv\, holt für eine Nacht im Flex am Donaukanal groß
+ e Namen\, Beginn 23 Uhr. Headliner ist Tantrum Desire\, das britische Dr
+ um-&-Bass-Projekt\, bekannt für energiegeladene Jump-Up- und Dancefloor
+ -Tunes u. a. auf Technique Recordings. Dazu kommen Ekko & Sidetrack\, da
+ s Duo aus Großbritannien mit melodischem\, tanzflächenorientiertem Dru
+ m & Bass auf Labels wie Hospital und Viper. Tickets und weitere Infos ü
+ ber RA.\n\nhttps://rave.wien/e/2027-01-30-drum-bassick-pres-tantrum-desi
+ re-ekko-sidetrack
+URL:https://rave.wien/e/2027-01-30-drum-bassick-pres-tantrum-desire-ekko-
+ sidetrack
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-the-hive-x-collapse-face-off-halloween-special@rave.wien
@@ -188,5 +192,21 @@ DESCRIPTION:Aleta\, DIAS\, Auditore\, Asmo Deus\nEintritt: 10 €\n\n„O
  “) deutet auf eine Tekk-Nacht hin.\n\nhttps://rave.wien/e/2026-12-04-o
  age-tekke
 URL:https://rave.wien/e/2026-12-04-oage-tekke
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-step-to-tek-9-years-anniversary@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T230000
+DTEND;TZID=Europe/Vienna:20261208T050000
+SUMMARY:Step to Tek 9 Years Anniversary
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Veranstalter: Step to Tek\n\nDie Wiener Tekno-Reihe Step to T
+ ek feiert ihr neunjähriges Bestehen am Vorabend des Feiertags im Flex 
+ – auf zwei Floors\, von 23 bis 5 Uhr. Step to Tek steht für treibende
+ n Tekno\, Hardtek\, Acid Tek und Underground-Sound\, mit Awareness-Team 
+ und klarer Haltung gegen Diskriminierung. Das Lineup ist noch nicht ver
+ öffentlicht.\n\nhttps://rave.wien/e/2026-12-07-step-to-tek-9-years-anni
+ versary
+URL:https://rave.wien/e/2026-12-07-step-to-tek-9-years-anniversary
 END:VEVENT
 END:VCALENDAR

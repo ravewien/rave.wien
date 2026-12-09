@@ -26,31 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-ravecon-mind-x-mas-feat-mario-ranieri@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T210000
-DTEND;TZID=Europe/Vienna:20261208T060000
-SUMMARY:RAVECON × MIND X-MAS feat. Mario Ranieri
-LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
-DESCRIPTION:Main Stage: Mario Ranieri\, Kjaer\, Wanuel\, INZIDIOUZ\, JP e
- Xbert\, Norg3n\n2nd Floor: Hokes Pokes\, Klangschlacht\, Richard Steinsc
- hlag\, Adam19\, Rinco Baxx\, Tektakel\nVeranstalter: Mind Entertainment\
- , RaveCon\nEintritt: VVK 12–14 € / AK 15 €\n\nRAVECON × MIND X-MA
- S verbindet die RaveCon-Community mit der Weihnachtsfeier von Mind Enter
- tainment Records im Weberknecht (21:00–06:00\, am Tag darauf ist Feier
- tag). Headliner ist Mario Ranieri (SCHUBfaktor Music)\, eine prägende F
- igur der österreichischen Hardtechno- und Schranz-Szene. Auf der Main S
- tage (Hardtechno & Driving Techno) spielen außerdem KJAER\, Wanuel (liv
- e)\, INZIDIOUZ\, JP eXbert und norg3n\; der zweite Floor gehört Mind Re
- cords & Friends mit Hokes Pokes\, Klangschlacht\, Richard Steinschlag\, 
- Adam 19\, Rinco Baxx und Tektakel. Dazu gibt es eine RaveCon-Fotowand un
- d unter allen Vorverkaufstickets eine Verlosung von fünf signierten Mar
- io-Ranieri-Plakaten. Tickets: Phase 1 12 €\, Phase 2 14 €\, Abendkas
- se 15 €.\n\nhttps://rave.wien/e/2026-12-07-ravecon-mind-x-mas-feat-mar
- io-ranieri
-URL:https://rave.wien/e/2026-12-07-ravecon-mind-x-mas-feat-mario-ranieri
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11-teknoteka-vol-4@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T230000
@@ -459,5 +434,29 @@ DESCRIPTION:Teppich Funk\, Paul Galbur\, Romanova\, Franky\, Gomez & Nick
  res nennt das Weberknecht nicht.\n\nhttps://rave.wien/e/2026-11-21-motto
  sause-boots-beer-beats
 URL:https://rave.wien/e/2026-11-21-mottosause-boots-beer-beats
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-ravecon-mind-x-mas-feat-mario-ranieri@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T210000
+DTEND;TZID=Europe/Vienna:20261208T060000
+SUMMARY:RAVECON × MIND X-MAS feat. Mario Ranieri
+LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
+DESCRIPTION:Mario Ranieri\, Kjaer\, Wanuel\, INZIDIOUZ\, JP eXbert\, Norg
+ 3n\, Hokes Pokes\, Klangschlacht\, Richard Steinschlag\, Adam19\, Rinco 
+ Baxx\, Tektakel\nVeranstalter: Mind Entertainment\, RaveCon\nEintritt: V
+ VK 12–14 € / AK 15 €\n\nRAVECON × MIND X-MAS verbindet die RaveCo
+ n-Community mit der Weihnachtsfeier von Mind Entertainment Records im We
+ berknecht (21:00–06:00\, am Tag darauf ist Feiertag). Headliner ist Ma
+ rio Ranieri (SCHUBfaktor Music)\, eine prägende Figur der österreichis
+ chen Hardtechno- und Schranz-Szene. Auf der Main Stage (Hardtechno & Dri
+ ving Techno) spielen außerdem KJAER\, Wanuel (live)\, INZIDIOUZ\, JP eX
+ bert und norg3n\; der zweite Floor gehört Mind Records & Friends mit Ho
+ kes Pokes\, Klangschlacht\, Richard Steinschlag\, Adam 19\, Rinco Baxx u
+ nd Tektakel. Dazu gibt es eine RaveCon-Fotowand und unter allen Vorverka
+ ufstickets eine Verlosung von fünf signierten Mario-Ranieri-Plakaten. T
+ ickets: Phase 1 12 €\, Phase 2 14 €\, Abendkasse 15 €.\n\nhttps://
+ rave.wien/e/2026-12-07-ravecon-mind-x-mas-feat-mario-ranieri
+URL:https://rave.wien/e/2026-12-07-ravecon-mind-x-mas-feat-mario-ranieri
 END:VEVENT
 END:VCALENDAR

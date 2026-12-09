@@ -26,28 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-hardline-cold-war-a-winter-special@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T210000
-DTEND;TZID=Europe/Vienna:20261208T050000
-SUMMARY:HARDLINE: COLD WAR – A Winter Special
-LOCATION:Event Arena Vösendorf\, Marktstraße 13a\, 2331 Vösendorf Wien
-DESCRIPTION:Main Floor: Yoshiko\, Lekkerfaces\, 99PRBLMZ\, Another Dimens
- ion vs Reflexx\, Meltdown\, Peygan\, Poley Tight\, Sonic Warfare\, Unico
- rn on K\nThe Tunnel: 2 Facez\, Active Elementz\, Delighted\, Monch\, Pab
- lo Morello\, Sonic Warfare\nMachine Room: Cryoonix vs STXRLI\, Eternal I
- njustice\, Fractured Souls\, Humanforce\, Likeflow\, Nightcrawler\, Raw 
- Kickzz\, Recovered\nVeranstalter: Hardline\nEintritt: 29\,90–34\,90 
- € (je nach Phase)\, VIP 49\,90 €\n\nNach der Halloween-„Purge Nigh
- t“ kommt Hardline am Abend vor dem Feiertag (8.12.) zurück in die Eve
- nt Arena Vösendorf: drei Areas mit Hardstyle\, Rawstyle\, Hardcore\, Up
- tempo und Gabber. Auf dem Main Floor spielen u. a. Yoshiko\, Lekkerfaces
-  und 99PRBLMZ\, im Tunnel 2 Facez und Active Elementz\, im Machine Room 
- u. a. Cryoonix vs STXRLI und Eternal Injustice.\n\nhttps://rave.wien/e/2
- 026-12-07-hardline-cold-war-a-winter-special
-URL:https://rave.wien/e/2026-12-07-hardline-cold-war-a-winter-special
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-10-31-pink-mayhem-hardtechno-halloween@rave.wien
 DTSTAMP:20261031T000000Z
 DTSTART;TZID=Europe/Vienna:20261031T230000
@@ -65,5 +43,26 @@ DESCRIPTION:Pinklotion\, Kristus\, Bludhound\, Gopnikbarbie\, Meltdown\,
   10 €. Das Awareness-Team erkennt man an Lichterketten.\n\nhttps://rav
  e.wien/e/2026-10-31-pink-mayhem-hardtechno-halloween
 URL:https://rave.wien/e/2026-10-31-pink-mayhem-hardtechno-halloween
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-hardline-cold-war-a-winter-special@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T210000
+DTEND;TZID=Europe/Vienna:20261208T050000
+SUMMARY:HARDLINE: COLD WAR – A Winter Special
+LOCATION:Event Arena Vösendorf\, Marktstraße 13a\, 2331 Vösendorf Wien
+DESCRIPTION:Yoshiko\, Lekkerfaces\, 99PRBLMZ\, Another Dimension vs Refle
+ xx\, Meltdown\, Peygan\, Poley Tight\, Sonic Warfare\, Unicorn on K\, 2 
+ Facez\, Active Elementz\, Delighted\, Monch\, Pablo Morello\, Cryoonix v
+ s STXRLI\, Eternal Injustice\, Fractured Souls\, Humanforce\, Likeflow\,
+  Nightcrawler\, Raw Kickzz\, Recovered\nVeranstalter: Hardline\nEintritt
+ : 29\,90–34\,90 € (je nach Phase)\, VIP 49\,90 €\n\nNach der Hallo
+ ween-„Purge Night“ kommt Hardline am Abend vor dem Feiertag (8.12.) 
+ zurück in die Event Arena Vösendorf: drei Areas mit Hardstyle\, Rawsty
+ le\, Hardcore\, Uptempo und Gabber. Auf dem Main Floor spielen u. a. Yos
+ hiko\, Lekkerfaces und 99PRBLMZ\, im Tunnel 2 Facez und Active Elementz\
+ , im Machine Room u. a. Cryoonix vs STXRLI und Eternal Injustice.\n\nhtt
+ ps://rave.wien/e/2026-12-07-hardline-cold-war-a-winter-special
+URL:https://rave.wien/e/2026-12-07-hardline-cold-war-a-winter-special
 END:VEVENT
 END:VCALENDAR

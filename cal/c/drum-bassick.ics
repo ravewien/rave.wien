@@ -26,6 +26,26 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-30-drum-bassick-pres-tantrum-desire-ekko-sidetrack@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T230000
+DTEND;TZID=Europe/Vienna:20270131T040000
+SUMMARY:Drum & Bassick pres. Tantrum Desire & Ekko & Sidetrack
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Tantrum Desire\, Ekko & Sidetrack\nVeranstalter: Drum & Bassi
+ ck\n\nDie Wiener Drum-&-Bass-Reihe Drum & Bassick\, seit 2025 im Club Lu
+ cia und im Loop aktiv\, holt für eine Nacht im Flex am Donaukanal groß
+ e Namen\, Beginn 23 Uhr. Headliner ist Tantrum Desire\, das britische Dr
+ um-&-Bass-Projekt\, bekannt für energiegeladene Jump-Up- und Dancefloor
+ -Tunes u. a. auf Technique Recordings. Dazu kommen Ekko & Sidetrack\, da
+ s Duo aus Großbritannien mit melodischem\, tanzflächenorientiertem Dru
+ m & Bass auf Labels wie Hospital und Viper. Tickets und weitere Infos ü
+ ber RA.\n\nhttps://rave.wien/e/2027-01-30-drum-bassick-pres-tantrum-desi
+ re-ekko-sidetrack
+URL:https://rave.wien/e/2027-01-30-drum-bassick-pres-tantrum-desire-ekko-
+ sidetrack
+END:VEVENT
+BEGIN:VEVENT
 UID:2025-09-19-drum-bassick@rave.wien
 DTSTAMP:20250919T000000Z
 DTSTART;VALUE=DATE:20250919

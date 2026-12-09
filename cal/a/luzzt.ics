@@ -26,38 +26,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-hit-it-hard-hosted-by-gdn@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T230000
-DTEND;TZID=Europe/Vienna:20261208T060000
-SUMMARY:Hit it Hard hosted by GDN
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:LUZZT\, Audio 303\, Trugbild\, DJ Wolle\nVeranstalter: GDN\nE
- intritt: 7–12 € (Early Bird / Phase I / Phase II\, Limited Presale)\
- n\n„Hit it Hard“\, eine Nacht des Wiener Kollektivs GDN im Werk am M
- ontag vor dem Feiertag (Mariä Empfängnis)\, Beginn 23 Uhr. Laut Ticket
- shop gibt es Bounce\, Hard Trance und Hard Techno\; es spielen Luzzt\, A
- udio 303\, Trugbild und DJ Wolle. Die Veranstalter stellen die Nacht unt
- er das Motto „Respect the Club“ – kein Sexismus\, Rassismus\, Homo
- - oder Transphobie. Tickets im Vorverkauf über Eventim Light (Early Bir
- d 7 €\, Phase I 10 €\, Phase II 12 €)\; das Ende ist noch nicht ve
- röffentlicht.\n\nhttps://rave.wien/e/2026-12-07-hit-it-hard-hosted-by-g
- dn
-URL:https://rave.wien/e/2026-12-07-hit-it-hard-hosted-by-gdn
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-12-civic-pressure@rave.wien
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Vienna:20261212T230000
 DTEND;TZID=Europe/Vienna:20261213T060000
 SUMMARY:CIVIC: Pressure
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:LUZZT\, Bludhound\nVeranstalter: CIVIC\n\nNeue Nacht der Wien
- er Reihe CIVIC (Civic Collective) im FLUCC unter dem Motto „Pressure
- “\, laut RA mit Techno und Bass von 23:00 bis 06:00\, ab 18 Jahren\; T
- ickets über RA. Lineup und Floor sind noch nicht angekündigt\, einen P
- reis nennen die lesbaren Quellen nicht.\n\nhttps://rave.wien/e/2026-12-1
- 2-civic-pressure
+DESCRIPTION:LUZZT\, Bludhound\nVeranstalter: CIVIC\nEintritt: AK 15 €\n
+ \nNeue Nacht der Wiener Reihe CIVIC (Civic Collective) im FLUCC unter de
+ m Motto „Pressure“\, laut RA mit Techno und Bass von 23:00 bis 06:00
+ \, ab 18 Jahren\; Tickets über RA. Lineup und Floor sind noch nicht ang
+ ekündigt\, einen Preis nennen die lesbaren Quellen nicht.\n\nhttps://ra
+ ve.wien/e/2026-12-12-civic-pressure
 URL:https://rave.wien/e/2026-12-12-civic-pressure
 END:VEVENT
 BEGIN:VEVENT
@@ -111,5 +91,25 @@ DESCRIPTION:Paralich\, THIRD 2HIFT\, Valenthin\, SAYA\, catercarlo\, Dj W
  alich-pres-by-gdn
 URL:https://rave.wien/e/2026-11-28-dead-end-showcase-with-paralich-pres-b
  y-gdn
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-hit-it-hard-hosted-by-gdn@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T230000
+DTEND;TZID=Europe/Vienna:20261208T060000
+SUMMARY:Hit it Hard hosted by GDN
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:LUZZT\, Audio 303\, Trugbild\, DJ Wolle\nVeranstalter: GDN\nE
+ intritt: 7–12 € (Early Bird / Phase I / Phase II\, Limited Presale)\
+ n\n„Hit it Hard“\, eine Nacht des Wiener Kollektivs GDN im Werk am M
+ ontag vor dem Feiertag (Mariä Empfängnis)\, Beginn 23 Uhr. Laut Ticket
+ shop gibt es Bounce\, Hard Trance und Hard Techno\; es spielen Luzzt\, A
+ udio 303\, Trugbild und DJ Wolle. Die Veranstalter stellen die Nacht unt
+ er das Motto „Respect the Club“ – kein Sexismus\, Rassismus\, Homo
+ - oder Transphobie. Tickets im Vorverkauf über Eventim Light (Early Bir
+ d 7 €\, Phase I 10 €\, Phase II 12 €)\; das Ende ist noch nicht ve
+ röffentlicht.\n\nhttps://rave.wien/e/2026-12-07-hit-it-hard-hosted-by-g
+ dn
+URL:https://rave.wien/e/2026-12-07-hit-it-hard-hosted-by-gdn
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-19-auslander-haus@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T030000
+SUMMARY:Ausländer Haus
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: Ausländer Haus\n\nDie Wiener Partyreihe Auslä
+ nder HAUS! kommt aufs FLUCC Deck\, Beginn 22 Uhr. Die Reihe mit multikul
+ turellem Fokus bringt Afro House\, Latin und orientalische Beats\, aufge
+ legt von DJs aus dem Globalen Süden\; zuletzt lief im November im Celes
+ te die 22. Ausgabe. Line-up\, Preis und Flyer nennt das FLUCC noch nicht
+ .\n\nhttps://rave.wien/e/2026-12-19-auslander-haus
+URL:https://rave.wien/e/2026-12-19-auslander-haus
+END:VEVENT
+BEGIN:VEVENT
 UID:2025-10-18-auslander-haus-vol-10@rave.wien
 DTSTAMP:20251018T000000Z
 DTSTART;VALUE=DATE:20251018

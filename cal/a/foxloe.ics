@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Foxloe · rave.wien
+X-WR-CALNAME:foxloe · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,45 +26,36 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-nye2027-grelle-forelle@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T030000
-SUMMARY:NYE2027 | Grelle Forelle
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Marcel Fengler\, Steya\, Alex Maurer\, Manu:ra\, P
- urrdition\, Kat Ze\nKitchen: Alice\, Bambalan\, Foxloe\, Schoenhofer\, V
- erleger\nEintritt: VVK 20–23 € (Phase One/Two\; Early Bird 15 € ve
- rgriffen)\n\nSilvester in der Grelle Forelle: Der Club an der Spittelaue
- r Lände feiert den Jahreswechsel 2026/27 mit der eigenen Nacht „NYE20
- 27“ (Veranstalter laut oeticket Turbo-Projects\, die Betreiberfirma de
- r Grelle Forelle). Am Mainfloor spielen Marcel Fengler b2b Steya – Fen
- gler ist langjähriger Berghain-Resident und Techno-Produzent aus Berlin
-  –\, dazu Alex Maurer\, Manu:ra sowie Purrdition b2b Kat Ze. Die Kitch
- en bespielen Alice\, Bambalan\, Foxloe\, Schoenhofer und Verleger. Einla
- ss und Abendkassa ab 22:00\; Vorverkauf über den Ticketshop der Grelle 
- Forelle (Eventim Light: Phase One 20 €\, Phase Two 23 €\, Early Bird
-  vergriffen) sowie über oeticket.\n\nhttps://rave.wien/e/2026-12-31-nye
- 2027-grelle-forelle
-URL:https://rave.wien/e/2026-12-31-nye2027-grelle-forelle
+UID:2026-12-13-morgengymnastik-entrance@rave.wien
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Vienna:20261213T060000
+DTEND;TZID=Europe/Vienna:20261213T110000
+SUMMARY:Morgengymnastik × Entrance
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:foxloe\, Kon\, Eye F\nVeranstalter: Morgengymnastik\, Entranc
+ e\nEintritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS 
+ Music Club\, wird von 6 bis 11 Uhr von den DJs des Wiener Kollektivs Ent
+ rance übernommen. Eine nähere Beschreibung ist noch nicht veröffentli
+ cht. Eintritt 15 €. Alle SASS-Veranstaltungen werden von einem Awarene
+ ss-Team begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\n
+ https://rave.wien/e/2026-12-13-morgengymnastik-entrance
+URL:https://rave.wien/e/2026-12-13-morgengymnastik-entrance
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-10-31-housetiere-w-chata@rave.wien
-DTSTAMP:20261031T000000Z
-DTSTART;TZID=Europe/Vienna:20261031T220000
-DTEND;TZID=Europe/Vienna:20261101T050000
-SUMMARY:Housetiere w/ Chata
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:Chata\, Foxloe\, Julani\, Hanno\nVeranstalter: Housetiere\, E
- ntrance\nEintritt: €10\n\nHousetiere lädt zum Halloween-Dance ins Tag
- ada mit zwei Gästen und Warm-up. Chata stammt aus Georgien\, lebt in Pr
- ag und gilt als aufstrebender Künstler mit dubbigen\, groovigen Basslin
- es\; seine Sets bestehen aus sorgfältig ausgewählten Platten passend z
- u seinen eigenen Produktionen. Support kommt von Foxloe vom Wiener Kolle
- ktiv Entrance\, gebürtig aus Frankreich und fester Bestandteil der Wien
- er House-Szene\, mit tiefem\, atmosphärischem Sound. Das Warm-up übern
- ehmen Julani und Hanno. House und Dub Techno\, Eintritt 10 €\, 18+.\n\
- nhttps://rave.wien/e/2026-10-31-housetiere-w-chata
-URL:https://rave.wien/e/2026-10-31-housetiere-w-chata
+UID:2026-11-13-club-fatale-w-krn@rave.wien
+DTSTAMP:20261113T000000Z
+DTSTART;TZID=Europe/Vienna:20261113T220000
+DTEND;TZID=Europe/Vienna:20261114T060000
+SUMMARY:club fatale w. KRN
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:KRN\, Alice (AT)\, foxloe\, Bambalan\nVeranstalter: Club Fata
+ le\nEintritt: 20 €\n\nclub fatale kehrt ins Funkhaus zurück – laut 
+ Ankündigung „reworked“ mit Void Acoustics und neuem Raumgefühl. He
+ adliner ist KRN\, bekannt für tiefe\, weit gefächerte Selections. Dazu
+  spielen die lokalen Digger foxloe und Alice (AT) sowie Resident Bambala
+ n. Genres laut RA: Techno\, House\; 18+. Preise: RA nannte 20 €\, das 
+ Wochenend-Magazin von goodnight.at nennt 13 € Early Bird bzw. 18 € r
+ egulär.\n\nhttps://rave.wien/e/2026-11-13-club-fatale-w-krn
+URL:https://rave.wien/e/2026-11-13-club-fatale-w-krn
 END:VEVENT
 END:VCALENDAR

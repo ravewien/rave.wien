@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-basst-scho-presents-dru@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T230000
-DTEND;TZID=Europe/Vienna:20261208T040000
-SUMMARY:BASST SCHO presents Dru
-LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Dru\, IDENMIND\, Rudolfode\, Sequent\nVeranstalter: BASST SCH
- O\nEintritt: Pay as you wish bis 01:00\, danach 5 €\n\nDie Reihe BASST
-  SCHO kehrt in den Loop zurück: eine dunkle\, rohe und basslastige Nach
- t mit UKG\, 140 und Drum & Bass. Special Guest ist Dru\, dazu spielen ID
- ENMIND\, Rudolfode und Sequent. Visuals kommen von Blatter. Bis 01:00 za
- hlt man\, was man möchte\, danach kostet der Eintritt 5 €.\n\nhttps:/
- /rave.wien/e/2026-12-07-basst-scho-presents-dru
-URL:https://rave.wien/e/2026-12-07-basst-scho-presents-dru
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11-homesounds-local-djs-for-local-homeless@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T235900
@@ -61,23 +45,23 @@ DESCRIPTION:Wisteria\, Hawara\, Miss Undertaker\, Brida\, Ones\, R2D3\nVe
 URL:https://rave.wien/e/2026-12-11-homesounds-local-djs-for-local-homeless
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-12-bird-house@rave.wien
+UID:2026-12-12-innermotion@rave.wien
 DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T235900
+DTSTART;TZID=Europe/Vienna:20261212T235500
 DTEND;TZID=Europe/Vienna:20261213T040000
-SUMMARY:Bird house
+SUMMARY:Innermotion
 LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Avespectrum\, Fede Frostl\nVeranstalter: Kollektiv Birdhouse\
- nEintritt: Freie Spende\n\nNeue Ausgabe von „Bird house“ des Wiener 
- Kollektivs Birdhouse in der Loop Bar in den U6-Bögen am Gürtel\, von M
- itternacht bis 4 Uhr. Die Loop führt für denselben Abend (Beginn 23:55
- ) zusätzlich den Eintrag „Innermotion“ des Kollektivs Birdhouse mit
-  Progressive House von Avespectrum und Fede Fröstl – vermutlich das M
- otto bzw. Lineup dieser Ausgabe. Das Kollektiv steht für eine der langl
- ebigsten alternativen Clubnächte Wiens mit Electroclash\, Indie Dance u
- nd Underground-Beats. Eintritt gegen freie Spende.\n\nhttps://rave.wien/
- e/2026-12-12-bird-house
-URL:https://rave.wien/e/2026-12-12-bird-house
+DESCRIPTION:Avespectrum\, Fede Fröstl\nVeranstalter: Kollektiv Birdhouse
+ \nEintritt: Freie Spende\n\n„Innermotion“ heißt die neue Nacht des 
+ Wiener Kollektivs Birdhouse in der Loop Bar in den U6-Bögen am Gürtel\
+ , von 23:55 bis 4 Uhr – der frühere Programmeintrag „Bird house“ 
+ wurde von der Loop durch diesen Eintrag ersetzt. Auf dem Programm steht 
+ Progressive House von Avespectrum und Fede Fröstl\, der in Wien auch Ro
+ oftop-House-Sessions spielt. Das Kollektiv Birdhouse steht seit Jahren f
+ ür alternative Clubnächte mit Electroclash\, Indie Dance und Undergrou
+ nd-Beats. Eintritt gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-12
+ -innermotion
+URL:https://rave.wien/e/2026-12-12-innermotion
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-psyjungle-new-year-s-eve@rave.wien
@@ -95,6 +79,24 @@ DESCRIPTION:Ananda\, Lee U Mash\, Petronik\, Progtamin\nVeranstalter: Nac
  inen Vorverkauf gibt es nicht.\n\nhttps://rave.wien/e/2026-12-31-psyjung
  le-new-year-s-eve
 URL:https://rave.wien/e/2026-12-31-psyjungle-new-year-s-eve
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-tiefklang-sound-system-rebrand-reveal@rave.wien
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Vienna:20270102T210000
+DTEND;TZID=Europe/Vienna:20270103T040000
+SUMMARY:Tiefklang Sound System – Rebrand Reveal
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:unkn_wn\nVeranstalter: Tiefklang Sound System\nEintritt frei 
+ (freie Spende)\n\nTiefklang Sound System stellt in der Loop Bar in den U
+ 6-Bögen seinen neuen Auftritt vor – eine Nacht für Musik und Soundsy
+ stem-Kultur und laut Crew der Beginn eines neuen Kapitels. Von 21 bis 0 
+ Uhr gibt es eine kuratierte Listening Session quer durch die Genres (Mus
+ ikwünsche willkommen)\, von 0 bis 4 Uhr rohe und harte elektronische Mu
+ sik. Gastgeber ist unkn_wn mit weiteren\, noch nicht genannten Freund:in
+ nen. Eintritt frei\, Spenden willkommen.\n\nhttps://rave.wien/e/2027-01-
+ 02-tiefklang-sound-system-rebrand-reveal
+URL:https://rave.wien/e/2027-01-02-tiefklang-sound-system-rebrand-reveal
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-forbidden-frequency@rave.wien
@@ -247,5 +249,21 @@ DESCRIPTION:Elective\, Mazimo\, Twenty-Two\, Volun\nVeranstalter: Fourcas
  nde\, von 23:30 bis 04:00.\n\nhttps://rave.wien/e/2026-12-05-krampus-bea
  ts
 URL:https://rave.wien/e/2026-12-05-krampus-beats
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-basst-scho-presents-dru@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T230000
+DTEND;TZID=Europe/Vienna:20261208T040000
+SUMMARY:BASST SCHO presents Dru
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Dru\, IDENMIND\, Rudolfode\, Sequent\nVeranstalter: BASST SCH
+ O\nEintritt: Pay as you wish bis 01:00\, danach 5 €\n\nDie Reihe BASST
+  SCHO kehrt in den Loop zurück: eine dunkle\, rohe und basslastige Nach
+ t mit UKG\, 140 und Drum & Bass. Special Guest ist Dru\, dazu spielen ID
+ ENMIND\, Rudolfode und Sequent. Visuals kommen von Blatter. Bis 01:00 za
+ hlt man\, was man möchte\, danach kostet der Eintritt 5 €.\n\nhttps:/
+ /rave.wien/e/2026-12-07-basst-scho-presents-dru
+URL:https://rave.wien/e/2026-12-07-basst-scho-presents-dru
 END:VEVENT
 END:VCALENDAR

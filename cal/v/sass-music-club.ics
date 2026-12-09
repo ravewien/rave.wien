@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-landle-takeover-extended@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T230000
-DTEND;TZID=Europe/Vienna:20261208T110000
-SUMMARY:Ländle Takeover extended
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Matteomie\, Kasi\, Xander\, Lampert\, Luke\, Chiara\nEintritt
- : 10–15 € / ab 06:00 15 €\n\nVorarlberg trifft Wien: Die Ländle-C
- rew zieht am Abend vor dem Feiertag (8.12.) für eine lange Nacht ins SA
- SS Music Club ein – Main Night und Afterhour in einem\, von 23 bis 11 
- Uhr. Hinter den Decks stehen MATTEOMIE (Homeland\, Ecliptic)\, KASI und 
- XANDER (Market33)\, LAMPERT (Stadtpark Musik) und LUKE (Soundterrasse)\,
-  Unterstützung aus Wien kommt von CHIARA (Aura). Eintritt ab 23 Uhr 10
- –15 € inklusive Willkommensgetränk\, zur Morgengymnastik ab 6 Uhr 1
- 5 €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleit
- et\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nhttps://rave.wi
- en/e/2026-12-07-landle-takeover-extended
-URL:https://rave.wien/e/2026-12-07-landle-takeover-extended
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-10-donnerstag-nacht-herzzz-weihnachtspunsch@rave.wien
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Vienna:20261210T230000
@@ -89,19 +69,19 @@ URL:https://rave.wien/e/2026-12-11-votiv-session-with-mathilda-malounadou
  -rehorn
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-12-samso-night@rave.wien
+UID:2026-12-12-nachtflug@rave.wien
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Vienna:20261212T230000
 DTEND;TZID=Europe/Vienna:20261213T050000
-SUMMARY:Samso Night
+SUMMARY:Nachtflug
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Seba\, Alice\, Emina\nEintritt: 10–15 €\n\nSamstagnacht (
- „Samso Night“) im SASS Music Club von 23 bis 5 Uhr mit Seba\, Alice 
- und Emina. Eine nähere Beschreibung ist noch nicht veröffentlicht. Ein
- tritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltung
- en werden von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis
- - und Taschenkontrolle.\n\nhttps://rave.wien/e/2026-12-12-samso-night
-URL:https://rave.wien/e/2026-12-12-samso-night
+DESCRIPTION:Seba\, Alice\, Emina\nEintritt: 10–15 €\n\nSamstagnacht i
+ m SASS Music Club am Karlsplatz unter dem Titel „Nachtflug“ (zuvor a
+ ls „Samso Night“ angekündigt)\, von 23 bis 5 Uhr. Es legen die Wien
+ er DJs Seba\, Alice und Emina (Ameur) auf. Eintritt 10–15 € nach dem
+  SASS-Staffelpreis\, Mindestalter 18\; wie alle SASS-Abende vom Awarenes
+ s-Team begleitet.\n\nhttps://rave.wien/e/2026-12-12-nachtflug
+URL:https://rave.wien/e/2026-12-12-nachtflug
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-morgengymnastik-entrance@rave.wien
@@ -110,13 +90,13 @@ DTSTART;TZID=Europe/Vienna:20261213T060000
 DTEND;TZID=Europe/Vienna:20261213T110000
 SUMMARY:Morgengymnastik × Entrance
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Veranstalter: Morgengymnastik\, Entrance\nEintritt: 15 €\n\
- nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\, wird von 
- 6 bis 11 Uhr von den DJs des Wiener Kollektivs Entrance übernommen. Ein
- e nähere Beschreibung ist noch nicht veröffentlicht. Eintritt 15 €. 
- Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Ei
- nlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nhttps://rave.wien/e/20
- 26-12-13-morgengymnastik-entrance
+DESCRIPTION:foxloe\, Kon\, Eye F\nVeranstalter: Morgengymnastik\, Entranc
+ e\nEintritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS 
+ Music Club\, wird von 6 bis 11 Uhr von den DJs des Wiener Kollektivs Ent
+ rance übernommen. Eine nähere Beschreibung ist noch nicht veröffentli
+ cht. Eintritt 15 €. Alle SASS-Veranstaltungen werden von einem Awarene
+ ss-Team begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\n
+ https://rave.wien/e/2026-12-13-morgengymnastik-entrance
 URL:https://rave.wien/e/2026-12-13-morgengymnastik-entrance
 END:VEVENT
 BEGIN:VEVENT
@@ -126,12 +106,19 @@ DTSTART;TZID=Europe/Vienna:20261217T230000
 DTEND;TZID=Europe/Vienna:20261218T060000
 SUMMARY:Donnerstag Nacht – Apua & Friends
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Apua\nEintritt: 10–15 € / Studierende 0–5 €\n\nDonner
- stag Nacht im SASS Music Club mit Apua & Friends\, von 23 bis 6 Uhr. Neb
- en Apua sind weitere Acts noch nicht angekündigt. Eintritt regulär 10
- –15 € inklusive Willkommensgetränk\, Studierende 0–5 €. Alle SA
- SS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass a
- b 18.\n\nhttps://rave.wien/e/2026-12-17-donnerstag-nacht-apua-friends
+DESCRIPTION:Apua\, Marco Monaco\, Rayya\nEintritt: 10–15 € / Studiere
+ nde 0–5 €\n\nDonnerstag Nacht im SASS mit Apua & Friends – Münche
+ n\, Wien und Graz an einem Pult. Apua\, gebürtiger Grazer in Wien\, ist
+  Mitgründer von VIE.W und des Labels Kopf Bei Fuss\, rund um „Next Ti
+ me Big Time“ auf Radio Superfly aktiv und hat u. a. auf Pager Records 
+ und Kopf Bei Fuss veröffentlicht. Marco Monaco kommt aus der Frankfurte
+ r Clubkultur\, lebt in München und veranstaltet mit dem Kollektiv Oyste
+ r Hour Events in Frankfurt\, Berlin und München\; seine Sets gelten als
+  warm und treibend. Rayya lebt in Wien\, sammelte Erfahrung bei Festklub
+  und Amore AG und bringt viel Liebe zur französischen Musikszene mit. E
+ intritt 10–15 € (Studierende 0–5 €)\, Willkommensgetränk inklus
+ ive\, Awareness-Team vor Ort.\n\nhttps://rave.wien/e/2026-12-17-donnerst
+ ag-nacht-apua-friends
 URL:https://rave.wien/e/2026-12-17-donnerstag-nacht-apua-friends
 END:VEVENT
 BEGIN:VEVENT
@@ -3845,5 +3832,25 @@ DESCRIPTION:Mia Mia\, Anni Herzer\nVeranstalter: Morgengymnastik\nEintrit
  erden von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- un
  d Taschenkontrolle.\n\nhttps://rave.wien/e/2026-12-06-morgengymnastik
 URL:https://rave.wien/e/2026-12-06-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-landle-takeover-extended@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T230000
+DTEND;TZID=Europe/Vienna:20261208T110000
+SUMMARY:Ländle Takeover extended
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Matteomie\, Kasi\, Xander\, Lampert\, Luke\, Chiara\nEintritt
+ : 10–15 € / ab 06:00 15 €\n\nVorarlberg trifft Wien: Die Ländle-C
+ rew zieht am Abend vor dem Feiertag (8.12.) für eine lange Nacht ins SA
+ SS Music Club ein – Main Night und Afterhour in einem\, von 23 bis 11 
+ Uhr. Hinter den Decks stehen MATTEOMIE (Homeland\, Ecliptic)\, KASI und 
+ XANDER (Market33)\, LAMPERT (Stadtpark Musik) und LUKE (Soundterrasse)\,
+  Unterstützung aus Wien kommt von CHIARA (Aura). Eintritt ab 23 Uhr 10
+ –15 € inklusive Willkommensgetränk\, zur Morgengymnastik ab 6 Uhr 1
+ 5 €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleit
+ et\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\nhttps://rave.wi
+ en/e/2026-12-07-landle-takeover-extended
+URL:https://rave.wien/e/2026-12-07-landle-takeover-extended
 END:VEVENT
 END:VCALENDAR

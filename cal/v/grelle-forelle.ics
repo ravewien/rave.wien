@@ -26,32 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-feuchte-traume-roses-thorns@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T210000
-DTEND;TZID=Europe/Vienna:20261208T060000
-SUMMARY:Feuchte Träume – Roses & Thorns
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: MoBama\, NHDT\, Piz Nadjini\, Replicah\nKitchen: B
- luest\, Frau Hofmann\, Karolina\, Miklei\nVeranstalter: Feuchte Träume\
- nEintritt: 47\,46 € (Final Release) / Member 37\,97 €\n\nZwölfte Au
- sgabe (FT 12) der sexpositiven Partyreihe Feuchte Träume\, die elektron
- ische Musik mit feministischer\, antirassistischer Clubkultur verbindet 
- – diesmal unter dem Motto „Roses & Thorns“ rund um Lust und Schmer
- z\, Schönheit und Wildheit\, Kontrolle geben und nehmen. Am Mainfloor d
- er Grelle Forelle spielen MoBama\, NHDT\, Piz Nadjini und Replicah\, in 
- der Kitchen Bluest\, Frau Hofmann\, Karolina und Miklei (Lineup laut Gre
- lle Forelle). 21:00–06:00\, in der Nacht vor dem Feiertag. Einlass nur
-  mit angenommener Online-Bewerbung und personalisiertem Vorverkaufsticke
- t\, keine Abendkassa\; Early Bird\, Phase 1 und Phase 2 sind ausverkauft
- \, erhältlich ist nur noch der Final Release um 47\,46 €\, Mitglieder
-  37\,97 €. Dresscode: kreativer Ausdruck der eigenen Identität oder S
- exualität\, keine Alltagskleidung\; Handykameras werden abgeklebt\, ein
-  Awareness-Team ist vor Ort und es gilt Consent first.\n\nhttps://rave.w
- ien/e/2026-12-07-feuchte-traume-roses-thorns
-URL:https://rave.wien/e/2026-12-07-feuchte-traume-roses-thorns
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11-zuckerwatt-w-ellen-allien@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T230000
@@ -257,12 +231,13 @@ DTSTART;TZID=Europe/Vienna:20270313T230000
 DTEND;TZID=Europe/Vienna:20270314T040000
 SUMMARY:Andy C
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Andy C\, Tonn Piper\nVeranstalter: Contrast\n\nDrum-&-Bass-Na
- cht der Reihe Contrast in der Grelle Forelle mit Andy C\, dem britischen
-  Pionier des Genres und Mitgründer von RAM Records\, der seit den 1990e
- rn zu den prägendsten DJs der Szene zählt. Am Mikro begleitet ihn MC T
- onn Piper. Beginn 23 Uhr\; Tickets gibt es über Eventbrite\, der Preis 
- ist noch nicht bekannt.\n\nhttps://rave.wien/e/2027-03-13-andy-c
+DESCRIPTION:Andy C\, Tonn Piper\nVeranstalter: Contrast\nEintritt: 23\,87
+  € (Eventbrite)\n\nDrum-&-Bass-Nacht der Reihe Contrast in der Grelle 
+ Forelle mit Andy C\, dem britischen Pionier des Genres und Mitgründer v
+ on RAM Records\, der seit den 1990ern zu den prägendsten DJs der Szene 
+ zählt. Am Mikro begleitet ihn MC Tonn Piper. Beginn 23 Uhr\; Tickets gi
+ bt es über Eventbrite\, der Preis ist noch nicht bekannt.\n\nhttps://ra
+ ve.wien/e/2027-03-13-andy-c
 URL:https://rave.wien/e/2027-03-13-andy-c
 END:VEVENT
 BEGIN:VEVENT
@@ -3838,5 +3813,31 @@ DESCRIPTION:Nakadia\, BOHO\, VIBECHEN\, DANLOE\, TONY V\, TRÈS JULIE\nVe
  ULIE auf. Veranstaltet von Les Suspects Habituels\, Einlass ab 21.\n\nht
  tps://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
 URL:https://rave.wien/e/2026-12-05-techno-entgleist-w-nakadia-boho
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-feuchte-traume-roses-thorns@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T210000
+DTEND;TZID=Europe/Vienna:20261208T060000
+SUMMARY:Feuchte Träume – Roses & Thorns
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:MoBama\, NHDT\, Piz Nadjini\, Replicah\, Bluest\, Frau Hofman
+ n\, Karolina\, Miklei\nVeranstalter: Feuchte Träume\nEintritt: 47\,46 
+ € (Final Release) / Member 37\,97 €\n\nZwölfte Ausgabe (FT 12) der 
+ sexpositiven Partyreihe Feuchte Träume\, die elektronische Musik mit fe
+ ministischer\, antirassistischer Clubkultur verbindet – diesmal unter 
+ dem Motto „Roses & Thorns“ rund um Lust und Schmerz\, Schönheit und
+  Wildheit\, Kontrolle geben und nehmen. Am Mainfloor der Grelle Forelle 
+ spielen MoBama\, NHDT\, Piz Nadjini und Replicah\, in der Kitchen Bluest
+ \, Frau Hofmann\, Karolina und Miklei (Lineup laut Grelle Forelle). 21:0
+ 0–06:00\, in der Nacht vor dem Feiertag. Einlass nur mit angenommener 
+ Online-Bewerbung und personalisiertem Vorverkaufsticket\, keine Abendkas
+ sa\; Early Bird\, Phase 1 und Phase 2 sind ausverkauft\, erhältlich ist
+  nur noch der Final Release um 47\,46 €\, Mitglieder 37\,97 €. Dress
+ code: kreativer Ausdruck der eigenen Identität oder Sexualität\, keine
+  Alltagskleidung\; Handykameras werden abgeklebt\, ein Awareness-Team is
+ t vor Ort und es gilt Consent first.\n\nhttps://rave.wien/e/2026-12-07-f
+ euchte-traume-roses-thorns
+URL:https://rave.wien/e/2026-12-07-feuchte-traume-roses-thorns
 END:VEVENT
 END:VCALENDAR

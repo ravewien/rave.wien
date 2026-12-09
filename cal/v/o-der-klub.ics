@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-monday-transmission@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T230000
-DTEND;TZID=Europe/Vienna:20261208T060000
-SUMMARY:Monday-Transmission
-LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:Eintritt: 8–12 € (je nach Einlasszeit) / Stage-Ticket 49 
- €\n\nSonderausgabe der „Transmission“-Nacht im O – der Klub an e
- inem Montag\, da der folgende Tag (8. Dezember) ein Feiertag ist. Drei F
- loors unter der Oper mit je eigenem Sound: Core mit Hits & Classics\, Or
- bit mit Melodic House & Techno und das Konsulat mit Hip-Hop & Urban. Nam
- en von DJs sind noch nicht genannt. Beginn 23:00\, Tickets 8–12 €\, 
- Dresscode casual chic\; Tischreservierung mit VIP-Eingang und Bottle-Ser
- vice möglich. Die Seite nennt fälschlich „Friday\, 7 December“ und
-  in der Meta-Beschreibung noch eine frühere Ausgabe („2. Jänner“).
- \n\nhttps://rave.wien/e/2026-12-07-monday-transmission
-URL:https://rave.wien/e/2026-12-07-monday-transmission
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-december-transmission@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T230000
@@ -298,5 +279,24 @@ DESCRIPTION:Eintritt: 8–12 € / Stage-Ticket 49 €\n\nMonatliche „T
  xt nennt aber den 4.12. und Ticketpreise.\n\nhttps://rave.wien/e/2026-12
  -04-december-transmission
 URL:https://rave.wien/e/2026-12-04-december-transmission
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-monday-transmission@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T230000
+DTEND;TZID=Europe/Vienna:20261208T060000
+SUMMARY:Monday-Transmission
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Eintritt: 8–12 € (je nach Einlasszeit) / Stage-Ticket 49 
+ €\n\nSonderausgabe der „Transmission“-Nacht im O – der Klub an e
+ inem Montag\, da der folgende Tag (8. Dezember) ein Feiertag ist. Drei F
+ loors unter der Oper mit je eigenem Sound: Core mit Hits & Classics\, Or
+ bit mit Melodic House & Techno und das Konsulat mit Hip-Hop & Urban. Nam
+ en von DJs sind noch nicht genannt. Beginn 23:00\, Tickets 8–12 €\, 
+ Dresscode casual chic\; Tischreservierung mit VIP-Eingang und Bottle-Ser
+ vice möglich. Die Seite nennt fälschlich „Friday\, 7 December“ und
+  in der Meta-Beschreibung noch eine frühere Ausgabe („2. Jänner“).
+ \n\nhttps://rave.wien/e/2026-12-07-monday-transmission
+URL:https://rave.wien/e/2026-12-07-monday-transmission
 END:VEVENT
 END:VCALENDAR

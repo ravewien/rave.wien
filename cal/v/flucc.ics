@@ -26,30 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-07-expedition-im-traumtempo-by-garten-von-eben-unloc@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T180000
-DTEND;TZID=Europe/Vienna:20261207T230000
-SUMMARY:Expedition im Traumtempo by Garten von Eben & unlock|me
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Deck: MA7A\, Paul Parsel\, Sia Moan\, Lipo\, Bowiedl & Gorman
- \, Nugi\, Tribea\nWanne: L!KA\, Achronon\, Eren Duman\, Otto Wagina\, Mo
- odshifter\, zwb\nVeranstalter: Garten von Eben\, unlock|me\nEintritt: VV
- K 17 € / mit Workshop 27 € / AK 17 € bis 21 Uhr\, danach 22 €\n\
- nAbschiedsfest in Traumtempo-Manier von Garten von Eben und unlock|me ü
- ber beide FLUCC-Floors: Marius verabschiedet sich in eine wohlverdiente 
- Ruhepause und lädt alle Freund:innen zu einer letzten gemeinsamen Traum
- reise ein\, getanzt wird bis in den Morgen. Um 18 Uhr beginnt am Deck ei
- n Connected-Breathwork-Workshop mit Olivia (nur mit Vorverkaufsticket in
- kl. Workshop)\, ab 20 Uhr Club am Deck\, ab 21:30 in der Wanne. Am Deck 
- spielen u. a. MA7A b2b Paul Parsel\, Sia Moan\, Lipo\, Bowiedl & Gorman\
- , Nugi und Tribea (wundertüte.)\, in der Wanne L!KA\, Achronon live\, E
- ren Duman\, Otto Wagina sowie Moodshifter b2b zwb.\n\nhttps://rave.wien/
- e/2026-12-07-expedition-im-traumtempo-by-garten-von-eben-unloc
-URL:https://rave.wien/e/2026-12-07-expedition-im-traumtempo-by-garten-von
- -eben-unloc
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11-sniffin-glue@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T220000
@@ -116,12 +92,12 @@ DTSTART;TZID=Europe/Vienna:20261212T230000
 DTEND;TZID=Europe/Vienna:20261213T060000
 SUMMARY:CIVIC: Pressure
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:LUZZT\, Bludhound\nVeranstalter: CIVIC\n\nNeue Nacht der Wien
- er Reihe CIVIC (Civic Collective) im FLUCC unter dem Motto „Pressure
- “\, laut RA mit Techno und Bass von 23:00 bis 06:00\, ab 18 Jahren\; T
- ickets über RA. Lineup und Floor sind noch nicht angekündigt\, einen P
- reis nennen die lesbaren Quellen nicht.\n\nhttps://rave.wien/e/2026-12-1
- 2-civic-pressure
+DESCRIPTION:LUZZT\, Bludhound\nVeranstalter: CIVIC\nEintritt: AK 15 €\n
+ \nNeue Nacht der Wiener Reihe CIVIC (Civic Collective) im FLUCC unter de
+ m Motto „Pressure“\, laut RA mit Techno und Bass von 23:00 bis 06:00
+ \, ab 18 Jahren\; Tickets über RA. Lineup und Floor sind noch nicht ang
+ ekündigt\, einen Preis nennen die lesbaren Quellen nicht.\n\nhttps://ra
+ ve.wien/e/2026-12-12-civic-pressure
 URL:https://rave.wien/e/2026-12-12-civic-pressure
 END:VEVENT
 BEGIN:VEVENT
@@ -157,6 +133,36 @@ DESCRIPTION:AZ-USA\, DJ Keshi\, DVD\, Francesca Bambi\, MZTAY\, ri$i\nVer
   gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-18-hypertrash-loud-q
  ueer-annoying
 URL:https://rave.wien/e/2026-12-18-hypertrash-loud-queer-annoying
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-auslander-haus@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T030000
+SUMMARY:Ausländer Haus
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: Ausländer Haus\n\nDie Wiener Partyreihe Auslä
+ nder HAUS! kommt aufs FLUCC Deck\, Beginn 22 Uhr. Die Reihe mit multikul
+ turellem Fokus bringt Afro House\, Latin und orientalische Beats\, aufge
+ legt von DJs aus dem Globalen Süden\; zuletzt lief im November im Celes
+ te die 22. Ausgabe. Line-up\, Preis und Flyer nennt das FLUCC noch nicht
+ .\n\nhttps://rave.wien/e/2026-12-19-auslander-haus
+URL:https://rave.wien/e/2026-12-19-auslander-haus
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-gesindel-der-nacht@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:Gesindel der Nacht
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: GDN\n\nDas Wiener Kollektiv Gesindel der Nacht 
+ kehrt in die FLUCC Wanne zurück\, Beginn 23 Uhr. Die Crew veranstaltet 
+ seit Jahren Clubnächte im FLUCC und im Das Werk (u. a. „Nachtschub“
+  und die DEAD END Showcases). Line-up\, Preis und Flyer sind auf der FLU
+ CC-Seite noch nicht veröffentlicht\; mehr Infos auf gesindeldernacht.at
+ .\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
+URL:https://rave.wien/e/2026-12-19-gesindel-der-nacht
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-sonntag-sdisco-vol-30@rave.wien
@@ -4069,5 +4075,29 @@ DESCRIPTION:Bobbery\, Ibu600\, Tekkida\, The Jakob Sister\, Sabu\, Fredda
  e
 URL:https://rave.wien/e/2026-12-05-fsk-atzig-bassbehorde-x-sachsentrance-
  showcase
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-07-expedition-im-traumtempo-by-garten-von-eben-unloc@rave.wien
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Vienna:20261207T180000
+DTEND;TZID=Europe/Vienna:20261207T230000
+SUMMARY:Expedition im Traumtempo by Garten von Eben & unlock|me
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:MA7A\, Paul Parsel\, Sia Moan\, Lipo\, Bowiedl & Gorman\, Nug
+ i\, Tribea\, L!KA\, Achronon\, Eren Duman\, Otto Wagina\, Moodshifter\, 
+ zwb\nVeranstalter: Garten von Eben\, unlock|me\nEintritt: VVK 17 € / m
+ it Workshop 27 € / AK 17 € bis 21 Uhr\, danach 22 €\n\nAbschiedsfe
+ st in Traumtempo-Manier von Garten von Eben und unlock|me über beide FL
+ UCC-Floors: Marius verabschiedet sich in eine wohlverdiente Ruhepause un
+ d lädt alle Freund:innen zu einer letzten gemeinsamen Traumreise ein\, 
+ getanzt wird bis in den Morgen. Um 18 Uhr beginnt am Deck ein Connected-
+ Breathwork-Workshop mit Olivia (nur mit Vorverkaufsticket inkl. Workshop
+ )\, ab 20 Uhr Club am Deck\, ab 21:30 in der Wanne. Am Deck spielen u. a
+ . MA7A b2b Paul Parsel\, Sia Moan\, Lipo\, Bowiedl & Gorman\, Nugi und T
+ ribea (wundertüte.)\, in der Wanne L!KA\, Achronon live\, Eren Duman\, 
+ Otto Wagina sowie Moodshifter b2b zwb.\n\nhttps://rave.wien/e/2026-12-07
+ -expedition-im-traumtempo-by-garten-von-eben-unloc
+URL:https://rave.wien/e/2026-12-07-expedition-im-traumtempo-by-garten-von
+ -eben-unloc
 END:VEVENT
 END:VCALENDAR

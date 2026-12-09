@@ -26,6 +26,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-10-superfly-christmas-special@rave.wien
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Vienna:20261210T200000
+DTEND;TZID=Europe/Vienna:20261211T010000
+SUMMARY:Superfly Christmas Special
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Nigel Hayes\, Deep Down & Discofield\, Altroy Jerome\nVeranst
+ alter: Donnerstrada\nEintritt frei\n\nWeihnachts-Special von Radio Super
+ fly in der Club Praterstraße (PRST) im Rahmen der Donnerstags-Reihe Don
+ nerstrada\, Eintritt frei. Laut frey-tag legen Nigel Hayes\, Deep Down &
+  Discofield und Altroy Jerome auf\; frey-tag ordnet den Abend unter Tech
+ no/Party ein. Widerspruch: Der Eintrag „Superfly Christmas Special“ 
+ nennt 20 Uhr als Beginn\, der Donnerstrada-Eintrag mit demselben Line-up
+  (dort „Deep Down“ und „Discofied“ getrennt geschrieben) 23 Uhr.
+  Ende und Flyer sind nicht angegeben.\n\nhttps://rave.wien/e/2026-12-10-
+ superfly-christmas-special
+URL:https://rave.wien/e/2026-12-10-superfly-christmas-special
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-05-14-donnerstrada@rave.wien
 DTSTAMP:20260514T000000Z
 DTSTART;VALUE=DATE:20260514
