@@ -1472,5 +1472,43 @@ window.PRUEF=[
    "https://open.spotify.com/artist/2tfW4pM8q6Yu6BGsIPz35Q"
   ],
   "karten": []
+ },
+ {
+  "id": "doppelt-2026-12-10-prst-donnerstrada-superfly-christmas-special",
+  "ts": "2026-12-09",
+  "lauf": "event-update",
+  "typ": "doppelt",
+  "titel": "2026-12-10 PRST: Donnerstrada = Superfly Christmas Special?",
+  "text": "frey-tag führt am 10.12. im PRST „Donnerstrada“ (23 Uhr) und „Superfly Christmas Special“ (20 Uhr) mit identischem Line-up. Zusammengeführt, Donnerstrada als Veranstalter ergänzt; Beginnzeit widersprüchlich.",
+  "links": [
+   "https://frey-tag.at/kalender/donnerstrada?s=Sc6K9kP5S",
+   "https://frey-tag.at/kalender/superfly-christmas-special?s=K2uejkDPA"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-2026-12-09-aircraft-cafe-carina-nicht-eingetragen",
+  "ts": "2026-12-09",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2026-12-09 Aircraft @ Café Carina nicht eingetragen",
+  "text": "RA/Techno Airlines listen „Aircraft comes back to Vienna!“ (19 Uhr, Café Carina). Genre des Acts unklar (Live-Band?), daher nicht übernommen.",
+  "links": [
+   "https://ra.co/events/2565603"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-2026-12-11-sagezahn-festival-wuk-nicht-eingetragen",
+  "ts": "2026-12-09",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2026-12-11 Sägezahn Festival (WUK) nicht eingetragen",
+  "text": "Noise-&-Elektronik-Festival mit Performance/Skulptur/Film (11.–12.12., WUK, Aho Ssan, Ka Baird u. a.). Eher Konzert-/Performance-Format als Clubnacht – bei Bedarf manuell eintragen.",
+  "links": [
+   "https://www.wuk.at/programm/saegezahn-festival-2026/",
+   "https://ra.co/events/2602072"
+  ],
+  "karten": []
  }
 ];
