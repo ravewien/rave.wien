@@ -1260,9 +1260,15 @@ const CG={
  "Ausländer Haus": [
   "Afro House",
   "Latin"
+ ],
+ "ZwoKollektiv": [
+  "House"
+ ],
+ "Tiefklang Sound System": [
+  "Hard Techno"
  ]
 };
-const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","Barracuda Music","BARVY","Baseline","Bass Cave","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","Wien Modern","Wiener Mischung","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","Zyklop Audio"];
+const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","Barracuda Music","BARVY","Baseline","Bass Cave","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","Wien Modern","Wiener Mischung","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","ZwoKollektiv","Zyklop Audio"];
 const CI={
  "303": {
   "noLogo": "2026-11-15",
@@ -7168,6 +7174,20 @@ const CI={
    "https://ra.co/events/1207086",
    "https://www.facebook.com/blazevienna/"
   ]
+ },
+ "ZwoKollektiv": {
+  "infoChk": "2026-12-10",
+  "noLogo": "2026-12-10"
+ },
+ "Tiefklang Sound System": {
+  "de": "Wiener Soundsystem-Crew, die sich im Jänner 2027 mit einem „Rebrand Reveal“ im Loop neu präsentiert: kuratierte Listening Session quer durch die Genres, danach Raw & Hard Electronic Music, gehostet von unkn_wn & friends.",
+  "en": "Vienna sound system crew relaunching with a 'Rebrand Reveal' at Loop in January 2027: a curated listening session across genres, followed by raw & hard electronic music, hosted by unkn_wn & friends.",
+  "from": "Wien",
+  "src": [
+   "https://loop.co.at/event/tiefklang-sound-system-rebrand-reveal_2_1_26/"
+  ],
+  "infoChk": "2026-12-10",
+  "noLogo": "2026-12-10"
  }
 };
 const VI={
@@ -8488,7 +8508,10 @@ const VI={
   ],
   "io": [
    "Indoor"
-  ]
+  ],
+  "infoChk": "2026-12-10",
+  "noLogo": "2026-12-10",
+  "accChk": "2026-12-10"
  },
  "Szene Wien": {
   "de": "Konzert- und Clublokal in Simmering.",
@@ -8496,7 +8519,13 @@ const VI={
   "web": "https://www.szenewien.com/",
   "io": [
    "Indoor"
-  ]
+  ],
+  "src": [
+   "https://www.wien.info/en/lifestyle-scene/nightlife/live-locations/szene-wien-360768"
+  ],
+  "infoChk": "2026-12-10",
+  "noLogo": "2026-12-10",
+  "accChk": "2026-12-10"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -10775,7 +10804,8 @@ const AR={
   "labels": [
    "Nine O Nine"
   ],
-  "infoChk": "2026-10-31"
+  "infoChk": "2026-10-31",
+  "spChk": "2026-12-10"
  },
  "Spud Bencer": {
   "links": {
@@ -12485,10 +12515,10 @@ const AR={
   "spChk": "2026-11-23"
  },
  "Foxloe": {
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03",
-  "spChk": "2026-11-30"
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "infoChk": "2026-12-10",
+  "spChk": "2026-12-10"
  },
  "Reinhard Zach": {
   "noImg": "2026-10-28",
@@ -12858,7 +12888,7 @@ const AR={
   "setsChecked": "2026-11-03"
  },
  "DNBREAK": {
-  "noImg": "2026-11-03",
+  "noImg": "2026-12-10",
   "links": {
    "sc": "https://soundcloud.com/fabiiam"
   },
@@ -12869,7 +12899,9 @@ const AR={
    "https://soundcloud.com/fabiiam",
    "https://soundcloud.com/gorilla-cave/dnbreak-b2b-scarnox-mastered?in=luke-anmacht/sets/dnb"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10"
  },
  "Scapula": {
   "noImg": "2026-11-03",
@@ -13229,7 +13261,14 @@ const AR={
    "de": "Drum-&-Bass-Act mit Singles wie „Feeling Good“ (2026), „Walzer“ und „BOMBOCLAT DUB“.",
    "en": "Drum & bass act with singles such as \"Feeling Good\" (2026), \"Walzer\" and \"BOMBOCLAT DUB\"."
   },
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "sets": [
+   {
+    "t": "Exert Records Takeover – Rinse FM – Drum Dad & Bass Boy",
+    "u": "https://soundcloud.com/exertrecords/exert-records-takeover-rinse-2"
+   }
+  ],
+  "setsChecked": "2026-12-10"
  },
  "lexyz0 & DJ Lotto": {
   "noImg": "2026-11-03",
@@ -14431,29 +14470,26 @@ const AR={
    "Shadow State"
   ],
   "bio": {
-   "de": "Mike Mystik steht für deepe, dunkle Techno-Vibes. Er legte bereits vor 2000 in Underground-Techno-Clubs auf und ist nach einer langen Pause mit treibendem Sound für Wien zurück.",
-   "en": "Mike Mystik stands for deep and dark techno vibes. He played underground techno clubs before 2000 and, after a long break, is back with a driving sound for Vienna."
+   "de": "MIKE MYSTIK ist Techno-DJ und veröffentlicht auf SoundCloud regelmäßig Mixe, darunter Radiosendungen bei Radio NRG („Techno Tuesday“, „Techno Trip Raw“) und Specials wie „Techno Classix“.",
+   "en": "MIKE MYSTIK is a techno DJ who regularly posts mixes on SoundCloud, including radio shows on Radio NRG ('Techno Tuesday', 'Techno Trip Raw') and specials such as 'Techno Classix'."
   },
   "src": [
    "https://ra.co/dj/mikemystik"
   ],
-  "infoChk": "2026-10-31",
+  "infoChk": "2026-12-10",
   "sets": [
    {
-    "t": "Raw Techno X-mas Special 2024",
+    "t": "MIKE MYSTIK – Raw Techno X-mas Special 2024",
     "u": "https://soundcloud.com/dj-mike-mystic/raw-techno-christmas-special-2024"
    },
    {
-    "t": "Techno Trip Raw #1 on Radio NRG 8.10.2024",
+    "t": "MIKE MYSTIK – Techno Trip Raw #1 on Radio NRG (08.10.2024)",
     "u": "https://soundcloud.com/dj-mike-mystic/techno-trip-raw-on-radio-nrg-8102024"
-   },
-   {
-    "t": "Radio NRG Techno Tuesday 3.9.2024",
-    "u": "https://soundcloud.com/dj-mike-mystic/techneck-techno-tuesday-3924"
    }
   ],
-  "setsChecked": "2026-11-02",
-  "spChk": "2026-11-15"
+  "setsChecked": "2026-12-10",
+  "spChk": "2026-11-15",
+  "noImg": "2026-12-10"
  },
  "Zuckerfrei": {
   "infoChk": "2026-11-03",
@@ -14554,7 +14590,8 @@ const AR={
   "src": [
    "https://es.ra.co/dj/eyef"
   ],
-  "infoChk": "2026-10-31"
+  "infoChk": "2026-10-31",
+  "spChk": "2026-12-10"
  },
  "Gilista": {
   "infoChk": "2026-11-03",
@@ -15458,7 +15495,9 @@ const AR={
   "src": [
    "https://ra.co/dj/rayya"
   ],
-  "infoChk": "2026-10-31"
+  "infoChk": "2026-10-31",
+  "setsChecked": "2026-12-10",
+  "spChk": "2026-12-10"
  },
  "Catlex": {
   "noImg": "2026-11-26",
@@ -26729,9 +26768,11 @@ const AR={
   "src": [
    "https://ra.co/dj/goldi-at"
   ],
-  "infoChk": "2026-11-03",
+  "infoChk": "2026-12-10",
   "setsChecked": "2026-11-15",
-  "spChk": "2026-11-15"
+  "spChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10"
  },
  "Rugrats": {
   "links": {
@@ -27131,7 +27172,8 @@ const AR={
   "img": "https://static.ra.co/images/profiles/dominikeulberg.jpg?dateUpdated=1792333612000",
   "links": {
    "ra": "https://ra.co/dj/dominikeulberg",
-   "sc": "https://soundcloud.com/dominik-eulberg"
+   "sc": "https://soundcloud.com/dominik-eulberg",
+   "sp": "https://open.spotify.com/artist/44zcDDVZOY0ck7KECNUPK1"
   },
   "bio": {
    "de": "Deutscher Produzent und DJ, der in seiner organischen, melodischen elektronischen Musik Klang und Natur verbindet; laut RA ist er Forstwart. Er veröffentlichte u. a. auf Traum Schallplatten, Cocoon Recordings und Herzblut, darunter die Alben „Diorama“ und „Perlmutt“.",
@@ -27150,7 +27192,19 @@ const AR={
    "https://de.ra.co/dj/dominikeulberg",
    "https://ra.co/podcast/13"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "sets": [
+   {
+    "t": "Dominik Eulberg @ komm schon Alter – Das Festival 2024",
+    "u": "https://soundcloud.com/komm-schon-alter/dominik-eulberg-komm-schon-alter-das-festival-2024"
+   },
+   {
+    "t": "Ritter Butzke on tour @ MfN Berlin (04.09.2020)",
+    "u": "https://soundcloud.com/dominik-eulberg/ritter-butzke-on-tour-mfn-berlin-w-dominik-eulberg-492020"
+   }
+  ],
+  "setsChecked": "2026-12-10",
+  "spChk": "2026-12-10"
  },
  "Klopfgeister": {
   "img": "https://cdn.prod.website-files.com/63ea1918fd8efbcdef2c2702/65c61a25359cdd571f80be0f_Klopfgeister-transformed.jpeg",
@@ -29089,9 +29143,10 @@ const AR={
   "src": [
    "https://ra.co/dj/amon"
   ],
-  "infoChk": "2026-11-03",
-  "setsChecked": "2026-11-15",
-  "spChk": "2026-11-15"
+  "infoChk": "2026-12-10",
+  "setsChecked": "2026-12-10",
+  "spChk": "2026-11-15",
+  "noImg": "2026-12-10"
  },
  "GBRL": {
   "img": "https://static.ra.co/images/profiles/square/gbrl.jpg?dateUpdated=1723474642000",
@@ -32684,10 +32739,10 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "FIVESIXSEVENKATE": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03",
-  "spChk": "2026-12-06"
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10"
  },
  "bk.west": {
   "infoChk": "2026-11-03",
@@ -39771,13 +39826,13 @@ const AR={
    "en": "Germany"
   },
   "bio": {
-   "de": "carlo kalu ist ein DJ und Produzent aus Deutschland. Er veröffentlicht harte, schnelle Edits („Even Harder“, „Neorave“) sowie Tracks u. a. auf Whalien, MASS, H33 Records und Tx Records.",
-   "en": "carlo kalu is a DJ and producer from Germany. He releases hard, fast edits (\"Even Harder\", \"Neorave\") and tracks on labels such as Whalien, MASS, H33 Records and Tx Records."
+   "de": "carlo kalu ist Hard-Techno-DJ und Produzent aus Deutschland mit Releases u. a. auf Whalien, H33 Records und Tx Records; auf SoundCloud veröffentlicht er „Even Harder“- und Neo-Rave-Edits sowie Mixtapes.",
+   "en": "carlo kalu is a hard techno DJ and producer from Germany with releases on Whalien, H33 Records and Tx Records, among others; on SoundCloud he shares 'Even Harder' and neo-rave edits as well as mixtapes."
   },
   "labels": [
    "Whalien",
-   "MASS",
-   "H33 Records"
+   "H33 Records",
+   "Tx Records"
   ],
   "genres": [
    "Hard Techno",
@@ -39785,24 +39840,25 @@ const AR={
   ],
   "sets": [
    {
-    "t": "CARLO KALU - @Tracks Insanas Podcast 304 - [Germany]",
-    "u": "https://soundcloud.com/tracksinsanas/carlo-kalu-tracks-insanas-podcast-304-germany"
+    "t": "carlo kalu – power hours [mixtape]",
+    "u": "https://soundcloud.com/carlokalu/power-hours-mixtape"
    },
    {
-    "t": "Mutabor Series 017 - Carlo Kalu",
-    "u": "https://soundcloud.com/mutabor-erfurt/mutabor-series-017-carlo-kalu"
+    "t": "Tracks Insanas Podcast 304 – carlo kalu",
+    "u": "https://soundcloud.com/tracksinsanas/carlo-kalu-tracks-insanas-podcast-304-germany"
    }
   ],
-  "setsChecked": "2026-11-27",
-  "infoChk": "2026-11-27",
+  "setsChecked": "2026-12-10",
+  "infoChk": "2026-12-10",
   "src": [
    "https://de.ra.co/dj/carlokalu",
    "https://de.ra.co/dj/carlokalu/biography",
    "https://soundcloud.com/carlokalu/tracks",
-   "https://set79.com/dj/Carlo%20Kalu"
+   "https://set79.com/dj/Carlo%20Kalu",
+   "https://ra.co/dj/carlokalu"
   ],
-  "spChk": "2026-11-27",
-  "noImg": "2026-11-27"
+  "spChk": "2026-12-10",
+  "noImg": "2026-12-10"
  },
  "Themba": {
   "img": "https://static.ra.co/images/profiles/square/themba.jpg?dateUpdated=1757583689000",
@@ -50646,10 +50702,13 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Tonks": {
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
-  "infoChk": "2026-11-15",
-  "spChk": "2026-11-15"
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "infoChk": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "House"
+  ]
  },
  "wldfee": {
   "noImg": "2026-11-15",
@@ -55241,7 +55300,10 @@ const AR={
   "spChk": "2026-11-20",
   "src": [
    "https://forbiddenfrequency.at/djs"
-  ]
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/dj_buegelbrett"
+  }
  },
  "HALO": {
   "from": {
@@ -55266,6 +55328,9 @@ const AR={
   "spChk": "2026-11-20",
   "src": [
    "https://forbiddenfrequency.at/djs"
+  ],
+  "alias": [
+   "Florian Liss"
   ]
  },
  "M4X0": {
@@ -57307,12 +57372,34 @@ const AR={
  },
  "Kreta": {
   "genres": [
-   "Psytrance"
+   "Techno"
   ],
-  "noImg": "2026-11-26",
+  "noImg": "2026-12-10",
   "noLinks": "2026-11-26",
-  "infoChk": "2026-11-26",
-  "spChk": "2026-11-26"
+  "infoChk": "2026-12-10",
+  "spChk": "2026-12-10",
+  "links": {
+   "ra": "https://ra.co/dj/kreta",
+   "sc": "https://soundcloud.com/kreta-techno"
+  },
+  "bio": {
+   "de": "KRETA ist Techno-DJ aus der Wiener Szene, mit Auftritten u. a. bei CONNÆKT im Werk, Techno am Wasser im Usus am Wasser und ART ATTECH im FLUCC.",
+   "en": "KRETA is a techno DJ from the Vienna scene, with appearances at CONNÆKT at Das Werk, Techno am Wasser at Usus am Wasser and ART ATTECH at FLUCC, among others."
+  },
+  "sets": [
+   {
+    "t": "CONNÆKT @ das WERK – KRETA Closing DJ-Set (12.10.2024)",
+    "u": "https://soundcloud.com/kreta-techno/connaekt-das-werk-oct-12-2024-kreta-closing-dj-set"
+   },
+   {
+    "t": "KRETA – Hypertechno Mix 165 BPM",
+    "u": "https://soundcloud.com/kreta-techno/gesindel-der-nacht-dj-contest"
+   }
+  ],
+  "src": [
+   "https://ra.co/dj/kreta"
+  ],
+  "setsChecked": "2026-12-10"
  },
  "Illicit": {
   "genres": [
@@ -59196,7 +59283,8 @@ const AR={
    "https://thebeatbali.com/the-heart-beat/friday-qa-with-a-bali-resident-gibs/",
    "https://mixmag.asia/read/jakarta-house-cartel-presents-dunia-with-gibs-events",
    "https://zyklopaudio.bandcamp.com/"
-  ]
+  ],
+  "noLinks": "2026-12-10"
  },
  "Jesus&Genius": {
   "alias": [
@@ -59223,6 +59311,543 @@ const AR={
    "https://zyklopaudio.bandcamp.com/album/kormos-and-jesus-genius-uber-ep-zyklop001",
    "https://yoyaku.io/release/kormos-jesus-genius-uber-zyklop001/"
   ]
+ },
+ "909 Racing Team": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "House"
+  ]
+ },
+ "Leonardo": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "House"
+  ]
+ },
+ "DJ Tabascoschnupfer69": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "XOXO CARO": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Flip": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Ameur": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "House"
+  ]
+ },
+ "Kon": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Marco Monaco": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "MARRE": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Buzz": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "Drum & Bass"
+  ]
+ },
+ "2FOUR2FIVE": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "Drum & Bass"
+  ]
+ },
+ "unkn_wn": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "Hard Techno"
+  ],
+  "src": [
+   "https://loop.co.at/event/tiefklang-sound-system-rebrand-reveal_2_1_26/"
+  ]
+ },
+ "DJ Atomik": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "Hands Up",
+   "Eurodance"
+  ]
+ },
+ "DJ Selecta": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "Hands Up",
+   "Eurodance"
+  ]
+ },
+ "DJ Sorbas": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "Hands Up",
+   "Eurodance"
+  ]
+ },
+ "DJ Odizz": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "Hands Up",
+   "Eurodance"
+  ]
+ },
+ "DJ Lil Dirty": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "Hands Up",
+   "Eurodance"
+  ]
+ },
+ "DJ Jürgen": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "genres": [
+   "Hands Up",
+   "Eurodance"
+  ]
+ },
+ "James (6)": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "src": [
+   "https://www.wuk.at/programm/saegezahn-festival-2026/"
+  ],
+  "from": {
+   "de": "Brüssel, Belgien",
+   "en": "Brussels, Belgium"
+  }
+ },
+ "Fuchs": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "src": [
+   "https://www.wuk.at/programm/saegezahn-festival-2026/"
+  ],
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  }
+ },
+ "Just Маяк": {
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10",
+  "src": [
+   "https://www.wuk.at/programm/saegezahn-festival-2026/"
+  ],
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  }
+ },
+ "PR0N0IA": {
+  "alias": [
+   "PRØNØIA"
+  ],
+  "coll": [
+   "Forbidden Frequency"
+  ],
+  "img": "https://forbiddenfrequency.at/_astro/PRONOIA.BSAig4Fs_Zi8Unz.webp",
+  "links": {
+   "ig": "https://www.instagram.com/vinc_cypher/"
+  },
+  "genres": [
+   "Techno",
+   "Trance",
+   "Bounce",
+   "House"
+  ],
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "bio": {
+   "de": "PRØNØIA gehört zum Wiener Kollektiv Forbidden Frequency und spielt Groove Techno, Trance, Bounce und House – flexibel, mit Überraschungen und „kontrolliertem Chaos“ auf dem Dancefloor.",
+   "en": "PRØNØIA is part of the Vienna collective Forbidden Frequency and plays groove techno, trance, bounce and house – flexible, full of surprises and 'controlled chaos' on the dancefloor."
+  },
+  "src": [
+   "https://forbiddenfrequency.at/djs/"
+  ],
+  "infoChk": "2026-12-10",
+  "noLinks": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Ka Baird": {
+  "from": {
+   "de": "New York, USA",
+   "en": "New York, USA"
+  },
+  "genres": [
+   "Experimental",
+   "Noise"
+  ],
+  "labels": [
+   "RVNG Intl.",
+   "Drag City"
+  ],
+  "img": "https://f4.bcbits.com/img/0048909545_23.jpg",
+  "links": {
+   "bc": "https://kabaird.bandcamp.com",
+   "sp": "https://open.spotify.com/artist/5IzFojkr5NLxvRExo2OnG6"
+  },
+  "bio": {
+   "de": "Ka Baird ist Musiker:in, Performer:in und Komponist:in aus New York, bekannt für radikale Solo-Performances mit erweiterten Stimm- und Mikrofontechniken, Elektronik und Flöte. Früher Teil von Spires That In The Sunset Rise (Chicago); Alben u. a. „Sapropelic Pycnic“ (Drag City) und „Bearings: Soundtracks for the Bardos“ (RVNG Intl.).",
+   "en": "Ka Baird is a New York-based musician, performer and composer known for radical solo performances using extended voice and microphone techniques, electronics and flute. Formerly of Spires That In The Sunset Rise (Chicago); albums include 'Sapropelic Pycnic' (Drag City) and 'Bearings: Soundtracks for the Bardos' (RVNG Intl.)."
+  },
+  "src": [
+   "https://kabaird.bandcamp.com/",
+   "https://igetrvng.com/artists/ka-baird/",
+   "https://www.wuk.at/programm/saegezahn-festival-2026/"
+  ],
+  "infoChk": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Aho Ssan": {
+  "real": "Niamké Désiré",
+  "from": {
+   "de": "Paris, Frankreich",
+   "en": "Paris, France"
+  },
+  "genres": [
+   "Experimental",
+   "Electronica"
+  ],
+  "labels": [
+   "Subtext",
+   "Ici, d'ailleurs"
+  ],
+  "img": "https://musikprotokoll.orf.at/sites/default/files/styles/projektfoto_full/public/2022-08/aho-ssan-001.jpg?itok=NKjCbMho",
+  "links": {
+   "ra": "https://ra.co/dj/ahossan",
+   "bc": "https://ahossan.bandcamp.com",
+   "sp": "https://open.spotify.com/artist/6DP0aNDMupNmkyK4drCrvC"
+  },
+  "bio": {
+   "de": "Aho Ssan ist das Projekt des Pariser Komponisten und Sounddesigners Niamké Désiré. Sein Debüt „Simulacrum“ (Subtext, 2020) verarbeitet Baudrillards Theorien; es folgten „Ego Death“ mit Resina und 2026 „The Sun Turned Black“ (Subtext/Ici, d'ailleurs).",
+   "en": "Aho Ssan is the project of Paris-based composer and sound designer Niamké Désiré. His debut 'Simulacrum' (Subtext, 2020) draws on Baudrillard's theories; it was followed by 'Ego Death' with Resina and, in 2026, 'The Sun Turned Black' (Subtext/Ici, d'ailleurs)."
+  },
+  "albums": [
+   "Simulacrum",
+   "Ego Death",
+   "The Sun Turned Black"
+  ],
+  "src": [
+   "https://ra.co/dj/ahossan",
+   "https://musikprotokoll.orf.at/en/bio/aho-ssan",
+   "https://ahossan.bandcamp.com/",
+   "https://www.wuk.at/programm/saegezahn-festival-2026/"
+  ],
+  "infoChk": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Kay Barton": {
+  "alias": [
+   "Kay Piranha"
+  ],
+  "genres": [
+   "Techno"
+  ],
+  "labels": [
+   "Emerald & Doreen",
+   "Ballroom Records"
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/kaybarton",
+   "sc": "https://soundcloud.com/kay-piranha",
+   "sp": "https://open.spotify.com/artist/3jt0RefsVPRvILc4C36pLj"
+  },
+  "bio": {
+   "de": "Kay Barton ist Techno-DJ und Produzent mit Releases auf Emerald & Doreen und Ballroom Records (Remixe u. a. von Dr. Motte und Mijk van Dijk). Er spielte u. a. bei CONNÆKT. x Saytek im Wiener FLUCC und bei der Rave-The-Planet-Afterparty in Berlin (2025).",
+   "en": "Kay Barton is a techno DJ and producer with releases on Emerald & Doreen and Ballroom Records (remixed by Dr. Motte and Mijk van Dijk, among others). He played CONNÆKT. x Saytek at Vienna's FLUCC and a Rave The Planet afterparty in Berlin (2025)."
+  },
+  "sets": [
+   {
+    "t": "Rave The Planet – 3IS The Bootcamp Goa x TRENDWÆNDE Afterparty @ JK Club Berlin (12.07.2025)",
+    "u": "https://soundcloud.com/kay-piranha/rave-the-planet-3is-the-bootcamp-goa-x-trendwaende-float-afterparty-12072025"
+   },
+   {
+    "t": "CONNÆKT. x Saytek Live @ FLUCC (18.06.2025)",
+    "u": "https://soundcloud.com/kay-piranha/connaekt-x-saytek-live-flucc-18062025"
+   }
+  ],
+  "src": [
+   "https://ra.co/dj/kaybarton"
+  ],
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "setsChecked": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Document One": {
+  "genres": [
+   "Drum & Bass"
+  ],
+  "labels": [
+   "Shogun Audio",
+   "Technique Recordings",
+   "Never Say Die"
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/documentone",
+   "sc": "https://soundcloud.com/documentone",
+   "sp": "https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu"
+  },
+  "bio": {
+   "de": "Document One ist ein Drum-&-Bass-Act mit Releases auf Shogun Audio, Technique Recordings und Never Say Die (u. a. „1964“ und die „Reloaded“-EP). Mixe u. a. für BBC Radio 1 (Friction, DNB60) und Sets beim Liquicity Festival.",
+   "en": "Document One is a drum & bass act with releases on Shogun Audio, Technique Recordings and Never Say Die (including '1964' and the 'Reloaded' EP). Mixes for BBC Radio 1 (Friction, DNB60) and sets at Liquicity Festival, among others."
+  },
+  "sets": [
+   {
+    "t": "Document One – DJ Set @ Liquicity Festival 2023",
+    "u": "https://soundcloud.com/liquicityevents/document-one-dj-set-from-liquicity-festival-2023"
+   },
+   {
+    "t": "Document One – BBC Radio 1 Guest Mix (Friction)",
+    "u": "https://soundcloud.com/documentone/bbc-radio-1-guest-mix-friction-show"
+   }
+  ],
+  "src": [
+   "https://ra.co/dj/documentone",
+   "https://flex.at/event/the-hive-special/"
+  ],
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "setsChecked": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Tantrum Desire": {
+  "from": {
+   "de": "Großbritannien",
+   "en": "United Kingdom"
+  },
+  "genres": [
+   "Drum & Bass"
+  ],
+  "labels": [
+   "Technique Recordings"
+  ],
+  "albums": [
+   "Diversified"
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/tantrumdesire",
+   "sc": "https://soundcloud.com/tantrumdesire",
+   "sp": "https://open.spotify.com/artist/7HBMCyflAmijk08T1si9wS"
+  },
+  "bio": {
+   "de": "Tantrum Desire ist ein britischer Drum-&-Bass-Act, bekannt durch Releases auf Technique Recordings wie „What Is Your Desire“, „Unleashed“ und das Album „Diversified“ sowie Remixe für Drumsound & Bassline Smith und The M Machine.",
+   "en": "Tantrum Desire is a UK drum & bass act known for releases on Technique Recordings such as 'What Is Your Desire', 'Unleashed' and the album 'Diversified', plus remixes for Drumsound & Bassline Smith and The M Machine."
+  },
+  "sets": [
+   {
+    "t": "Tantrum Desire – Guest Mix BBC Radio 1 (Rene LaVice)",
+    "u": "https://soundcloud.com/tantrumdesire/tantrum-desire-guest-mix-rene-lavice-on-radio-1"
+   },
+   {
+    "t": "Tantrum Desire – Minirig Mixtape",
+    "u": "https://soundcloud.com/minirigs/tantrum-desire-minirig-mixtape"
+   }
+  ],
+  "src": [
+   "https://ra.co/dj/tantrumdesire",
+   "https://flex.at/event/the-hive-special/"
+  ],
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "setsChecked": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Ekko & Sidetrack": {
+  "from": {
+   "de": "Australien",
+   "en": "Australia"
+  },
+  "genres": [
+   "Drum & Bass"
+  ],
+  "albums": [
+   "Nostalgic For Reality"
+  ],
+  "links": {
+   "sp": "https://open.spotify.com/artist/7IVvHpo698q6w0VadlUxCL"
+  },
+  "bio": {
+   "de": "Ekko & Sidetrack sind ein australisches Drum-&-Bass-Duo; veröffentlicht haben sie u. a. das Album „Nostalgic For Reality“ und Singles wie „Keep The Energy“ und „The Light“ (mit Ruth Royall).",
+   "en": "Ekko & Sidetrack are an Australian drum & bass duo; releases include the album 'Nostalgic For Reality' and singles such as 'Keep The Energy' and 'The Light' (with Ruth Royall)."
+  },
+  "src": [
+   "https://flex.at/event/the-hive-special/"
+  ],
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "EmZee": {
+  "from": {
+   "de": "Tschechien",
+   "en": "Czech Republic"
+  },
+  "genres": [
+   "Drum & Bass",
+   "Neurofunk"
+  ],
+  "labels": [
+   "Raving Panda Records",
+   "DnB Doctor"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/emzeednb"
+  },
+  "bio": {
+   "de": "EmZee ist ein preisgekrönter tschechischer Drum-&-Bass-DJ und Produzent, bekannt für DnB-Bootlegs von Metal- und Rock-Hymnen sowie für Neurofunk; Releases u. a. auf Raving Panda Records und DnB Doctor.",
+   "en": "EmZee is an award-winning Czech drum & bass DJ and producer known for DnB bootlegs of metal and rock anthems as well as neurofunk; releases on Raving Panda Records and DnB Doctor, among others."
+  },
+  "src": [
+   "https://flex.at/event/high-voltage-fairies-in-the-pit-2/"
+  ],
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "setsChecked": "2026-12-10"
+ },
+ "Aquagen": {
+  "genres": [
+   "Hands Up",
+   "Trance"
+  ],
+  "links": {
+   "sp": "https://open.spotify.com/artist/7ulta4AVH43iWAIh2rhWve"
+  },
+  "bio": {
+   "de": "Aquagen ist ein Dance-Act, bekannt durch Hands-Up- und Trance-Hits wie „Hard to Say I'm Sorry“, „Ihr seid so leise!“ und „The Summer Is Calling“; Kollaborationen u. a. mit Fragma und den Warp Brothers.",
+   "en": "Aquagen is a dance act known for hands up and trance hits such as 'Hard to Say I'm Sorry', 'Ihr seid so leise!' and 'The Summer Is Calling'; collaborations include Fragma and the Warp Brothers."
+  },
+  "src": [
+   "https://o-klub.at/events/nachtschicht-revival-6/"
+  ],
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "The Chemical Brothers": {
+  "real": "Tom Rowlands, Ed Simons",
+  "from": {
+   "de": "Großbritannien",
+   "en": "United Kingdom"
+  },
+  "genres": [
+   "Big Beat",
+   "Electronica"
+  ],
+  "albums": [
+   "Surrender",
+   "Brotherhood",
+   "For That Beautiful Feeling"
+  ],
+  "links": {
+   "web": "https://www.thechemicalbrothers.com",
+   "sp": "https://open.spotify.com/artist/1GhPHrq36VKCY3ucVaZCfo"
+  },
+  "bio": {
+   "de": "The Chemical Brothers sind das britische Elektronik-Duo Tom Rowlands und Ed Simons, Pioniere des Big Beat. Bekannt u. a. durch die Alben „Surrender“ und „For That Beautiful Feeling“ sowie die Best-of „Brotherhood“ und aufwendige Live-Shows.",
+   "en": "The Chemical Brothers are the British electronic duo Tom Rowlands and Ed Simons, pioneers of big beat. Known for albums such as 'Surrender' and 'For That Beautiful Feeling', the best-of 'Brotherhood' and spectacular live shows."
+  },
+  "src": [
+   "https://www.thechemicalbrothers.com/"
+  ],
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "spChk": "2026-12-10"
+ },
+ "Kruder & Dorfmeister": {
+  "real": "Peter Kruder, Richard Dorfmeister",
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Downtempo",
+   "Trip-Hop"
+  ],
+  "albums": [
+   "1995"
+  ],
+  "eps": [
+   "G-Stoned"
+  ],
+  "links": {
+   "sp": "https://open.spotify.com/artist/39ywlwtGw8RTGobakgb11L"
+  },
+  "bio": {
+   "de": "Kruder & Dorfmeister sind das Wiener Downtempo-Duo Peter Kruder und Richard Dorfmeister, bekannt durch die „G-Stoned“-EP und ihren „DJ-Kicks“-Mix (2026 remastert); das Album „1995“ erschien erst Jahrzehnte nach seiner Entstehung.",
+   "en": "Kruder & Dorfmeister are the Vienna downtempo duo Peter Kruder and Richard Dorfmeister, known for the 'G-Stoned' EP and their 'DJ-Kicks' mix (remastered in 2026); the album '1995' was released decades after it was made."
+  },
+  "infoChk": "2026-12-10",
+  "noImg": "2026-12-10",
+  "spChk": "2026-12-10"
  }
 };
 

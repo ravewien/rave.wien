@@ -1522,5 +1522,74 @@ window.PRUEF=[
    "https://flucc.at/events/PdsXhs-auslander-haus/"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-am-n-links-sp",
+  "ts": "2026-12-10",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Amøn – Spotify-Profil?",
+  "text": "Spotify-Treffer „Amøn“ bei Suche nach Trance/Techno; Name passt, aber keine Release-Übereinstimmung mit SoundCloud (amontechno) belegt.",
+  "links": [
+   "https://open.spotify.com/artist/6L4bvwL1S4ueIliPsdD82L",
+   "https://soundcloud.com/amontechno"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Amøn",
+   "title": "Amøn",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/6L4bvwL1S4ueIliPsdD82L"
+   }
+  }
+ },
+ {
+  "id": "spotify-art-emzee-links-sp",
+  "ts": "2026-12-10",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "EmZee – Spotify-Profil?",
+  "text": "Spotify-Artist „EmZee“ erscheint unter Drum-&-Bass-Treffern; Zuordnung zum tschechischen Metal-DnB-Producer nicht über Releasetitel belegt.",
+  "links": [
+   "https://open.spotify.com/artist/7yQQKk1hNVN6evAQ3rRoGT",
+   "https://soundcloud.com/emzeednb"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "EmZee",
+   "title": "EmZee",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/7yQQKk1hNVN6evAQ3rRoGT"
+   }
+  }
+ },
+ {
+  "id": "lineup-red-groove-system-19-12-prst-crew-statt-artist",
+  "ts": "2026-12-10",
+  "lauf": "profil-lauf",
+  "typ": "lineup",
+  "titel": "RED GROOVE SYSTEM (19.12. PRST) – Crew statt Artist?",
+  "text": "„RED GROOVE SYSTEM“ ist laut RA-Titeln das Red-Groove-Soundsystem, also die Crew des Veranstalters Red Groove Social Club – nach der Rollen-Regel kein eigener Artist. Bitte Lineup prüfen (ggf. Floor – Red Groove Social Club).",
+  "links": [
+   "https://ra.co/events/2116396",
+   "https://ra.co/events/2599573"
+  ],
+  "karten": []
+ },
+ {
+  "id": "lineup-klang-with-909-racing-team-11-12-prst-lineup",
+  "ts": "2026-12-10",
+  "lauf": "profil-lauf",
+  "typ": "lineup",
+  "titel": "Klang with 909 Racing Team (11.12. PRST) – Lineup",
+  "text": "Techno Airlines nennt als Lineup Mike Momburg und Domenik Deckert; „909 Racing Team“ ist vermutlich deren Projektname, ein eigenes Artist-Profil wurde nicht gefunden.",
+  "links": [
+   "https://www.technoairlines.com/event/klang-with-909-racing-team-prst-2026-12-10"
+  ],
+  "karten": []
  }
 ];
