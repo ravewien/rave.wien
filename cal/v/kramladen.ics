@@ -91,6 +91,22 @@ DESCRIPTION:Roton\, Techflex\, Hetum\nVeranstalter: technolog\nEintritt f
 URL:https://rave.wien/e/2026-12-18-technolog-special-with-techflex
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-25-forbidden-frequency-kramladen@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T233000
+DTEND;TZID=Europe/Vienna:20261226T060000
+SUMMARY:Forbidden Frequency @ Kramladen
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Flip\, MARRE\, ARX\, PR0N0IA\nVeranstalter: Forbidden Frequen
+ cy\n\nAm Christtag kehrt das junge Wiener DJ-Kollektiv Forbidden Frequen
+ cy in den Kramladen zurück – eine Nacht mit treibendem Techno und eup
+ horischem Trance statt Weihnachtsklassikern. Gast ist MARRE aus Berlin/P
+ otsdam\, dazu spielen Flip\, ARX und PR0N0IA aus der Crew.\n\nhttps://ra
+ ve.wien/e/2026-12-25-forbidden-frequency-kramladen
+URL:https://rave.wien/e/2026-12-25-forbidden-frequency-kramladen
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-06-progressive-madness@rave.wien
 DTSTAMP:20270206T000000Z
 DTSTART;TZID=Europe/Vienna:20270206T235900

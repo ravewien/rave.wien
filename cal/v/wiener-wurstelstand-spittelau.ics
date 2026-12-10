@@ -29,17 +29,19 @@ BEGIN:VEVENT
 UID:2026-12-11-forbidden-frequency-am-wurstelstand@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T180000
-DTEND;TZID=Europe/Vienna:20261211T230000
+DTEND;TZID=Europe/Vienna:20261212T000000
 SUMMARY:Forbidden Frequency am Würstelstand
 LOCATION:Wiener Würstelstand Spittelau\, U-Bahn-Station Spittelau\, 1090
   Wien
-DESCRIPTION:Veranstalter: Forbidden Frequency\n\nDas junge Wiener DJ-Koll
- ektiv Forbidden Frequency\, das Nachwuchs-DJs fördert und sonst Partys 
- mit Techno\, Trance\, House und Drum & Bass u. a. in Club Lucia\, Loop u
- nd Kramladen veranstaltet\, übernimmt die „Auflegerei“ am Wiener W
- ürstelstand bei der U4-Station Spittelau. Beginn 18:00\; welche Crew-DJ
- s spielen\, sowie Preis und Ende sind nicht angegeben.\n\nhttps://rave.w
- ien/e/2026-12-11-forbidden-frequency-am-wurstelstand
+DESCRIPTION:DJ Bügelbrett\, DJ Tabascoschnupfer69\, WO.IZZY\, Florian Li
+ ss\, GOLDI\, XOXO CARO\, Flip\nVeranstalter: Forbidden Frequency\n\n„B
+ ounce & Punsch“: Das junge Wiener DJ-Kollektiv Forbidden Frequency\, d
+ as Nachwuchs-DJs fördert\, macht den Wiener Würstelstand bei der U4-St
+ ation Spittelau zum Dancefloor – zwischen Käsekrainern und Punsch\, m
+ it treibenden Beats von 18 bis 24 Uhr. Es spielen im Stundentakt DJ Büg
+ elbrett\, DJ Tabascoschnupfer69\, WO.IZZY\, Florian Liss b2b GOLDI\, XOX
+ O CARO und Flip.\n\nhttps://rave.wien/e/2026-12-11-forbidden-frequency-a
+ m-wurstelstand
 URL:https://rave.wien/e/2026-12-11-forbidden-frequency-am-wurstelstand
 END:VEVENT
 BEGIN:VEVENT
