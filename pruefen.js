@@ -1510,5 +1510,17 @@ window.PRUEF=[
    "https://ra.co/events/2602072"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-flucc-19-12-auslander-haus-beginn-22-00-oder-22-30",
+  "ts": "2026-12-10",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "FLUCC 19.12.: Ausländer Haus Beginn 22:00 oder 22:30?",
+  "text": "Die FLUCC-Seite nennt oben 22:30, der Beschreibungstext „10 PM–5 AM“. Eingetragen ist 22:00.",
+  "links": [
+   "https://flucc.at/events/PdsXhs-auslander-haus/"
+  ],
+  "karten": []
  }
 ];
