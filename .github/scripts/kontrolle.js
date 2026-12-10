@@ -121,8 +121,10 @@ if (FIX && heuteListen.length < 3) {
       fs.writeFileSync(path.join(LI, id + ".txt"), `# Sonderlauf Events – Liste ${id} (${L.length}) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen\n` + L.join("\n") + "\n");
       neuL.push(id);
     }
-    if (neuL.length && commitPush(".github/agent/listen", `Statistik-Kontrolle: Listen ${neuL.join(", ")}`)) {
-      neuL.forEach(id => aktion.push([T.sonder, `Events, Liste ${id} – Lücken aus der Statistik-Kontrolle (Genres, Preis, Lineup, Flyer, Ticketlink). Danach Artifact-Spiegel wie in der Anweisung.`]));
+    // Statt fire_trigger (blockiert): Listen vorne in die Warteschlange des Lücken-Laufs stellen
+    { const QF = path.join(R, ".github/agent/nacht-queue.txt"); const q = fs.readFileSync(QF, "utf8").split("\n"); const kopf = q.filter(l => l.startsWith("#")), rest = q.filter(l => l.trim() && !l.startsWith("#"));
+      fs.writeFileSync(QF, [...kopf, ...neuL.map(id => `Events, Liste ${id}`), ...rest].join("\n") + "\n"); }
+    if (neuL.length && commitPush(".github/agent/listen .github/agent/nacht-queue.txt", `Statistik-Kontrolle: Listen ${neuL.join(", ")} in die Warteschlange`)) {
       K.sonderlaeufe[HEUTE] = [...heuteListen, ...neuL]; behoben.push(`Lücken-Sonderläufe ${neuL.join("/")} für ${Math.min(offen.length, neuL.length * 25)} Events gestartet`);
     }
   }

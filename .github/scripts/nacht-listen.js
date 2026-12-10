@@ -20,8 +20,12 @@ const schreibe = (p, kopf, zeilen, max) => { for (let i = 0; i < zeilen.length &
 const fold = s => String(s).toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, ""), CIF = new Set(Object.keys(c.CI).map(fold));
 const art = new Map();
 for (const e of up) for (const f of e.floors || []) for (const a0 of f.a || []) for (const a of String(a0).split("|").pop().split(/\s+(?:b2b|x|×|vs\.?)\s+/i)) { const n = a.trim(); if (!n || nonArt.test(n)) continue; if (CIF.has(fold(n)) && !(c.AR[n] || {}).act) continue; if (!art.has(n)) art.set(n, []); art.get(n).push(e); }
+// Wichtigkeit (vom Betreiber am 10.12.2026 festgelegt): Headliner, Vielspieler und Artists der nächsten Tage zuerst
+const pastN = {}; try { const p = {}; vm.runInNewContext(fs.readFileSync(path.join(R, "past.js"), "utf8").replace(/^(const|let) /gm, "var ") + ";this.PAST=PAST", p); for (const r of p.PAST) for (const a of r[4] || []) pastN[a] = (pastN[a] || 0) + 1; } catch (_) {}
+const score = (n, evs) => { const tage0 = Math.max(0, -tage(evs[0].d)); return evs.filter(e => (e.head || []).includes(n)).length * 30 + evs.length * 8 + Math.min(pastN[n] || 0, 20) * 2 + (tage0 <= 3 ? 40 : tage0 <= 7 ? 25 : tage0 <= 14 ? 12 : 0); };
+const artS = [...art].sort((x, y) => score(y[0], y[1]) - score(x[0], x[1]));
 const B = [], S = [];
-for (const [n, evs] of art) {
+for (const [n, evs] of artS) {
   const a = c.AR[n]; const ctxt = evs.slice(0, 2).map(ctx).join(" | ");
   if (!a) { B.push(`${n}\tneu\t\t\t\t${ctxt}`); continue; }
   if (a.man) continue;
@@ -41,7 +45,7 @@ schreibe("s", "# Sondersuchlauf Sets+Spotify – Liste {id} ({n}). Format: Name<
 // Veranstalter
 const col = new Map(); for (const e of up) for (const x of e.coll || []) { if (!col.has(x)) col.set(x, []); col.get(x).push(e); }
 const C = [];
-for (const [n, evs] of col) { const i = c.CI[n]; const ctxt = evs.slice(0, 2).map(e => `${e.d} ${e.venue} – ${e.title}`).join(" | ");
+for (const [n, evs] of [...col].sort((x, y) => y[1].length - x[1].length || x[1][0].d.localeCompare(y[1][0].d))) { const i = c.CI[n]; const ctxt = evs.slice(0, 2).map(e => `${e.d} ${e.venue} – ${e.title}`).join(" | ");
   if (!i) { C.push(`${n}\tneu\t\t\t${ctxt}`); continue; } if (i.man && i.logo && i.web) continue;
   const f = []; if (!(i.de || i.txt)) f.push("text"); if (!i.web && !i.ig && !i.sc && !(i.links && Object.keys(i.links).length)) f.push("links"); if (!i.ig && !(i.links || {}).ig) f.push("ig"); if (!i.logo && tage(i.noLogo) >= sperre) f.push("logo");
   if (f.length && tage(i.infoChk) >= sperre) C.push(`${n}\t${f.join(",")}\t${i.infoChk || ""}\t${[i.web && "web: " + i.web, i.ig && "ig: " + i.ig, i.sc && "sc: " + i.sc, i.lt && "lt: " + i.lt].filter(Boolean).join(" · ")}\t${ctxt}`); }

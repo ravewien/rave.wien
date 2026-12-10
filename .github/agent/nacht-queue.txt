@@ -1,1 +1,3 @@
-# Nacht-Schub 26./27.11.2026 – Warteschlange. Jeder Lauf nimmt die oberste Zeile (und löscht sie per Commit), dann arbeitet er sie ab.
+# Warteschlange des Lücken-Laufs (früher Nacht-Schub). Jeder Lauf nimmt die oberste Zeile (und löscht sie per Commit), dann arbeitet er sie ab.
+# Formate: „Events, Liste eNN“ · „Veranstalter, Liste cNN“ · „Profile 2, Liste bNN“ · „Sets+Spotify, Liste sNN“ · „Locations, Liste oNN“.
+# Ist sie leer, füllt der Lücken-Lauf sie selbst nach Priorität: Events → Veranstalter → Artists (nach Wichtigkeit) → Locations.
