@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:909 Racing Team · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-11-klang-with-909-racing-team@rave.wien
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Vienna:20261211T230000
+DTEND;TZID=Europe/Vienna:20261212T050000
+SUMMARY:Klang with 909 Racing Team
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:909 Racing Team\nZwoKollektiv: Leonardo\, PartyPauli\nVeranst
+ alter: ZwoKollektiv\n\nAchtung\, neues Datum: „Klang“ findet am Frei
+ tag\, 11.12. statt – nicht wie zuerst auf Resident Advisor angegeben a
+ m 10.12. Im Club Praterstraße spielt das 909 Racing Team aus Köln\, da
+ s Duo aus Mike Momburg und Domenik Deckert\, mit einer treibenden Mischu
+ ng aus hartem und progressivem House für die Peak-Time. Dazu kommt das 
+ ZwoKollektiv mit Leonardo b2b PartyPauli. Beginn 23 Uhr\; Preis und Ende
+  sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-11-klan
+ g-with-909-racing-team
+URL:https://rave.wien/e/2026-12-11-klang-with-909-racing-team
+END:VEVENT
+END:VCALENDAR
