@@ -11,7 +11,9 @@ function text(html, base) {
   const ld = [...html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1].trim()).filter(Boolean);
   const nd = (html.match(/<script[^>]+id=["']__NEXT_DATA__["'][^>]*>([\s\S]*?)<\/script>/i) || [])[1];
   let b = html.replace(/<(script|style|noscript|svg|template|iframe)[\s\S]*?<\/\1>/gi, " ").replace(/<!--[\s\S]*?-->/g, " ");
-  b = b.replace(/<img[^>]*>/gi, m => { const s = (m.match(/\s(?:data-src|src)=["']([^"']+)["']/i) || [])[1]; const a = (m.match(/\salt=["']([^"']*)["']/i) || [])[1]; return s ? ` [Bild${a ? ": " + ent(a) : ""} ${abs(s, base)}] ` : " "; });
+  b = b.replace(/<img[^>]*>/gi, m => { const at = n => (m.match(new RegExp("\\s" + n + "=[\"']([^\"']+)[\"']", "i")) || [])[1]; const last = v => v && v.split(",").map(x => x.trim().split(/\s+/)[0]).filter(Boolean).pop();
+    // Lazy-Loading (z. B. Techno Airlines): echte Adresse steht in data-src/data-lazy-src/srcset, src ist nur ein Platzhalter (data:…)
+    const s = [at("data-src"), at("data-lazy-src"), at("data-original"), last(at("data-srcset")), last(at("data-lazy-srcset")), last(at("srcset")), at("src")].find(x => x && !/^data:/i.test(x)) || at("src"); const a = (m.match(/\salt=["']([^"']*)["']/i) || [])[1]; return s ? ` [Bild${a ? ": " + ent(a) : ""} ${abs(s, base)}] ` : " "; });
   b = b.replace(/<a\s[^>]*href=["']([^"'#][^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi, (_, h, x) => { const tx = x.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim(); const u = abs(h, base); return tx ? ` ${tx} \u0001${u}\u0002 ` : ` \u0001${u}\u0002 `; });
   b = b.replace(/<(br|\/p|\/div|\/li|\/h\d|\/tr|\/section|\/article|\/header|\/footer|li|h\d|tr)[^>]*>/gi, "\n").replace(/<(td|th)[^>]*>/gi, " | ").replace(/<[^>]+>/g, " ");
   b = ent(b).split("\n").map(l => l.replace(/[ \t]+/g, " ").trim()).filter(Boolean).join("\n");
