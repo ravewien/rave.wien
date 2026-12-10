@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-09-303-presents-let-it-roll-winter-warm-up-2027@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T220000
+DTEND;TZID=Europe/Vienna:20270110T030000
+SUMMARY:303 presents LET IT ROLL WINTER WARM UP 2027
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Veranstalter: 303\, Let It Roll\n\nDie Wiener Drum-&-Bass-Rei
+ he 303 holt das Winter Warm Up des tschechischen Let It Roll Festivals i
+ ns Flex. Lineup laut Flyer\, auf der Website noch nicht genannt. Einlass
+  ab 22 Uhr.\n\nhttps://rave.wien/e/2027-01-09-303-presents-let-it-roll-w
+ inter-warm-up-2027
+URL:https://rave.wien/e/2027-01-09-303-presents-let-it-roll-winter-warm-u
+ p-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-04-let-it-roll-on-tour-vienna@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T220000

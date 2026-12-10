@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Buzz · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-the-hive-new-year-s-special-2027@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:THE HIVE New Year's Special 2027
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Document One\, Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H\,
+  2FOUR2FIVE\nVeranstalter: The Hive\nEintritt: 12–18 € VVK (Early Bi
+ rd 12 €\, Phase 1 15 €\, Phase 2 18 €) / AK 20 €\n\nDie Drum-&-B
+ ass-Reihe THE HIVE feiert Silvester im Flex. Headliner ist das britische
+  Duo Document One\, dazu Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H un
+ d 2FOUR2FIVE. Einlass ab 23 Uhr.\n\nhttps://rave.wien/e/2026-12-31-the-h
+ ive-new-year-s-special-2027
+URL:https://rave.wien/e/2026-12-31-the-hive-new-year-s-special-2027
+END:VEVENT
+END:VCALENDAR

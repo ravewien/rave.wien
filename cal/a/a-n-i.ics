@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2025-05-09-zuckerwatt-w-a-n-i-x-void-x-donau-rave@rave.wien
+DTSTAMP:20250509T000000Z
+DTSTART;VALUE=DATE:20250509
+DTEND;VALUE=DATE:20250510
+SUMMARY:ZUCKERWATT w/ A.N.I. x VOID x DONAU RAVE
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:A.n.i\, VOID\nVeranstalter: Zuckerwatt\n\nhttps://rave.wien/e
+ /2025-05-09-zuckerwatt-w-a-n-i-x-void-x-donau-rave
+URL:https://rave.wien/e/2025-05-09-zuckerwatt-w-a-n-i-x-void-x-donau-rave
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-daytime-rav@rave.wien
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Vienna:20261208T140000
@@ -46,16 +57,5 @@ DESCRIPTION:DJ Dreckisch\, A.n.i\, Naij\, Oryma\, Serafin\, Sutter Cane\n
  -i-dj-dreckisch-daytime-rav
 URL:https://rave.wien/e/2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-
  daytime-rav
-END:VEVENT
-BEGIN:VEVENT
-UID:2025-05-09-zuckerwatt-w-a-n-i-x-void-x-donau-rave@rave.wien
-DTSTAMP:20250509T000000Z
-DTSTART;VALUE=DATE:20250509
-DTEND;VALUE=DATE:20250510
-SUMMARY:ZUCKERWATT w/ A.N.I. x VOID x DONAU RAVE
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:A.n.i\, VOID\nVeranstalter: Zuckerwatt\n\nhttps://rave.wien/e
- /2025-05-09-zuckerwatt-w-a-n-i-x-void-x-donau-rave
-URL:https://rave.wien/e/2025-05-09-zuckerwatt-w-a-n-i-x-void-x-donau-rave
 END:VEVENT
 END:VCALENDAR

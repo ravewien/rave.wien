@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:The Chemical Brothers · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-07-09-the-chemical-brothers-open-air@rave.wien
+DTSTAMP:20270709T000000Z
+DTSTART;TZID=Europe/Vienna:20270709T193000
+DTEND;TZID=Europe/Vienna:20270710T003000
+SUMMARY:The Chemical Brothers Open Air
+LOCATION:Metastadt\, Dr.-Otto-Neurath-Gasse 3\, 1220 Wien
+DESCRIPTION:The Chemical Brothers\n\nDie britischen Big-Beat-Pioniere The
+  Chemical Brothers spielen ihre Live-Show unter freiem Himmel auf dem ME
+ TAStadt-Gelände in Floridsdorf.\n\nhttps://rave.wien/e/2027-07-09-the-c
+ hemical-brothers-open-air
+URL:https://rave.wien/e/2027-07-09-the-chemical-brothers-open-air
+END:VEVENT
+END:VCALENDAR

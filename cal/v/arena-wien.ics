@@ -59,6 +59,18 @@ DESCRIPTION:Camo & Krooked\nEintritt: ab 49\,90 €\n\nOpen-Air-Konzert d
 URL:https://rave.wien/e/2027-06-11-camo-krooked
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-09-02-kruder-dorfmeister@rave.wien
+DTSTAMP:20270902T000000Z
+DTSTART;TZID=Europe/Vienna:20270902T200000
+DTEND;TZID=Europe/Vienna:20270903T010000
+SUMMARY:Kruder & Dorfmeister
+LOCATION:Arena Wien\, Baumgasse 80\, 1030 Wien
+DESCRIPTION:Kruder & Dorfmeister\n\nDas Wiener Downtempo-Duo Kruder & Dor
+ fmeister\, Wegbereiter des Vienna Sound der 1990er\, spielt in der Arena
+  Wien.\n\nhttps://rave.wien/e/2027-09-02-kruder-dorfmeister
+URL:https://rave.wien/e/2027-09-02-kruder-dorfmeister
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-24-elemnt-pres-kanine-reflections-arcando-basstrippe@rave.wien
 DTSTAMP:20261024T000000Z
 DTSTART;TZID=Europe/Vienna:20261024T220000

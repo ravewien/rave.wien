@@ -91,6 +91,18 @@ DESCRIPTION:Geostatic\nVeranstalter: Drumworks\n\nDie Wiener Drum-&-Bass-
 URL:https://rave.wien/e/2026-12-19-drumworks-presents-geostatic
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-16-black-signal@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:BLACK SIGNAL
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\n\nTechno-Nacht im Club Luc
+ ia mit MIKE MYSTIK\, Techflex und Reika_Dj.\n\nhttps://rave.wien/e/2027-
+ 01-16-black-signal
+URL:https://rave.wien/e/2027-01-16-black-signal
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
 DTSTAMP:20270123T000000Z
 DTSTART;TZID=Europe/Vienna:20270123T233000

@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-22-ungeniert-vol-6@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T210000
+DTEND;TZID=Europe/Vienna:20270123T020000
+SUMMARY:Ungeniert Vol. 6
+LOCATION:Libelle\, Tellgasse 25/1\, 1150 Wien
+DESCRIPTION:Veranstalter: Ungeniert\nEintritt: 29 €\n\nSechste Ausgabe 
+ der sexpositiven Nacht Ungeniert in der Libelle – mit Rückzugsorten u
+ nd dem K*nky Playroom\, einem Seitenraum für BDSM-Spiele. Teilnahme nac
+ h einmaliger Anmeldung mit Fragebogen. DJ-Lineup folgt.\n\nhttps://rave.
+ wien/e/2027-01-22-ungeniert-vol-6
+URL:https://rave.wien/e/2027-01-22-ungeniert-vol-6
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-07-sxxplicit-pop-up-club@rave.wien
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Vienna:20261107T180000

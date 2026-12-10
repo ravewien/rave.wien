@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DNBREAK · rave.wien
+X-WR-CALNAME:DNBreak · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,23 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-10-31-the-hive-x-collapse-face-off-halloween-special@rave.wien
-DTSTAMP:20261031T000000Z
-DTSTART;TZID=Europe/Vienna:20261031T230000
-DTEND;TZID=Europe/Vienna:20261101T040000
-SUMMARY:The Hive x Collapse – Face Off Halloween Special
+UID:2026-12-31-the-hive-new-year-s-special-2027@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:THE HIVE New Year's Special 2027
 LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
-DESCRIPTION:Magnetude\, PRDK\, CED\, DNBREAK\, Scapula\, Weazl\, Sinis\, 
- Lazaro\, Mayez\, Skeedz\, Rellux\, Distorted\nVeranstalter: The Hive\, C
- ollapse\nEintritt: 9–15 € (VVK)\n\nFace Off: The Hive und Collapse l
- aden zum Drum-&-Bass-Halloween-Special ins Flex\, bei dem alle Acts Face
- -to-Face (F2F) spielen. Headliner sind Magnetude aus Großbritannien F2F
-  PRDK aus Tschechien. Als Local Support treten CED F2F DNBREAK\, Scapula
-  F2F Weazl\, Sinis F2F Lazaro\, Mayez F2F Skeedz und Rellux F2F Distorte
- d an. Einlass 23 Uhr\; VVK Phase 1 9 €\, Phase 2 15 €\, Abendkasse n
- och offen. Ein Ende nennt der Club nicht.\n\nhttps://rave.wien/e/2026-10
- -31-the-hive-x-collapse-face-off-halloween-special
-URL:https://rave.wien/e/2026-10-31-the-hive-x-collapse-face-off-halloween
- -special
+DESCRIPTION:Document One\, Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H\,
+  2FOUR2FIVE\nVeranstalter: The Hive\nEintritt: 12–18 € VVK (Early Bi
+ rd 12 €\, Phase 1 15 €\, Phase 2 18 €) / AK 20 €\n\nDie Drum-&-B
+ ass-Reihe THE HIVE feiert Silvester im Flex. Headliner ist das britische
+  Duo Document One\, dazu Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H un
+ d 2FOUR2FIVE. Einlass ab 23 Uhr.\n\nhttps://rave.wien/e/2026-12-31-the-h
+ ive-new-year-s-special-2027
+URL:https://rave.wien/e/2026-12-31-the-hive-new-year-s-special-2027
 END:VEVENT
 END:VCALENDAR

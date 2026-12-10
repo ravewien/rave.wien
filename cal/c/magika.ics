@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-31-saturnalia-2027-magika-nye@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T180000
+DTEND;TZID=Europe/Vienna:20270101T130000
+SUMMARY:SATURNALIA 2027 – MAGIKA NYE
+LOCATION:Motorenwerk\, Altmannsdorfer Straße 144\, 1230 Wien
+DESCRIPTION:Veranstalter: Magika\n\nDas Kollektiv Magika feiert Silvester
+  unter dem Motto „Saturnalia – Welcome to Circtopia“ im Motorenwer
+ k in Liesing: 19 Stunden von 18 Uhr bis Neujahr 13 Uhr. Lineup noch nich
+ t bekannt.\n\nhttps://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
+URL:https://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-10-24-re-connect-boku-ubrm-semesteropening-x-magika@rave.wien
 DTSTAMP:20241024T000000Z
 DTSTART;VALUE=DATE:20241024

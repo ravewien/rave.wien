@@ -46,6 +46,18 @@ DESCRIPTION:Roton\, Techflex\, Hetum\nVeranstalter: technolog\nEintritt f
 URL:https://rave.wien/e/2026-12-18-technolog-special-with-techflex
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-16-black-signal@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:BLACK SIGNAL
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\n\nTechno-Nacht im Club Luc
+ ia mit MIKE MYSTIK\, Techflex und Reika_Dj.\n\nhttps://rave.wien/e/2027-
+ 01-16-black-signal
+URL:https://rave.wien/e/2027-01-16-black-signal
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-23-konzept-techno-experience@rave.wien
 DTSTAMP:20261023T000000Z
 DTSTART;TZID=Europe/Vienna:20261023T233000

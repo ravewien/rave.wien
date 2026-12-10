@@ -70,6 +70,22 @@ DESCRIPTION:Eintritt frei\n\nErste „Transmission“ des Jahres im O –
 URL:https://rave.wien/e/2027-01-01-2027-transmission
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-nachtschicht-revival-deluxe-edition@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T210000
+DTEND;TZID=Europe/Vienna:20270109T020000
+SUMMARY:Nachtschicht Revival – Deluxe Edition
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Aquagen\, DJ Atomik\, DJ Selecta\, DJ Sorbas\, DJ Odizz\, DJ 
+ Lil Dirty\, DJ Jürgen\nEintritt: 15 €\n\nRevival der Nachtschicht-Par
+ tys aus den 2000ern auf drei Floors im O der Klub: Das Hamburger Dance-P
+ rojekt Aquagen spielt live\, dazu die DJ-Helden von damals – DJ Atomik
+ \, DJ Selecta\, DJ Sorbas\, DJ Odizz\, DJ Lil Dirty und DJ Jürgen. Kult
+ -Outfits der 2000er erwünscht.\n\nhttps://rave.wien/e/2027-01-08-nachts
+ chicht-revival-deluxe-edition
+URL:https://rave.wien/e/2027-01-08-nachtschicht-revival-deluxe-edition
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-15-klangkarussell@rave.wien
 DTSTAMP:20270115T000000Z
 DTSTART;TZID=Europe/Vienna:20270115T230000

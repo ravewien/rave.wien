@@ -26,28 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-daytime-rav@rave.wien
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Vienna:20261208T140000
-DTEND;TZID=Europe/Vienna:20261208T230000
-SUMMARY:Verknallt x TUFF w/ A.N.I. & DJ Dreckisch – Daytime Rave
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:DJ Dreckisch\, A.n.i\, Naij\, Oryma\, Serafin\, Sutter Cane\n
- Veranstalter: Verknallt\, TUFF\nEintritt: VVK 29\,50 € (Phase 1)\n\nDa
- ytime Rave am Feiertag (Dienstag\, 8. Dezember) im Club Exil in Vösendo
- rf: Die Reihen Verknallt und TUFF – letztere nach eigener Beschreibung
-  „Viennas bounce hub“ – übernehmen gemeinsam das Exil („2 famil
- ies collide“)\, musikalisch geht es um Hard Techno und Bounce. Auf dem
-  Mainfloor (Big Hall) spielt DJ Dreckisch (auch Maxlion)\, DJ und Produz
- ent aus Deutschland\, von 17:00 bis 19:00\, danach A.N.I. von 19:00 bis 
- 20:30\; dazu kommen Naij\, Oryma\, Serafin und Sutter Cane. Beginn 14:00
- \, eine Endzeit ist nicht angegeben. Tickets im Exil-Ticketshop: Phase 1
-  um 29\,50 €.\n\nhttps://rave.wien/e/2026-12-08-verknallt-x-tuff-w-a-n
- -i-dj-dreckisch-daytime-rav
-URL:https://rave.wien/e/2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-
- daytime-rav
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-09-rave-am-mittwoch@rave.wien
 DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Vienna:20261209T230000
@@ -378,6 +356,21 @@ URL:https://rave.wien/e/2026-12-11-the-house-of-funk-between-us-davide-d-
  amico
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-11-sagezahn-festival-2026@rave.wien
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Vienna:20261211T230000
+DTEND;TZID=Europe/Vienna:20261212T040000
+SUMMARY:Sägezahn Festival 2026
+LOCATION:WUK\, Währinger Straße 59\, 1090 Wien
+DESCRIPTION:Ka Baird\, James (6)\, Lucia Kagramanyan\, Aho Ssan\, Fuchs\,
+  Just Маяк\n\nClubnacht des Sägezahn Festivals im WUK mit experimen
+ teller elektronischer Musik: die US-Klangkünstlerin Ka Baird\, der fran
+ zösische Produzent Aho Ssan (bekannt für seine Releases auf Subtext) s
+ owie James (6)\, Lucia Kagramanyan\, Fuchs und Just Маяк.\n\nhttps:/
+ /rave.wien/e/2026-12-11-sagezahn-festival-2026
+URL:https://rave.wien/e/2026-12-11-sagezahn-festival-2026
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-taktgefuhl-vol-2@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T233000
@@ -598,12 +591,12 @@ DTSTART;TZID=Europe/Vienna:20261212T230000
 DTEND;TZID=Europe/Vienna:20261213T050000
 SUMMARY:Nachtflug
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Seba\, Alice\, Emina\nEintritt: 10–15 €\n\nSamstagnacht i
- m SASS Music Club am Karlsplatz unter dem Titel „Nachtflug“ (zuvor a
- ls „Samso Night“ angekündigt)\, von 23 bis 5 Uhr. Es legen die Wien
- er DJs Seba\, Alice und Emina (Ameur) auf. Eintritt 10–15 € nach dem
-  SASS-Staffelpreis\, Mindestalter 18\; wie alle SASS-Abende vom Awarenes
- s-Team begleitet.\n\nhttps://rave.wien/e/2026-12-12-nachtflug
+DESCRIPTION:Seba\, Alice\, Emina\, Ameur\nEintritt: 10–15 €\n\nSamsta
+ gnacht im SASS Music Club am Karlsplatz unter dem Titel „Nachtflug“ 
+ (zuvor als „Samso Night“ angekündigt)\, von 23 bis 5 Uhr. Es legen 
+ die Wiener DJs Seba\, Alice und Emina (Ameur) auf. Eintritt 10–15 € 
+ nach dem SASS-Staffelpreis\, Mindestalter 18\; wie alle SASS-Abende vom 
+ Awareness-Team begleitet.\n\nhttps://rave.wien/e/2026-12-12-nachtflug
 URL:https://rave.wien/e/2026-12-12-nachtflug
 END:VEVENT
 BEGIN:VEVENT
@@ -1090,6 +1083,21 @@ DESCRIPTION:AZ-USA\, DJ Keshi\, DVD\, Francesca Bambi\, MZTAY\, ri$i\nVer
   gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-18-hypertrash-loud-q
  ueer-annoying
 URL:https://rave.wien/e/2026-12-18-hypertrash-loud-queer-annoying
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-technoage-from-three-o-clock-clubbing-33@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T150000
+DTEND;TZID=Europe/Vienna:20261219T200000
+SUMMARY:techNOage\, from three o'clock clubbing #33
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Kay Barton\, KRETA\, SNDR_Xone\nVeranstalter: techNOage\n\nDi
+ e Nachmittags-Clubreihe techNOage startet um 15 Uhr in die 33. Ausgabe 
+ – Techno am Samstagnachmittag im FLUCC mit Kay Barton\, KRETA und SNDR
+ _Xone.\n\nhttps://rave.wien/e/2026-12-19-technoage-from-three-o-clock-cl
+ ubbing-33
+URL:https://rave.wien/e/2026-12-19-technoage-from-three-o-clock-clubbing-
+ 33
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-du-tanzt-mich-mal-winter-open-air-punsch-rave@rave.wien
@@ -1618,6 +1626,19 @@ DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am
 URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-saturnalia-2027-magika-nye@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T180000
+DTEND;TZID=Europe/Vienna:20270101T130000
+SUMMARY:SATURNALIA 2027 – MAGIKA NYE
+LOCATION:Motorenwerk\, Altmannsdorfer Straße 144\, 1230 Wien
+DESCRIPTION:Veranstalter: Magika\n\nDas Kollektiv Magika feiert Silvester
+  unter dem Motto „Saturnalia – Welcome to Circtopia“ im Motorenwer
+ k in Liesing: 19 Stunden von 18 Uhr bis Neujahr 13 Uhr. Lineup noch nich
+ t bekannt.\n\nhttps://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
+URL:https://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-awsm-nye-skyline-edition@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T200000
@@ -1771,6 +1792,22 @@ DESCRIPTION:Nhoah\, Lulu Schmidt\, fivesixsevenkate\, winterladie\, Ina V
 URL:https://rave.wien/e/2026-12-31-zirkus-neujahr
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-the-hive-new-year-s-special-2027@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:THE HIVE New Year's Special 2027
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Document One\, Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H\,
+  2FOUR2FIVE\nVeranstalter: The Hive\nEintritt: 12–18 € VVK (Early Bi
+ rd 12 €\, Phase 1 15 €\, Phase 2 18 €) / AK 20 €\n\nDie Drum-&-B
+ ass-Reihe THE HIVE feiert Silvester im Flex. Headliner ist das britische
+  Duo Document One\, dazu Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H un
+ d 2FOUR2FIVE. Einlass ab 23 Uhr.\n\nhttps://rave.wien/e/2026-12-31-the-h
+ ive-new-year-s-special-2027
+URL:https://rave.wien/e/2026-12-31-the-hive-new-year-s-special-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900
@@ -1887,6 +1924,51 @@ DESCRIPTION:Albin Brezlan\, Dana Melissa\, Huebl\nVeranstalter: Nine O Ni
 URL:https://rave.wien/e/2027-01-02-techno-obscene-37-nine-o-nine-x-lsh
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-nachtschicht-revival-deluxe-edition@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T210000
+DTEND;TZID=Europe/Vienna:20270109T020000
+SUMMARY:Nachtschicht Revival – Deluxe Edition
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Aquagen\, DJ Atomik\, DJ Selecta\, DJ Sorbas\, DJ Odizz\, DJ 
+ Lil Dirty\, DJ Jürgen\nEintritt: 15 €\n\nRevival der Nachtschicht-Par
+ tys aus den 2000ern auf drei Floors im O der Klub: Das Hamburger Dance-P
+ rojekt Aquagen spielt live\, dazu die DJ-Helden von damals – DJ Atomik
+ \, DJ Selecta\, DJ Sorbas\, DJ Odizz\, DJ Lil Dirty und DJ Jürgen. Kult
+ -Outfits der 2000er erwünscht.\n\nhttps://rave.wien/e/2027-01-08-nachts
+ chicht-revival-deluxe-edition
+URL:https://rave.wien/e/2027-01-08-nachtschicht-revival-deluxe-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-high-voltage-fairies-in-the-pit@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:High Voltage Fairies in the Pit
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:EmZee\nVeranstalter: High Voltage Fairies\n\nWiens einzige Me
+ tal-&-Drum-&-Bass-Party startet im Flex ins Jahr 2027: Mit EmZee kommt d
+ er Spezialist für Metal-DnB-Bootlegs zum ersten Mal nach Wien\, dazu Ne
+ urofunk. Einlass ab 23 Uhr.\n\nhttps://rave.wien/e/2027-01-08-high-volta
+ ge-fairies-in-the-pit
+URL:https://rave.wien/e/2027-01-08-high-voltage-fairies-in-the-pit
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-303-presents-let-it-roll-winter-warm-up-2027@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T220000
+DTEND;TZID=Europe/Vienna:20270110T030000
+SUMMARY:303 presents LET IT ROLL WINTER WARM UP 2027
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Veranstalter: 303\, Let It Roll\n\nDie Wiener Drum-&-Bass-Rei
+ he 303 holt das Winter Warm Up des tschechischen Let It Roll Festivals i
+ ns Flex. Lineup laut Flyer\, auf der Website noch nicht genannt. Einlass
+  ab 22 Uhr.\n\nhttps://rave.wien/e/2027-01-09-303-presents-let-it-roll-w
+ inter-warm-up-2027
+URL:https://rave.wien/e/2027-01-09-303-presents-let-it-roll-winter-warm-u
+ p-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-09-psytrance-werk@rave.wien
 DTSTAMP:20270109T000000Z
 DTSTART;TZID=Europe/Vienna:20270109T230000
@@ -1964,6 +2046,18 @@ DESCRIPTION:Mainfloor: Noisia\nVeranstalter: Contrast\n\nDie Wiener Drum-
 URL:https://rave.wien/e/2027-01-16-contrast-pres-the-return-of-noisia
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-16-black-signal@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:BLACK SIGNAL
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\n\nTechno-Nacht im Club Luc
+ ia mit MIKE MYSTIK\, Techflex und Reika_Dj.\n\nhttps://rave.wien/e/2027-
+ 01-16-black-signal
+URL:https://rave.wien/e/2027-01-16-black-signal
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-22-semmelweisklinik-open-decks@rave.wien
 DTSTAMP:20270122T000000Z
 DTSTART;TZID=Europe/Vienna:20270122T200000
@@ -1977,6 +2071,20 @@ DESCRIPTION:\nVoraussichtlicher Termin: Laut Ankündigung zum Abend am 27
  melweisklinik.at.\n\nhttps://rave.wien/e/2027-01-22-semmelweisklinik-ope
  n-decks
 URL:https://rave.wien/e/2027-01-22-semmelweisklinik-open-decks
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-ungeniert-vol-6@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T210000
+DTEND;TZID=Europe/Vienna:20270123T020000
+SUMMARY:Ungeniert Vol. 6
+LOCATION:Libelle\, Tellgasse 25/1\, 1150 Wien
+DESCRIPTION:Veranstalter: Ungeniert\nEintritt: 29 €\n\nSechste Ausgabe 
+ der sexpositiven Nacht Ungeniert in der Libelle – mit Rückzugsorten u
+ nd dem K*nky Playroom\, einem Seitenraum für BDSM-Spiele. Teilnahme nac
+ h einmaliger Anmeldung mit Fragebogen. DJ-Lineup folgt.\n\nhttps://rave.
+ wien/e/2027-01-22-ungeniert-vol-6
+URL:https://rave.wien/e/2027-01-22-ungeniert-vol-6
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-ueberrest@rave.wien
@@ -2512,6 +2620,19 @@ DESCRIPTION:Veranstalter: technolog\n\nClubnacht des Wiener DJ-Kollektivs
 URL:https://rave.wien/e/2027-03-06-technolog
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-03-12-dominik-eulberg-live@rave.wien
+DTSTAMP:20270312T000000Z
+DTSTART;TZID=Europe/Vienna:20270312T200000
+DTEND;TZID=Europe/Vienna:20270313T010000
+SUMMARY:Dominik Eulberg live
+LOCATION:Szene Wien\, Hauffgasse 26\, 1110 Wien
+DESCRIPTION:Dominik Eulberg\n\nDer deutsche Produzent und Ornithologe Dom
+ inik Eulberg\, bekannt für naturinspirierten Minimal und melodischen Te
+ chno\, spielt live in der Szene Wien.\n\nhttps://rave.wien/e/2027-03-12-
+ dominik-eulberg-live
+URL:https://rave.wien/e/2027-03-12-dominik-eulberg-live
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-12-bass-bussi@rave.wien
 DTSTAMP:20270312T000000Z
 DTSTART;TZID=Europe/Vienna:20270312T230000
@@ -2712,6 +2833,31 @@ DESCRIPTION:Camo & Krooked\nEintritt: ab 49\,90 €\n\nOpen-Air-Konzert d
   Einlass ab 20:00\, Tickets ab 49\,90 € (oeticket).\n\nhttps://rave.wi
  en/e/2027-06-11-camo-krooked
 URL:https://rave.wien/e/2027-06-11-camo-krooked
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-09-the-chemical-brothers-open-air@rave.wien
+DTSTAMP:20270709T000000Z
+DTSTART;TZID=Europe/Vienna:20270709T193000
+DTEND;TZID=Europe/Vienna:20270710T003000
+SUMMARY:The Chemical Brothers Open Air
+LOCATION:Metastadt\, Dr.-Otto-Neurath-Gasse 3\, 1220 Wien
+DESCRIPTION:The Chemical Brothers\n\nDie britischen Big-Beat-Pioniere The
+  Chemical Brothers spielen ihre Live-Show unter freiem Himmel auf dem ME
+ TAStadt-Gelände in Floridsdorf.\n\nhttps://rave.wien/e/2027-07-09-the-c
+ hemical-brothers-open-air
+URL:https://rave.wien/e/2027-07-09-the-chemical-brothers-open-air
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-09-02-kruder-dorfmeister@rave.wien
+DTSTAMP:20270902T000000Z
+DTSTART;TZID=Europe/Vienna:20270902T200000
+DTEND;TZID=Europe/Vienna:20270903T010000
+SUMMARY:Kruder & Dorfmeister
+LOCATION:Arena Wien\, Baumgasse 80\, 1030 Wien
+DESCRIPTION:Kruder & Dorfmeister\n\nDas Wiener Downtempo-Duo Kruder & Dor
+ fmeister\, Wegbereiter des Vienna Sound der 1990er\, spielt in der Arena
+  Wien.\n\nhttps://rave.wien/e/2027-09-02-kruder-dorfmeister
+URL:https://rave.wien/e/2027-09-02-kruder-dorfmeister
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-09-mahlwerk-grelle-forelle@rave.wien
@@ -29713,5 +29859,27 @@ DESCRIPTION:Eminelli\, MX Wioler\, ninon\nVeranstalter: ALERT[A] Vienna\,
  echen gute Stimmung und starke Musik.\n\nhttps://rave.wien/e/2026-12-07-
  alert-a-x-exceso
 URL:https://rave.wien/e/2026-12-07-alert-a-x-exceso
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-daytime-rav@rave.wien
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Vienna:20261208T140000
+DTEND;TZID=Europe/Vienna:20261208T230000
+SUMMARY:Verknallt x TUFF w/ A.N.I. & DJ Dreckisch – Daytime Rave
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:DJ Dreckisch\, A.n.i\, Naij\, Oryma\, Serafin\, Sutter Cane\n
+ Veranstalter: Verknallt\, TUFF\nEintritt: VVK 29\,50 € (Phase 1)\n\nDa
+ ytime Rave am Feiertag (Dienstag\, 8. Dezember) im Club Exil in Vösendo
+ rf: Die Reihen Verknallt und TUFF – letztere nach eigener Beschreibung
+  „Viennas bounce hub“ – übernehmen gemeinsam das Exil („2 famil
+ ies collide“)\, musikalisch geht es um Hard Techno und Bounce. Auf dem
+  Mainfloor (Big Hall) spielt DJ Dreckisch (auch Maxlion)\, DJ und Produz
+ ent aus Deutschland\, von 17:00 bis 19:00\, danach A.N.I. von 19:00 bis 
+ 20:30\; dazu kommen Naij\, Oryma\, Serafin und Sutter Cane. Beginn 14:00
+ \, eine Endzeit ist nicht angegeben. Tickets im Exil-Ticketshop: Phase 1
+  um 29\,50 €.\n\nhttps://rave.wien/e/2026-12-08-verknallt-x-tuff-w-a-n
+ -i-dj-dreckisch-daytime-rav
+URL:https://rave.wien/e/2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-
+ daytime-rav
 END:VEVENT
 END:VCALENDAR

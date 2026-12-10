@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Mike Mystik · rave.wien
+X-WR-CALNAME:MIKE MYSTIK · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,65 +26,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-10-31-black-signal@rave.wien
-DTSTAMP:20261031T000000Z
-DTSTART;TZID=Europe/Vienna:20261031T233000
-DTEND;TZID=Europe/Vienna:20261101T050000
-SUMMARY:Black Signal
-LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Techflex\, Mike Mystik\, Zuckerfrei\nVeranstalter: Dunkelton 
- Kollektiv\nEintritt frei / freiwillige Spende\n\nBlack Signal ist zurüc
- k: Das Dunkelton Kollektiv lädt erneut in den Club Loop zu einer Nacht 
- mit rohem\, tiefem und hypnotischem Techno. Erwartet werden treibende Rh
- ythmen\, dunkle Atmosphäre und kompromisslose Underground-Sounds – 
- „No hype. No mainstream. Just Techno.“ Es spielen Techflex\, Mike My
- stik und Zuckerfrei. Eintritt frei bzw. freiwillige Spende. RA nennt in 
- der Kopfzeile 23:00 und als Preis 5\, der Text spricht von 23:30 und fre
- iem Eintritt bzw. Spende.\n\nhttps://rave.wien/e/2026-10-31-black-signal
-URL:https://rave.wien/e/2026-10-31-black-signal
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-20-sub-zero@rave.wien
-DTSTAMP:20261120T000000Z
-DTSTART;TZID=Europe/Vienna:20261120T230000
-DTEND;TZID=Europe/Vienna:20261121T060000
-SUMMARY:Sub Zero
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:Userkiller\, Kjaer\, Mark Dale\, Mike Mystik\, MANiLO\, Chica
- no\nVeranstalter: Sub Zero\nEintritt: 10 € vor 00:00 / 12 € danach\n
- \n„Vienna meets Berlin“: Sub Zero bringt den Berliner Techno-Sound i
- ns The Loft und lässt ihn auf die dunklere\, rohere Seite der Wiener Sz
- ene treffen – kein polierter Clubsound\, kein Mainstream\, sondern tre
- ibende Kicks\, düstere Atmosphären und kompromissloser Techno. Aus Deu
- tschland kommen Userkiller (Tresor Berlin\, R.C.S)\, MANiLO (Vorwärts M
- usik\, R.C.S) und Chicano (R.C.S). Die österreichische Seite vertreten 
- Kjaer (IAMT Red\, Fine Artistry)\, Mark Dale (Republic Artists\, Dynamic
- ) und Mike Mystik (Dunkelton\, Shadow State). Gespielt wird im oberen Fl
- oor\; Eintritt 10 € vor Mitternacht\, 12 € danach.\n\nhttps://rave.w
- ien/e/2026-11-20-sub-zero
-URL:https://rave.wien/e/2026-11-20-sub-zero
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-21-lost-or-unreachable@rave.wien
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Vienna:20261121T230000
-DTEND;TZID=Europe/Vienna:20261122T060000
-SUMMARY:lost or unreachable
-LOCATION:The Inner Circle\, Altmannsdorfer Straße 144\, 1230 Wien
-DESCRIPTION:chris deeper\, Dj Ritual Spirit\, 403Vorbidden\, Mike Mystik\
- , Edictum\, Elex Red\nEintritt: 13 €\n\nClubnacht im Inner Circle in L
- iesing (laut eigener Angabe „einziger Underground-Techno-Club Wiens“
- \, nur für Mitglieder – Registrierung über enter.theinnercircle.at).
-  Main: Resident chris deeper (Melancholic & Deep Techno\, 23–1 Uhr)\, 
- Dj Ritual Spirit (Tribal und Oldschool Techno\, 1–2:45)\, 403Vorbidden
-  (Techno\, Hard Techno\, Industrial\, 2:45–4:30) und Resident Mike Mys
- tik (Techno\, Hypnotic Techno\, 4:30–6 Uhr). Im ZWISCHEN:RAUM spielen 
- ab 23:45 Edictum (Vinyl\; Progressive\, Synthwave) und Resident Elex Red
-  (Tech House\, Deep House\, Electronica)\; die Aufteilung der Floors ist
-  auf RA nicht ganz eindeutig. Dazu Crêpes und Galettes\, kleine Verkauf
- sstände\, Leuchtfeder-Badminton\, Retro-Games und bei gutem Wetter Lage
- rfeuer im Garten. Eintritt 13 €.\n\nhttps://rave.wien/e/2026-11-21-los
- t-or-unreachable
-URL:https://rave.wien/e/2026-11-21-lost-or-unreachable
+UID:2027-01-16-black-signal@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:BLACK SIGNAL
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\n\nTechno-Nacht im Club Luc
+ ia mit MIKE MYSTIK\, Techflex und Reika_Dj.\n\nhttps://rave.wien/e/2027-
+ 01-16-black-signal
+URL:https://rave.wien/e/2027-01-16-black-signal
 END:VEVENT
 END:VCALENDAR

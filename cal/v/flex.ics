@@ -60,6 +60,51 @@ DESCRIPTION:AC13\, Pythius\, Demased\, Splinta\, Concept One\, Mina\, Sch
 URL:https://rave.wien/e/2026-12-19-switch
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-the-hive-new-year-s-special-2027@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:THE HIVE New Year's Special 2027
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Document One\, Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H\,
+  2FOUR2FIVE\nVeranstalter: The Hive\nEintritt: 12–18 € VVK (Early Bi
+ rd 12 €\, Phase 1 15 €\, Phase 2 18 €) / AK 20 €\n\nDie Drum-&-B
+ ass-Reihe THE HIVE feiert Silvester im Flex. Headliner ist das britische
+  Duo Document One\, dazu Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H un
+ d 2FOUR2FIVE. Einlass ab 23 Uhr.\n\nhttps://rave.wien/e/2026-12-31-the-h
+ ive-new-year-s-special-2027
+URL:https://rave.wien/e/2026-12-31-the-hive-new-year-s-special-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-high-voltage-fairies-in-the-pit@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:High Voltage Fairies in the Pit
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:EmZee\nVeranstalter: High Voltage Fairies\n\nWiens einzige Me
+ tal-&-Drum-&-Bass-Party startet im Flex ins Jahr 2027: Mit EmZee kommt d
+ er Spezialist für Metal-DnB-Bootlegs zum ersten Mal nach Wien\, dazu Ne
+ urofunk. Einlass ab 23 Uhr.\n\nhttps://rave.wien/e/2027-01-08-high-volta
+ ge-fairies-in-the-pit
+URL:https://rave.wien/e/2027-01-08-high-voltage-fairies-in-the-pit
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-303-presents-let-it-roll-winter-warm-up-2027@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T220000
+DTEND;TZID=Europe/Vienna:20270110T030000
+SUMMARY:303 presents LET IT ROLL WINTER WARM UP 2027
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Veranstalter: 303\, Let It Roll\n\nDie Wiener Drum-&-Bass-Rei
+ he 303 holt das Winter Warm Up des tschechischen Let It Roll Festivals i
+ ns Flex. Lineup laut Flyer\, auf der Website noch nicht genannt. Einlass
+  ab 22 Uhr.\n\nhttps://rave.wien/e/2027-01-09-303-presents-let-it-roll-w
+ inter-warm-up-2027
+URL:https://rave.wien/e/2027-01-09-303-presents-let-it-roll-winter-warm-u
+ p-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-30-drum-bassick-pres-tantrum-desire-ekko-sidetrack@rave.wien
 DTSTAMP:20270130T000000Z
 DTSTART;TZID=Europe/Vienna:20270130T230000
