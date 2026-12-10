@@ -26,6 +26,26 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-19-auslander-haus@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T050000
+SUMMARY:Ausländer Haus
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
+ nder Haus\nEintritt: 15 €\n\nDie Wiener Partyreihe Ausländer HAUS! ü
+ bernimmt mit der „Big Night“ das FLUCC Deck – laut Ankündigung 
+ „bigger\, louder & a little out of control“\, mit Sounds von Kairo b
+ is Kolumbien und von Ruanda bis zu den Philippinen. Es legen vier DJs au
+ f: Osive (Philippinen)\, Phaedra (Kolumbien)\, Felix Wolfs (Ruanda) und 
+ DJ ZIDI (Ägypten)\, dazu sind Überraschungs-Acts angekündigt. Die Rei
+ he mit multikulturellem Fokus (Afro House\, Latin\, orientalische Beats)
+  wird von Southgemacht präsentiert. Laut Text geht es von 22 bis 5 Uhr\
+ , die FLUCC-Seite nennt 22:30 als Beginn\; Eintritt 15 €\, Early-Bird-
+ Tickets im Vorverkauf.\n\nhttps://rave.wien/e/2026-12-19-auslander-haus
+URL:https://rave.wien/e/2026-12-19-auslander-haus
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-27-cafe-disko-x-firlefunk@rave.wien
 DTSTAMP:20261127T000000Z
 DTSTART;TZID=Europe/Vienna:20261127T220000

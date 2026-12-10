@@ -951,13 +951,14 @@ DTEND;TZID=Europe/Vienna:20261219T060000
 SUMMARY:RITUAL x YN w/ Chris Liebing
 LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
 DESCRIPTION:Mainfloor – Big Hall: Chris Liebing\, Sutter Cane\nVeransta
- lter: YN Collective\, Ritual\nEintritt: VVK 16 €\n\nDie Reihen RITUAL 
- und YN holen Chris Liebing in den Club Exil in Vösendorf – zwei Floor
- s „pure techno“ mit strikter No-Phone-Policy. Im Mainfloor (Big Hall
- ) spielt Chris Liebing\, der deutsche Techno-Pionier und Gründer des La
- bels CLR\, ein Extended Set\; das Warm-up übernimmt Sutter Cane. Den Ma
- schinenraum bespielt das Wiener YN Collective. Beginn 23:00\, Vorverkauf
-  über den Ticketshop des Exil.\n\nhttps://rave.wien/e/2026-12-18-ritual
+ lter: YN Collective\, Ritual\nEintritt: Early Raver 18 € / Phase II 22
+  €\n\nDie Reihen RITUAL und YN holen Chris Liebing in den Club Exil in
+  Vösendorf – zwei Floors „pure techno“ mit strikter No-Phone-Poli
+ cy. Im Mainfloor (Big Hall) spielt Chris Liebing\, der deutsche Techno-P
+ ionier und Gründer des Labels CLR\, ein Extended Set\; das Warm-up übe
+ rnimmt Sutter Cane. Den Maschinenraum bespielt das Wiener YN Collective.
+  Beginn 23:00\, Vorverkauf über den Ticketshop des Exil (Early Raver 18
+  €\, danach Phase II 22 €).\n\nhttps://rave.wien/e/2026-12-18-ritual
  -x-yn-w-chris-liebing
 URL:https://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
 END:VEVENT
@@ -1233,15 +1234,20 @@ BEGIN:VEVENT
 UID:2026-12-19-auslander-haus@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T220000
-DTEND;TZID=Europe/Vienna:20261220T030000
+DTEND;TZID=Europe/Vienna:20261220T050000
 SUMMARY:Ausländer Haus
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Veranstalter: Ausländer Haus\n\nDie Wiener Partyreihe Auslä
- nder HAUS! kommt aufs FLUCC Deck\, Beginn 22 Uhr. Die Reihe mit multikul
- turellem Fokus bringt Afro House\, Latin und orientalische Beats\, aufge
- legt von DJs aus dem Globalen Süden\; zuletzt lief im November im Celes
- te die 22. Ausgabe. Line-up\, Preis und Flyer nennt das FLUCC noch nicht
- .\n\nhttps://rave.wien/e/2026-12-19-auslander-haus
+DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
+ nder Haus\nEintritt: 15 €\n\nDie Wiener Partyreihe Ausländer HAUS! ü
+ bernimmt mit der „Big Night“ das FLUCC Deck – laut Ankündigung 
+ „bigger\, louder & a little out of control“\, mit Sounds von Kairo b
+ is Kolumbien und von Ruanda bis zu den Philippinen. Es legen vier DJs au
+ f: Osive (Philippinen)\, Phaedra (Kolumbien)\, Felix Wolfs (Ruanda) und 
+ DJ ZIDI (Ägypten)\, dazu sind Überraschungs-Acts angekündigt. Die Rei
+ he mit multikulturellem Fokus (Afro House\, Latin\, orientalische Beats)
+  wird von Southgemacht präsentiert. Laut Text geht es von 22 bis 5 Uhr\
+ , die FLUCC-Seite nennt 22:30 als Beginn\; Eintritt 15 €\, Early-Bird-
+ Tickets im Vorverkauf.\n\nhttps://rave.wien/e/2026-12-19-auslander-haus
 URL:https://rave.wien/e/2026-12-19-auslander-haus
 END:VEVENT
 BEGIN:VEVENT
@@ -2820,6 +2826,24 @@ DESCRIPTION:Alarico\, Kenji Hina\nEintritt: VVK 25 € (Phase Three\; Ear
   20 €\; Early Bird 16 € vergriffen) und oeticket.\n\nhttps://rave.wi
  en/e/2027-04-02-alarico-b2b-kenji-hina-all-night-long
 URL:https://rave.wien/e/2027-04-02-alarico-b2b-kenji-hina-all-night-long
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-10-endless-insanity-psycore-edition@rave.wien
+DTSTAMP:20270410T000000Z
+DTSTART;TZID=Europe/Vienna:20270410T220000
+DTEND;TZID=Europe/Vienna:20270411T030000
+SUMMARY:Endless Insanity – Psycore Edition
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:RADICE\, INDACORUNA\, RADIRUNA\, KINETIC FLUX\nVeranstalter: 
+ Endless Insanity\nEintritt: AK 15 €\n\nDie Reihe Endless Insanity kehr
+ t im Frühling in den Maschinenraum des Club Exil in Vösendorf zurück\
+ , diesmal als Psycore Edition. Das Prinzip bleibt laut Ankündigung glei
+ ch: lange Sets ohne Rausreißen\, damit man wirklich in die Musik hinein
+ findet. RADICE\, INDACORUNA und RADIRUNA teilen sich einen sechsstündig
+ en Block\, KINETIC FLUX spielt zwei Stunden. Einlass 22:00\; Tickets gib
+ t es nur an der Abendkassa um 15 €.\n\nhttps://rave.wien/e/2027-04-10-
+ endless-insanity-psycore-edition
+URL:https://rave.wien/e/2027-04-10-endless-insanity-psycore-edition
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-mahlwerk-gleis19@rave.wien

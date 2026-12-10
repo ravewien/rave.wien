@@ -26,6 +26,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-04-10-endless-insanity-psycore-edition@rave.wien
+DTSTAMP:20270410T000000Z
+DTSTART;TZID=Europe/Vienna:20270410T220000
+DTEND;TZID=Europe/Vienna:20270411T030000
+SUMMARY:Endless Insanity – Psycore Edition
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:RADICE\, INDACORUNA\, RADIRUNA\, KINETIC FLUX\nVeranstalter: 
+ Endless Insanity\nEintritt: AK 15 €\n\nDie Reihe Endless Insanity kehr
+ t im Frühling in den Maschinenraum des Club Exil in Vösendorf zurück\
+ , diesmal als Psycore Edition. Das Prinzip bleibt laut Ankündigung glei
+ ch: lange Sets ohne Rausreißen\, damit man wirklich in die Musik hinein
+ findet. RADICE\, INDACORUNA und RADIRUNA teilen sich einen sechsstündig
+ en Block\, KINETIC FLUX spielt zwei Stunden. Einlass 22:00\; Tickets gib
+ t es nur an der Abendkassa um 15 €.\n\nhttps://rave.wien/e/2027-04-10-
+ endless-insanity-psycore-edition
+URL:https://rave.wien/e/2027-04-10-endless-insanity-psycore-edition
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-21-endless-insanity-iii@rave.wien
 DTSTAMP:20261121T000000Z
 DTSTART;TZID=Europe/Vienna:20261121T220000
