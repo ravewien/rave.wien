@@ -9649,7 +9649,13 @@ const AR={
   "setsChecked": "2026-10-27",
   "man": 1,
   "noLinks": "2026-12-07",
-  "spChk": "2026-12-07"
+  "spChk": "2026-12-07",
+  "sets": [
+   {
+    "t": "Podcat 051 Feni",
+    "u": "https://soundcloud.com/purradox-634335544/podcat-051-feni?ref=clipboard&p=i&c=0&si=92A5081FBB054FD3AB856A3A07E71ECE"
+   }
+  ]
  },
  "Kormos": {
   "links": {
