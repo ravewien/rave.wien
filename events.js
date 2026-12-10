@@ -29145,7 +29145,7 @@ const AR={
   ],
   "infoChk": "2026-12-10",
   "setsChecked": "2026-12-10",
-  "spChk": "2026-11-15",
+  "spChk": "2026-12-10",
   "noImg": "2026-12-10"
  },
  "GBRL": {
@@ -55303,7 +55303,14 @@ const AR={
   ],
   "links": {
    "sc": "https://soundcloud.com/dj_buegelbrett"
-  }
+  },
+  "sets": [
+   {
+    "t": "UK Garage & House Set – DJ Bügelbrett b2b Fayzn",
+    "u": "https://soundcloud.com/dj_buegelbrett/uk-garage-house-set-djbugelbrett-b2b-fayzn"
+   }
+  ],
+  "setsChecked": "2026-12-10"
  },
  "HALO": {
   "from": {
@@ -59771,7 +59778,8 @@ const AR={
   ],
   "infoChk": "2026-12-10",
   "noImg": "2026-12-10",
-  "setsChecked": "2026-12-10"
+  "setsChecked": "2026-12-10",
+  "spChk": "2026-12-10"
  },
  "Aquagen": {
   "genres": [
