@@ -120,7 +120,7 @@ Artist-, Veranstalter- und Location-Profile (Bilder, Links, Infos, Sets, Logos, 
 - Location noch nicht bekannt: venue "TBA". Nur wenn die Location ausdrücklich geheim ist bzw. nur Ticketkäufern mitgeteilt wird: venue "Secret Location". Nicht verwechseln.
 - Startzeit `s` immer genau (Afterhour 4–12 Uhr, Daytime 12–18 Uhr, sonst Nighttime).
 - Lineup unbekannt: floors:[{f:"",a:["TBA"]}]. Flags nur, wenn ausdrücklich angegeben (oder über VR/CI-Regeln).
-- Venues in V nie löschen. FLUCC ist EINE Location "FLUCC" (Wanne und Deck sind Floors, nie eigene Locations): den Floor in floors[].f eintragen ("Wanne" bzw. "Deck"); läuft ein Event über beide Floors, EIN Eintrag mit beiden Floors und dem Lineup je Floor. Listet flucc.at für denselben Abend getrennte Einträge für Wanne und Deck mit gleichem Titel/Veranstalter, zu einem Event zusammenführen. Neue Quelle: Kürzel in S.
+- Venues in V nie löschen. PRST hat nur EINEN Floor (vom Betreiber am 10.12.2026 bestätigt): dort alle Artists in einen Floor ohne Floornamen, Veranstalter/Kollektive nur in coll. FLUCC ist EINE Location "FLUCC" (Wanne und Deck sind Floors, nie eigene Locations): den Floor in floors[].f eintragen ("Wanne" bzw. "Deck"); läuft ein Event über beide Floors, EIN Eintrag mit beiden Floors und dem Lineup je Floor. Listet flucc.at für denselben Abend getrennte Einträge für Wanne und Deck mit gleichem Titel/Veranstalter, zu einem Event zusammenführen. Neue Quelle: Kürzel in S.
 - Keine reinen Rock/Pop/Rap-Konzerte, keine Workshops, Kurse oder Stammtische.
 
 ## Duplikate (zwingend)
