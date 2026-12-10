@@ -54,6 +54,20 @@ jobs:
         env:
           URLS: ${{ github.event.inputs.urls }}
         run: node .github/scripts/abruf.js "$RUNNER_TEMP/abruf"
+      - name: Flyer automatisch nachtragen (ohne KI)
+        if: steps.skip.outputs.skip != '1' && github.event.inputs.urls == ''
+        continue-on-error: true
+        run: |
+          git config user.name ravewien; git config user.email ravewien@users.noreply.github.com
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            out=$(node .github/scripts/flyer-auto.js "$RUNNER_TEMP/abruf"); echo "$out"
+            n=$(echo "$out" | sed -n 's/^flyer-auto: \([0-9]*\) Flyer.*/\1/p')
+            [ "${n:-0}" = "0" ] && exit 0
+            node --check events.js && node .github/scripts/validate.js || { git checkout events.js; exit 0; }
+            git add events.js && git commit -q -m "Daten-Update $(TZ=Europe/Vienna date +%F): Flyer automatisch ($n)"
+            git push -q origin HEAD:main && exit 0
+          done
       - name: Verschlüsseln und ablegen
         if: steps.skip.outputs.skip != '1'
         env:

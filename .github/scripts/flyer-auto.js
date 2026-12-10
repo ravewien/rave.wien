@@ -1,0 +1,36 @@
+// Trägt Flyer für kommende Events ohne Flyer automatisch nach – ohne KI, aus den Seiten-Kopien des Abrufdienstes.
+//   node .github/scripts/flyer-auto.js <abruf-ordner> [--dry]
+// Der Ordner enthält index.tsv (adresse, status, zeichen, datei, …) und seiten/*.txt (Format von abruf-text.js).
+// Quellen je Event: src-Adressen und tickets. Kandidaten in dieser Reihenfolge:
+//   1. ausdrücklich als Flyer beschriftetes Bild ([Bild: … flyer https://…], z. B. Techno Airlines → images.ra.co)
+//   2. "image" aus dem JSON-LD eines Events auf der Seite, dessen Name zum Titel passt
+//   3. og:image einer Event-Detailseite (nicht der Startseite), wenn es kein Logo/Platzhalter ist
+// Nie: fbcdn/cdninstagram/scontent (verfallen), Logos, Favicons, Teilen-Standardbilder, data:-Adressen.
+const fs = require("fs"), path = require("path");
+const R = path.resolve(__dirname, "..", ".."), DIR = process.argv[2], DRY = process.argv.includes("--dry");
+if (!DIR || !fs.existsSync(path.join(DIR, "index.tsv"))) { console.log("flyer-auto: kein Abruf-Ordner – nichts zu tun"); process.exit(0); }
+const heute = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Vienna" });
+const datei = {}; for (const l of fs.readFileSync(path.join(DIR, "index.tsv"), "utf8").split("\n").slice(1)) { const c = l.split("\t"); if (c[3] && c[1] === "200") datei[c[0]] = path.join(DIR, "seiten", c[3]); }
+const norm = s => String(s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+const schlecht = u => !/^https:\/\//.test(u) || /fbcdn|cdninstagram|scontent|data:|logo|favicon|icon|ta-share|ta-clubs|placeholder|default|avatar|sk-static|og-image|share-?image/i.test(u) || !/\.(jpe?g|png|webp|avif)(\?|$)|images\.ra\.co|wixstatic\.com\/media|imgproxy/i.test(u);
+const startOg = {}; // og:image der Startseiten – gleiches Bild auf der Eventseite = kein Flyer
+for (const [u, f] of Object.entries(datei)) { try { const p = new URL(u); if (p.pathname === "/" || p.pathname === "") { const m = fs.readFileSync(f, "utf8").match(/^OG:IMAGE: (\S+)/m); if (m) startOg[p.host] = m[1]; } } catch (_) {} }
+function kandidat(u, e) {
+  const f = datei[u]; if (!f) return null; const t = fs.readFileSync(f, "utf8"); let host = ""; try { host = new URL(u).host; } catch (_) { return null; }
+  const m1 = t.match(/\[Bild: [^\]]*\bflyer\b[^\]]*?(https:\/\/[^\s\]]+)\]/i); if (m1 && !schlecht(m1[1])) return m1[1];
+  const ti = norm(e.title).split(" ").filter(w => w.length > 3);
+  for (const m of t.matchAll(/"@type"\s*:\s*"(?:Music|Dance|Social)?Event"[^{}]*?"name"\s*:\s*"([^"]+)"[\s\S]{0,1500}?"image"\s*:\s*(?:\[\s*)?"([^"]+)"/g)) {
+    const n = norm(m[1]); const img = m[2].replace(/\\\//g, "/"); if (ti.length && ti.filter(w => n.includes(w)).length >= Math.min(2, ti.length) && !schlecht(img) && img !== startOg[host]) return img; }
+  try { const p = new URL(u); if (p.pathname.split("/").filter(Boolean).length >= 2 || /event|veranstaltung|programm/i.test(p.pathname)) { const og = (t.match(/^OG:IMAGE: (\S+)/m) || [])[1]; if (og && !schlecht(og) && og !== startOg[host]) return og; } } catch (_) {}
+  return null;
+}
+const F = path.join(R, "events.js"); let s = fs.readFileSync(F, "utf8"); const neu = [];
+s = s.replace(/^\{"[^\n]*"d":"(\d{4}-\d\d-\d\d)"[^\n]*$/gm, (l, d) => {
+  if (d < heute) return l; const c = l.endsWith(",") ? "," : ""; let e; try { e = JSON.parse(c ? l.slice(0, -1) : l); } catch (_) { return l; }
+  if (e.flyer) return l;
+  const urls = [...(e.src || []).map(x => x[1]), e.tickets].filter(Boolean);
+  for (const u of urls) { const k = kandidat(u, e); if (k) { e.flyer = k; if (e.na) { e.na = e.na.filter(x => x !== "flyer"); if (!e.na.length) delete e.na; } neu.push(`${e.d} ${e.title} ← ${u}`); return JSON.stringify(e) + c; } }
+  return l;
+});
+if (!DRY && neu.length) fs.writeFileSync(F, s);
+console.log(`flyer-auto: ${neu.length} Flyer ${DRY ? "gefunden (Probelauf)" : "eingetragen"}`); neu.forEach(x => console.log("  " + x));
