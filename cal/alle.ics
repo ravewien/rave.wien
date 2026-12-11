@@ -784,6 +784,22 @@ DESCRIPTION:Apua\, Marco Monaco\, Rayya\nEintritt: 10–15 € / Studiere
 URL:https://rave.wien/e/2026-12-17-donnerstag-nacht-apua-friends
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-disco-pisco-w-leo-live@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T190000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:Disco Pisco w/ Leo (live)
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Leo\, WO.IZZY\, Der Parkverbot\n\nClubnacht „Disco Pisco“
+  im Celeste von 19 bis 6 Uhr. Laut Programm der Location spielt Leo live
+ \, danach legen WO.IZZY und Der Parkverbot auf – beide sind sonst vor 
+ allem in der harten Wiener Techno-Szene zu hören (u. a. bei HERZFREQUEN
+ Z und in der Grellen Forelle). Preis\, Tickets und Flyer sind noch nicht
+  veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-disco-pisco-w-leo-li
+ ve
+URL:https://rave.wien/e/2026-12-18-disco-pisco-w-leo-live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-acidic-juice-x-notyourordinary-live@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T200000
@@ -1223,16 +1239,19 @@ DTEND;TZID=Europe/Vienna:20261220T050000
 SUMMARY:Ausländer Haus
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
 DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
- nder Haus\nEintritt: 15 €\n\nDie Wiener Partyreihe Ausländer HAUS! ü
- bernimmt mit der „Big Night“ das FLUCC Deck – laut Ankündigung 
- „bigger\, louder & a little out of control“\, mit Sounds von Kairo b
- is Kolumbien und von Ruanda bis zu den Philippinen. Es legen vier DJs au
- f: Osive (Philippinen)\, Phaedra (Kolumbien)\, Felix Wolfs (Ruanda) und 
- DJ ZIDI (Ägypten)\, dazu sind Überraschungs-Acts angekündigt. Die Rei
- he mit multikulturellem Fokus (Afro House\, Latin\, orientalische Beats)
-  wird von Southgemacht präsentiert. Laut Text geht es von 22 bis 5 Uhr\
- , die FLUCC-Seite nennt 22:30 als Beginn\; Eintritt 15 €\, Early-Bird-
- Tickets im Vorverkauf.\n\nhttps://rave.wien/e/2026-12-19-auslander-haus
+ nder Haus\nEintritt: VVK 13\,65 € (Online discounted\; Early Bird 10\,
+ 50 € vergriffen) / laut FLUCC 15 €\n\nDie Wiener Partyreihe Ausländ
+ er HAUS! übernimmt mit der „Big Night“ das FLUCC Deck – laut Ank
+ ündigung „bigger\, louder & a little out of control“\, mit Sounds v
+ on Kairo bis Kolumbien und von Ruanda bis zu den Philippinen. Es legen v
+ ier DJs auf: Osive (Philippinen)\, Phaedra (laut FLUCC Kolumbien\, laut 
+ Ticketshop Ägypten)\, Felix Wolfs (Ruanda) und DJ ZIDI (Ägypten)\, daz
+ u sind Überraschungs-Acts angekündigt. Die Reihe mit multikulturellem 
+ Fokus (Afro House\, Latin\, orientalische Beats) wird von Southgemacht p
+ räsentiert. Laut Text geht es von 22 bis 5 Uhr\, die FLUCC-Seite nennt 
+ 22:30 als Beginn\; laut FLUCC Eintritt 15 €\, im Ticketshop 13\,65 €
+  (Early Bird 10\,50 € vergriffen)\; Einlass laut Ticketshop ab 21 Uhr.
+ \n\nhttps://rave.wien/e/2026-12-19-auslander-haus
 URL:https://rave.wien/e/2026-12-19-auslander-haus
 END:VEVENT
 BEGIN:VEVENT
@@ -1750,18 +1769,18 @@ SUMMARY:NYE2027 | Grelle Forelle
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Mainfloor: Marcel Fengler\, Steya\, Alex Maurer\, Manu:ra\, P
  urrdition\, Kat Ze\nKitchen: Alice\, Bambalan\, Foxloe\, Schoenhofer\, V
- erleger\nEintritt: VVK 20–23 € (Phase One/Two\; Early Bird 15 € ve
- rgriffen)\n\nSilvester in der Grelle Forelle: Der Club an der Spittelaue
- r Lände feiert den Jahreswechsel 2026/27 mit der eigenen Nacht „NYE20
- 27“ (Veranstalter laut oeticket Turbo-Projects\, die Betreiberfirma de
- r Grelle Forelle). Am Mainfloor spielen Marcel Fengler b2b Steya – Fen
- gler ist langjähriger Berghain-Resident und Techno-Produzent aus Berlin
-  –\, dazu Alex Maurer\, Manu:ra sowie Purrdition b2b Kat Ze. Die Kitch
- en bespielen Alice\, Bambalan\, Foxloe\, Schoenhofer und Verleger. Einla
- ss und Abendkassa ab 22:00\; Vorverkauf über den Ticketshop der Grelle 
- Forelle (Eventim Light: Phase One 20 €\, Phase Two 23 €\, Early Bird
-  vergriffen) sowie über oeticket.\n\nhttps://rave.wien/e/2026-12-31-nye
- 2027-grelle-forelle
+ erleger\nEintritt: VVK 25 € (Phase Three\; Early Bird 15 €\, Phase O
+ ne 20 € und Phase Two 23 € vergriffen)\n\nSilvester in der Grelle Fo
+ relle: Der Club an der Spittelauer Lände feiert den Jahreswechsel 2026/
+ 27 mit der eigenen Nacht „NYE2027“ (Veranstalter laut oeticket Turbo
+ -Projects\, die Betreiberfirma der Grelle Forelle). Am Mainfloor spielen
+  Marcel Fengler b2b Steya – Fengler ist langjähriger Berghain-Residen
+ t und Techno-Produzent aus Berlin –\, dazu Alex Maurer\, Manu:ra sowie
+  Purrdition b2b Kat Ze. Die Kitchen bespielen Alice\, Bambalan\, Foxloe\
+ , Schoenhofer und Verleger. Einlass und Abendkassa ab 22:00\; Vorverkauf
+  über den Ticketshop der Grelle Forelle (Eventim Light: Phase One 20 
+ €\, Phase Two 23 €\, Early Bird vergriffen) sowie über oeticket.\n\
+ nhttps://rave.wien/e/2026-12-31-nye2027-grelle-forelle
 URL:https://rave.wien/e/2026-12-31-nye2027-grelle-forelle
 END:VEVENT
 BEGIN:VEVENT
@@ -1777,6 +1796,24 @@ DESCRIPTION:Sequent\n\nSilvesternacht „INFRACT“ im Club Lucia in Rudo
  hno Airlines bzw. RA noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
  2026-12-31-infract
 URL:https://rave.wien/e/2026-12-31-infract
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-auslander-haus-new-year-s-party@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:Ausländer Haus New Year's Party
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Veranstalter: Ausländer Haus\nEintritt: Early Bird 13\,65 
+ € / Online 17\,85 €\n\nSilvesterparty der Wiener Reihe Ausländer HA
+ US! im Celeste: laut Ankündigung „Beats aus dem Globalen Süden“ un
+ d hüftschwingende Tunes\, gefeiert wird bis „open end“. Das Program
+ m des Celeste nennt 22 bis 6 Uhr (und bezeichnet die Nacht als Vol. 23)\
+ , der Ticketshop spricht von Beginn um Mitternacht. Die Reihe steht sons
+ t für Afro House\, Latin und orientalische Beats mit DJs aus dem Global
+ en Süden\; das Lineup ist noch nicht veröffentlicht.\n\nhttps://rave.w
+ ien/e/2026-12-31-auslander-haus-new-year-s-party
+URL:https://rave.wien/e/2026-12-31-auslander-haus-new-year-s-party
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve@rave.wien
@@ -2043,15 +2080,16 @@ DTSTART;TZID=Europe/Vienna:20270115T230000
 DTEND;TZID=Europe/Vienna:20270116T060000
 SUMMARY:Klangkarussell
 LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:Klangkarussell\nVeranstalter: SIGNAL\nEintritt: 21–25 € (
- Early Bird\, je nach Einlasszeit) / Stage-Ticket 129 €\n\nSIGNAL präs
- entiert das österreichische Duo Klangkarussell („Sonnentanz“\, übe
- r 2 Milliarden Streams) mit einem DJ-Set zwischen organischen Klangfläc
- hen\, zeitlosen Melodien und euphorischer Clubenergie. Beginn 23:00\, Dr
- esscode casual. Im Ticketshop von O der Klub kosten die Early-Bird-Ticke
- ts 21 € (Einlass vor 01:00) bzw. 25 € (ganze Nacht)\, die 19-€-Stu
- fe ist ausverkauft\; dazu gibt es streng limitierte Stage-Tickets um 129
-  €.\n\nhttps://rave.wien/e/2027-01-15-klangkarussell
+DESCRIPTION:Klangkarussell\nVeranstalter: SIGNAL\nEintritt: 21–29 € (
+ Second Release\, je nach Einlasszeit\; Early Bird vergriffen) / Stage-Ti
+ cket 129 €\n\nSIGNAL präsentiert das österreichische Duo Klangkaruss
+ ell („Sonnentanz“\, über 2 Milliarden Streams) mit einem DJ-Set zwi
+ schen organischen Klangflächen\, zeitlosen Melodien und euphorischer Cl
+ ubenergie. Beginn 23:00\, Dresscode casual. Im Ticketshop von O der Klub
+  kosten die Early-Bird-Tickets 21 € (Einlass vor 01:00) bzw. 25 € (g
+ anze Nacht)\, die 19-€-Stufe ist ausverkauft\; dazu gibt es streng lim
+ itierte Stage-Tickets um 129 €.\n\nhttps://rave.wien/e/2027-01-15-klan
+ gkarussell
 URL:https://rave.wien/e/2027-01-15-klangkarussell
 END:VEVENT
 BEGIN:VEVENT
@@ -2187,14 +2225,15 @@ DTSTART;TZID=Europe/Vienna:20270122T230000
 DTEND;TZID=Europe/Vienna:20270123T060000
 SUMMARY:Ueberrest
 LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:Ueberrest\nVeranstalter: SIGNAL\nEintritt: 12–25 €\n\nSIG
- NAL präsentiert eine reine Hard-Techno-Nacht mit dem Schweizer Künstle
- r Ueberrest\, dessen Sound euphorische Momente mit düsterer\, verzerrte
- r Industrial-Härte verbindet – bekannt für „Disturbing Paradise“
-  und Releases auf Kobosils 44 LABEL GROUP\, Auftritte u. a. bei HIVE\, U
- nreal\, Verknipt\, Teletech und Rotterdam Rave. 23:00 bis 06:00\, ab 18 
- Jahren\, Tickets 12–25 € (Vorverkauf über den Shop des O)\, Dressco
- de casual.\n\nhttps://rave.wien/e/2027-01-22-ueberrest
+DESCRIPTION:Ueberrest\nVeranstalter: SIGNAL\nEintritt: 15–19 € (Secon
+ d Release\, je nach Einlasszeit) / Stage-Ticket 89 € (Last Restock)\n\
+ nSIGNAL präsentiert eine reine Hard-Techno-Nacht mit dem Schweizer Kün
+ stler Ueberrest\, dessen Sound euphorische Momente mit düsterer\, verze
+ rrter Industrial-Härte verbindet – bekannt für „Disturbing Paradis
+ e“ und Releases auf Kobosils 44 LABEL GROUP\, Auftritte u. a. bei HIVE
+ \, Unreal\, Verknipt\, Teletech und Rotterdam Rave. 23:00 bis 06:00\, ab
+  18 Jahren\, Tickets 12–25 € (Vorverkauf über den Shop des O)\, Dre
+ sscode casual.\n\nhttps://rave.wien/e/2027-01-22-ueberrest
 URL:https://rave.wien/e/2027-01-22-ueberrest
 END:VEVENT
 BEGIN:VEVENT
@@ -2907,15 +2946,16 @@ DTSTART;TZID=Europe/Vienna:20270402T230000
 DTEND;TZID=Europe/Vienna:20270403T060000
 SUMMARY:Alarico b2b Kenji Hina All Night Long
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Alarico\, Kenji Hina\nEintritt: VVK 25 € (Phase Three\; Ear
- ly Bird 16 €\, Phase One 20 € und Phase Two 23 € vergriffen)\n\nAl
- l-Night-Long-Set von Alarico b2b Kenji Hina in der Grelle Forelle in der
-  Nacht von 2. auf 3. April 2027. Alarico ist ein Techno-DJ und Produzent
-  aus Mailand\, bekannt für rohen\, nach vorne gerichteten Techno mit 90
- er-Einflüssen und schnellen Tempi. Einlass ab 23:00\, Ende 06:00. Vorve
- rkauf über den Ticketshop der Grelle Forelle (Eventim Light\, Phase One
-  20 €\; Early Bird 16 € vergriffen) und oeticket.\n\nhttps://rave.wi
- en/e/2027-04-02-alarico-b2b-kenji-hina-all-night-long
+DESCRIPTION:Alarico\, Kenji Hina\nEintritt: VVK 27 € (Phase Four\; Earl
+ y Bird 16 €\, Phase One 20 €\, Phase Two 23 € und Phase Three 25 
+ € vergriffen)\n\nAll-Night-Long-Set von Alarico b2b Kenji Hina in der 
+ Grelle Forelle in der Nacht von 2. auf 3. April 2027. Alarico ist ein Te
+ chno-DJ und Produzent aus Mailand\, bekannt für rohen\, nach vorne geri
+ chteten Techno mit 90er-Einflüssen und schnellen Tempi. Einlass ab 23:0
+ 0\, Ende 06:00. Vorverkauf über den Ticketshop der Grelle Forelle (Even
+ tim Light\, Phase One 20 €\; Early Bird 16 € vergriffen) und oeticke
+ t.\n\nhttps://rave.wien/e/2027-04-02-alarico-b2b-kenji-hina-all-night-lo
+ ng
 URL:https://rave.wien/e/2027-04-02-alarico-b2b-kenji-hina-all-night-long
 END:VEVENT
 BEGIN:VEVENT

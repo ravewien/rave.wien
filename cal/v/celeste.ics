@@ -60,6 +60,22 @@ DESCRIPTION:Nicht die Orchideen\, Anna Soto\, Grusel Gunther\, Kanal 73\,
 URL:https://rave.wien/e/2026-12-12-soundbuglerei-w-nicht-die-orchideen
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-18-disco-pisco-w-leo-live@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T190000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:Disco Pisco w/ Leo (live)
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Leo\, WO.IZZY\, Der Parkverbot\n\nClubnacht „Disco Pisco“
+  im Celeste von 19 bis 6 Uhr. Laut Programm der Location spielt Leo live
+ \, danach legen WO.IZZY und Der Parkverbot auf – beide sind sonst vor 
+ allem in der harten Wiener Techno-Szene zu hören (u. a. bei HERZFREQUEN
+ Z und in der Grellen Forelle). Preis\, Tickets und Flyer sind noch nicht
+  veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-disco-pisco-w-leo-li
+ ve
+URL:https://rave.wien/e/2026-12-18-disco-pisco-w-leo-live
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-sama-recordings-pres-schweben@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T210000
@@ -82,6 +98,24 @@ DESCRIPTION:Grelka\, Georg Stögermayer\, Captain of None\, Ssnurssla\, A
  en diskriminierendes Verhalten.\n\nhttps://rave.wien/e/2026-12-19-sama-r
  ecordings-pres-schweben
 URL:https://rave.wien/e/2026-12-19-sama-recordings-pres-schweben
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-auslander-haus-new-year-s-party@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:Ausländer Haus New Year's Party
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Veranstalter: Ausländer Haus\nEintritt: Early Bird 13\,65 
+ € / Online 17\,85 €\n\nSilvesterparty der Wiener Reihe Ausländer HA
+ US! im Celeste: laut Ankündigung „Beats aus dem Globalen Süden“ un
+ d hüftschwingende Tunes\, gefeiert wird bis „open end“. Das Program
+ m des Celeste nennt 22 bis 6 Uhr (und bezeichnet die Nacht als Vol. 23)\
+ , der Ticketshop spricht von Beginn um Mitternacht. Die Reihe steht sons
+ t für Afro House\, Latin und orientalische Beats mit DJs aus dem Global
+ en Süden\; das Lineup ist noch nicht veröffentlicht.\n\nhttps://rave.w
+ ien/e/2026-12-31-auslander-haus-new-year-s-party
+URL:https://rave.wien/e/2026-12-31-auslander-haus-new-year-s-party
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-24-between-us-x-emdb@rave.wien

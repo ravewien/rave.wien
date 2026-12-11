@@ -33,17 +33,38 @@ DTEND;TZID=Europe/Vienna:20261220T050000
 SUMMARY:Ausländer Haus
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
 DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
- nder Haus\nEintritt: 15 €\n\nDie Wiener Partyreihe Ausländer HAUS! ü
- bernimmt mit der „Big Night“ das FLUCC Deck – laut Ankündigung 
- „bigger\, louder & a little out of control“\, mit Sounds von Kairo b
- is Kolumbien und von Ruanda bis zu den Philippinen. Es legen vier DJs au
- f: Osive (Philippinen)\, Phaedra (Kolumbien)\, Felix Wolfs (Ruanda) und 
- DJ ZIDI (Ägypten)\, dazu sind Überraschungs-Acts angekündigt. Die Rei
- he mit multikulturellem Fokus (Afro House\, Latin\, orientalische Beats)
-  wird von Southgemacht präsentiert. Laut Text geht es von 22 bis 5 Uhr\
- , die FLUCC-Seite nennt 22:30 als Beginn\; Eintritt 15 €\, Early-Bird-
- Tickets im Vorverkauf.\n\nhttps://rave.wien/e/2026-12-19-auslander-haus
+ nder Haus\nEintritt: VVK 13\,65 € (Online discounted\; Early Bird 10\,
+ 50 € vergriffen) / laut FLUCC 15 €\n\nDie Wiener Partyreihe Ausländ
+ er HAUS! übernimmt mit der „Big Night“ das FLUCC Deck – laut Ank
+ ündigung „bigger\, louder & a little out of control“\, mit Sounds v
+ on Kairo bis Kolumbien und von Ruanda bis zu den Philippinen. Es legen v
+ ier DJs auf: Osive (Philippinen)\, Phaedra (laut FLUCC Kolumbien\, laut 
+ Ticketshop Ägypten)\, Felix Wolfs (Ruanda) und DJ ZIDI (Ägypten)\, daz
+ u sind Überraschungs-Acts angekündigt. Die Reihe mit multikulturellem 
+ Fokus (Afro House\, Latin\, orientalische Beats) wird von Southgemacht p
+ räsentiert. Laut Text geht es von 22 bis 5 Uhr\, die FLUCC-Seite nennt 
+ 22:30 als Beginn\; laut FLUCC Eintritt 15 €\, im Ticketshop 13\,65 €
+  (Early Bird 10\,50 € vergriffen)\; Einlass laut Ticketshop ab 21 Uhr.
+ \n\nhttps://rave.wien/e/2026-12-19-auslander-haus
 URL:https://rave.wien/e/2026-12-19-auslander-haus
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-auslander-haus-new-year-s-party@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:Ausländer Haus New Year's Party
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Veranstalter: Ausländer Haus\nEintritt: Early Bird 13\,65 
+ € / Online 17\,85 €\n\nSilvesterparty der Wiener Reihe Ausländer HA
+ US! im Celeste: laut Ankündigung „Beats aus dem Globalen Süden“ un
+ d hüftschwingende Tunes\, gefeiert wird bis „open end“. Das Program
+ m des Celeste nennt 22 bis 6 Uhr (und bezeichnet die Nacht als Vol. 23)\
+ , der Ticketshop spricht von Beginn um Mitternacht. Die Reihe steht sons
+ t für Afro House\, Latin und orientalische Beats mit DJs aus dem Global
+ en Süden\; das Lineup ist noch nicht veröffentlicht.\n\nhttps://rave.w
+ ien/e/2026-12-31-auslander-haus-new-year-s-party
+URL:https://rave.wien/e/2026-12-31-auslander-haus-new-year-s-party
 END:VEVENT
 BEGIN:VEVENT
 UID:2025-10-18-auslander-haus-vol-10@rave.wien
