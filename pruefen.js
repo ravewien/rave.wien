@@ -1591,5 +1591,42 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/klang-with-909-racing-team-prst-2026-12-10"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-ev-2026-12-18-disco-pisco-w-leo-live-genres",
+  "ts": "2026-12-11",
+  "lauf": "laptop-lauf",
+  "typ": "genre",
+  "titel": "Genres für 18.12. Disco Pisco w/ Leo (live), Celeste",
+  "text": "Das Celeste-Programm nennt nur Leo (live), WO.IZZY und Der Parkverbot, keine Genres; auch die Profile geben keine Genres her. Vermutung nach dem Titel.",
+  "links": [
+   "https://celeste.co.at/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-18-disco-pisco-w-leo-live",
+   "title": "Disco Pisco w/ Leo (live)",
+   "data": {
+    "genres": [
+     "Disco",
+     "House"
+    ]
+   }
+  }
+ },
+ {
+  "id": "lineup-herzfrequenz-weekender-18-19-12-lineup-je-tag",
+  "ts": "2026-12-11",
+  "lauf": "laptop-lauf",
+  "typ": "lineup",
+  "titel": "HERZFREQUENZ WEEKENDER 18./19.12.: Lineup je Tag",
+  "text": "Die eventim-light-Seiten beider Tage zeigen dieselbe Gesamtliste für beide Nächte (Special Guests AMØN feat. FRONSI, HNAS, KØ:LAB, NIKKI030, SEKTOR69 und 23 DJs von Adrialin bis Yønder) ohne Tagesaufteilung. Day 2 führt bei uns bisher nur Joey und Amøn – bitte prüfen, ob die Gesamtliste bei beiden Tagen ergänzt werden soll.",
+  "links": [
+   "https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6af85cd3eda4243a70da183e",
+   "https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6af85d2cdb74f9e6038e202a"
+  ],
+  "karten": []
  }
 ];
