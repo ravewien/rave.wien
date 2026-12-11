@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:ISI · rave.wien
+X-WR-CALNAME:Isi · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,29 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-03-20-vivid-w-isi@rave.wien
-DTSTAMP:20260320T000000Z
-DTSTART;VALUE=DATE:20260320
-DTEND;VALUE=DATE:20260321
-SUMMARY:VIVID w/ISI
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:ISI\nVeranstalter: Frieden & Liebe\n\nhttps://rave.wien/e/202
- 6-03-20-vivid-w-isi
-URL:https://rave.wien/e/2026-03-20-vivid-w-isi
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-cyclic-existence@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T220000
-DTEND;TZID=Europe/Vienna:20261128T040000
-SUMMARY:Cyclic Existence
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:ISI\, Hastad\, PJPJPJ\nVeranstalter: Cyclic Existence\n\nDie 
- Reihe Cyclic Existence\, zuletzt mit deeperen House-Nächten im SASS unt
- erwegs\, kehrt ins Tagada in Ottakring zurück. Laut Freytag spielen ISI
- \, Hastad und PJPJPJ (Housetiere-Kollektiv) von 22 bis 4 Uhr. Eintritt u
- nd Ticketinfos sind nicht angegeben.\n\nhttps://rave.wien/e/2026-11-27-c
- yclic-existence
-URL:https://rave.wien/e/2026-11-27-cyclic-existence
+UID:2027-01-15-paradies-garten-with-james-creed-the-ghost@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T230000
+DTEND;TZID=Europe/Vienna:20270116T040000
+SUMMARY:Paradies Garten with James Creed (The Ghost)
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:James Creed\, Izy\, LUCA.\, Isi\, Dorian Mast\, Da Vid\, Alic
+ e (IT)\nVeranstalter: Paradies Garten\n\nDas Team des Paradies Garten Fe
+ stivals (Schloss Prugg) bespielt den PRST Club an der Praterstraße. Hea
+ dliner ist James Creed\, der hinter dem Projekt The Ghost steht\; dazu k
+ ommen Izy\, LUCA.\, Isi\, Dorian Mast\, Da Vid und Alice (IT). Preise un
+ d Ticketlink sind noch nicht bekannt\; Infos laut Techno Airlines\, das 
+ auf die RA-Eventseite verweist.\n\nhttps://rave.wien/e/2027-01-15-paradi
+ es-garten-with-james-creed-the-ghost
+URL:https://rave.wien/e/2027-01-15-paradies-garten-with-james-creed-the-g
+ host
 END:VEVENT
 END:VCALENDAR

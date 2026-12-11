@@ -26,6 +26,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T120000
+SUMMARY:New Years Eve at PRST Club
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Tzena\, Felix Rupprecht\, Julani\, LiSSTN\, Reinhard Zach\, R
+ izmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nDer alljäh
+ rliche Silvester-Marathon im PRST Club an der Praterstraße („PRST NYE
+  Marathon“): Einlass ab 23:59\, laut Ticketshop des Clubs läuft die P
+ arty bis Neujahr 12:00 Mittag („Doors close at ????“). Am Pult stehe
+ n neun Wiener DJs aus dem PRST-Umfeld – Tzena\, Felix Rupprecht\, Jula
+ ni\, LiSSTN\, Reinhard Zach\, Rizmo\, Rayya\, Stipo und Veronika Amie 
+ –\, die sich durch die lange Nacht zwischen House und Techno abwechsel
+ n. Tickets gibt es ab 20 €\; PRST hat nur einen Floor.\n\nhttps://rave
+ .wien/e/2026-12-31-new-years-eve-at-prst-club
+URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
+END:VEVENT
+BEGIN:VEVENT
 UID:2025-07-25-grelle-forelle-sommerfest@rave.wien
 DTSTAMP:20250725T000000Z
 DTSTART;VALUE=DATE:20250725

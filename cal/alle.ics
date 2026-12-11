@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-09-rave-am-mittwoch@rave.wien
-DTSTAMP:20261209T000000Z
-DTSTART;TZID=Europe/Vienna:20261209T230000
-DTEND;TZID=Europe/Vienna:20261210T040000
-SUMMARY:Rave am Mittwoch
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am 
- Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – lau
- t Veranstalter jede Woche harte Beats und lange Nächte\, Beginn 23 Uhr.
-  Frühere Ausgaben liefen mit Hardgroove und Techno\, Eintritt gegen fre
- iwillige Spende\, ohne Dresscode und mit Awareness-Team. Das Line-up die
- ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
- 12-09-rave-am-mittwoch
-URL:https://rave.wien/e/2026-12-09-rave-am-mittwoch
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-10-superfly-christmas-special@rave.wien
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Vienna:20261210T200000
@@ -1577,6 +1561,26 @@ DESCRIPTION:Flip\, MARRE\, ARX\, PR0N0IA\nVeranstalter: Forbidden Frequen
 URL:https://rave.wien/e/2026-12-25-forbidden-frequency-kramladen
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-patches@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T050000
+SUMMARY:Patches
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:DJ Soup\, Laebn\, dj ayran\, Meander\, Peter Spielmann\, Turs
+ a\nVeranstalter: Patches\nEintritt: 10–12 € (Sliding Scale)\n\nDas k
+ lassische Nach-Weihnachts-Treffen der Wiener Partyreihe Patches auf dem 
+ Deck des FLUCC: Als Gäste spielen DJ Soup und Laebn ein gemeinsames b2b
+ -Set\, ergänzt wird das Lineup von der Patches-Crew mit dj ayran\, Mean
+ der\, Peter Spielmann und Tursa. Musikalisch geht es laut Ankündigung u
+ m Bass\, Breaks\, Jungle und dubbige Sounds – eine Alternative zur üb
+ lichen Feiertagsroutine. Einlass 22 Uhr\, Eintritt 10–12 € nach Selb
+ steinschätzung (Sliding Scale)\; wer sich unwohl fühlt\, kann sich an 
+ die Crew am Eingang wenden. Artwork von Maximilian Weber.\n\nhttps://rav
+ e.wien/e/2026-12-26-patches
+URL:https://rave.wien/e/2026-12-26-patches
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-synergy@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T230000
@@ -1752,6 +1756,20 @@ DESCRIPTION:Mainfloor: Marcel Fengler\, Steya\, Alex Maurer\, Manu:ra\, P
 URL:https://rave.wien/e/2026-12-31-nye2027-grelle-forelle
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-infract@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T030000
+SUMMARY:INFRACT
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Sequent\n\nSilvesternacht „INFRACT“ im Club Lucia in Rudo
+ lfsheim-Fünfhaus\, Beginn 22 Uhr. Bisher angekündigt ist Sequent\, ein
+  Wiener Drum-&-Bass-DJ\; weitere Acts\, Preise und Details sind laut Tec
+ hno Airlines bzw. RA noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
+ 2026-12-31-infract
+URL:https://rave.wien/e/2026-12-31-infract
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T230000
@@ -1838,11 +1856,16 @@ DTSTART;TZID=Europe/Vienna:20261231T235900
 DTEND;TZID=Europe/Vienna:20270101T120000
 SUMMARY:New Years Eve at PRST Club
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Eintritt: ab 20 €\n\nSilvesternacht im PRST Club an der Pra
- terstraße. Laut Ticketshop des Clubs beginnt die Party um 23:59 und lä
- uft bis Neujahr 12:00 Mittag. Tickets gibt es ab 20 €. Ein Lineup ist 
- noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-31-new-years-
- eve-at-prst-club
+DESCRIPTION:Tzena\, Felix Rupprecht\, Julani\, LiSSTN\, Reinhard Zach\, R
+ izmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nDer alljäh
+ rliche Silvester-Marathon im PRST Club an der Praterstraße („PRST NYE
+  Marathon“): Einlass ab 23:59\, laut Ticketshop des Clubs läuft die P
+ arty bis Neujahr 12:00 Mittag („Doors close at ????“). Am Pult stehe
+ n neun Wiener DJs aus dem PRST-Umfeld – Tzena\, Felix Rupprecht\, Jula
+ ni\, LiSSTN\, Reinhard Zach\, Rizmo\, Rayya\, Stipo und Veronika Amie 
+ –\, die sich durch die lange Nacht zwischen House und Techno abwechsel
+ n. Tickets gibt es ab 20 €\; PRST hat nur einen Floor.\n\nhttps://rave
+ .wien/e/2026-12-31-new-years-eve-at-prst-club
 URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 END:VEVENT
 BEGIN:VEVENT
@@ -2021,6 +2044,24 @@ DESCRIPTION:Klangkarussell\nVeranstalter: SIGNAL\nEintritt: 21–25 € (
  fe ist ausverkauft\; dazu gibt es streng limitierte Stage-Tickets um 129
   €.\n\nhttps://rave.wien/e/2027-01-15-klangkarussell
 URL:https://rave.wien/e/2027-01-15-klangkarussell
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-paradies-garten-with-james-creed-the-ghost@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T230000
+DTEND;TZID=Europe/Vienna:20270116T040000
+SUMMARY:Paradies Garten with James Creed (The Ghost)
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:James Creed\, Izy\, LUCA.\, Isi\, Dorian Mast\, Da Vid\, Alic
+ e (IT)\nVeranstalter: Paradies Garten\n\nDas Team des Paradies Garten Fe
+ stivals (Schloss Prugg) bespielt den PRST Club an der Praterstraße. Hea
+ dliner ist James Creed\, der hinter dem Projekt The Ghost steht\; dazu k
+ ommen Izy\, LUCA.\, Isi\, Dorian Mast\, Da Vid und Alice (IT). Preise un
+ d Ticketlink sind noch nicht bekannt\; Infos laut Techno Airlines\, das 
+ auf die RA-Eventseite verweist.\n\nhttps://rave.wien/e/2027-01-15-paradi
+ es-garten-with-james-creed-the-ghost
+URL:https://rave.wien/e/2027-01-15-paradies-garten-with-james-creed-the-g
+ host
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-forbidden-frequency@rave.wien
@@ -29920,5 +29961,21 @@ DESCRIPTION:DJ Dreckisch\, A.n.i\, Naij\, Oryma\, Serafin\, Sutter Cane\n
  -i-dj-dreckisch-daytime-rav
 URL:https://rave.wien/e/2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-
  daytime-rav
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-09-rave-am-mittwoch@rave.wien
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Vienna:20261209T230000
+DTEND;TZID=Europe/Vienna:20261210T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am 
+ Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – lau
+ t Veranstalter jede Woche harte Beats und lange Nächte\, Beginn 23 Uhr.
+  Frühere Ausgaben liefen mit Hardgroove und Techno\, Eintritt gegen fre
+ iwillige Spende\, ohne Dresscode und mit Awareness-Team. Das Line-up die
+ ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
+ 12-09-rave-am-mittwoch
+URL:https://rave.wien/e/2026-12-09-rave-am-mittwoch
 END:VEVENT
 END:VCALENDAR

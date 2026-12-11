@@ -91,6 +91,20 @@ DESCRIPTION:Geostatic\nVeranstalter: Drumworks\n\nDie Wiener Drum-&-Bass-
 URL:https://rave.wien/e/2026-12-19-drumworks-presents-geostatic
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-infract@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T030000
+SUMMARY:INFRACT
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Sequent\n\nSilvesternacht „INFRACT“ im Club Lucia in Rudo
+ lfsheim-Fünfhaus\, Beginn 22 Uhr. Bisher angekündigt ist Sequent\, ein
+  Wiener Drum-&-Bass-DJ\; weitere Acts\, Preise und Details sind laut Tec
+ hno Airlines bzw. RA noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
+ 2026-12-31-infract
+URL:https://rave.wien/e/2026-12-31-infract
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-16-black-signal@rave.wien
 DTSTAMP:20270116T000000Z
 DTSTART;TZID=Europe/Vienna:20270116T230000

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Laebn · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-patches@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T050000
+SUMMARY:Patches
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:DJ Soup\, Laebn\, dj ayran\, Meander\, Peter Spielmann\, Turs
+ a\nVeranstalter: Patches\nEintritt: 10–12 € (Sliding Scale)\n\nDas k
+ lassische Nach-Weihnachts-Treffen der Wiener Partyreihe Patches auf dem 
+ Deck des FLUCC: Als Gäste spielen DJ Soup und Laebn ein gemeinsames b2b
+ -Set\, ergänzt wird das Lineup von der Patches-Crew mit dj ayran\, Mean
+ der\, Peter Spielmann und Tursa. Musikalisch geht es laut Ankündigung u
+ m Bass\, Breaks\, Jungle und dubbige Sounds – eine Alternative zur üb
+ lichen Feiertagsroutine. Einlass 22 Uhr\, Eintritt 10–12 € nach Selb
+ steinschätzung (Sliding Scale)\; wer sich unwohl fühlt\, kann sich an 
+ die Crew am Eingang wenden. Artwork von Maximilian Weber.\n\nhttps://rav
+ e.wien/e/2026-12-26-patches
+URL:https://rave.wien/e/2026-12-26-patches
+END:VEVENT
+END:VCALENDAR
