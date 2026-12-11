@@ -137,6 +137,26 @@ DESCRIPTION:Mainfloor: Marcel Fengler\, Steya\, Alex Maurer\, Manu:ra\, P
 URL:https://rave.wien/e/2026-12-31-nye2027-grelle-forelle
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-15-fish-market-w-oscar-mulero@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T230000
+DTEND;TZID=Europe/Vienna:20270116T060000
+SUMMARY:FISH MARKET w/ Oscar Mulero
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mainfloor: Oscar Mulero\nVeranstalter: Fish Market\nEintritt:
+  28–30 € (Regular mit/ohne Newsletter-Abo\; Early Bird 20 € ausver
+ kauft)\n\nDie queere Techno-Reihe Fish Market von Meat Market Vienna sta
+ rtet mit dem spanischen Techno-Pionier Oscar Mulero ins neue Jahr. Muler
+ o prägt seit den 1990ern die Techno-Szene in Madrid\, betreibt die Labe
+ ls Warm Up und PoleGroup und steht für dunklen\, hypnotischen Techno. A
+ m Mainfloor folgen laut Grelle Forelle weitere Acts\, das Kitchen-Lineup
+  ist noch offen. Von 23:00 bis 06:00\; Vorverkauf über Eventjet (Regula
+ r 28 € mit Newsletter-Abo bzw. 30 €\, Early Bird ausverkauft)\, Aben
+ dkassa ab 23:00.\n\nhttps://rave.wien/e/2027-01-15-fish-market-w-oscar-m
+ ulero
+URL:https://rave.wien/e/2027-01-15-fish-market-w-oscar-mulero
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-16-contrast-pres-the-return-of-noisia@rave.wien
 DTSTAMP:20270116T000000Z
 DTSTART;TZID=Europe/Vienna:20270116T230000
@@ -152,6 +172,27 @@ DESCRIPTION:Mainfloor: Noisia\nVeranstalter: Contrast\n\nDie Wiener Drum-
  ie Abendkassa öffnet um 23:00.\n\nhttps://rave.wien/e/2027-01-16-contra
  st-pres-the-return-of-noisia
 URL:https://rave.wien/e/2027-01-16-contrast-pres-the-return-of-noisia
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-mixed-w-dj-guestlist@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:MIXED w/ DJ Guestlist
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mainfloor: DJ Guestlist\, Aschenbrenner\, Catlex\, Suitside\n
+ Kitchen: DJ Nicelife\, Ferrand\, Wo.Izzy\nVeranstalter: Mixed\nEintritt:
+  VVK 16 € (Phase 1\; Early Bird 14 € vergriffen)\n\nErste MIXED-Nach
+ t des Jahres in der Grellen Forelle\, Gast an den Decks ist DJ Guestlist
+  – DJ und Produzent mit über zehn Jahren Erfahrung\, bekannt für ene
+ rgiegeladene Sets zwischen Trance und Hardgroove. Am Mainfloor spielen a
+ ußerdem Forelle-Resident Aschenbrenner\, Catlex (Techno\, House) und Su
+ itside (Hard Techno\, Hardtrance\, Bounce). Die Kitchen bespielen DJ Nic
+ elife\, Ferrand und Wo.Izzy. Einlass ab 23:00 (bis 04:30)\; Vorverkauf 
+ über Eventim Light\, Phase 1 um 16 € (Early Bird 14 € nicht mehr ve
+ rfügbar)\, Abendkassa ab 23:00.\n\nhttps://rave.wien/e/2027-01-22-mixed
+ -w-dj-guestlist
+URL:https://rave.wien/e/2027-01-22-mixed-w-dj-guestlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-mahlwerk-supergloss-dj-hyperdrive@rave.wien

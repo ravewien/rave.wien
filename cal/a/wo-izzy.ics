@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:WO.IZZY · rave.wien
+X-WR-CALNAME:Wo.Izzy · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,167 +26,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-11-forbidden-frequency-am-wurstelstand@rave.wien
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=Europe/Vienna:20261211T180000
-DTEND;TZID=Europe/Vienna:20261212T000000
-SUMMARY:Forbidden Frequency am Würstelstand
-LOCATION:Wiener Würstelstand\, U-Bahn-Station Spittelau\, 1090 Wien
-DESCRIPTION:DJ Bügelbrett\, DJ Tabascoschnupfer69\, WO.IZZY\, Florian Li
- ss\, GOLDI\, XOXO CARO\, Flip\nVeranstalter: Forbidden Frequency\n\n„B
- ounce & Punsch“: Das junge Wiener DJ-Kollektiv Forbidden Frequency\, d
- as Nachwuchs-DJs fördert\, macht den Wiener Würstelstand bei der U4-St
- ation Spittelau zum Dancefloor – zwischen Käsekrainern und Punsch\, m
- it treibenden Beats von 18 bis 24 Uhr. Es spielen im Stundentakt DJ Büg
- elbrett\, DJ Tabascoschnupfer69\, WO.IZZY\, Florian Liss b2b GOLDI\, XOX
- O CARO und Flip.\n\nhttps://rave.wien/e/2026-12-11-forbidden-frequency-a
- m-wurstelstand
-URL:https://rave.wien/e/2026-12-11-forbidden-frequency-am-wurstelstand
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-cybertribe-pres-club-gspusi@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:CYBERTRIBE pres. CLUB GSPUSI
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:Oben: Who is Ela¿\, MARØ\, Aschenbrenner\, Suitside\, Dizzy
- Dray\nUnten: AVO2X\, ENJA\, Goldi\, WO.IZZY\, Scheibenwischer\, DJ Backs
- tage\nVeranstalter: Cybertribe\nEintritt: 10–15 €\n\nDas Wiener Koll
- ektiv Cybertribe präsentiert „Club Gspusi“ im Loft – angekündigt
-  als „deine neue Lieblingsbekanntschaft mit einer Schwäche für schne
- lle Musik“. Oben läuft Trance und Bounce mit Who is Ela¿ b2b maro\, 
- Aschenbrenner b2b Suitside sowie DizzyDray b2b Who is Ela¿. Unten gibt 
- es House und Speed Garage mit AVO2X b2b ENJA\, Goldi b2b WO.IZZY und Sch
- eibenwischer b2b DJ Backstage. Beginn 23:00\, Eintritt 10–15 €\, ab 
- 18\; der Loft betont einen sicheren\, inklusiven Dancefloor ohne Diskrim
- inierung.\n\nhttps://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
-URL:https://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
-END:VEVENT
-BEGIN:VEVENT
-UID:2027-02-06-push-w-gigi-fm@rave.wien
-DTSTAMP:20270206T000000Z
-DTSTART;TZID=Europe/Vienna:20270206T230000
-DTEND;TZID=Europe/Vienna:20270207T060000
-SUMMARY:PUSH w/ GiGi FM
+UID:2027-01-22-mixed-w-dj-guestlist@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:MIXED w/ DJ Guestlist
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: GiGi FM\, Mischa Beton\, GYDAH\, Karolina\, Pink O
- paque\nKitchen: Malou\, Tonks\, WO.IZZY\nVeranstalter: PUSH\nEintritt: V
- VK 13\,50–16\,50 € (Phase 1/2\; Super Early Bird 9 € und Early Bir
- d 11 € vergriffen)\n\nDie Wiener Reihe PUSH (push Network) holt GiGi F
- M für ihr Wien-Debüt in die Grelle Forelle. Die in Berlin lebende Kün
- stlerin ist DJ\, Tänzerin und Produzentin und für ihren emotionalen\, 
- genreübergreifenden Zugang zu elektronischer Musik bekannt. Am Mainfloo
- r spielen außerdem Mischa Beton\, GYDAH und Karolina\, eröffnet wird m
- it einem Live-Set von Pink Opaque\; in der Kitchen legen Malou\, Tonks u
- nd WO.IZZY auf. Hausregeln: kein Fotografieren oder Filmen\, Shirts blei
- ben an\, Awareness-Team vor Ort. Achtung Datum: Die Grelle Forelle nennt
-  den 06.02.\, der Ticketshop ntry dagegen Freitag\, 05.02.2027\, 23:00
- –06:00.\n\nhttps://rave.wien/e/2027-02-06-push-w-gigi-fm
-URL:https://rave.wien/e/2027-02-06-push-w-gigi-fm
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-06-26-der-radio-x-subwaves@rave.wien
-DTSTAMP:20260626T000000Z
-DTSTART;TZID=Europe/Vienna:20260626T180000
-DTEND;TZID=Europe/Vienna:20260627T040000
-SUMMARY:DER RADIO X Subwaves
-LOCATION:Club U\, Karlsplatz\, 1010 Wien
-DESCRIPTION:Syntha\, Lost Tourist\, Der Werther\, phisch\, clark\, Disco 
- Duck\, Lucky Shiner\, Tence\, WO.IZZY\nVeranstalter: Der Radio\, Subwave
- s\nEintritt: Gratis bis 22 Uhr\, danach 10 €\n\nGratis Open Air auf de
- r Terrasse des Club U ab 18 Uhr\, danach unten mit dem Pack&Punch Sounds
- ystem. House und Garage.\n\nhttps://rave.wien/e/2026-06-26-der-radio-x-s
- ubwaves
-URL:https://rave.wien/e/2026-06-26-der-radio-x-subwaves
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-07-31-club-night-hosted-by-der-radio@rave.wien
-DTSTAMP:20260731T000000Z
-DTSTART;VALUE=DATE:20260731
-DTEND;VALUE=DATE:20260801
-SUMMARY:Club Night | Hosted By Der Radio
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Der Werther\, WO.IZZY\, Der Parkverbot\, 9euro\, DJ Nana\, DJ
-  Schelle\, DJ Trace\, Ozzy Era\, Tankstelle 247\nVeranstalter: Der Radio
- \n\nhttps://rave.wien/e/2026-07-31-club-night-hosted-by-der-radio
-URL:https://rave.wien/e/2026-07-31-club-night-hosted-by-der-radio
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-30-forbidden-frequency-pre-halloween-rave@rave.wien
-DTSTAMP:20261030T000000Z
-DTSTART;TZID=Europe/Vienna:20261030T235000
-DTEND;TZID=Europe/Vienna:20261031T060000
-SUMMARY:Forbidden Frequency Pre-Halloween Rave
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:WO.IZZY\n\nDunkler Pre-Halloween-Rave im Club Lucia mit einer
-  Reise durch die Härtegrade: Ab 23:50 Deep Tech\, danach WO.IZZY mit 14
- 0 BPM\, anschließend Hard Trance und ab 04:00 Hard Techno bis 06:00. Mo
- tto: dunkel kleiden\, noch härter tanzen. Die Einnahmen gehen an Frauen
- häuser. Weitere Acts sowie Eintrittspreis nennt die Location nicht.\n\n
- https://rave.wien/e/2026-10-30-forbidden-frequency-pre-halloween-rave
-URL:https://rave.wien/e/2026-10-30-forbidden-frequency-pre-halloween-rave
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-06-mahlwerk-fadercult-w-afem-syko-lisa-korver@rave.wien
-DTSTAMP:20261106T000000Z
-DTSTART;TZID=Europe/Vienna:20261106T230000
-DTEND;TZID=Europe/Vienna:20261107T060000
-SUMMARY:Mahlwerk × Fadercult w/ Afem Syko & Lisa Korver
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Afem Syko\, Lisa Korver\, MARØ\, Max Wagner\, WO.IZZY\, Kat 
- Ze\, Sony2k\, Linus Villa\, Ben Derris\, Sophti\nVeranstalter: Mahlwerk\
- , Fadercult\nEintritt: ab 13 €\n\nMahlwerk kehrt in die Grelle Forelle
-  zurück und bringt das Berliner Kollektiv Fadercult mit. Auf dem Mainfl
- oor spielen Afem Syko aus Berlin\, deren Sound Techno\, Drum & Bass und 
- Trance mischt\, und Lisa Korver aus Amsterdam\, die sich zwischen Techno
- \, Trance\, Bounce und Hardgroove bewegt\; dazu maro b2b Max Wagner und 
- WO.IZZY b2b Kat Ze. Den Kitchen-Floor hostet Fadercult mit Sony2k\, Linu
- s Villa\, Ben Derris und Sophti. Einlass 23:00\, VVK über 808factory\, 
- Abendkasse ab 23:00\, ab 21.\n\nhttps://rave.wien/e/2026-11-06-mahlwerk-
- fadercult-w-afem-syko-lisa-korver
-URL:https://rave.wien/e/2026-11-06-mahlwerk-fadercult-w-afem-syko-lisa-ko
- rver
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-bassbussi-allstars-3-years-anniversary@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Bassbussi Allstars – 3 Years Anniversary
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:Andrew Ahmed\, Sluzy\, PartyPauli\, maro\, Arman Shadow\, Lea
- nne\, Ave Maria\, Christella\, WO.IZZY\, DJ Parkverbot\, Aschenbrenner\,
-  Zeq\, Anatol\, Pinklotion\nVeranstalter: Bassbussi\nEintritt: 11 €\n\
- nBassbussi feiert den dritten Geburtstag im The Loft mit einem „BB-All
- stars B2B Special“: drei Jahre Bass\, Nächte am Dancefloor und gemein
- same Erinnerungen. Oben spielen Andrew Ahmed b2b Sluzy\, PartyPauli b2b 
- Maro und Arman Shadow b2b Leanne\, unten Ave Maria b2b Christella\, WO.I
- ZZY b2b DJ Parkverbot\, Aschenbrenner b2b Zeq und Anatol b2b Pinklotion 
- – alle Sets als B2B. Start 23:00\, Eintritt 15 €. Set-Zeiten\, Ende 
- und Mindestalter nennt die Location nicht.\n\nhttps://rave.wien/e/2026-1
- 1-27-bassbussi-allstars-3-years-anniversary
-URL:https://rave.wien/e/2026-11-27-bassbussi-allstars-3-years-anniversary
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-ninecircles@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T230000
-DTEND;TZID=Europe/Vienna:20261205T040000
-SUMMARY:Ninecircles
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Beruska\, Bluest\, Eva\, Provocateur\, Kristus\, Silentsevir\
- , Trugbild\, Vazov\, WO.IZZY\nVeranstalter: Ninecircles\nEintritt: VVK 1
- 3\,65 € (Phase 1\; Early Bird 12\,60 € nicht mehr verfügbar)\n\nNin
- ecircles-Nacht im Werk – die Reihe steht für Techno und Industrial\, 
- „ein kompromissloser Trip in den Underground“. Sie findet am Freitag
- \, 4. Dezember ab 23:00 statt (nicht wie früher vermutet am 28.11.\, an
-  dem im Werk der Dead End Showcase läuft). Laut Programm des Werk spiel
- en Beruska\, Bluest\, Eva\, Provocateur\, KRISTUS\, Silentsevir\, Trugbi
- ld\, Vazoz und WO.IZZY. Tickets gibt es über Eventim Light\; Preis und 
- Ende sind noch nicht bekannt. Laut Ticketshop füllen Groove\, Schranz u
- nd Industrial die zwei Floors\; Tickets gibt es im Vorverkauf und an der
-  Abendkassa.\n\nhttps://rave.wien/e/2026-12-04-ninecircles
-URL:https://rave.wien/e/2026-12-04-ninecircles
+DESCRIPTION:Mainfloor: DJ Guestlist\, Aschenbrenner\, Catlex\, Suitside\n
+ Kitchen: DJ Nicelife\, Ferrand\, Wo.Izzy\nVeranstalter: Mixed\nEintritt:
+  VVK 16 € (Phase 1\; Early Bird 14 € vergriffen)\n\nErste MIXED-Nach
+ t des Jahres in der Grellen Forelle\, Gast an den Decks ist DJ Guestlist
+  – DJ und Produzent mit über zehn Jahren Erfahrung\, bekannt für ene
+ rgiegeladene Sets zwischen Trance und Hardgroove. Am Mainfloor spielen a
+ ußerdem Forelle-Resident Aschenbrenner\, Catlex (Techno\, House) und Su
+ itside (Hard Techno\, Hardtrance\, Bounce). Die Kitchen bespielen DJ Nic
+ elife\, Ferrand und Wo.Izzy. Einlass ab 23:00 (bis 04:30)\; Vorverkauf 
+ über Eventim Light\, Phase 1 um 16 € (Early Bird 14 € nicht mehr ve
+ rfügbar)\, Abendkassa ab 23:00.\n\nhttps://rave.wien/e/2027-01-22-mixed
+ -w-dj-guestlist
+URL:https://rave.wien/e/2027-01-22-mixed-w-dj-guestlist
 END:VEVENT
 END:VCALENDAR

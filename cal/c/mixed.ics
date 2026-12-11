@@ -26,6 +26,27 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-22-mixed-w-dj-guestlist@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:MIXED w/ DJ Guestlist
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mainfloor: DJ Guestlist\, Aschenbrenner\, Catlex\, Suitside\n
+ Kitchen: DJ Nicelife\, Ferrand\, Wo.Izzy\nVeranstalter: Mixed\nEintritt:
+  VVK 16 € (Phase 1\; Early Bird 14 € vergriffen)\n\nErste MIXED-Nach
+ t des Jahres in der Grellen Forelle\, Gast an den Decks ist DJ Guestlist
+  – DJ und Produzent mit über zehn Jahren Erfahrung\, bekannt für ene
+ rgiegeladene Sets zwischen Trance und Hardgroove. Am Mainfloor spielen a
+ ußerdem Forelle-Resident Aschenbrenner\, Catlex (Techno\, House) und Su
+ itside (Hard Techno\, Hardtrance\, Bounce). Die Kitchen bespielen DJ Nic
+ elife\, Ferrand und Wo.Izzy. Einlass ab 23:00 (bis 04:30)\; Vorverkauf 
+ über Eventim Light\, Phase 1 um 16 € (Early Bird 14 € nicht mehr ve
+ rfügbar)\, Abendkassa ab 23:00.\n\nhttps://rave.wien/e/2027-01-22-mixed
+ -w-dj-guestlist
+URL:https://rave.wien/e/2027-01-22-mixed-w-dj-guestlist
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-07-06-techno-obscene-mixed-floors-special-nine-o-nine-x@rave.wien
 DTSTAMP:20240706T000000Z
 DTSTART;VALUE=DATE:20240706

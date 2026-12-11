@@ -313,14 +313,15 @@ DTSTART;TZID=Europe/Vienna:20261211T230000
 DTEND;TZID=Europe/Vienna:20261212T060000
 SUMMARY:DYSTØPIA RAVE
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Dystopia Rave\nEintritt: Early Bats 10\,80 € 
- (inkl. Gebühr)\n\nNeue Ausgabe von DYSTØPIA RAVE\, der Techno-Reihe vo
- n Hidden Society im Werk\, von 23 bis 6 Uhr. Laut Ticketshop treten 9 Ac
- ts auf 2 Floors auf\; das vollständige Line-up veröffentlicht der Vera
- nstalter auf Instagram. Early-Bats-Tickets kosten 10\,80 € inkl. Gebü
- hr. Hinweise des Veranstalters: auf sich achten\, genug trinken (Wassers
- pender an der Bar)\, kostenloser Gehörschutz an der Bar.\n\nhttps://rav
- e.wien/e/2026-12-11-dyst-pia-rave
+DESCRIPTION:Veranstalter: Dystopia Rave\nEintritt: Phase IIII 14\,80 € 
+ (inkl. Gebühr\; Phase I–III vergriffen)\n\nNeue Ausgabe von DYSTØPIA
+  RAVE\, der Techno-Reihe von Hidden Society im Werk\, von 23 bis 6 Uhr. 
+ Laut Ticketshop treten 9 Acts auf 2 Floors auf\; das vollständige Line-
+ up veröffentlicht der Veranstalter auf Instagram. Aktuell gibt es Ticke
+ ts der Phase IIII um 14\,80 € inkl. Gebühr (Phasen I–III mit 11\,80
+ –13\,80 € vergriffen). Hinweise des Veranstalters: auf sich achten\,
+  genug trinken (Wasserspender an der Bar)\, kostenloser Gehörschutz an 
+ der Bar.\n\nhttps://rave.wien/e/2026-12-11-dyst-pia-rave
 URL:https://rave.wien/e/2026-12-11-dyst-pia-rave
 END:VEVENT
 BEGIN:VEVENT
@@ -1584,13 +1585,21 @@ BEGIN:VEVENT
 UID:2026-12-26-synergy@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T230000
-DTEND;TZID=Europe/Vienna:20261227T040000
+DTEND;TZID=Europe/Vienna:20261227T060000
 SUMMARY:Synergy
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Synergy\n\nSynergy am Stefanitag im Werk\, Begi
- nn 23 Uhr. Die Reihe brachte zuletzt Trance und Hard Techno auf zwei Flo
- ors ins Werk. Line-up\, Preis und Ende dieser Ausgabe sind noch nicht ve
- röffentlicht.\n\nhttps://rave.wien/e/2026-12-26-synergy
+DESCRIPTION:Veranstalter: Synergy\, KARTELL.FM\, HEKTISCH\nEintritt: VVK 
+ 10\,50–18 € (Early Bird 10\,50 €\, danach Phase 1–3 13/15/18 €
+ ) / AK 15 € (bis 00:00)\, danach 18 €\n\nSYNERGY RAVE am Stefanitag 
+ im Werk: eine Verbindung von Trance und Hard Techno auf zwei Floors\, vo
+ n 23:00 bis 06:00. Den Trance-Floor gestaltet KARTELL.FM\, den Hard-Tech
+ no-Floor HEKTISCH\; die Namen der DJs sind noch nicht veröffentlicht. R
+ ave for a good cause – für jedes verkaufte Ticket spendet der Veranst
+ alter an die Frauenhäuser Wien. Vorverkauf über Eventim Light (Early B
+ ird 10\,50 €\, ab 19.12. 13 €\, ab 23.12. 15 €\, am Abend 18 €)\
+ , Abendkassa 15 € bis Mitternacht\, danach 18 €. Zero Tolerance gege
+ nüber Homophobie\, Sexismus\, Rassismus und Hass.\n\nhttps://rave.wien/
+ e/2026-12-26-synergy
 URL:https://rave.wien/e/2026-12-26-synergy
 END:VEVENT
 BEGIN:VEVENT
@@ -2064,6 +2073,26 @@ URL:https://rave.wien/e/2027-01-15-paradies-garten-with-james-creed-the-g
  host
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-15-fish-market-w-oscar-mulero@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T230000
+DTEND;TZID=Europe/Vienna:20270116T060000
+SUMMARY:FISH MARKET w/ Oscar Mulero
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mainfloor: Oscar Mulero\nVeranstalter: Fish Market\nEintritt:
+  28–30 € (Regular mit/ohne Newsletter-Abo\; Early Bird 20 € ausver
+ kauft)\n\nDie queere Techno-Reihe Fish Market von Meat Market Vienna sta
+ rtet mit dem spanischen Techno-Pionier Oscar Mulero ins neue Jahr. Muler
+ o prägt seit den 1990ern die Techno-Szene in Madrid\, betreibt die Labe
+ ls Warm Up und PoleGroup und steht für dunklen\, hypnotischen Techno. A
+ m Mainfloor folgen laut Grelle Forelle weitere Acts\, das Kitchen-Lineup
+  ist noch offen. Von 23:00 bis 06:00\; Vorverkauf über Eventjet (Regula
+ r 28 € mit Newsletter-Abo bzw. 30 €\, Early Bird ausverkauft)\, Aben
+ dkassa ab 23:00.\n\nhttps://rave.wien/e/2027-01-15-fish-market-w-oscar-m
+ ulero
+URL:https://rave.wien/e/2027-01-15-fish-market-w-oscar-mulero
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-15-forbidden-frequency@rave.wien
 DTSTAMP:20270115T000000Z
 DTSTART;TZID=Europe/Vienna:20270115T233000
@@ -2234,6 +2263,27 @@ DESCRIPTION:Veranstalter: ALERT[A] Vienna\n\nNeue Ausgabe der Wiener Tech
   nur über Techno Airlines bzw. RA angekündigt.\n\nhttps://rave.wien/e/
  2027-01-22-alert-a
 URL:https://rave.wien/e/2027-01-22-alert-a
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-mixed-w-dj-guestlist@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:MIXED w/ DJ Guestlist
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mainfloor: DJ Guestlist\, Aschenbrenner\, Catlex\, Suitside\n
+ Kitchen: DJ Nicelife\, Ferrand\, Wo.Izzy\nVeranstalter: Mixed\nEintritt:
+  VVK 16 € (Phase 1\; Early Bird 14 € vergriffen)\n\nErste MIXED-Nach
+ t des Jahres in der Grellen Forelle\, Gast an den Decks ist DJ Guestlist
+  – DJ und Produzent mit über zehn Jahren Erfahrung\, bekannt für ene
+ rgiegeladene Sets zwischen Trance und Hardgroove. Am Mainfloor spielen a
+ ußerdem Forelle-Resident Aschenbrenner\, Catlex (Techno\, House) und Su
+ itside (Hard Techno\, Hardtrance\, Bounce). Die Kitchen bespielen DJ Nic
+ elife\, Ferrand und Wo.Izzy. Einlass ab 23:00 (bis 04:30)\; Vorverkauf 
+ über Eventim Light\, Phase 1 um 16 € (Early Bird 14 € nicht mehr ve
+ rfügbar)\, Abendkassa ab 23:00.\n\nhttps://rave.wien/e/2027-01-22-mixed
+ -w-dj-guestlist
+URL:https://rave.wien/e/2027-01-22-mixed-w-dj-guestlist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-tanzinstanz-raw-edition@rave.wien

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DJ Nicelife · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-22-mixed-w-dj-guestlist@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:MIXED w/ DJ Guestlist
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mainfloor: DJ Guestlist\, Aschenbrenner\, Catlex\, Suitside\n
+ Kitchen: DJ Nicelife\, Ferrand\, Wo.Izzy\nVeranstalter: Mixed\nEintritt:
+  VVK 16 € (Phase 1\; Early Bird 14 € vergriffen)\n\nErste MIXED-Nach
+ t des Jahres in der Grellen Forelle\, Gast an den Decks ist DJ Guestlist
+  – DJ und Produzent mit über zehn Jahren Erfahrung\, bekannt für ene
+ rgiegeladene Sets zwischen Trance und Hardgroove. Am Mainfloor spielen a
+ ußerdem Forelle-Resident Aschenbrenner\, Catlex (Techno\, House) und Su
+ itside (Hard Techno\, Hardtrance\, Bounce). Die Kitchen bespielen DJ Nic
+ elife\, Ferrand und Wo.Izzy. Einlass ab 23:00 (bis 04:30)\; Vorverkauf 
+ über Eventim Light\, Phase 1 um 16 € (Early Bird 14 € nicht mehr ve
+ rfügbar)\, Abendkassa ab 23:00.\n\nhttps://rave.wien/e/2027-01-22-mixed
+ -w-dj-guestlist
+URL:https://rave.wien/e/2027-01-22-mixed-w-dj-guestlist
+END:VEVENT
+END:VCALENDAR
