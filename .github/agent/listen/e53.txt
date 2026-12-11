@@ -1,0 +1,18 @@
+# Sonderlauf Events – Liste e53 (17) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen
+2026-12-27-flut-x-callshop-radio-week-52	2026-12-27	FLUCC	FLUT x Callshop Radio – Week 52	lineup	2026-12-02	https://www.flucc.at/ https://www.flucc.at/events/3EzkC5-flut-x-callshop-radio-week-52-26/ https://flucc.at/events/3EzkC5-flut-x-callshop-radio-week-52-26/
+2026-12-30-rave-am-mittwoch	2026-12-30	Das Werk	Rave am Mittwoch	price,lineup,flyer,tickets	2026-12-02	https://www.daswerk.org/program?page=2
+2026-12-31-saturnalia-2027-magika-nye	2026-12-31	Motorenwerk	SATURNALIA 2027 – MAGIKA NYE	price,lineup,flyer	2026-12-10	https://electronicdancemusic.at/kalender/wien/ https://ticketfy.at/events/saturnalia-magka-nye-welcome-to-circtopia
+2026-12-31-the-grand-nye	2026-12-31	Schloss Cobenzl	The Grand NYE	lineup	2026-12-05	https://ksot.ticket.io/ https://electronicdancemusic.at/kalender/wien/
+2026-12-31-psyjungle-new-year-s-eve	2026-12-31	Loop	PsyJungle New Year's Eve	tickets	2026-12-02	https://loop.co.at/event/nachtaktiv-presents-psyjungle-new-years-eve_31_12_26/ https://www.goabase.net/party/psyjungle-new-years-eve-loop-vienna/118726 https://www.goabase.net/api/party/json/118726
+2026-12-31-addicted-to-pressure-30h-nye-rave	2026-12-31	Club Exil	Addicted to Pressure 30h NYE Rave	lineup	2026-12-05	https://exil.ticket.io/
+2026-12-31-infract	2026-12-31	Club Lucia	INFRACT	price,tickets	2026-12-11	https://www.technoairlines.com/event/infract-club-lucia-2026-12-31 https://ra.co/events/2605989
+2026-12-31-new-year-s-eve	2026-12-31	O der Klub	New Year's Eve	lineup	2026-12-03	https://o-klub.at/events/new-years-transmission/ https://shop.o-klub.at/shop/registrations?event_id=183f8dcb-ce7e-482f-adad-7a1af520da59
+2026-12-31-silvester-im-werk	2026-12-31	Das Werk	Silvester im Werk	price,lineup,flyer,tickets	2026-12-05	https://www.daswerk.org/program?page=2
+2026-12-31-nye-gala	2026-12-31	SASS Music Club	NYE Gala	flyer,tickets	2026-12-05	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/nye-gala-sass
+2026-12-31-the-hive-new-year-s-special-2027	2026-12-31	Flex	THE HIVE New Year's Special 2027	flyer	2026-12-10	https://flex.at/event/the-hive-special/
+2026-12-31-ashida-park-x-underworld-nye-2027	2026-12-31	Opera Club	Ashida Park x Underworld NYE 2027	genres,price,lineup,flyer	2026-12-03	https://www.technoairlines.com/event/ashida-park-x-underworld-nye-2027-opera-club-2026-12-31 https://ra.co/events/2597222
+2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester	2027-01-01	TBA	Auf der Lauer – The Greatest of All Time Silvester	price,lineup,flyer	2026-12-01	https://www.technoairlines.com/event/auf-der-lauer-the-greatest-of-all-time-silvester-tba-2027-01-01 https://www.technoairlines.com/events/vienna/2027-01 https://ra.co/events/2596273
+2027-01-01-2027-transmission	2027-01-01	O der Klub	2027-Transmission	lineup	2026-12-05	https://o-klub.at/events/2027-transmission/ https://o-klub.at/event-type/transmission/
+2027-01-02-techno-obscene-37-nine-o-nine-x-lsh	2027-01-02	Das Werk	TECHNO OBSCENE #37 – NINE O NINE x LSH	price,flyer	2026-12-09	https://www.technoairlines.com/event/techno-obscene-37-nine-o-nine-x-lsh-das-werk-wien-das-werk-2027-01-02 https://ra.co/events/2603713
+2027-01-08-nachtschicht-revival-deluxe-edition	2027-01-08	O der Klub	Nachtschicht Revival – Deluxe Edition	tickets	2026-12-10	https://o-klub.at/events/nachtschicht-revival-6/
+2027-01-08-high-voltage-fairies-in-the-pit	2027-01-08	Flex	High Voltage Fairies in the Pit	price,tickets	2026-12-10	https://flex.at/event/high-voltage-fairies-in-the-pit-2/
