@@ -1628,5 +1628,40 @@ window.PRUEF=[
    "https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6af85d2cdb74f9e6038e202a"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-ferrand-links-sp",
+  "ts": "2026-12-11",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Ferrand – Spotify-Kandidat",
+  "text": "Spotify-Artist „Ferrand“ gefunden, aber nicht belegbar, ob es der Trance/Hardgroove-DJ aus dem MIXED-Lineup (22.01.2027) ist.",
+  "links": [
+   "https://open.spotify.com/artist/7kmof3cSe8IMOpTNQQEHwt",
+   "https://set79.com/dj/Ferrand"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Ferrand",
+   "title": "Ferrand",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/7kmof3cSe8IMOpTNQQEHwt"
+   }
+  }
+ },
+ {
+  "id": "spotify-osive-spotify-profil-vorhanden-id-fehlt",
+  "ts": "2026-12-11",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Osive – Spotify-Profil vorhanden, ID fehlt",
+  "text": "Osive (Wien) hat Spotify-Releases (u. a. mit Kerosin95, Single „Xxivk“), die Artist-ID ließ sich ohne Seitenabruf nicht ermitteln.",
+  "links": [
+   "https://open.spotify.com/album/3K6gjcEDWy9KBT7rixjeEs",
+   "https://osive.bandcamp.com/music"
+  ],
+  "karten": []
  }
 ];

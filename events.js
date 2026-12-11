@@ -11093,7 +11093,8 @@ const AR={
    "de": "DJ aus Wien, spielt vor allem im SASS Music Club und im PRST.",
    "en": "Vienna-based DJ, playing mostly at SASS Music Club and PRST."
   },
-  "infoChk": "2026-10-31"
+  "infoChk": "2026-10-31",
+  "spChk": "2026-12-11"
  },
  "Stipo": {
   "links": {
@@ -12901,7 +12902,18 @@ const AR={
   ],
   "infoChk": "2026-12-10",
   "noLinks": "2026-12-10",
-  "spChk": "2026-12-10"
+  "spChk": "2026-12-10",
+  "sets": [
+   {
+    "t": "Hightronix b2b DnBreak – OVERDOSE Contest Winning Set",
+    "u": "https://soundcloud.com/werner-vesely/hightronix-b2b-dnbreak-overdose-contest-mix"
+   },
+   {
+    "t": "DNBREAK b2b Scarnox",
+    "u": "https://soundcloud.com/gorilla-cave/dnbreak-b2b-scarnox-mastered"
+   }
+  ],
+  "setsChecked": "2026-12-11"
  },
  "Scapula": {
   "noImg": "2026-11-03",
@@ -13306,7 +13318,8 @@ const AR={
  "Luca": {
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-11"
  },
  "Hanno": {
   "noImg": "2026-11-03",
@@ -20562,7 +20575,12 @@ const AR={
  "DJ Zidi": {
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "from": {
+   "de": "Ägypten",
+   "en": "Egypt"
+  },
+  "spChk": "2026-12-11"
  },
  "Carl H": {
   "img": "https://static.ra.co/images/profiles/carlh.jpg?dateUpdated=1762190738567",
@@ -21990,7 +22008,8 @@ const AR={
    "https://ra.co/events/2022013",
    "https://soundcloud.com/veronika-amie"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-11"
  },
  "Tanja Turner": {
   "img": "https://static.ra.co/images/profiles/square/tanjaturner.jpg?dateUpdated=1744620586887",
@@ -32179,7 +32198,8 @@ const AR={
    "https://ra.co/dj/lisstn",
    "https://soundcloud.com/lissa-817268743"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-11"
  },
  "Mat Schubert": {
   "img": "https://static.ra.co/images/profiles/square/matschubert.jpg?dateUpdated=1750713812507",
@@ -32556,7 +32576,8 @@ const AR={
  "Der Parkverbot": {
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "spChk": "2026-12-11"
  },
  "9euro": {
   "infoChk": "2026-11-03",
@@ -35212,7 +35233,8 @@ const AR={
  "Ferrand": {
   "infoChk": "2026-11-04",
   "noImg": "2026-11-04",
-  "noLinks": "2026-11-04"
+  "noLinks": "2026-11-04",
+  "spChk": "2026-12-11"
  },
  "Calu": {
   "infoChk": "2026-11-04",
@@ -45302,7 +45324,8 @@ const AR={
  "DJ Guestlist": {
   "img": "https://static.ra.co/images/profiles/square/djguestlist.jpg?dateUpdated=1726485479000",
   "links": {
-   "ra": "https://ra.co/dj/djguestlist"
+   "ra": "https://ra.co/dj/djguestlist",
+   "sp": "https://open.spotify.com/artist/2n7VLaVMlGpxqmt05OiMCB"
   },
   "genres": [
    "Trance",
@@ -45315,7 +45338,8 @@ const AR={
   "src": [
    "https://ra.co/dj/djguestlist/biography"
   ],
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "spChk": "2026-12-11"
  },
  "RiVid": {
   "img": "https://static.ra.co/images/profiles/square/rivid.jpg?dateUpdated=1677062147000",
@@ -50388,7 +50412,12 @@ const AR={
  "PHAEDRA": {
   "infoChk": "2026-11-07",
   "noImg": "2026-11-07",
-  "noLinks": "2026-11-07"
+  "noLinks": "2026-11-07",
+  "from": {
+   "de": "Kolumbien",
+   "en": "Colombia"
+  },
+  "spChk": "2026-12-11"
  },
  "Laerm": {
   "infoChk": "2026-11-15",
@@ -59856,6 +59885,343 @@ const AR={
   "infoChk": "2026-12-10",
   "noImg": "2026-12-10",
   "spChk": "2026-12-10"
+ },
+ "Oscar Mulero": {
+  "from": {
+   "de": "Madrid, Spanien",
+   "en": "Madrid, Spain"
+  },
+  "genres": [
+   "Techno"
+  ],
+  "labels": [
+   "Semantica",
+   "PoleGroup"
+  ],
+  "bio": {
+   "de": "Oscar Mulero ist Techno-DJ und Produzent aus Madrid und gilt als Pionier der spanischen Technoszene. Er betreibt das Label PoleGroup; sein fünftes Album „Perfect Peace“ erschien auf Semantica.",
+   "en": "Oscar Mulero is a techno DJ and producer from Madrid and is regarded as a pioneer of the Spanish techno scene. He runs the PoleGroup label; his fifth album \"Perfect Peace\" came out on Semantica."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/oscarmulero",
+   "sc": "https://soundcloud.com/oscarmulero",
+   "sp": "https://open.spotify.com/artist/3jisZjR3TBVb9tIfTbRHTS"
+  },
+  "sets": [
+   {
+    "t": "Oscar Mulero @ Stone Techno Festival 2024 (ARTE Concert)",
+    "u": "https://soundcloud.com/thethirdroom_t3r/stone-techno-festival-2024-oscar-mulero-arte-concert"
+   },
+   {
+    "t": "Dekmantel Mix 488 – Oscar Mulero",
+    "u": "https://soundcloud.com/dkmntl/dekmantel-mix-488-oscar-mulero"
+   }
+  ],
+  "src": [
+   "https://ra.co/dj/oscarmulero",
+   "https://ra.co/news/40793"
+  ],
+  "noImg": "2026-12-11",
+  "infoChk": "2026-12-11",
+  "setsChecked": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "James Creed": {
+  "from": {
+   "de": "Berlin",
+   "en": "Berlin"
+  },
+  "genres": [
+   "House"
+  ],
+  "bio": {
+   "de": "James Creed ist DJ aus Berlin und bildet gemeinsam mit Josh Tweek The Ghost – einen mobilen Plattenladen samt Label und DJ-Duo.",
+   "en": "James Creed is a Berlin-based DJ who, together with Josh Tweek, runs The Ghost – a mobile record shop, label and DJ duo."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/jamescreed",
+   "sp": "https://open.spotify.com/artist/66cdLkvQDGYBBPgFTvftw6"
+  },
+  "sets": [
+   {
+    "t": "GHOSTCAST 002 – James Creed",
+    "u": "https://soundcloud.com/theghost/ghostcast-002-james-creed"
+   }
+  ],
+  "src": [
+   "https://ra.co/dj/theghost",
+   "https://ra.co/events/1010848",
+   "https://ra.co/news/77713"
+  ],
+  "noImg": "2026-12-11",
+  "infoChk": "2026-12-11",
+  "setsChecked": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "Osive": {
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Afro House",
+   "Downtempo"
+  ],
+  "bio": {
+   "de": "Osive ist ein austro-philippinischer Produzent und DJ aus Wien, der Edits und Dance-Musik auf SoundCloud und Bandcamp veröffentlicht. Er arbeitete u. a. mit Kerosin95 zusammen.",
+   "en": "Osive is an Austro-Filipino producer and DJ from Vienna who releases edits and dance music on SoundCloud and Bandcamp. He has worked with Kerosin95, among others."
+  },
+  "img": "https://f4.bcbits.com/img/0047062305_23.jpg",
+  "links": {
+   "bc": "https://osive.bandcamp.com"
+  },
+  "src": [
+   "https://osive.bandcamp.com/music",
+   "https://flucc.at/events/PdsXhs-auslander-haus/"
+  ],
+  "infoChk": "2026-12-11",
+  "noLinks": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "Tzena": {
+  "genres": [
+   "Techno"
+  ],
+  "labels": [
+   "Voiceless"
+  ],
+  "bio": {
+   "de": "Tzena ist Techno-DJ mit der EP „Loose Ends“ auf Voiceless; Mixe erschienen u. a. bei Soundhitectures und Radio Pager.",
+   "en": "Tzena is a techno DJ with the \"Loose Ends\" EP on Voiceless; mixes have appeared on Soundhitectures and Radio Pager, among others."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/tzena"
+  },
+  "sets": [
+   {
+    "t": "Radio Pager Episode 49 – Tzena",
+    "u": "https://soundcloud.com/pager-records/radio-pager-episode-49-tzena"
+   },
+   {
+    "t": "Soundhitectures Mix 19 – Tzena",
+    "u": "https://soundcloud.com/soundhitectures/mix-19-tzena"
+   }
+  ],
+  "src": [
+   "https://ra.co/dj/tzena",
+   "https://soundcloud.com/voicelessrecords/vls08-tzena-loose-ends-ep"
+  ],
+  "noImg": "2026-12-11",
+  "infoChk": "2026-12-11",
+  "setsChecked": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "Dorian Mast": {
+  "links": {
+   "sc": "https://soundcloud.com/dorianmast"
+  },
+  "sets": [
+   {
+    "t": "Apartment Acht w/ Dorian Mast @ Kiosk Radio (02.05.2026)",
+    "u": "https://soundcloud.com/kioskradio/apartment-acht-w-dorian-mast"
+   },
+   {
+    "t": "Studio Session w/ Dorian Mast (Radio 80000)",
+    "u": "https://soundcloud.com/radio80000/studio-session-w-dorian-mast"
+   }
+  ],
+  "src": [
+   "https://soundcloud.com/dorianmast"
+  ],
+  "noImg": "2026-12-11",
+  "infoChk": "2026-12-11",
+  "setsChecked": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "INDACORUNA": {
+  "alias": [
+   "Indaco Runa"
+  ],
+  "genres": [
+   "Psycore"
+  ],
+  "labels": [
+   "Ulterior Motive Productions"
+  ],
+  "bio": {
+   "de": "Indaco Runa ist ein Psycore-Produzent; Releases erschienen u. a. bei Ulterior Motive Productions. Mit Radice bildet er das Projekt RadiRuna.",
+   "en": "Indaco Runa is a psycore producer with releases on Ulterior Motive Productions, among others. Together with Radice he forms the project RadiRuna."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/indacoruna",
+   "sp": "https://open.spotify.com/artist/7315LmqEpC81gJnLcEeAoO"
+  },
+  "sets": [
+   {
+    "t": "AmarCore – What Is Life? What Is Death? (Indaco Runa)",
+    "u": "https://soundcloud.com/indacoruna/amarcore-what-is-life-what-is-death"
+   }
+  ],
+  "src": [
+   "https://soundcloud.com/indacoruna",
+   "https://www.goabase.net/party/endless-insanity-iv-radice-indacoruna-radiruna-kinetik-flux/117872"
+  ],
+  "noImg": "2026-12-11",
+  "infoChk": "2026-12-11",
+  "setsChecked": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "RADICE": {
+  "from": {
+   "de": "Italien",
+   "en": "Italy"
+  },
+  "genres": [
+   "Psycore",
+   "Darkpsy"
+  ],
+  "labels": [
+   "Madmuzik",
+   "Goanmantra Records"
+  ],
+  "bio": {
+   "de": "Radice ist ein Psytrance-Projekt aus Italien (Labyrinthine Crew) mit Releases u. a. auf Madmuzik und Goanmantra Records. Mit Indaco Runa spielt Radice als RadiRuna.",
+   "en": "Radice is a psytrance project from Italy (Labyrinthine Crew) with releases on Madmuzik and Goanmantra Records, among others. Together with Indaco Runa, Radice performs as RadiRuna."
+  },
+  "img": "https://f4.bcbits.com/img/0030874781_23.jpg",
+  "links": {
+   "sc": "https://soundcloud.com/radice",
+   "bc": "https://radice.bandcamp.com"
+  },
+  "sets": [
+   {
+    "t": "Radice – Trishula Jam Session (Masters of Puppets Streaming, Aug 2020)",
+    "u": "https://soundcloud.com/radice/trishula-master-of-puppets-festival-2020"
+   }
+  ],
+  "src": [
+   "https://radice.bandcamp.com",
+   "https://soundcloud.com/radice"
+  ],
+  "infoChk": "2026-12-11",
+  "setsChecked": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "RADIRUNA": {
+  "alias": [
+   "RadiRuna"
+  ],
+  "genres": [
+   "Psycore"
+  ],
+  "labels": [
+   "Madmuzik",
+   "Asterseed Records",
+   "Atman Records"
+  ],
+  "bio": {
+   "de": "RadiRuna ist das gemeinsame Projekt von Radice und Indaco Runa, mit Releases u. a. auf Madmuzik, Asterseed Records und Atman Records.",
+   "en": "RadiRuna is the joint project of Radice and Indaco Runa, with releases on Madmuzik, Asterseed Records and Atman Records, among others."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/user-30571556"
+  },
+  "src": [
+   "https://soundcloud.com/user-30571556",
+   "https://soundcloud.com/radice/01-radice-indacoruna-no-me-lo"
+  ],
+  "noImg": "2026-12-11",
+  "infoChk": "2026-12-11",
+  "setsChecked": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "KINETIC FLUX": {
+  "alias": [
+   "KinetiK Flux"
+  ],
+  "real": "Renaud",
+  "from": {
+   "de": "Schweiz",
+   "en": "Switzerland"
+  },
+  "genres": [
+   "Darkpsy",
+   "Psycore"
+  ],
+  "labels": [
+   "Metacortex Records"
+  ],
+  "bio": {
+   "de": "KinetiK Flux ist das Projekt von Renaud aus der Schweiz, der seit 2011 experimentellen, überwiegend dunklen Psytrance produziert; vorher spielte er ab 2005 Gitarre.",
+   "en": "KinetiK Flux is the project of Renaud from Switzerland, who has been producing experimental, mostly dark psytrance since 2011 after starting out on guitar in 2005."
+  },
+  "img": "https://f4.bcbits.com/img/0022015072_23.jpg",
+  "links": {
+   "sc": "https://soundcloud.com/kinetikflux",
+   "bc": "https://kinetikflux.bandcamp.com"
+  },
+  "sets": [
+   {
+    "t": "KinetiK Flux – 2h Set @ Camakavum Festival 2026",
+    "u": "https://soundcloud.com/kinetikflux/kinetik-flux-2h-set-at"
+   },
+   {
+    "t": "KinetiK Flux – Live Set Stream for Roots Trance",
+    "u": "https://soundcloud.com/kinetikflux/live-set-stream-for-roots"
+   }
+  ],
+  "src": [
+   "https://kinetikflux.bandcamp.com",
+   "https://soundcloud.com/kinetikflux"
+  ],
+  "infoChk": "2026-12-11",
+  "setsChecked": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "Laebn": {
+  "genres": [
+   "Breakbeat",
+   "Jungle",
+   "Dub"
+  ],
+  "infoChk": "2026-12-11",
+  "noImg": "2026-12-11",
+  "noLinks": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "Leo": {
+  "infoChk": "2026-12-11",
+  "noImg": "2026-12-11",
+  "noLinks": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "Izy": {
+  "infoChk": "2026-12-11",
+  "noImg": "2026-12-11",
+  "noLinks": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "Da Vid": {
+  "infoChk": "2026-12-11",
+  "noImg": "2026-12-11",
+  "noLinks": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "Alice (IT)": {
+  "from": {
+   "de": "Italien",
+   "en": "Italy"
+  },
+  "infoChk": "2026-12-11",
+  "noImg": "2026-12-11",
+  "noLinks": "2026-12-11",
+  "spChk": "2026-12-11"
+ },
+ "DJ Nicelife": {
+  "infoChk": "2026-12-11",
+  "noImg": "2026-12-11",
+  "noLinks": "2026-12-11",
+  "spChk": "2026-12-11"
  }
 };
 
