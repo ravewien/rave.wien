@@ -7190,6 +7190,29 @@ const CI={
   ],
   "infoChk": "2026-12-10",
   "noLogo": "2026-12-10"
+ },
+ "DONAURAVE": {
+  "de": "Wiener Rave-Kollektiv mit eigenem, nachhaltigem Soundsystem (KLEINE FABRIK). DONAURAVE macht intime, nicht-kommerzielle Outdoor-Raves im öffentlichen Raum und in der Natur – immer gratis; in den kältesten Monaten gibt es Indoor-Floors, um das Projekt zu finanzieren. Klare Haltung gegen jede Form von Diskriminierung, mit eigenem Code of Conduct.",
+  "en": "Vienna rave collective with its own sustainable sound system (KLEINE FABRIK). DONAURAVE throws intimate, non-commercial outdoor raves in public spaces and nature – always free of charge; in the coldest months it hosts indoor floors to sustain the project. Firmly against all forms of discrimination, with its own code of conduct.",
+  "web": "https://donaurave.wien/",
+  "ig": "https://www.instagram.com/donaurave.wien/",
+  "sc": "https://soundcloud.com/donaurave",
+  "from": "Wien",
+  "type": [
+   "Kollektiv"
+  ],
+  "alias": [
+   "Donau Rave"
+  ],
+  "src": [
+   "https://donaurave.wien/about/",
+   "https://soundcloud.com/donaurave",
+   "https://www.instagram.com/donaurave.wien/"
+  ],
+  "infoChk": "2026-12-12",
+  "rules": {
+   "nophoto": 1
+  }
  }
 };
 const VI={
@@ -23208,43 +23231,6 @@ const AR={
   ],
   "infoChk": "2026-11-03",
   "setsChecked": "2026-11-15",
-  "spChk": "2026-11-15"
- },
- "DONAURAVE": {
-  "noImg": "2026-11-15",
-  "links": {
-   "sc": "https://soundcloud.com/donaurave",
-   "ig": "https://www.instagram.com/donaurave.wien/"
-  },
-  "src": [
-   "https://soundcloud.com/donaurave",
-   "https://www.instagram.com/donaurave.wien/",
-   "https://de.ra.co/events/2157973",
-   "https://soundcloud.com/callshopradio/gustav-g-b2b-tomey-ti-donaurave-080224"
-  ],
-  "infoChk": "2026-11-15",
-  "from": {
-   "de": "Wien",
-   "en": "Vienna"
-  },
-  "bio": {
-   "de": "DONAURAVE ist ein Wiener Rave-Projekt, das als Act auf Lineups auftaucht, etwa bei Zuckerwatt oder gemeinsam mit Morgengymnastik im SASS. Bei der Donaurave-Ausgabe auf Callshop Radio im Februar 2024 spielten Gustav G b2b Tomey Ti und Stefan Löffler.",
-   "en": "DONAURAVE is a Vienna rave project that appears as an act on line-ups, for example at Zuckerwatt or together with Morgengymnastik at SASS. Its February 2024 edition on Callshop Radio featured Gustav G b2b Tomey Ti and Stefan Löffler."
-  },
-  "alias": [
-   "Donau Rave"
-  ],
-  "sets": [
-   {
-    "t": "Gustav G B2B Tomey Ti / Donaurave 08.02.24 (Callshop Radio)",
-    "u": "https://soundcloud.com/callshopradio/gustav-g-b2b-tomey-ti-donaurave-080224"
-   },
-   {
-    "t": "Stefan Löffler / Donaurave 08.02.24 (Callshop Radio)",
-    "u": "https://soundcloud.com/callshopradio/stefan-loffler-donaurave-080224"
-   }
-  ],
-  "setsChecked": "2026-11-03",
   "spChk": "2026-11-15"
  },
  "rambazambra": {
@@ -60849,6 +60835,7 @@ const RAW=[
 {"d":"2026-12-12","s":"22:00","e":"05:00","title":"KlangKuenstler","venue":"Multiversum Schwechat","genres":["Techno"],"floors":[{"f":"","a":["KlangKuenstler","SHDW","Svetec","Karolina"]}],"head":["KlangKuenstler"],"price":"60 € (aktuelle Phase; 49,90 € und 55 € ausverkauft)","age":"18+","tickets":"https://events.tickethead.io/de/tickethead/event/5541","flyer":"https://images.ra.co/6788ccf4d404c0c0bbc3c89897242eb8433f8905.png","note":{"de":"Der deutsche Techno-Produzent KlangKuenstler kehrt nach Wien zurück – angekündigt als „eine der prägenden Kräfte des modernen Techno“ – und spielt im Multiversum Schwechat. Dazu kommen SHDW, Svetec und Karolina. Veranstalter ist laut RA void.vienna. 22:00–05:00, Tickets über Tickethead: die Phasen zu 49,90 € und 55 € sind ausverkauft, aktuell 60 €, ab 18.","en":"German techno producer KlangKuenstler returns to Vienna – announced as 'one of the defining forces of modern techno' – playing Multiversum Schwechat. SHDW, Svetec and Karolina join him. According to RA, the promoter is void.vienna. 22:00–05:00, RA lists €55 (tickets via Tickethead), 18+."},"src":[["ra","https://ra.co/events/2540048"],["ta","https://www.technoairlines.com/event/klangkuenstler-multiversum-schwechat-2026-12-12"],["mvs","https://www.multiversum-schwechat.at/eventdetail/news/50-ball-der-wirtschaft/?tx_news_pi1%5Bcontroller%5D=News&tx_news_pi1%5Baction%5D=detail&cHash=d51b25a6e89ca0727e6a6ef7ab854b9b"],["th","https://events.tickethead.io/en/tickethead/event/5541/KLANGKUENSTLER-"]],"chk":"2026-12-12","srcChk":"2026-11-15","coll":["VOID"],"vok":1},
 {"d":"2026-12-12","s":"22:00","title":"Im Freudentaumel","venue":"FLUCC","floors":[{"f":"Deck","a":["Mayla.","Wulfo","Kollektiv Sheesh"]}],"price":"VVK 10 € / AK 12 €","flyer":"https://assets-flucc-at.fra1.digitaloceanspaces.com/flucc-at-uploads/images/header_homepage_12.12.2e16d0ba.fill-1200x630.png","note":{"de":"„Im Freudentaumel – Tanz der Schneeflöckchen“ kehrt am 12.12. auf das FLUCC Deck zurück: Laut Veranstalter geht es darum, gemeinsam ausgelassen zu tanzen und herzliche Menschen zusammenzubringen – mit winterlicher Deko und lustigen „Missionen“ mit Secco (Eisbrecher-Aufgaben oder Gutscheine für ein Glas Sekt). Auflegen werden Mayla., Wulfo und Kollektiv Sheesh. Motto: „Come as you are“ – alle sind willkommen, solange nett und respektvoll. Vorverkauf 10 € über KUPFticket, Abendkasse 12 €.","en":"'Im Freudentaumel – Tanz der Schneeflöckchen' returns to the FLUCC Deck on 12 December: according to the organisers it is about dancing together with abandon and bringing warm-hearted people together – with wintry decorations and fun 'missions' with secco (icebreaker tasks or vouchers for a glass of sparkling wine). The line-up features Mayla., Wulfo and Kollektiv Sheesh. Motto: 'Come as you are' – everyone is welcome as long as they are kind and respectful. Presale 10 € via KUPFticket, door 12 €."},"vok":1,"chk":"2026-12-12","srcChk":"2026-12-01","na":["lineup","e"],"src":[["fl","https://www.flucc.at/"],["fl","https://www.flucc.at/events/kVj4fC-im-freudentaumel/"],["ra","https://ra.co/events/2569194"],["kt","https://kupfticket.com/events/im-freudentaumel-12-12"]],"genres":["Techno"],"gAuto":1,"tickets":"https://kupfticket.com/events/im-freudentaumel-12-12"},
 {"d":"2026-12-12","s":"22:00","title":"Yolo Taxi with Candela & Vaito & Layla Jawhara","venue":"Funkhaus","coll":["Yolo Taxi"],"floors":[{"f":"","a":["Candela","Vaito","Layla Jawhara"]}],"tickets":"https://ra.co/events/2598606","note":{"de":"Neue Ausgabe von Yolo Taxi im Funkhaus – die Wiener Reihe ist seit 2026 auf RA gelistet und lädt vor allem ins Funkhaus. Diesmal sind Candela, Vaito und Layla Jawhara angekündigt. Beginn 22 Uhr; Preis, Ende und Flyer stehen noch aus, Tickets über RA.","en":"New edition of Yolo Taxi at Funkhaus – the Vienna series has been listed on RA since 2026 and mainly hosts nights at Funkhaus. This time Candela, Vaito and Layla Jawhara are announced. Starts 10 pm; price, end time and flyer still to come, tickets via RA."},"chk":"2026-12-12","srcChk":"2026-12-12","src":[["ta","https://www.technoairlines.com/event/yolo-taxi-with-candela-vaito-layla-jawhara-funkhaus-wien-2026-12-12"],["ra","https://ra.co/events/2598606"]],"na":["price","flyer"]},
+{"man":1,"d":"2026-12-12","s":"22:00","e":"06:00","title":"DONAURAVE","venue":"TBA","coll":["DONAURAVE"],"genres":["Techno"],"floors":[{"f":"","a":["TBA"]}],"note":{"de":"DONAURAVE lädt zum Winter-Rave: von 22 bis 6 Uhr spielen die DONAURAVE-Residents & Friends, der Sound kommt vom eigenen KLEINE-FABRIK-Soundsystem. In den kalten Monaten veranstaltet das Kollektiv Indoor-Floors, um das Projekt zu finanzieren. Der Ort ist noch nicht öffentlich bekannt. Fotos und Videos macht nur die Crew – Handys bleiben in der Tasche.","en":"DONAURAVE hosts a winter rave: DONAURAVE residents & friends play from 10pm to 6am on the collective's own KLEINE FABRIK sound system. During the cold months the collective runs indoor floors to sustain the project. The location has not been announced publicly. Photos and videos are taken by the crew only – phones stay away."},"na":["price","flyer"],"chk":"2026-12-12"},
 {"d":"2026-12-12","s":"23:00","e":"06:00","title":"Psytrance Universe @ Werk","venue":"Das Werk","coll":["FromDuskTillDawn","Psytrance Universe"],"genres":["Psytrance","Forest"],"floors":[{"f":"Universe Mainfloor","a":["MAWO","Surina","Anatol","Toge","Glitzer & Bass"]},{"f":"Galaxy Luster Floor","a":["Norg3n","Trixidal","Van Atius","Askeladd","Kreta b2b Illicit"]}],"note":{"de":"Psytrance-Nacht der Reihe Psytrance Universe von FromDuskTillDawn im Werk. Laut aktualisiertem goabase-Eintrag läuft sie von Samstag 23:00 bis Sonntag 06:00; electronicdancemusic.at führt sie ebenfalls mit 23:00–06:00 und verlinkt den Vorverkauf bei sunmoon.ticket.io. Dort kosten die Tickets je nach Phase 12 € (Early Bird) bis 18 € (Final Phase). Das Lineup ist noch nicht veröffentlicht.","en":"Psytrance night of the Psytrance Universe series by FromDuskTillDawn at Das Werk. According to the updated goabase listing it runs from Saturday 23:00 to Sunday 06:00; electronicdancemusic.at also lists it as 23:00–06:00 and links the presale at sunmoon.ticket.io, where tickets cost €12 (early bird) to €18 (final phase) depending on the phase. The line-up has not been published yet."},"src":[["gb","https://www.goabase.net/de/party/psytrance-universe-werk/116084"],["edm","https://electronicdancemusic.at/kalender/wien/"],["smt","https://sunmoon.ticket.io/7MICy4JA/"],["ta","https://www.technoairlines.com/event/psytrance-universe-at-werk-2-floors-12-artists-das-werk-2026-12-12"],["ra","https://ra.co/events/2590136"],["gb","https://www.goabase.net/api/party/json/116084"]],"chk":"2026-12-12","srcChk":"2026-12-12","tickets":"https://sunmoon.ticket.io/7MICy4JA/","ook":1,"price":"VVK 12–18 €","na":["flyer"]},
 {"d":"2026-12-12","s":"23:00","title":"Contrast pres. Dance Macabre w/ Simula + Enei + Skantia","venue":"Grelle Forelle","coll":["Contrast"],"genres":["Drum & Bass","Techno","Trance"],"floors":[{"f":"Mainfloor","a":["Simula","Jakes","Enei","Skantia","En:vy","Wingz","Contrast Residents"]},{"f":"Kitchen (hosted by Feli Nightingale)","a":["Armin Hermann","Rantom","Nikilist","Softi","Feli Nightingale"]}],"head":["Simula","Jakes","Enei","Skantia"],"age":"18+","tickets":"https://www.eventbrite.com/e/contrast-pres-dance-macabre-w-simula-jakes-enei-skantia-tickets-2004235101140","flyer":"https://www.grelleforelle.com/wp-content/uploads/2026/11/contrast_121226_web.jpg","note":{"de":"Die Wiener Drum-&-Bass-Reihe Contrast präsentiert in der Grelle Forelle zum letzten Mal 2026 eine „Dance Macabre“-Nacht, benannt nach dem Label von Simula – laut Eventbrite die erste Dance-Macabre-Nacht in der Grelle Forelle. Am Mainfloor spielen Simula und Jakes gemeinsam (Simula x Jakes, UK, Critical Music / Dance Macabre), Enei (RU, Critical Music) und Skantia (UK, Ram Records), dazu die in Wien aufgewachsenen En:vy (Critical Music, Gemini Gemini, Dial 1) und Wingz (Overview Music, Gemini Gemini) sowie die Contrast Residents. Die Kitchen wird von Feli Nightingale gehostet und bringt „Finest Techno / Trance“ mit Armin Hermann, Rantom, Nikilist, Softi und Feli Nightingale. 23:00–06:00, ab 18 mit Ausweis; Early Bird 18 € (nur 100 Tickets), Vorverkauf 24 €, Abendkassa 28 €.","en":"Vienna drum & bass series Contrast presents its last night of 2026 at Grelle Forelle: a \"Dance Macabre\" night named after Simula's label – according to Eventbrite the first Dance Macabre night at Grelle Forelle. The main floor features Simula and Jakes together (Simula x Jakes, UK, Critical Music / Dance Macabre), Enei (RU, Critical Music) and Skantia (UK, Ram Records), plus Vienna-raised En:vy (Critical Music, Gemini Gemini, Dial 1) and Wingz (Overview Music, Gemini Gemini) and the Contrast residents. The Kitchen is hosted by Feli Nightingale with \"finest techno / trance\" from Armin Hermann, Rantom, Nikilist, Softi and Feli Nightingale. 23:00–06:00, 18+ with ID; early bird €18 (only 100 tickets), presale €24, box office €28."},"vok":1,"src":[["gf","https://www.grelleforelle.com/programm/"],["gf","https://www.grelleforelle.com/project/1212-contrast-pres-dance-macabre-w-simula-enei-skantia-18/"],["ta","https://www.technoairlines.com/event/contrast-presents-simula-enei-skantia-dance-macabre-grelle-forelle-2026-12-12"],["ta","https://www.technoairlines.com/events/vienna/2026-12"],["ra","https://ra.co/events/2585332"],["eb","https://www.eventbrite.com/e/contrast-pres-dance-macabre-w-simula-enei-skantia-tickets-2004235101140"],["edm","https://electronicdancemusic.at/kalender/wien/"],["eb","https://www.eventbrite.com/e/contrast-pres-dance-macabre-w-simula-jakes-enei-skantia-tickets-2004235101140"]],"chk":"2026-12-12","srcChk":"2026-12-04","e":"06:00","price":"Early Bird 18 € (nur 100 Tickets) / VVK 24 € / AK 28 €"},
 {"d":"2026-12-12","s":"23:00","title":"REDIVIDER pres. Audrey Danza","venue":"PRST","coll":["Redivider"],"floors":[{"f":"","a":["Audrey Danza","Apua","DJ Deadlift","Dreya","Tezibel"]}],"head":["Audrey Danza"],"note":{"de":"Die Wiener Techno-Reihe Redivider holt Audrey Danza ins PRST. Die Schweizer DJ ist mit Proxima und Motel Campo verbunden und spielt regelmäßig international, u. a. in Turin und Köln. Dazu legen Apua, DJ Deadlift, Dreya und Tezibel aus dem Redivider-Umfeld auf. Beginn 23:00, Tickets über RA; Preis und Ende sind noch offen.","en":"Vienna techno series Redivider brings Audrey Danza to PRST. The Swiss DJ is associated with Proxima and Motel Campo and plays internationally, including in Turin and Cologne. Apua, DJ Deadlift, Dreya and Tezibel from the Redivider circle also play. Starts at 23:00, tickets via RA; price and end time are still open."},"chk":"2026-12-12","srcChk":"2026-12-12","src":[["ta","https://www.technoairlines.com/events/vienna/2026-12"],["ra","https://ra.co/events/2581557"],["ta","https://www.technoairlines.com/event/redivider-pres-audrey-danza-prst-2026-12-12"]],"flyer":"https://images.ra.co/d74ddba1aefc1853658c6175218e7e0053d1d48d.png","e":"06:00","genres":["Techno","Acid","House"],"gAuto":1,"tickets":"https://ra.co/events/2581557","na":["price"]},
