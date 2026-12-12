@@ -8540,7 +8540,11 @@ const VI={
   "opened": "2027-01-22",
   "src": [
    "https://tmnl.live/event/opening-festival/"
-  ]
+  ],
+  "logo": "https://tmnl.live/img/logo-tmnl.png",
+  "ig": "https://www.instagram.com/tmnl.vienna/",
+  "infoChk": "2026-12-12",
+  "accChk": "2026-12-12"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -21207,7 +21211,8 @@ const AR={
    "https://volumo.com/artist/548209-relinquo"
   ],
   "setsChecked": "2026-11-02",
-  "infoChk": "2026-11-02"
+  "infoChk": "2026-11-02",
+  "spChk": "2026-12-12"
  },
  "Paul Panther": {
   "img": "https://static.ra.co/images/profiles/square/paulpanther.jpg?dateUpdated=1662479768000",
@@ -60237,6 +60242,466 @@ const AR={
   "noImg": "2026-12-11",
   "noLinks": "2026-12-11",
   "spChk": "2026-12-11"
+ },
+ "DJ Hogus Pogus": {
+  "genres": [
+   "Disco",
+   "Techno"
+  ],
+  "infoChk": "2026-12-12",
+  "noImg": "2026-12-12",
+  "noLinks": "2026-12-12",
+  "spChk": "2026-12-12",
+  "src": [
+   "https://loop.co.at/event/dj-hogus-pogus_5_1_26/"
+  ]
+ },
+ "Tellurian": {
+  "alias": [
+   "Leviathan"
+  ],
+  "img": "https://mokumrecords.nl/wp-content/uploads/2024/03/tellurian-dj-mokum-records-amsterdam.jpg",
+  "from": {
+   "de": "Amsterdam",
+   "en": "Amsterdam"
+  },
+  "genres": [
+   "Hardcore",
+   "Gabber"
+  ],
+  "labels": [
+   "Mokum Records",
+   "Cenobite Records"
+  ],
+  "bio": {
+   "de": "Tellurian ist ein Amsterdamer DJ und Produzent und einer der Pioniere der niederländischen Hardcore-Szene; seit 1992 spielt er u. a. bei Thunderdome, Mysteryland und Hellraiser. Bekannt wurde er mit Releases auf Mokum Records, 1996 gründete er das Label Cenobite Records, auf dem er auch als Leviathan veröffentlicht.",
+   "en": "Tellurian is an Amsterdam DJ and producer and one of the pioneers of the Dutch hardcore scene, performing since 1992 at events such as Thunderdome, Mysteryland and Hellraiser. He made his name with releases on Mokum Records and in 1996 founded the label Cenobite Records, where he also releases as Leviathan."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/dj_leviathan",
+   "ig": "https://www.instagram.com/dj_leviathan/",
+   "bc": "https://mokumrecords.bandcamp.com/",
+   "web": "https://mokumrecords.nl/tellurian/"
+  },
+  "sets": [
+   {
+    "t": "Tellurian – Mokum Madness Mix",
+    "u": "https://soundcloud.com/dj_leviathan/tellurian-mokum-madness-mix"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://mokumrecords.nl/tellurian/",
+   "https://www.theloft.at/busy-action/"
+  ]
+ },
+ "Psycho Cat": {
+  "img": "https://f4.bcbits.com/img/0044894125_23.jpg",
+  "from": {
+   "de": "St. Pölten",
+   "en": "St. Pölten"
+  },
+  "genres": [
+   "Breakbeat Hardcore",
+   "Hardcore"
+  ],
+  "bio": {
+   "de": "Psycho Cat ist ein DJ und Produzent aus St. Pölten, der sich dem Underground-Rave-Sound der 90er verschrieben hat: Breakbeats, Acid, Piano-Melodien und euphorische Flächen. Er spielt Breakbeat Hardcore bevorzugt von Vinyl.",
+   "en": "Psycho Cat is a DJ and producer from St. Pölten devoted to the underground rave sound of the 90s: breakbeats, acid, piano melodies and euphoric pads. He plays breakbeat hardcore, preferably on vinyl."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/psychocat94",
+   "ig": "https://www.instagram.com/dj.psychocat/",
+   "bc": "https://psychocat.bandcamp.com/"
+  },
+  "sets": [
+   {
+    "t": "Psycho Cat @ Rejuvenation Leeds, Breakbeat Bar (07.03.2026)",
+    "u": "https://soundcloud.com/psychocat94/psycho-cat-mix-07-03-2026"
+   },
+   {
+    "t": "Psycho Cat @ Walfisch Party (15.11.2025)",
+    "u": "https://soundcloud.com/psychocat94/psycho-cat-mix-walfisch-party-15112025"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://psychocat.bandcamp.com/",
+   "https://www.theloft.at/busy-action/"
+  ]
+ },
+ "Distortina": {
+  "img": "https://elevate.at/fileadmin/EIS_images/artist/2735/9154-Distortina_1280x853.png",
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Hardcore",
+   "Gabber"
+  ],
+  "bio": {
+   "de": "Distortina ist eine Wiener Hardcore-DJ. 2019 startete sie mit DJ Jackhammer BUSY ACTION als Radiosendung und Partyreihe rund um Early Hardcore (gelegentlich auch Terror); die Show läuft u. a. auf res.radio und Toxic Sickness.",
+   "en": "Distortina is a Viennese hardcore DJ. In 2019 she and DJ Jackhammer started BUSY ACTION as a radio show and party series devoted to early hardcore (and occasionally terror); the show airs on res.radio and Toxic Sickness, among others."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/distortina",
+   "ig": "https://www.instagram.com/distortina/"
+  },
+  "sets": [
+   {
+    "t": "DISTORTINA / BUSY ACTION Show on Toxic Sickness (Mai 2025)",
+    "u": "https://soundcloud.com/toxic-sickness/distortina-busy-action-show-on-toxic-sickness-may-2025"
+   },
+   {
+    "t": "GiBCAST019 – Distortina",
+    "u": "https://soundcloud.com/gabber-industries-berlin/gibcast019-distortina"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://elevate.at/en/music/artists/distortina_jackhammer/",
+   "https://www.theloft.at/busy-action/"
+  ]
+ },
+ "DJ Jackhammer": {
+  "alias": [
+   "Frau Chef"
+  ],
+  "img": "https://elevate.at/fileadmin/EIS_images/artist/2167/7744-detail_djjackhammer_by_MagdalenaFischer.jpg",
+  "genres": [
+   "Hardcore",
+   "Gabber"
+  ],
+  "bio": {
+   "de": "DJ Jackhammer (früher Frau Chef) ist eine Gabber- und Hardcore-DJ aus der Wiener Szene, deren Sets aktuelle und Oldschool-Tracks verbinden. 2019 startete sie mit Distortina BUSY ACTION als Radiosendung auf res.radio und Partyreihe; inzwischen lebt sie in Belgien und organisiert dort Events mit dem Kollektiv Barbaar.",
+   "en": "DJ Jackhammer (formerly Frau Chef) is a gabber and hardcore DJ from the Vienna scene whose sets mix current and old-school tracks. In 2019 she and Distortina started BUSY ACTION as a radio show on res.radio and a party series; she now lives in Belgium, where she organises events with the collective Barbaar."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/djjackhammer",
+   "ig": "https://www.instagram.com/happyhealthysexywealthy/"
+  },
+  "sets": [
+   {
+    "t": "Busy Action w/ DJ Jackhammer @ Res.Radio (09.11.2023)",
+    "u": "https://soundcloud.com/resradio/busy-action-w-dj-jackhammer-09112023"
+   },
+   {
+    "t": "Busy Action w/ DJ Jackhammer @ Res.Radio (27.04.2022)",
+    "u": "https://soundcloud.com/resradio/busy-action-w-dj-jackhammer-270422"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://elevate.at/en/music/artists/dj_jackhammer",
+   "https://elevate.at/en/music/artists/distortina_jackhammer/",
+   "https://www.theloft.at/busy-action/"
+  ]
+ },
+ "DJ Warzone": {
+  "img": "https://elevate.at/fileadmin/EIS_images/artist/2148/7712-detau_djwarzone.jpg",
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Hardcore",
+   "Breakbeat Hardcore"
+  ],
+  "labels": [
+   "Natural Science",
+   "Puppy Tapes",
+   "Magdalenas Apathy"
+  ],
+  "bio": {
+   "de": "DJ Warzone ist seit gut einem Jahrzehnt eine feste Größe im Wiener Techno-Underground: Produzent und DJ mit kurdischen Wurzeln, Mitgründer der Reihe Horsepower und mit Releases auf Natural Science, Puppy Tapes und Magdalenas Apathy. Mit rauem Lo-Fi-Sound deckt er das ganze Hardcore-Kontinuum ab; Mixes u. a. für Crude, Boiler Room und Rinse France.",
+   "en": "DJ Warzone has been a fixture of Vienna's techno underground for a good decade: a producer and DJ with Kurdish roots, co-founder of the Horsepower series, with releases on Natural Science, Puppy Tapes and Magdalenas Apathy. His harsh lo-fi sound spans the whole hardcore continuum; he has recorded mixes for Crude, Boiler Room and Rinse France, among others."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/djwarzonex",
+   "ig": "https://www.instagram.com/djwar_zone/"
+  },
+  "sets": [
+   {
+    "t": "DJ Warzone – Rinse France (Miley Serious invites)",
+    "u": "https://soundcloud.com/djwarzonex/dj-warzone-rinsefrance-miley-serious-invites"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://elevate.at/en/music/artists/dj_warzone",
+   "https://www.theloft.at/busy-action/"
+  ]
+ },
+ "Reinier Zonneveld": {
+  "img": "https://tmnl.live/img/acts/reinier-zonneveld.jpg?v=tphet3",
+  "from": {
+   "de": "Niederlande",
+   "en": "Netherlands"
+  },
+  "genres": [
+   "Techno",
+   "Acid Techno"
+  ],
+  "labels": [
+   "Filth on Acid",
+   "Stil vor Talent"
+  ],
+  "bio": {
+   "de": "Der niederländische Produzent und Live-Act Reinier Zonneveld ist klassisch ausgebildeter Pianist und gründete 2017 das Label Filth On Acid; sein Album „Megacity Servant“ erschien 2016 auf Stil vor Talent. 2023 stellte er auf seinem Karren Maar Festival mit einem 11 Stunden und 11 Minuten langen Live-Set einen Guinness-Weltrekord auf, im DJ-Mag-Top-100-Poll 2025 landete er auf Platz 22.",
+   "en": "Dutch producer and live act Reinier Zonneveld is a classically trained pianist who founded the label Filth On Acid in 2017; his album 'Megacity Servant' came out on Stil vor Talent in 2016. In 2023 he set a Guinness World Record with an 11-hour, 11-minute live set at his own Karren Maar Festival, and he ranked no. 22 in the 2025 DJ Mag Top 100 DJs poll."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/reinierzonneveld",
+   "sc": "https://soundcloud.com/reinier-zonneveld",
+   "sp": "https://open.spotify.com/artist/21A7bhIL1m6CNZn8y57PIZ",
+   "ig": "https://www.instagram.com/reinierzonneveld/"
+  },
+  "sets": [
+   {
+    "t": "Reinier Zonneveld Live @ Rave Rebels 2024, ING Arena Brüssel",
+    "u": "https://soundcloud.com/reinier-zonneveld/reinier-zonneveld-live-at-rave-rebels-2024"
+   },
+   {
+    "t": "Reinier Zonneveld Live @ Rotterdam Rave, Closing Set (22.12.2018)",
+    "u": "https://soundcloud.com/reinier-zonneveld/reinier-zonneveld-live-rotterdam-rave-closing-set"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://ra.co/dj/reinierzonneveld",
+   "https://tmnl.live/event/opening-festival/"
+  ]
+ },
+ "Gordo": {
+  "real": "Diamanté Anthony Blackmon",
+  "alias": [
+   "Carnage"
+  ],
+  "img": "https://tmnl.live/img/acts/gordo.jpg?v=tphes1",
+  "from": {
+   "de": "USA",
+   "en": "USA"
+  },
+  "genres": [
+   "House",
+   "Tech House",
+   "Techno"
+  ],
+  "labels": [
+   "Ultra"
+  ],
+  "bio": {
+   "de": "GORDO ist das House- und Techno-Projekt von Diamanté Anthony Blackmon, früher als Carnage bekannt; aufgewachsen in Guatemala, kam er mit zehn Jahren in die USA. Als GORDO veröffentlichte er u. a. „TARAKA“ auf Ultra und „Rizzla“ mit The Martinez Brothers, produzierte sechs Tracks auf Drakes „Honestly, Nevermind“ und machte mit Reinier Zonneveld „Loco Loco“.",
+   "en": "GORDO is the house and techno project of Diamanté Anthony Blackmon, formerly known as Carnage; raised in Guatemala, he moved to the US at the age of ten. As GORDO he released 'TARAKA' on Ultra and 'Rizzla' with The Martinez Brothers, produced six tracks on Drake's 'Honestly, Nevermind' and made 'Loco Loco' with Reinier Zonneveld."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/gordo",
+   "sc": "https://soundcloud.com/gordoszn",
+   "sp": "https://open.spotify.com/artist/4Ge9GwmWnOQsohwPTrXyHc",
+   "ig": "https://www.instagram.com/gordoszn/",
+   "web": "https://www.gordoszn.com/"
+  },
+  "sets": [
+   {
+    "t": "GORDO @ Brunch In The Park, Málaga",
+    "u": "https://soundcloud.com/digitalstreams/gordo-brunch-in-the-park-malaga"
+   },
+   {
+    "t": "Carnage pres. GORDO – 1001Tracklists ‘KTM’ Exclusive Mix",
+    "u": "https://soundcloud.com/1001tracklists/gordo-ktm-exclusive-mix"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://tmnl.live/event/opening-festival/",
+   "https://www.technoairlines.com/artist/gordo"
+  ]
+ },
+ "Agents of Time": {
+  "img": "https://tmnl.live/img/acts/agents-of-time.jpg?v=tphesk",
+  "from": {
+   "de": "Italien",
+   "en": "Italy"
+  },
+  "genres": [
+   "Melodic Techno",
+   "Techno",
+   "House"
+  ],
+  "labels": [
+   "Afterlife",
+   "Ellum Audio",
+   "Correspondant",
+   "Time Machine"
+  ],
+  "bio": {
+   "de": "Agents of Time sind das italienische Duo Andrea Di Ceglie und Luigi Tutolo – Live-Act, DJ-Team und Studioproduzenten. Ihr improvisiertes Hardware-Live-Set bewegt sich zwischen House, Techno und Acid. Seit dem Debüt „Polina“ (2014, Correspondant) veröffentlichten sie auf Afterlife und Ellum Audio, 2023 gründeten sie ihr Label Time Machine.",
+   "en": "Agents of Time are the Italian duo Andrea Di Ceglie and Luigi Tutolo – live act, DJ team and studio producers. Their improvised hardware live set moves between house, techno and acid. Since their 2014 debut 'Polina' on Correspondant they have released on Afterlife and Ellum Audio, and in 2023 they launched their own label, Time Machine."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/agentsoftime",
+   "sc": "https://soundcloud.com/agents-of-time",
+   "sp": "https://open.spotify.com/artist/6Jbyd4qzEtbFtswZP1o6Ht",
+   "ig": "https://www.instagram.com/agentsoftime/",
+   "web": "https://www.agentsoftime.com/"
+  },
+  "sets": [
+   {
+    "t": "Agents Of Time @ Ame Club (19.01.2025)",
+    "u": "https://soundcloud.com/agents-of-time/agents-of-time-ame-club-190125"
+   },
+   {
+    "t": "Agents Of Time Live @ Tomorrowland presents CORE",
+    "u": "https://soundcloud.com/agents-of-time/agents-of-time-live-at-tomorrowland-presents-core"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://ra.co/dj/agentsoftime",
+   "https://www.agentsoftime.com/",
+   "https://tmnl.live/event/opening-festival/"
+  ]
+ },
+ "Oliver Koletzki": {
+  "img": "https://tmnl.live/img/acts/oliver-koletzki.jpg?v=tpheu0",
+  "from": {
+   "de": "Berlin",
+   "en": "Berlin"
+  },
+  "genres": [
+   "Melodic House",
+   "Techno",
+   "House"
+  ],
+  "labels": [
+   "Stil vor Talent",
+   "Cocoon Recordings"
+  ],
+  "bio": {
+   "de": "Oliver Koletzki stammt aus Braunschweig und lebt seit 2000 in Berlin. Sein Debüt „Der Mückenschwarm“ erschien 2005 auf Sven Väths Cocoon Recordings, im selben Jahr gründete er das Label Stil vor Talent. Es folgten Alben wie „Großstadtmärchen“, „Fire in the Jungle“ und „Trip to Sanity“; bekannt sind u. a. „Hypnotized“ mit Fran und „Bones“ mit HVOB.",
+   "en": "Oliver Koletzki comes from Braunschweig and has lived in Berlin since 2000. His 2005 debut 'Der Mückenschwarm' came out on Sven Väth's Cocoon Recordings, and the same year he founded the label Stil vor Talent. Albums such as 'Großstadtmärchen', 'Fire in the Jungle' and 'Trip to Sanity' followed; his best-known tracks include 'Hypnotized' with Fran and 'Bones' with HVOB."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/oliverkoletzki",
+   "sc": "https://soundcloud.com/oliverkoletzki",
+   "sp": "https://open.spotify.com/artist/1WjBIvYAnZTkTh5UiZNwlR",
+   "ig": "https://www.instagram.com/oliverkoletzki/",
+   "web": "https://www.oliver-koletzki.de/"
+  },
+  "sets": [
+   {
+    "t": "Oliver Koletzki – Boiler Room Berlin DJ Set",
+    "u": "https://soundcloud.com/platform/oliver-koletzki"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://ra.co/dj/oliverkoletzki/biography",
+   "https://tmnl.live/event/opening-festival/"
+  ]
+ },
+ "Alycia Bezgo": {
+  "img": "https://tmnl.live/img/acts/alycia-bezgo.jpg?v=tpj243",
+  "from": {
+   "de": "Brüssel",
+   "en": "Brussels"
+  },
+  "genres": [
+   "Hardgroove",
+   "Techno",
+   "Trance"
+  ],
+  "labels": [
+   "No Disc"
+  ],
+  "bio": {
+   "de": "Alycia Bezgo ist eine belgische DJ aus Brüssel, die Hardgroove, Techno und Trance mit 90er-Einflüssen verbindet; über ihren Vater, selbst DJ, kam sie früh zur Musik. Sie spielte u. a. bei Awakenings, Tomorrowland, Boiler Room und Pukkelpop, veranstaltet die Reihe HYPR und veröffentlichte ihre Debütsingle „ICY“ auf dem Berliner Label No Disc.",
+   "en": "Alycia Bezgo is a Belgian DJ from Brussels blending hardgroove, techno and trance with 90s influences; her father, himself a DJ, brought her to music early. She has played Awakenings, Tomorrowland, Boiler Room and Pukkelpop, runs the HYPR event series and released her debut single 'ICY' on Berlin label No Disc."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/alyciabezgo-2",
+   "sc": "https://soundcloud.com/alyciabezgo",
+   "sp": "https://open.spotify.com/artist/11lSqSDejKnhzwA1EbiSF2",
+   "ig": "https://www.instagram.com/alyciabezgo/"
+  },
+  "sets": [
+   {
+    "t": "Awakenings Podcast S385 – Alycia Bezgo",
+    "u": "https://soundcloud.com/awakenings/awakenings-podcast-s385-alycia"
+   },
+   {
+    "t": "Alycia Bezgo – Triple J Mix",
+    "u": "https://soundcloud.com/alyciabezgo/alycia-bezgo-triple-j-mix-1"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://paramountartists.com/artist/alycia-bezgo",
+   "https://stagent.com/press-kit/36mxQjGd",
+   "https://tmnl.live/event/opening-festival/"
+  ]
+ },
+ "2hot2play": {
+  "img": "https://tmnl.live/img/acts/2hot2play.jpg?v=tpheuq",
+  "genres": [
+   "Hard House",
+   "House"
+  ],
+  "labels": [
+   "Kontor",
+   "Columbia",
+   "RAW",
+   "EXHALE Records",
+   "Hot Meal Records"
+  ],
+  "bio": {
+   "de": "2HOT2PLAY sind ein DJ- und Produzenten-Duo im Hard-House-Bereich. Ihre Single „Think About It“ mit Ida Corr erschien 2024 auf Columbia, dazu Releases auf Kontor, RAW, EXHALE und Hot Meal Records; gespielt haben sie u. a. bei Boiler Room Amsterdam, Tomorrowland und Terminal V.",
+   "en": "2HOT2PLAY are a hard house DJ and production duo. Their single 'Think About It' with Ida Corr came out on Columbia in 2024, alongside releases on Kontor, RAW, EXHALE and Hot Meal Records; they have played Boiler Room Amsterdam, Tomorrowland and Terminal V, among others."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/2hot2play",
+   "sc": "https://soundcloud.com/2hot2play",
+   "sp": "https://open.spotify.com/artist/3A1LIysZ96ZZSSMuAvvSEA",
+   "ig": "https://www.instagram.com/2hot2play/"
+  },
+  "sets": [
+   {
+    "t": "2HOT2PLAY @ HÖR Berlin (01.10.2025)",
+    "u": "https://soundcloud.com/2hot2play/2hot2play-i-hor-october-01-2025"
+   },
+   {
+    "t": "Glitch Podcast 123 – 2HOT2PLAY",
+    "u": "https://soundcloud.com/glitchfestival/podcast-123"
+   }
+  ],
+  "setsChecked": "2026-12-12",
+  "spChk": "2026-12-12",
+  "infoChk": "2026-12-12",
+  "src": [
+   "https://tmnl.live/event/opening-festival/",
+   "https://www.technoairlines.com/artist/2hot2play"
+  ]
  }
 };
 

@@ -1710,5 +1710,63 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/ashida-park-x-underworld-nye-2027-opera-club-2026-12-31"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-psycho-cat-links-sp",
+  "ts": "2026-12-12",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Psycho Cat – Spotify-Profil?",
+  "text": "Spotify-Suche ergab zwei Artist-Profile („Psycho Cat“ und „Psychocat“); Spotify-Seiten konnten nicht abgerufen werden, daher nicht geprüft, ob eines davon der St. Pöltner Breakbeat-Hardcore-DJ ist.",
+  "links": [
+   "https://open.spotify.com/artist/6lJSb6YH8I0BxXqaPJ8qdp",
+   "https://open.spotify.com/artist/5HCNyCYHl86FE2bOICKCNs",
+   "https://psychocat.bandcamp.com/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Psycho Cat",
+   "title": "Psycho Cat",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/6lJSb6YH8I0BxXqaPJ8qdp"
+   }
+  }
+ },
+ {
+  "id": "spotify-art-dj-warzone-links-sp",
+  "ts": "2026-12-12",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "DJ Warzone – Spotify-Profil?",
+  "text": "Spotify-Artist „Dj Warzone“ mit Tracks wie „Jagermaster“ und einem Remix für Anthea/Ayegy gefunden; unklar, ob das der Wiener Hardcore-Produzent ist (Seite nicht abrufbar).",
+  "links": [
+   "https://open.spotify.com/artist/0FDxTDx0Nxuat6XU5k1PDJ",
+   "https://elevate.at/en/music/artists/dj_warzone"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "DJ Warzone",
+   "title": "DJ Warzone",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/0FDxTDx0Nxuat6XU5k1PDJ"
+   }
+  }
+ },
+ {
+  "id": "hinweis-2hot2play-herkunft-widerspruchlich",
+  "ts": "2026-12-12",
+  "lauf": "profil-lauf",
+  "typ": "hinweis",
+  "titel": "2hot2play – Herkunft widersprüchlich",
+  "text": "Die TMNL-Eventseite nennt 2HOT2PLAY ein Duo aus Deutschland, Techno Airlines ein spanisches Duo. Herkunft daher leer gelassen.",
+  "links": [
+   "https://tmnl.live/event/opening-festival/",
+   "https://www.technoairlines.com/artist/2hot2play"
+  ],
+  "karten": []
  }
 ];
