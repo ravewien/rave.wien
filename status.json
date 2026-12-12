@@ -1,0 +1,146 @@
+{
+ "zeit": "2026-12-12T05:40:25.218Z",
+ "adressen": 499,
+ "ok": 277,
+ "fehler": 222,
+ "hosts": {
+  "de.ra.co": {
+   "n": 5,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "linktr.ee": {
+   "n": 19,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "loop.co.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "mahlwerkmoves.com": {
+   "n": 6,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "ra.co": {
+   "n": 63,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "shamanz.online": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "shop.o-klub.at": {
+   "n": 7,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "theinnercircle.at": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.euphonic.de": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.eventim-light.com": {
+   "n": 14,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.funkhaus.wien": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.grelleforelle.com": {
+   "n": 10,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.hallmann-dome.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.himmel.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.kinkygalore.net": {
+   "n": 3,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.libelle.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.oeticket.com": {
+   "n": 4,
+   "grund": [
+    "Zeitüberschreitung"
+   ]
+  },
+  "www.regioactive.de": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.songkick.com": {
+   "n": 7,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "www.szenewien.com": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.technoairlines.com": {
+   "n": 63,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.theloft.at": {
+   "n": 10,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.zorro-azul.com": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  }
+ }
+}
