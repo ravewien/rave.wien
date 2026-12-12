@@ -26,6 +26,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-15-busy-action@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T230000
+DTEND;TZID=Europe/Vienna:20270116T040000
+SUMMARY:BUSY-ACTION
+LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
+DESCRIPTION:Tellurian\, Psycho Cat\, Distortina\, DJ Jackhammer\, Katana\
+ , DJ Warzone\nEintritt: 10–15 € / AK 15 € vor Mitternacht\, 18 €
+  danach\n\nDie Hardcore-Reihe BUSY-ACTION kehrt ins The Loft zurück –
+  angekündigt ist „Hardcore all night“ im unteren Floor. Headliner i
+ st Tellurian (auch als Leviathan bekannt) aus Amsterdam\, Chef der Label
+ s Mokum und Cenobite und eine feste Größe der Hardcore-Szene. Dazu spi
+ elt Psycho Cat\, ein in Österreich ansässiger Breakbeat-Hardcore-Liebh
+ aber und Vinyl-DJ\, sowie Distortina\, DJ Jackhammer\, Katana und DJ War
+ zone. Abendkassa (falls noch verfügbar): 15 € vor Mitternacht\, 18 
+ € danach.\n\nhttps://rave.wien/e/2027-01-15-busy-action
+URL:https://rave.wien/e/2027-01-15-busy-action
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-07-maiden-voyage-w-tapanov@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T223000

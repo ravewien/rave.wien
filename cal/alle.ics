@@ -26,68 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-10-superfly-christmas-special@rave.wien
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Vienna:20261210T200000
-DTEND;TZID=Europe/Vienna:20261211T010000
-SUMMARY:Superfly Christmas Special
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Nigel Hayes\, Deep Down & Discofield\, Altroy Jerome\nVeranst
- alter: Donnerstrada\nEintritt frei\n\nWeihnachts-Special von Radio Super
- fly in der Club Praterstraße (PRST) im Rahmen der Donnerstags-Reihe Don
- nerstrada\, Eintritt frei. Laut frey-tag legen Nigel Hayes\, Deep Down &
-  Discofield und Altroy Jerome auf\; frey-tag ordnet den Abend unter Tech
- no/Party ein. Widerspruch: Der Eintrag „Superfly Christmas Special“ 
- nennt 20 Uhr als Beginn\, der Donnerstrada-Eintrag mit demselben Line-up
-  (dort „Deep Down“ und „Discofied“ getrennt geschrieben) 23 Uhr.
-  Ende und Flyer sind nicht angegeben.\n\nhttps://rave.wien/e/2026-12-10-
- superfly-christmas-special
-URL:https://rave.wien/e/2026-12-10-superfly-christmas-special
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-donnerstag-nacht-herzzz-weihnachtspunsch@rave.wien
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Vienna:20261210T230000
-DTEND;TZID=Europe/Vienna:20261211T060000
-SUMMARY:Donnerstag Nacht – HERZZZ Weihnachtspunsch
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:j.around\, LizN\, Aylean\, Anni Herzer\nVeranstalter: HERZZZ\
- nEintritt: 10–15 € / Studierende 0–5 €\n\nDonnerstag Nacht im SA
- SS Music Club als Weihnachtspunsch-Ausgabe von HERZZZ\, von 23 bis 6 Uhr
- . Es spielen j.around\, LizN\, Aylean und Anni Herzer\, die als DJ und V
- eranstalterin aus Clubs in Österreich\, Deutschland und England sowie v
- on Festivals wie Paradies Garten und Lighthouse bekannt ist. Eine Beschr
- eibung ist noch nicht veröffentlicht. Eintritt regulär 10–15 € ink
- lusive Willkommensgetränk\, Studierende 0–5 €. Alle SASS-Veranstalt
- ungen werden von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausw
- eis- und Taschenkontrolle.\n\nhttps://rave.wien/e/2026-12-10-donnerstag-
- nacht-herzzz-weihnachtspunsch
-URL:https://rave.wien/e/2026-12-10-donnerstag-nacht-herzzz-weihnachtspuns
- ch
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-10-deep-cut-22@rave.wien
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Vienna:20261210T235900
-DTEND;TZID=Europe/Vienna:20261211T040000
-SUMMARY:deep cut 22
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:Tatjana Sünder\, pezel\nVeranstalter: deep cut\nEintritt fre
- i\n\n22. Ausgabe von deep cut\, der Wiener Reihe für hypnotischen und D
- eep Techno\, diesmal im Kramladen. Gast ist Tatjana alias Xnone108 bzw. 
- SNDR_Xone\, die seit über 20 Jahren auflegt – u. a. im Berliner Treso
- r und Sisyphos\, beim Feel Festival sowie im FLUCC und Flex – und mit 
- ihrem Projekt „techNOage“ seit 2023 zeigt\, wie inklusive Clubkultur
-  aussehen kann\; angekündigt ist eine Geschichte aus „smooth industri
- alism“ und wilden\, treibenden Drops. Ab 2 Uhr übernimmt deep-cut-Res
- ident pezel und schließt die Nacht bis 4 Uhr mit „früh-winterlicher 
- Hypnose“. Eintritt frei\; die Reihe setzt auf Consent und null Toleran
- z gegenüber Diskriminierung.\n\nhttps://rave.wien/e/2026-12-10-deep-cut
- -22
-URL:https://rave.wien/e/2026-12-10-deep-cut-22
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11-forbidden-frequency-am-wurstelstand@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T180000
@@ -600,6 +538,20 @@ DESCRIPTION:\nClubnacht „Sexy Metallwerkstatt“ im Tagada\, Beginn 23
 URL:https://rave.wien/e/2026-12-12-sexy-metallwerkstatt
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-12-bass-bunt-secret-location@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T230000
+DTEND;TZID=Europe/Vienna:20261213T050000
+SUMMARY:BASS&BUNT – Secret Location
+DESCRIPTION:\nBASS&BUNT lädt zu einer Nacht an einem geheim gehaltenen O
+ rt in der Wiener Innenstadt. Laut Ankündigung legen vier DJs Bass House
+ \, groovigen Tech House\, Minimal und Indie auf\, von 23:00 bis 05:00. D
+ ie Namen der DJs\, Preis und Ticketverkauf waren bei der Prüfung noch n
+ icht angegeben\; die Location wird nicht öffentlich genannt.\n\nhttps:/
+ /rave.wien/e/2026-12-12-bass-bunt-secret-location
+URL:https://rave.wien/e/2026-12-12-bass-bunt-secret-location
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-12-4girls1deck-x-lucia-fest@rave.wien
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Vienna:20261212T233000
@@ -903,6 +855,20 @@ DESCRIPTION:Gwen de Lien\, Hakan Işık\, Edis Araç\nEintritt: ab 22\,50
  Uhr\, Tickets über stagedates ab 22\,50 €.\n\nhttps://rave.wien/e/202
  6-12-18-noir-d-orient
 URL:https://rave.wien/e/2026-12-18-noir-d-orient
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-silent-night-expedition@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T220000
+DTEND;TZID=Europe/Vienna:20261219T120000
+SUMMARY:SILENT NIGHT EXPEDITION
+DESCRIPTION:Veranstalter: Unstoppable Organizerteam\n\nClubnacht des Unst
+ oppable Organizerteams\, auf goabase als Club-Event in Wien eingetragen\
+ , von Freitag 22:00 bis Samstag 12:00 (14 Stunden). Location\, Lineup un
+ d Eintritt sind noch nicht veröffentlicht\; Details kündigt der Verans
+ talter über eine Facebook-Veranstaltung an.\n\nhttps://rave.wien/e/2026
+ -12-18-silent-night-expedition
+URL:https://rave.wien/e/2026-12-18-silent-night-expedition
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-herzfrequenz-weekender-day-1@rave.wien
@@ -1375,6 +1341,21 @@ DESCRIPTION:Geostatic\nVeranstalter: Drumworks\n\nDie Wiener Drum-&-Bass-
  ntlicht\; Tickets über Resident Advisor.\n\nhttps://rave.wien/e/2026-12
  -19-drumworks-presents-geostatic
 URL:https://rave.wien/e/2026-12-19-drumworks-presents-geostatic
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-xperiment-nights@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T235900
+DTEND;TZID=Europe/Vienna:20261220T045900
+SUMMARY:Xperiment Nights
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Leen Tilt\, Relinquo\, MORASS\n\nNeue Ausgabe der Clubnacht X
+ periment Nights im Kramladen am Lerchenfelder Gürtel\, Beginn kurz vor 
+ Mitternacht. Im Lineup stehen Leen Tilt\, Relinquo und MORASS. Preis und
+  Flyer waren bei der Prüfung noch nicht angegeben\; Tickets bzw. Detail
+ s laufen über RA.\n\nhttps://rave.wien/e/2026-12-19-xperiment-nights
+URL:https://rave.wien/e/2026-12-19-xperiment-nights
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-morgengymnastik-wos-soundsystem@rave.wien
@@ -2017,6 +1998,19 @@ DESCRIPTION:Albin Brezlan\, Dana Melissa\, Huebl\nVeranstalter: Nine O Ni
 URL:https://rave.wien/e/2027-01-02-techno-obscene-37-nine-o-nine-x-lsh
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-dj-hogus-pogus@rave.wien
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Vienna:20270105T220000
+DTEND;TZID=Europe/Vienna:20270106T040000
+SUMMARY:DJ Hogus Pogus
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:DJ Hogus Pogus\nEintritt: Freie Spende\n\nDienstagabend in de
+ r Loop Bar unter den U-Bahn-Bögen am Gürtel: DJ Hogus Pogus legt Disco
+  und Techno auf\, von 22:00 bis 04:00. Der Eintritt ist eine freie Spend
+ e.\n\nhttps://rave.wien/e/2027-01-05-dj-hogus-pogus
+URL:https://rave.wien/e/2027-01-05-dj-hogus-pogus
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-nachtschicht-revival-deluxe-edition@rave.wien
 DTSTAMP:20270108T000000Z
 DTSTART;TZID=Europe/Vienna:20270108T210000
@@ -2031,6 +2025,20 @@ DESCRIPTION:Aquagen\, DJ Atomik\, DJ Selecta\, DJ Sorbas\, DJ Odizz\, DJ
  -Outfits der 2000er erwünscht.\n\nhttps://rave.wien/e/2027-01-08-nachts
  chicht-revival-deluxe-edition
 URL:https://rave.wien/e/2027-01-08-nachtschicht-revival-deluxe-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-loose-rhythms@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T220000
+DTEND;TZID=Europe/Vienna:20270109T030000
+SUMMARY:LOOSE RHYTHMS
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:\nClubnacht LOOSE RHYTHMS im Funkhaus Wien in der Argentinier
+ straße\, ab 22:00. Lineup\, Preis und Flyer waren bei der Prüfung noch
+  nicht veröffentlicht\; Tickets und Details laufen über RA. Eine weite
+ re Ausgabe ist laut Techno Airlines am 19.12. im Enzo angekündigt.\n\nh
+ ttps://rave.wien/e/2027-01-08-loose-rhythms
+URL:https://rave.wien/e/2027-01-08-loose-rhythms
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-high-voltage-fairies-in-the-pit@rave.wien
@@ -2131,6 +2139,25 @@ DESCRIPTION:Mainfloor: Oscar Mulero\nVeranstalter: Fish Market\nEintritt:
 URL:https://rave.wien/e/2027-01-15-fish-market-w-oscar-mulero
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-15-busy-action@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T230000
+DTEND;TZID=Europe/Vienna:20270116T040000
+SUMMARY:BUSY-ACTION
+LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
+DESCRIPTION:Tellurian\, Psycho Cat\, Distortina\, DJ Jackhammer\, Katana\
+ , DJ Warzone\nEintritt: 10–15 € / AK 15 € vor Mitternacht\, 18 €
+  danach\n\nDie Hardcore-Reihe BUSY-ACTION kehrt ins The Loft zurück –
+  angekündigt ist „Hardcore all night“ im unteren Floor. Headliner i
+ st Tellurian (auch als Leviathan bekannt) aus Amsterdam\, Chef der Label
+ s Mokum und Cenobite und eine feste Größe der Hardcore-Szene. Dazu spi
+ elt Psycho Cat\, ein in Österreich ansässiger Breakbeat-Hardcore-Liebh
+ aber und Vinyl-DJ\, sowie Distortina\, DJ Jackhammer\, Katana und DJ War
+ zone. Abendkassa (falls noch verfügbar): 15 € vor Mitternacht\, 18 
+ € danach.\n\nhttps://rave.wien/e/2027-01-15-busy-action
+URL:https://rave.wien/e/2027-01-15-busy-action
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-15-forbidden-frequency@rave.wien
 DTSTAMP:20270115T000000Z
 DTSTART;TZID=Europe/Vienna:20270115T233000
@@ -2203,6 +2230,34 @@ DESCRIPTION:\nVoraussichtlicher Termin: Laut Ankündigung zum Abend am 27
  melweisklinik.at.\n\nhttps://rave.wien/e/2027-01-22-semmelweisklinik-ope
  n-decks
 URL:https://rave.wien/e/2027-01-22-semmelweisklinik-open-decks
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-tmnl-opening-festival@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T200000
+DTEND;TZID=Europe/Vienna:20270123T060000
+SUMMARY:TMNL Opening Festival
+LOCATION:TMNL Vienna\, Brunner Straße 83\, 1230 Wien
+DESCRIPTION:Reinier Zonneveld\, Gordo\, Agents of Time\, Oliver Koletzki\
+ , Biia\, Mija\, Alycia Bezgo\, 2hot2play\, Wolfram\, Stipo\nFloor – Ko
+ llektiv Ost:West: David Radi\, Chris Freud\, Matthias Kaiser\nVeranstalt
+ er: Kollektiv Ost:West\nEintritt: Super Early Bird 29\,49 € (Einlass b
+ is 23:00) / Early Bird 39\,50 € / VIP 124\,95 € / Stage Access 198\,
+ 45 € (inkl. Gebühren)\n\nEröffnung des TMNL Vienna in der Brunner St
+ raße 83 in Liesing\, das sich als erster Superclub Österreichs versteh
+ t: eine Halle mit 5.000 m²\, drei Floors\, Secret Areas\, Chillout und 
+ Open-Air-Bereich\, 20:00 bis 06:00. Im Lineup stehen u. a. Reinier Zonne
+ veld (Karren Maar\, 2025 Platz 22 im DJ-Mag-Top-100-Poll)\, Gordo (House
+ - und Techno-Projekt des früher als Carnage bekannten Produzenten)\, da
+ s italienische Live-Duo Agents of Time (Afterlife\, Ellum\, eigenes Labe
+ l Time Machine)\, Oliver Koletzki\, die portugiesische Techno-DJ Biia\, 
+ Mija\, die Brüsseler Hardgroove-/Trance-DJ Alycia Bezgo\, 2hot2play\, d
+ er Wiener Produzent Wolfram und Stipo\; dazu spielen David Radi b2b Chri
+ s Freud b2b Matthias Kaiser vom Kollektiv Ost:West. Kein Parkplatz vor O
+ rt: Gratis-Shuttle alle 15 Minuten ab U6 Perfektastraße bzw. P+R Perfek
+ tastraße. Bargeldlose Location\, ab 18.\n\nhttps://rave.wien/e/2027-01-
+ 22-tmnl-opening-festival
+URL:https://rave.wien/e/2027-01-22-tmnl-opening-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-ungeniert-vol-6@rave.wien
@@ -2506,6 +2561,23 @@ URL:https://rave.wien/e/2027-01-30-drum-bassick-pres-tantrum-desire-ekko-
  sidetrack
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-30-awsm-skyscraper-edition@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T230000
+DTEND;TZID=Europe/Vienna:20270131T050000
+SUMMARY:AWSM. Skyscraper Edition
+LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
+DESCRIPTION:Veranstalter: AWSM\nEintritt: 20–35 € zzgl. Gebühr\n\nDi
+ e Wiener House-Reihe AWSM. feiert wieder in der Altia Skybar im 58. Stoc
+ k des DC Tower\, mit Blick über die Donau City und die Wiener Skyline. 
+ Gespielt wird Afro House und Melodic House von 23:00 bis 05:00. Tickets 
+ nur über Tickethead in Preisstufen von 20 bis 35 € zzgl. Gebühr\; Ei
+ nlass ab 19 Jahren mit Ausweis. Anreise mit der U1 bis Kaisermühlen-VIC
+ . Das Lineup war bei der Prüfung noch nicht genannt.\n\nhttps://rave.wi
+ en/e/2027-01-30-awsm-skyscraper-edition
+URL:https://rave.wien/e/2027-01-30-awsm-skyscraper-edition
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-05-empyreon-vol-v@rave.wien
 DTSTAMP:20270205T000000Z
 DTSTART;TZID=Europe/Vienna:20270205T220000
@@ -2714,6 +2786,21 @@ DESCRIPTION:Laurent Garnier\nVeranstalter: Zuckerwatt\nEintritt: ab 20
  h nicht angekündigt. 23:00–06:00\, Vorverkauf über ticket.io ab 20 
  €.\n\nhttps://rave.wien/e/2027-02-27-zuckerwatt-w-laurent-garnier
 URL:https://rave.wien/e/2027-02-27-zuckerwatt-w-laurent-garnier
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-awsm-skyscraper-edition-februar@rave.wien
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=Europe/Vienna:20270227T230000
+DTEND;TZID=Europe/Vienna:20270228T050000
+SUMMARY:AWSM. Skyscraper Edition – Februar
+LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
+DESCRIPTION:Veranstalter: AWSM\nEintritt: ab 20 € zzgl. Gebühr\n\nZwei
+ te Skyscraper Edition der Wiener House-Reihe AWSM. in der Altia Skybar i
+ m DC Tower: Afro House und Melodic House über der nächtlichen Skyline\
+ , 23:00 bis 05:00. Tickets ab 20 € zzgl. Gebühr nur über Tickethead.
+  Das Lineup war bei der Prüfung noch nicht genannt.\n\nhttps://rave.wie
+ n/e/2027-02-27-awsm-skyscraper-edition-februar
+URL:https://rave.wien/e/2027-02-27-awsm-skyscraper-edition-februar
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-05-max-cooper@rave.wien
@@ -30067,5 +30154,67 @@ DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am
  ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
  12-09-rave-am-mittwoch
 URL:https://rave.wien/e/2026-12-09-rave-am-mittwoch
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-superfly-christmas-special@rave.wien
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Vienna:20261210T200000
+DTEND;TZID=Europe/Vienna:20261211T010000
+SUMMARY:Superfly Christmas Special
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Nigel Hayes\, Deep Down & Discofield\, Altroy Jerome\nVeranst
+ alter: Donnerstrada\nEintritt frei\n\nWeihnachts-Special von Radio Super
+ fly in der Club Praterstraße (PRST) im Rahmen der Donnerstags-Reihe Don
+ nerstrada\, Eintritt frei. Laut frey-tag legen Nigel Hayes\, Deep Down &
+  Discofield und Altroy Jerome auf\; frey-tag ordnet den Abend unter Tech
+ no/Party ein. Widerspruch: Der Eintrag „Superfly Christmas Special“ 
+ nennt 20 Uhr als Beginn\, der Donnerstrada-Eintrag mit demselben Line-up
+  (dort „Deep Down“ und „Discofied“ getrennt geschrieben) 23 Uhr.
+  Ende und Flyer sind nicht angegeben.\n\nhttps://rave.wien/e/2026-12-10-
+ superfly-christmas-special
+URL:https://rave.wien/e/2026-12-10-superfly-christmas-special
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-donnerstag-nacht-herzzz-weihnachtspunsch@rave.wien
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Vienna:20261210T230000
+DTEND;TZID=Europe/Vienna:20261211T060000
+SUMMARY:Donnerstag Nacht – HERZZZ Weihnachtspunsch
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:j.around\, LizN\, Aylean\, Anni Herzer\nVeranstalter: HERZZZ\
+ nEintritt: 10–15 € / Studierende 0–5 €\n\nDonnerstag Nacht im SA
+ SS Music Club als Weihnachtspunsch-Ausgabe von HERZZZ\, von 23 bis 6 Uhr
+ . Es spielen j.around\, LizN\, Aylean und Anni Herzer\, die als DJ und V
+ eranstalterin aus Clubs in Österreich\, Deutschland und England sowie v
+ on Festivals wie Paradies Garten und Lighthouse bekannt ist. Eine Beschr
+ eibung ist noch nicht veröffentlicht. Eintritt regulär 10–15 € ink
+ lusive Willkommensgetränk\, Studierende 0–5 €. Alle SASS-Veranstalt
+ ungen werden von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausw
+ eis- und Taschenkontrolle.\n\nhttps://rave.wien/e/2026-12-10-donnerstag-
+ nacht-herzzz-weihnachtspunsch
+URL:https://rave.wien/e/2026-12-10-donnerstag-nacht-herzzz-weihnachtspuns
+ ch
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-deep-cut-22@rave.wien
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Vienna:20261210T235900
+DTEND;TZID=Europe/Vienna:20261211T040000
+SUMMARY:deep cut 22
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Tatjana Sünder\, pezel\nVeranstalter: deep cut\nEintritt fre
+ i\n\n22. Ausgabe von deep cut\, der Wiener Reihe für hypnotischen und D
+ eep Techno\, diesmal im Kramladen. Gast ist Tatjana alias Xnone108 bzw. 
+ SNDR_Xone\, die seit über 20 Jahren auflegt – u. a. im Berliner Treso
+ r und Sisyphos\, beim Feel Festival sowie im FLUCC und Flex – und mit 
+ ihrem Projekt „techNOage“ seit 2023 zeigt\, wie inklusive Clubkultur
+  aussehen kann\; angekündigt ist eine Geschichte aus „smooth industri
+ alism“ und wilden\, treibenden Drops. Ab 2 Uhr übernimmt deep-cut-Res
+ ident pezel und schließt die Nacht bis 4 Uhr mit „früh-winterlicher 
+ Hypnose“. Eintritt frei\; die Reihe setzt auf Consent und null Toleran
+ z gegenüber Diskriminierung.\n\nhttps://rave.wien/e/2026-12-10-deep-cut
+ -22
+URL:https://rave.wien/e/2026-12-10-deep-cut-22
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-19-xperiment-nights@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T235900
+DTEND;TZID=Europe/Vienna:20261220T045900
+SUMMARY:Xperiment Nights
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Leen Tilt\, Relinquo\, MORASS\n\nNeue Ausgabe der Clubnacht X
+ periment Nights im Kramladen am Lerchenfelder Gürtel\, Beginn kurz vor 
+ Mitternacht. Im Lineup stehen Leen Tilt\, Relinquo und MORASS. Preis und
+  Flyer waren bei der Prüfung noch nicht angegeben\; Tickets bzw. Detail
+ s laufen über RA.\n\nhttps://rave.wien/e/2026-12-19-xperiment-nights
+URL:https://rave.wien/e/2026-12-19-xperiment-nights
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-06-spectral-with-dual-drive-se@rave.wien
 DTSTAMP:20261106T000000Z
 DTSTART;TZID=Europe/Vienna:20261106T233000

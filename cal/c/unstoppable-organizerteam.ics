@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-18-silent-night-expedition@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T220000
+DTEND;TZID=Europe/Vienna:20261219T120000
+SUMMARY:SILENT NIGHT EXPEDITION
+DESCRIPTION:Veranstalter: Unstoppable Organizerteam\n\nClubnacht des Unst
+ oppable Organizerteams\, auf goabase als Club-Event in Wien eingetragen\
+ , von Freitag 22:00 bis Samstag 12:00 (14 Stunden). Location\, Lineup un
+ d Eintritt sind noch nicht veröffentlicht\; Details kündigt der Verans
+ talter über eine Facebook-Veranstaltung an.\n\nhttps://rave.wien/e/2026
+ -12-18-silent-night-expedition
+URL:https://rave.wien/e/2026-12-18-silent-night-expedition
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-24-yulemorph-awakening-the-long-night@rave.wien
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Vienna:20261224T230000

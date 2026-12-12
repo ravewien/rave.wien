@@ -99,6 +99,19 @@ DESCRIPTION:unkn_wn\nVeranstalter: Tiefklang Sound System\nEintritt frei
 URL:https://rave.wien/e/2027-01-02-tiefklang-sound-system-rebrand-reveal
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-dj-hogus-pogus@rave.wien
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Vienna:20270105T220000
+DTEND;TZID=Europe/Vienna:20270106T040000
+SUMMARY:DJ Hogus Pogus
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:DJ Hogus Pogus\nEintritt: Freie Spende\n\nDienstagabend in de
+ r Loop Bar unter den U-Bahn-Bögen am Gürtel: DJ Hogus Pogus legt Disco
+  und Techno auf\, von 22:00 bis 04:00. Der Eintritt ist eine freie Spend
+ e.\n\nhttps://rave.wien/e/2027-01-05-dj-hogus-pogus
+URL:https://rave.wien/e/2027-01-05-dj-hogus-pogus
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-15-forbidden-frequency@rave.wien
 DTSTAMP:20270115T000000Z
 DTSTART;TZID=Europe/Vienna:20270115T233000

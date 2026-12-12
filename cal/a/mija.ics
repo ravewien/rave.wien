@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:MIJA · rave.wien
+X-WR-CALNAME:Mija · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,45 +26,31 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2024-11-09-paradies-garten-w-mija-grelle-forelle@rave.wien
-DTSTAMP:20241109T000000Z
-DTSTART;VALUE=DATE:20241109
-DTEND;VALUE=DATE:20241110
-SUMMARY:Paradies Garten w/ MIJA | Grelle Forelle
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:MIJA\nVeranstalter: Paradies Garten\n\nhttps://rave.wien/e/20
- 24-11-09-paradies-garten-w-mija-grelle-forelle
-URL:https://rave.wien/e/2024-11-09-paradies-garten-w-mija-grelle-forelle
-END:VEVENT
-BEGIN:VEVENT
-UID:2025-05-24-praternostra-w-mija@rave.wien
-DTSTAMP:20250524T000000Z
-DTSTART;VALUE=DATE:20250524
-DTEND;VALUE=DATE:20250525
-SUMMARY:PraterNostra /w MIJA
-LOCATION:Pratersauna\, Waldsteingartenstraße 135\, 1020 Wien
-DESCRIPTION:MIJA\nVeranstalter: Praternostra\n\nhttps://rave.wien/e/2025-
- 05-24-praternostra-w-mija
-URL:https://rave.wien/e/2025-05-24-praternostra-w-mija
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-13-zuckerwatt-w-mija@rave.wien
-DTSTAMP:20261113T000000Z
-DTSTART;TZID=Europe/Vienna:20261113T230000
-DTEND;TZID=Europe/Vienna:20261114T060000
-SUMMARY:Zuckerwatt w/ MIJA
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:MIJA\, PartyPauli\, Who is Ela¿\, DJ Backstage\, ENJA\, Spud
-  Bencer\, Voltmarie\nVeranstalter: Zuckerwatt\, Cybertribe\nEintritt: VV
- K 16 - 20€ + Abendkasse\n\nZuckerwatt holt MIJA in die Grelle Forelle\
- ; die US-Künstlerin („Born to chill\, forced to DJ“) ist eine viels
- eitige Multidisziplin-Artist und betreibt das DIY-Label Never B Alone\, 
- dessen Releases die Artists gemeinsam auswählen. Ihre EPs „Summer Gro
- ove“ und „Soft Groove“ verbinden Hardgroove mit House\, Techno und
-  Funk. Am Mainfloor spielen außerdem PartyPauli und Who is Ela¿. Die K
- itchen wird von Cybertribe gehostet mit DJ Backstage\, ENJA\, Spud Bence
- r und Voltmarie. Einlass und Abendkassa ab 23:00\, Vorverkauf über tick
- et.io.\n\nhttps://rave.wien/e/2026-11-13-zuckerwatt-w-mija
-URL:https://rave.wien/e/2026-11-13-zuckerwatt-w-mija
+UID:2027-01-22-tmnl-opening-festival@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T200000
+DTEND;TZID=Europe/Vienna:20270123T060000
+SUMMARY:TMNL Opening Festival
+LOCATION:TMNL Vienna\, Brunner Straße 83\, 1230 Wien
+DESCRIPTION:Reinier Zonneveld\, Gordo\, Agents of Time\, Oliver Koletzki\
+ , Biia\, Mija\, Alycia Bezgo\, 2hot2play\, Wolfram\, Stipo\nFloor – Ko
+ llektiv Ost:West: David Radi\, Chris Freud\, Matthias Kaiser\nVeranstalt
+ er: Kollektiv Ost:West\nEintritt: Super Early Bird 29\,49 € (Einlass b
+ is 23:00) / Early Bird 39\,50 € / VIP 124\,95 € / Stage Access 198\,
+ 45 € (inkl. Gebühren)\n\nEröffnung des TMNL Vienna in der Brunner St
+ raße 83 in Liesing\, das sich als erster Superclub Österreichs versteh
+ t: eine Halle mit 5.000 m²\, drei Floors\, Secret Areas\, Chillout und 
+ Open-Air-Bereich\, 20:00 bis 06:00. Im Lineup stehen u. a. Reinier Zonne
+ veld (Karren Maar\, 2025 Platz 22 im DJ-Mag-Top-100-Poll)\, Gordo (House
+ - und Techno-Projekt des früher als Carnage bekannten Produzenten)\, da
+ s italienische Live-Duo Agents of Time (Afterlife\, Ellum\, eigenes Labe
+ l Time Machine)\, Oliver Koletzki\, die portugiesische Techno-DJ Biia\, 
+ Mija\, die Brüsseler Hardgroove-/Trance-DJ Alycia Bezgo\, 2hot2play\, d
+ er Wiener Produzent Wolfram und Stipo\; dazu spielen David Radi b2b Chri
+ s Freud b2b Matthias Kaiser vom Kollektiv Ost:West. Kein Parkplatz vor O
+ rt: Gratis-Shuttle alle 15 Minuten ab U6 Perfektastraße bzw. P+R Perfek
+ tastraße. Bargeldlose Location\, ab 18.\n\nhttps://rave.wien/e/2027-01-
+ 22-tmnl-opening-festival
+URL:https://rave.wien/e/2027-01-22-tmnl-opening-festival
 END:VEVENT
 END:VCALENDAR

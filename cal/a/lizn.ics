@@ -26,6 +26,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2025-03-22-techno-entgleist-x-du-tanzt-mich-mal@rave.wien
+DTSTAMP:20250322T000000Z
+DTSTART;VALUE=DATE:20250322
+DTEND;VALUE=DATE:20250323
+SUMMARY:TECHNO ENTGLEIST x DU TANZT MICH MAL
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Tomagan\, Vibechen\, Paul Boese\, LizN\, Adrian Tronic\, Manu
+  Script\, Reinhard Zach\nVeranstalter: Techno Entgleist\n\nhttps://rave.
+ wien/e/2025-03-22-techno-entgleist-x-du-tanzt-mich-mal
+URL:https://rave.wien/e/2025-03-22-techno-entgleist-x-du-tanzt-mich-mal
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-10-donnerstag-nacht-herzzz-weihnachtspunsch@rave.wien
 DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Vienna:20261210T230000
@@ -45,17 +57,5 @@ DESCRIPTION:j.around\, LizN\, Aylean\, Anni Herzer\nVeranstalter: HERZZZ\
  nacht-herzzz-weihnachtspunsch
 URL:https://rave.wien/e/2026-12-10-donnerstag-nacht-herzzz-weihnachtspuns
  ch
-END:VEVENT
-BEGIN:VEVENT
-UID:2025-03-22-techno-entgleist-x-du-tanzt-mich-mal@rave.wien
-DTSTAMP:20250322T000000Z
-DTSTART;VALUE=DATE:20250322
-DTEND;VALUE=DATE:20250323
-SUMMARY:TECHNO ENTGLEIST x DU TANZT MICH MAL
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Tomagan\, Vibechen\, Paul Boese\, LizN\, Adrian Tronic\, Manu
-  Script\, Reinhard Zach\nVeranstalter: Techno Entgleist\n\nhttps://rave.
- wien/e/2025-03-22-techno-entgleist-x-du-tanzt-mich-mal
-URL:https://rave.wien/e/2025-03-22-techno-entgleist-x-du-tanzt-mich-mal
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,38 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-30-awsm-skyscraper-edition@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T230000
+DTEND;TZID=Europe/Vienna:20270131T050000
+SUMMARY:AWSM. Skyscraper Edition
+LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
+DESCRIPTION:Veranstalter: AWSM\nEintritt: 20–35 € zzgl. Gebühr\n\nDi
+ e Wiener House-Reihe AWSM. feiert wieder in der Altia Skybar im 58. Stoc
+ k des DC Tower\, mit Blick über die Donau City und die Wiener Skyline. 
+ Gespielt wird Afro House und Melodic House von 23:00 bis 05:00. Tickets 
+ nur über Tickethead in Preisstufen von 20 bis 35 € zzgl. Gebühr\; Ei
+ nlass ab 19 Jahren mit Ausweis. Anreise mit der U1 bis Kaisermühlen-VIC
+ . Das Lineup war bei der Prüfung noch nicht genannt.\n\nhttps://rave.wi
+ en/e/2027-01-30-awsm-skyscraper-edition
+URL:https://rave.wien/e/2027-01-30-awsm-skyscraper-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-awsm-skyscraper-edition-februar@rave.wien
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=Europe/Vienna:20270227T230000
+DTEND;TZID=Europe/Vienna:20270228T050000
+SUMMARY:AWSM. Skyscraper Edition – Februar
+LOCATION:Altia Skybar – DC Tower\, Donau-City-Straße 7\, 1220 Wien
+DESCRIPTION:Veranstalter: AWSM\nEintritt: ab 20 € zzgl. Gebühr\n\nZwei
+ te Skyscraper Edition der Wiener House-Reihe AWSM. in der Altia Skybar i
+ m DC Tower: Afro House und Melodic House über der nächtlichen Skyline\
+ , 23:00 bis 05:00. Tickets ab 20 € zzgl. Gebühr nur über Tickethead.
+  Das Lineup war bei der Prüfung noch nicht genannt.\n\nhttps://rave.wie
+ n/e/2027-02-27-awsm-skyscraper-edition-februar
+URL:https://rave.wien/e/2027-02-27-awsm-skyscraper-edition-februar
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-27-awsm-skyscraper-edition-extra-date@rave.wien
 DTSTAMP:20261127T000000Z
 DTSTART;TZID=Europe/Vienna:20261127T230000

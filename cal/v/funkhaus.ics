@@ -88,6 +88,20 @@ DESCRIPTION:Muallem\, PARAMIDA\, vince\n\nWeitere Ausgabe von „travelin
 URL:https://rave.wien/e/2026-12-19-traveling-without-moving
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-loose-rhythms@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T220000
+DTEND;TZID=Europe/Vienna:20270109T030000
+SUMMARY:LOOSE RHYTHMS
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:\nClubnacht LOOSE RHYTHMS im Funkhaus Wien in der Argentinier
+ straße\, ab 22:00. Lineup\, Preis und Flyer waren bei der Prüfung noch
+  nicht veröffentlicht\; Tickets und Details laufen über RA. Eine weite
+ re Ausgabe ist laut Techno Airlines am 19.12. im Enzo angekündigt.\n\nh
+ ttps://rave.wien/e/2027-01-08-loose-rhythms
+URL:https://rave.wien/e/2027-01-08-loose-rhythms
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-16-traveling-without-moving@rave.wien
 DTSTAMP:20270116T000000Z
 DTSTART;TZID=Europe/Vienna:20270116T220000

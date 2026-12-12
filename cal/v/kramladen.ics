@@ -26,28 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-10-deep-cut-22@rave.wien
-DTSTAMP:20261210T000000Z
-DTSTART;TZID=Europe/Vienna:20261210T235900
-DTEND;TZID=Europe/Vienna:20261211T040000
-SUMMARY:deep cut 22
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:Tatjana Sünder\, pezel\nVeranstalter: deep cut\nEintritt fre
- i\n\n22. Ausgabe von deep cut\, der Wiener Reihe für hypnotischen und D
- eep Techno\, diesmal im Kramladen. Gast ist Tatjana alias Xnone108 bzw. 
- SNDR_Xone\, die seit über 20 Jahren auflegt – u. a. im Berliner Treso
- r und Sisyphos\, beim Feel Festival sowie im FLUCC und Flex – und mit 
- ihrem Projekt „techNOage“ seit 2023 zeigt\, wie inklusive Clubkultur
-  aussehen kann\; angekündigt ist eine Geschichte aus „smooth industri
- alism“ und wilden\, treibenden Drops. Ab 2 Uhr übernimmt deep-cut-Res
- ident pezel und schließt die Nacht bis 4 Uhr mit „früh-winterlicher 
- Hypnose“. Eintritt frei\; die Reihe setzt auf Consent und null Toleran
- z gegenüber Diskriminierung.\n\nhttps://rave.wien/e/2026-12-10-deep-cut
- -22
-URL:https://rave.wien/e/2026-12-10-deep-cut-22
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-acidic-juice-x-notyourordinary-live@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T200000
@@ -89,6 +67,21 @@ DESCRIPTION:Roton\, Techflex\, Hetum\nVeranstalter: technolog\nEintritt f
   bis dunkel-industriell. Einlass ab 23:00\, Ende 06:00\, Eintritt frei.\
  n\nhttps://rave.wien/e/2026-12-18-technolog-special-with-techflex
 URL:https://rave.wien/e/2026-12-18-technolog-special-with-techflex
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-xperiment-nights@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T235900
+DTEND;TZID=Europe/Vienna:20261220T045900
+SUMMARY:Xperiment Nights
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Leen Tilt\, Relinquo\, MORASS\n\nNeue Ausgabe der Clubnacht X
+ periment Nights im Kramladen am Lerchenfelder Gürtel\, Beginn kurz vor 
+ Mitternacht. Im Lineup stehen Leen Tilt\, Relinquo und MORASS. Preis und
+  Flyer waren bei der Prüfung noch nicht angegeben\; Tickets bzw. Detail
+ s laufen über RA.\n\nhttps://rave.wien/e/2026-12-19-xperiment-nights
+URL:https://rave.wien/e/2026-12-19-xperiment-nights
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-forbidden-frequency-kramladen@rave.wien
@@ -2335,5 +2328,27 @@ DESCRIPTION:ARX\, Adam19\, Dunik\, Michkx\nVeranstalter: Fifi\nEintritt f
  to back. Einlass ab 23:30\, Ende 05:00\, Eintritt frei\, ab 18\; RA tagg
  t Techno und Minimal Techno.\n\nhttps://rave.wien/e/2026-12-03-fifi-rave
 URL:https://rave.wien/e/2026-12-03-fifi-rave
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-10-deep-cut-22@rave.wien
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Vienna:20261210T235900
+DTEND;TZID=Europe/Vienna:20261211T040000
+SUMMARY:deep cut 22
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Tatjana Sünder\, pezel\nVeranstalter: deep cut\nEintritt fre
+ i\n\n22. Ausgabe von deep cut\, der Wiener Reihe für hypnotischen und D
+ eep Techno\, diesmal im Kramladen. Gast ist Tatjana alias Xnone108 bzw. 
+ SNDR_Xone\, die seit über 20 Jahren auflegt – u. a. im Berliner Treso
+ r und Sisyphos\, beim Feel Festival sowie im FLUCC und Flex – und mit 
+ ihrem Projekt „techNOage“ seit 2023 zeigt\, wie inklusive Clubkultur
+  aussehen kann\; angekündigt ist eine Geschichte aus „smooth industri
+ alism“ und wilden\, treibenden Drops. Ab 2 Uhr übernimmt deep-cut-Res
+ ident pezel und schließt die Nacht bis 4 Uhr mit „früh-winterlicher 
+ Hypnose“. Eintritt frei\; die Reihe setzt auf Consent und null Toleran
+ z gegenüber Diskriminierung.\n\nhttps://rave.wien/e/2026-12-10-deep-cut
+ -22
+URL:https://rave.wien/e/2026-12-10-deep-cut-22
 END:VEVENT
 END:VCALENDAR
