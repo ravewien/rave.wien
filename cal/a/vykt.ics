@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-12-bass-bunt-secret-location@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T230000
+DTEND;TZID=Europe/Vienna:20261213T050000
+SUMMARY:BASS&BUNT – Secret Location
+DESCRIPTION:Countessa\, VYKT\, P-Tron\, Miskovic\n\nBASS&BUNT lädt zu ei
+ ner Nacht an einem geheim gehaltenen Ort in der Wiener Innenstadt. Laut 
+ Ankündigung legen vier DJs Bass House\, groovigen Tech House\, Minimal 
+ und Indie auf\, von 23:00 bis 05:00. Die Namen der DJs\, Preis und Ticke
+ tverkauf waren bei der Prüfung noch nicht angegeben\; die Location wird
+  nicht öffentlich genannt.\n\nhttps://rave.wien/e/2026-12-12-bass-bunt-
+ secret-location
+URL:https://rave.wien/e/2026-12-12-bass-bunt-secret-location
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-27-kruger-club-beats@rave.wien
 DTSTAMP:20261127T000000Z
 DTSTART;TZID=Europe/Vienna:20261127T230000
