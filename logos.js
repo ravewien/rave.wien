@@ -192,6 +192,7 @@ const LOGOBOX={
 "https://static.ra.co/images/labels/xperimentrecords.jpg?dateUpdated=1743628603820":[1440,1440,0,0,1440,1440,"#ffffff"],
 "https://static.wixstatic.com/media/b563df_d6fbd0c1a9b642ab9783a57b6d91b0ff~mv2.png":[4872,2644,736,406,4044,2096,"#000000"],
 "https://theinnercircle.at/circlelogo.svg":[365,357,0,0,365,357,"#000000"],
+"https://tmnl.live/img/logo-tmnl.png":[900,193,7,3,892,190,"#000000"],
 "https://ugc.production.linktr.ee/0f35a1e4-0f3e-4ef0-9025-290e93f95cb4_Screenshot-2025-06-03-131432.png?io=true&size=avatar-v3_0":[400,400,0,0,400,400,"#000000"],
 "https://ugc.production.linktr.ee/272026d9-ae0e-4f72-8693-2bdf93f7db5b_logo---blur-klein.png?io=true&size=avatar-v3_0":[400,400,51,42,338,359,"#ffffff"],
 "https://ugc.production.linktr.ee/4790d964-74ae-437f-8d36-5fb65c70698a_Sticker-Anibal-final-media-logo-png.png?io=true&size=avatar-v3_0":[400,400,0,0,400,400,"#ffffff"],
