@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-8Eki9n5/oztsaD8RaRT8CcNo0ugDzEjRRNehS2VgimU=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-0yYtYrkazXI3NjRkgYKlbYcXaNTx86mGe+5cgGNuEtM=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Alle Techno-, House- und Rave-Events in Wien auf einen Blick: Lineups, Timetables, Preise, Locations, Kollektive und Artists – täglich aktualisiert.">
 <meta property="og:site_name" content="rave.wien">
@@ -1509,7 +1509,7 @@ function setRange(a,b){if(!a){st.dFrom=st.dTo=st.dAnchor=null;return}if(b<a)[a,b
 function rangeLabel(){const yr=x=>x.slice(0,4)!==TODAY.slice(0,4)?x.slice(0,4):"";const f=x=>{const d=dt(x);return d.getDate()+"."+(d.getMonth()+1)+"."+yr(x)};
   return st.dFrom===st.dTo?fmtDay(st.dFrom)+yr(st.dFrom):f(st.dFrom)+"–"+f(st.dTo)}
 function timeK(e){if(!e.s)return "unk";const h=+e.s.slice(0,2);return h>=4&&h<12?"after":h>=12&&h<18?"day":"night"}
-const EXTRA=[["src",e=>e.srcCats,["loc","org","multi","one","mn"]],["age",ageK,["18+","21+","unk"]],["price",priceK,["free","p10","p20","p99","unk"]],["time",timeK,["night","day","after","unk"]],["io",e=>e.ioK.length?e.ioK:["unk"],["ioIn","ioOut","unk"]]];
+const EXTRA=[["src",e=>e.srcCats,["loc","org","multi","one","mn"]],["age",ageK,["16+","18+","19+","21+","unk"]],["price",priceK,["free","p10","p20","p99","unk"]],["time",timeK,["night","day","after","unk"]],["io",e=>e.ioK.length?e.ioK:["unk"],["ioIn","ioOut","unk"]]];
 const xLabel=(k,v)=>k==="age"&&v!=="unk"?v:L()[v];
 const xDeco=(k,v)=>k==="io"?`<i class="xd ${v==="ioOut"?"xo":"xi"}">${v==="unk"?"":v==="ioOut"?ITREE:IHOUSE}</i>`:"";
 const xAfter=(k,v)=>k==="src"&&(v==="loc"||v==="org"||v==="multi")?`<i class="xd xa${v==="multi"?" xm":""}">✓</i>`:"";
