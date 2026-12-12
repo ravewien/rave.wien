@@ -1663,5 +1663,52 @@ window.PRUEF=[
    "https://osive.bandcamp.com/music"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-ev-2027-01-08-loose-rhythms-genres",
+  "ts": "2026-12-12",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres: 2027-01-08 LOOSE RHYTHMS (Funkhaus)",
+  "text": "Neue Reihe, nur über Techno Airlines/RA bekannt, keine Genre-Angabe gefunden.",
+  "links": [
+   "https://www.technoairlines.com/event/loose-rhythms-funkhaus-wien-2027-01-08"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-08-loose-rhythms",
+   "title": "LOOSE RHYTHMS",
+   "data": {
+    "genres": [
+     "House"
+    ]
+   }
+  }
+ },
+ {
+  "id": "genre-genres-2026-12-19-sometimes-we-need-help-rhiz",
+  "ts": "2026-12-12",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres: 2026-12-19 Sometimes We Need Help (Rhiz)",
+  "text": "Nur DJ Ybsole bekannt, keine Genre-Angabe in den Quellen.",
+  "links": [
+   "https://www.technoairlines.com/event/sometimes-we-need-help-rhiz-2026-12-19"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-genres-2026-12-31-ashida-park-x-underworld-nye-opera-club",
+  "ts": "2026-12-12",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres: 2026-12-31 Ashida Park x Underworld NYE (Opera Club)",
+  "text": "Lineup und Genres noch nicht veröffentlicht.",
+  "links": [
+   "https://www.technoairlines.com/event/ashida-park-x-underworld-nye-2027-opera-club-2026-12-31"
+  ],
+  "karten": []
  }
 ];
