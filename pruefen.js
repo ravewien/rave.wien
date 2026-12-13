@@ -1768,5 +1768,17 @@ window.PRUEF=[
    "https://www.technoairlines.com/artist/2hot2play"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-yulemorph-24-12-goabase-eintrag-umgewidmet",
+  "ts": "2026-12-13",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "YULEMORPH 24.12. – goabase-Eintrag umgewidmet",
+  "text": "Der goabase-Eintrag 118724 (bisher YULEMORPH, 24.12., The Chamber) zeigt jetzt „Silent Night Expedition“ am 18.12. (Unstoppable Organizerteam, Ort offen). Möglicherweise wurde YULEMORPH abgesagt oder verlegt – beide Events vorerst behalten.",
+  "links": [
+   "https://www.goabase.net/party/silent-night-expedition/118724"
+  ],
+  "karten": []
  }
 ];
