@@ -8580,7 +8580,11 @@ const VI={
   "src": [
    "https://tickets.isleofsummer.at/events/isle-of-summer-festival-vienna-2027-lybaal",
    "https://rausgegangen.de/en/events/isle-of-summer-vienna-0/"
-  ]
+  ],
+  "web": "https://www.wien.gv.at/en/environment/danube-island",
+  "noLogo": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "accChk": "2026-12-13"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -13371,10 +13375,16 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "Luca": {
-  "noImg": "2026-11-03",
+  "noImg": "2026-12-13",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03",
-  "spChk": "2026-12-11"
+  "infoChk": "2026-12-13",
+  "spChk": "2026-12-13",
+  "links": {
+   "ra": "https://ra.co/dj/luca."
+  },
+  "src": [
+   "https://ra.co/dj/luca."
+  ]
  },
  "Hanno": {
   "noImg": "2026-11-03",
@@ -15455,7 +15465,8 @@ const AR={
   "src": [
    "https://ra.co/events/2250635"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-13"
  },
  "Incognito": {
   "noImg": "2026-11-03",
@@ -17065,16 +17076,16 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Xavior": {
-  "infoChk": "2026-11-03",
+  "infoChk": "2026-12-13",
   "img": "https://static.ra.co/images/profiles/square/ephemer-4.jpg?dateUpdated=1769514906763",
   "links": {
-   "ra": "https://ra.co/dj/ephemer-4",
+   "ra": "https://ra.co/dj/xavior%E2%84%A2",
    "sc": "https://soundcloud.com/ephemer95",
-   "ig": "https://www.instagram.com/worldxavior"
+   "ig": "https://www.instagram.com/ephemer.wav/"
   },
   "bio": {
-   "de": "XAVIOR, auch als ephemer bekannt, ist Künstler, Musiker und Veranstalter aus Asunción (Paraguay) und in der Wiener Szene sehr aktiv – u. a. mit der Band Atom Womb & the Telebrains (Siluh Records) und im Hybrid-Club-Umfeld des Labels Ashida Park. Als DJ mischt er Genres von Dembow über Gabber bis Hyperpop, Trance, Gqom, Noise und Metal. Er ist Mitbegründer der Reihen Fractal Nights und Millenial Puzzled.",
-   "en": "XAVIOR, also known as ephemer, is an artist, musician and promoter from Asunción, Paraguay, and very active in Vienna – among others with the band Atom Womb & the Telebrains (Siluh Records) and in the hybrid club scene around the label Ashida Park. As a DJ he blends genres from dembow and gabber to hyperpop, trance, gqom, noise and metal. He co-founded the event series Fractal Nights and Millenial Puzzled."
+   "de": "Xavior™ (früher ephemer) ist DJ und Produzent*in und spielt in Wien u. a. im ORF-Funkhaus. Auf SoundCloud erscheinen Releases, Remixes (etwa von Charli XCX' „Club Classics“) und aufgenommene Sets.",
+   "en": "Xavior™ (formerly ephemer) is a DJ and producer playing in Vienna, e.g. at ORF-Funkhaus. Releases, remixes (such as Charli XCX's “Club Classics”) and recorded sets are on SoundCloud."
   },
   "alias": [
    "ephemer"
@@ -17082,17 +17093,28 @@ const AR={
   "labels": [
    "Ashida Park"
   ],
-  "setsChecked": "2026-11-02",
+  "setsChecked": "2026-12-13",
   "src": [
    "https://de.ra.co/dj/ephemer-4",
    "https://de.ra.co/dj/ephemer-4/biography",
    "https://soundcloud.com/ephemer95",
-   "https://ra.co/events/2476015"
+   "https://ra.co/events/2476015",
+   "https://ra.co/dj/xavior%E2%84%A2",
+   "https://ra.co/events/2465860",
+   "https://soundcloud.com/worldxavior/bratsummerisdead"
   ],
   "from": {
    "de": "Asunción (Paraguay)",
    "en": "Asunción, Paraguay"
-  }
+  },
+  "sets": [
+   {
+    "t": "ephemer – Perreo para las metaleras (Recorded Set)",
+    "u": "https://soundcloud.com/ephemer95/dj-konami-recorded-set-at"
+   }
+  ],
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13"
  },
  "PartyPauli": {
   "noImg": "2026-11-15",
@@ -17141,7 +17163,15 @@ const AR={
    "https://ra.co/dj/voltmarie",
    "https://ra.co/dj/voltmarie/biography",
    "https://ra.co/events/2400422"
-  ]
+  ],
+  "sets": [
+   {
+    "t": "PUSH invites VOLTMARIE – 35",
+    "u": "https://soundcloud.com/push_femaledjnetwork/push-invites-voltmarie-35"
+   }
+  ],
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13"
  },
  "DJ Backstage": {
   "from": {
@@ -23909,7 +23939,8 @@ const AR={
   ],
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "setsChecked": "2026-11-03"
+  "setsChecked": "2026-11-03",
+  "spChk": "2026-12-13"
  },
  "Violetta": {
   "img": "https://static.ra.co/images/profiles/square/violetta-1.jpg?dateUpdated=1785244578257",
@@ -24387,7 +24418,8 @@ const AR={
    "https://soundcloud.com/aneldelic"
   ],
   "setsChecked": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-13"
  },
  "Ivan": {
   "img": "https://static.ra.co/images/profiles/square/ivan-au.jpg?dateUpdated=1723128828000",
@@ -28462,7 +28494,19 @@ const AR={
   "infoChk": "2026-11-03",
   "alias": [
    "Lelo"
-  ]
+  ],
+  "sets": [
+   {
+    "t": "DJ LELO – Kunstschatzi (Disco Set)",
+    "u": "https://soundcloud.com/radiorudina/dj-lelo-kunstschatzi"
+   },
+   {
+    "t": "Fridget Spinner 021: DJ Lelo b2b Aend",
+    "u": "https://soundcloud.com/polyamor-berlin/dj-lelo-b2b-aend-fridget"
+   }
+  ],
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13"
  },
  "Voltaire": {
   "img": "https://static.ra.co/images/profiles/square/voltaire-fr.jpg?dateUpdated=1788167919393",
@@ -42438,7 +42482,8 @@ const AR={
   "src": [
    "https://ra.co/dj/chaya-at"
   ],
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "spChk": "2026-12-13"
  },
  "Saytek": {
   "img": "https://static.ra.co/images/profiles/square/saytek.jpg?dateUpdated=1789147174903",
@@ -48608,21 +48653,19 @@ const AR={
   },
   "genres": [
    "Hard Techno",
-   "Acid",
-   "Gabber",
-   "Hard Trance",
-   "Hardstyle"
+   "Hard Trance"
   ],
   "bio": {
-   "de": "A.N.I. ist eine in Berlin geborene Techno-DJ und Produzentin mit schnellen, stark rhythmischen Sets zwischen Hard Techno, Acid, Gabber, Hard Trance und Hardstyle. Nach klassischer Klavierausbildung kam sie während ihres Tontechnik-Studiums zum Mixen.",
-   "en": "A.N.I. is a Berlin-born techno DJ and producer known for fast, highly rhythmic sets spanning hard techno, acid, gabber, hard trance and hardstyle. After classical piano training she began mixing while studying audio engineering."
+   "de": "A.N.I. ist eine in Berlin geborene und lebende DJ und Produzentin, deren Sound Hard Techno, Hard Trance und Genre-Mischungen verbindet. Sie spielte u. a. bei Teletech, World Club Dome, Verknipt und PollerWiesen und ist durch ihre „Transition Tuesday“-Mixing-Clips bekannt.",
+   "en": "A.N.I. is a Berlin-born and based DJ and producer whose sound blends hard techno, hard trance and genre-crossing. She has played Teletech, World Club Dome, Verknipt and PollerWiesen and is known for her “Transition Tuesday” mixing clips."
   },
   "src": [
-   "https://ra.co/dj/ani"
+   "https://ra.co/dj/ani",
+   "https://magneticmag.com/2026/08/a-n-i-interview/"
   ],
-  "infoChk": "2026-11-12",
-  "noImg": "2026-11-11",
-  "noLinks": "2026-11-11",
+  "infoChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "noLinks": "2026-12-13",
   "sets": [
    {
     "t": "A.N.I. @HÖR BERLIN / SPECIAL SET / XONE 92 MK2 MIXER RELEASE / 09.10.2024",
@@ -48634,7 +48677,7 @@ const AR={
    }
   ],
   "setsChecked": "2026-11-15",
-  "spChk": "2026-11-15"
+  "spChk": "2026-12-13"
  },
  "Laurine": {
   "img": "https://static.ra.co/images/profiles/laurine.jpg?dateUpdated=1787144435867",
@@ -50833,7 +50876,13 @@ const AR={
   "noImg": "2026-11-15",
   "noLinks": "2026-11-15",
   "infoChk": "2026-11-15",
-  "spChk": "2026-11-15"
+  "spChk": "2026-11-15",
+  "links": {
+   "ig": "https://www.instagram.com/harryknaypp/"
+  },
+  "src": [
+   "https://www.flucc.at/events/idmHn6-flut-x-callshop-radio-week-50-26/"
+  ]
  },
  "Polo": {
   "noImg": "2026-11-15",
@@ -53197,7 +53246,13 @@ const AR={
   "infoChk": "2026-11-15",
   "noImg": "2026-11-15",
   "noLinks": "2026-11-15",
-  "spChk": "2026-11-15"
+  "spChk": "2026-11-15",
+  "links": {
+   "ig": "https://www.instagram.com/nr_cantcommit/"
+  },
+  "src": [
+   "https://www.flucc.at/events/idmHn6-flut-x-callshop-radio-week-50-26/"
+  ]
  },
  "I.Lim": {
   "infoChk": "2026-11-15",
@@ -60700,6 +60755,340 @@ const AR={
   "src": [
    "https://tmnl.live/event/opening-festival/",
    "https://www.technoairlines.com/artist/2hot2play"
+  ]
+ },
+ "Adi Baba": {
+  "links": {
+   "sc": "https://soundcloud.com/adibabainspace"
+  },
+  "bio": {
+   "de": "Adi Baba ist DJ und legt am 13.12.2026 beim FLUT x Callshop Radio im FLUCC auf. Auf SoundCloud sammelt Adi Baba eigene Mixe in der Reihe „BabaCasts“, darunter einen Gastmix für Meeronauten Musik.",
+   "en": "Adi Baba is a DJ playing FLUT x Callshop Radio at FLUCC on 13 Dec 2026. On SoundCloud, Adi Baba collects mixes in the series “BabaCasts”, including a guest mix for Meeronauten Musik."
+  },
+  "sets": [
+   {
+    "t": "MeeronautenCast #18 – Adi Baba",
+    "u": "https://soundcloud.com/meeronautenmusik/meeronautencast-18-adi-baba"
+   }
+  ],
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://www.flucc.at/events/idmHn6-flut-x-callshop-radio-week-50-26/",
+   "https://soundcloud.com/adibabainspace/sets/babacasts"
+  ]
+ },
+ "MONA": {
+  "links": {
+   "sc": "https://soundcloud.com/mona-zitrona"
+  },
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://www.flucc.at/events/idmHn6-flut-x-callshop-radio-week-50-26/"
+  ]
+ },
+ "DF Tram": {
+  "links": {
+   "ig": "https://www.instagram.com/DF_TRAM/"
+  },
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "noLinks": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://www.flucc.at/events/idmHn6-flut-x-callshop-radio-week-50-26/"
+  ]
+ },
+ "acideplastique": {
+  "alias": [
+   "Acide Plastique"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/acideplastique"
+  },
+  "bio": {
+   "de": "acideplastique (auch Acide Plastique) ist DJ aus der Pariser Szene, mit Auftritten u. a. im Alimentation Générale, Le Sample und L'International. Dazu kommen Radioshows und Gastmixe bei Radio Flouka („Something acide“), DIA! Radio, Radio Sofa und Rinse France.",
+   "en": "acideplastique (also Acide Plastique) is a DJ from the Paris scene, with gigs at Alimentation Générale, Le Sample and L'International among others, plus radio shows and guest mixes for Radio Flouka (“Something acide”), DIA! Radio, Radio Sofa and Rinse France."
+  },
+  "sets": [
+   {
+    "t": "Acideplastique b2b CIAIC – Radio Flouka (28.06.2024)",
+    "u": "https://soundcloud.com/radioflouka/acideplastique-b2b-ciaic-28-02-2024"
+   },
+   {
+    "t": "System Of A Dawn: Acideplastique & Junol – Radio Sofa (19.04.2024)",
+    "u": "https://soundcloud.com/radio-sofa/system-of-a-dawn-acideplastique-junol-19042024"
+   }
+  ],
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://ra.co/events/1521635",
+   "https://ra.co/events/2140488",
+   "https://soundcloud.com/radioflouka/something-acide-w-acideplastique-24-11-2023"
+  ]
+ },
+ "Amblio": {
+  "links": {
+   "ra": "https://ra.co/dj/amblio",
+   "sc": "https://soundcloud.com/amblio"
+  },
+  "bio": {
+   "de": "Amblio legt im Umfeld des Wiener Labels Ashida Park auf, etwa bei Ashida-Park-Nächten im PRST, im Club Exil und im FLUCC sowie bei einem Gastspiel in Prag. Auf SoundCloud gibt es Gastmixe für SYNES und Res.Radio.",
+   "en": "Amblio plays in the orbit of Vienna label Ashida Park, e.g. at Ashida Park nights at PRST, Club Exil and FLUCC and a guest night in Prague. Guest mixes for SYNES and Res.Radio are on SoundCloud."
+  },
+  "sets": [
+   {
+    "t": "SYNMIX038: Amblio",
+    "u": "https://soundcloud.com/synesuk/synmix038-amblio"
+   },
+   {
+    "t": "Curated #3.2 Ashida Park w/ Amblio – Res.Radio",
+    "u": "https://soundcloud.com/resradio/curated-32-ashida-park-w-amblio"
+   }
+  ],
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://ra.co/dj/amblio",
+   "https://ra.co/events/1538511",
+   "https://ra.co/events/1529438"
+  ]
+ },
+ "Antonia XM": {
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "links": {
+   "sc": "https://soundcloud.com/antoniaxm",
+   "ig": "https://www.instagram.com/antoniaxmxm/",
+   "sp": "https://open.spotify.com/artist/1p9ojSgsFItNwrG18I910T"
+  },
+  "labels": [
+   "Ashida Park"
+  ],
+  "genres": [
+   "Gabber",
+   "Techno",
+   "Trance",
+   "Ambient"
+  ],
+  "bio": {
+   "de": "Antonia XM ist DJ, Produzentin, Sängerin und Label-Kuratorin aus Wien. 2016 gründete sie mit anderen das Label Ashida Park für neue und unkonventionelle Club- und Experimentalmusik. Ihre Produktionen und Sets reichen von Gabber, Techno und Trance bis zu Ambient und Noise; 2026 erschien das Album „Watch the world end“.",
+   "en": "Antonia XM is a Vienna-based DJ, producer, vocalist and label curator. In 2016 she co-founded the label Ashida Park, a platform for new and unconventional club and experimental music. Her productions and sets range from gabber, techno and trance to ambient and noise; her album “Watch the world end” came out in 2026."
+  },
+  "sets": [
+   {
+    "t": "Mäss MÏX005 – Antonia XM",
+    "u": "https://soundcloud.com/thisismass/mix005-antonia-xm"
+   },
+   {
+    "t": "SF.MIX.25 – Antonia XM",
+    "u": "https://soundcloud.com/soul_feeder/sfmix25-antonia-xm"
+   }
+  ],
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://strumandiodine.com/artist/antonia-xm",
+   "https://hoer.live/artist/antonia-xm",
+   "https://ra.co/events/2476015"
+  ]
+ },
+ "esti": {
+  "links": {
+   "ra": "https://ra.co/dj/esti"
+  },
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://ra.co/dj/esti"
+  ]
+ },
+ "Invasive": {
+  "genres": [
+   "Drum & Bass"
+  ],
+  "bio": {
+   "de": "Invasive ist ein österreichisches Drum-&-Bass-Duo, das laut Club Lucia mit eigenen Produktionen auflegt; zu hören bei „Fuelized & Friends – First Strike 2027“.",
+   "en": "Invasive is an Austrian drum & bass duo that, according to Club Lucia, plays its own productions; on the bill at “Fuelized & Friends – First Strike 2027”."
+  },
+  "from": {
+   "de": "Österreich",
+   "en": "Austria"
+  },
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "noLinks": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://www.clublucia.at/event/fuelized-friends-3/"
+  ]
+ },
+ "Tiësto": {
+  "real": "Tijs Verwest",
+  "from": {
+   "de": "Niederlande",
+   "en": "Netherlands"
+  },
+  "links": {
+   "ra": "https://ra.co/dj/tiesto",
+   "sp": "https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z"
+  },
+  "genres": [
+   "Trance",
+   "House",
+   "EDM"
+  ],
+  "bio": {
+   "de": "Tiësto ist ein niederländischer DJ und Produzent, der in den 2000ern mit Trance (u. a. „Adagio for Strings“, Album „Just Be“) weltberühmt wurde. Heute produziert er vor allem Dance- und House-Hits wie „The Business“ und „The Motto“ mit Ava Max.",
+   "en": "Tiësto is a Dutch DJ and producer who became world-famous with trance in the 2000s (e.g. “Adagio for Strings”, the album “Just Be”). Today he mainly produces dance and house hits such as “The Business” and “The Motto” with Ava Max."
+  },
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://ra.co/dj/tiesto",
+   "https://open.spotify.com/artist/2o5jDhtHVPhrJdv3cEQ99Z/discography"
+  ]
+ },
+ "HUGEL": {
+  "from": {
+   "de": "Frankreich",
+   "en": "France"
+  },
+  "links": {
+   "ra": "https://ra.co/dj/hugel",
+   "sp": "https://open.spotify.com/artist/5PlfkPxwCpRRWQJBxCa0By"
+  },
+  "genres": [
+   "Afro House",
+   "House"
+  ],
+  "bio": {
+   "de": "HUGEL ist ein französischer DJ und Produzent, bekannt durch den Afro-/Latin-House-Hit „Morenita“ mit Cumbiafrica sowie Tracks wie „I Adore You“. Mit seiner Partyreihe „Make The Girls Dance“ ist er u. a. im Hï Ibiza zu Gast.",
+   "en": "HUGEL is a French DJ and producer known for the Afro/Latin house hit “Morenita” with Cumbiafrica and tracks like “I Adore You”. His party series “Make The Girls Dance” runs at venues such as Hï Ibiza."
+  },
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://ra.co/dj/hugel",
+   "https://ra.co/events/2370380"
+  ]
+ },
+ "Isabel Soto": {
+  "img": "https://panm360.com/wp-content/uploads/2023/01/Isabel-Soto.jpg",
+  "from": {
+   "de": "Venezuela, lebt in Montreal",
+   "en": "Venezuela, based in Montreal"
+  },
+  "links": {
+   "ra": "https://ra.co/dj/isabelsoto",
+   "sc": "https://soundcloud.com/isabelsoto",
+   "sp": "https://open.spotify.com/artist/4lv3VBHiSU6iZfIbTjJqzh"
+  },
+  "labels": [
+   "NYXII",
+   "Diffuse Reality",
+   "Second State",
+   "Occultech Recordings"
+  ],
+  "genres": [
+   "Techno"
+  ],
+  "bio": {
+   "de": "Isabel Soto ist eine aus Venezuela stammende Techno-DJ und Produzentin mit Basis in Montreal. Sie ist Resident des Kollektivs Arder in Montreal und veröffentlicht u. a. auf NYXII, Diffuse Reality und Second State; Sets spielte sie etwa im Tresor Berlin und für Slam Radio.",
+   "en": "Isabel Soto is a Venezuelan-born techno DJ and producer based in Montreal. She is a resident of the Arder collective in Montreal and releases on labels such as NYXII, Diffuse Reality and Second State; she has played Tresor Berlin and recorded for Slam Radio."
+  },
+  "sets": [
+   {
+    "t": "Isabel Soto @ Tresor Berlin (01.03.2025)",
+    "u": "https://soundcloud.com/isabelsoto/isabel-soto-tresor-berlin-010325-opening-set"
+   },
+   {
+    "t": "Isabel Soto @ Fuse Brussels (08.02.2025)",
+    "u": "https://soundcloud.com/isabelsoto/isabelsoto-fuse-brussels080225"
+   }
+  ],
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://ra.co/dj/isabelsoto",
+   "https://panm360.com/en/?p=88609"
+  ]
+ },
+ "Fantasm": {
+  "img": "https://images.xceed.me/artists/covers/fantasm-artist-xceed-cover-9df5.jpg",
+  "from": {
+   "de": "Los Angeles, lebt in Lyon",
+   "en": "Los Angeles, based in Lyon"
+  },
+  "links": {
+   "sc": "https://soundcloud.com/kenzo-meservey",
+   "sp": "https://open.spotify.com/artist/0copVQkrcbfv5CzOyXuLKy"
+  },
+  "genres": [
+   "Hard Techno",
+   "Industrial Techno"
+  ],
+  "bio": {
+   "de": "Fantasm ist ein DJ und Produzent aus Los Angeles, der heute in Lyon lebt und Industrial- und Hard Techno spielt. Bekannt sind u. a. das Album „KENZO“ und Kollaborationen mit WINSON.",
+   "en": "Fantasm is a DJ and producer from Los Angeles now living in Lyon, playing industrial and hard techno. Releases include the album “KENZO” and collaborations with WINSON."
+  },
+  "sets": [
+   {
+    "t": "SET FANTASM for HÖR x AIAIAI",
+    "u": "https://soundcloud.com/kenzo-meservey/set-hor-caase"
+   },
+   {
+    "t": "Under The Influence 013 – Fantasm",
+    "u": "https://soundcloud.com/influenceireland/fantasm-influence-mix-place-holder222"
+   }
+  ],
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://xceed.me/ca/artist/fantasm",
+   "https://open.spotify.com/artist/0copVQkrcbfv5CzOyXuLKy"
+  ]
+ },
+ "Ely Oaks": {
+  "links": {
+   "ra": "https://ra.co/dj/elyoaks",
+   "sc": "https://soundcloud.com/ely-oaks"
+  },
+  "bio": {
+   "de": "Ely Oaks ist DJ und Produzent, bekannt durch Tracks wie „Running Around“, „Breakin' Dishes“ und „Koka Kola“ sowie Kollaborationen mit LAVINIA, Elle King („Ex's & Oh's“) und Steve Aoki („Gravity“).",
+   "en": "Ely Oaks is a DJ and producer known for tracks like “Running Around”, “Breakin' Dishes” and “Koka Kola” and collaborations with LAVINIA, Elle King (“Ex's & Oh's”) and Steve Aoki (“Gravity”)."
+  },
+  "sets": [
+   {
+    "t": "ELY OAKS – Let Him Cook Radio",
+    "u": "https://soundcloud.com/lethimcookradio/ely-oaks-let-him-cook-radio"
+   }
+  ],
+  "setsChecked": "2026-12-13",
+  "spChk": "2026-12-13",
+  "noImg": "2026-12-13",
+  "infoChk": "2026-12-13",
+  "src": [
+   "https://ra.co/dj/elyoaks"
   ]
  }
 };

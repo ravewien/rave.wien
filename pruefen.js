@@ -1818,5 +1818,50 @@ window.PRUEF=[
    "https://www.isleofsummer.at/"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-a-n-i-links-sp",
+  "ts": "2026-12-13",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "A.N.I. – Spotify-Profil?",
+  "text": "Spotify-Treffer „A.N.I.“ bei Suche nach Hard Techno Berlin; Name passt, aber ohne Release-Abgleich nicht belegt. Mögliche SoundCloud: soundcloud.com/a_n_i_dj.",
+  "links": [
+   "https://open.spotify.com/artist/18F3j10NWRggq0MTOcXKkx",
+   "https://soundcloud.com/a_n_i_dj",
+   "https://magneticmag.com/2026/08/a-n-i-interview/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "A.N.I.",
+   "title": "Spotify für A.N.I.",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/18F3j10NWRggq0MTOcXKkx"
+   }
+  }
+ },
+ {
+  "id": "spotify-art-aend-links-sp",
+  "ts": "2026-12-13",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "AEND – Spotify-Profil?",
+  "text": "Spotify-Artist „AEND“ gefunden; ob es der Wiener Radio-Rudina-DJ ist, ließ sich ohne Release-Abgleich nicht belegen.",
+  "links": [
+   "https://open.spotify.com/artist/65py7eOUPso5Uw7Np0DdAK",
+   "https://ra.co/dj/aend"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "AEND",
+   "title": "Spotify für AEND",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/65py7eOUPso5Uw7Np0DdAK"
+   }
+  }
  }
 ];
