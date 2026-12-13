@@ -48664,8 +48664,6 @@ const AR={
    "https://magneticmag.com/2026/08/a-n-i-interview/"
   ],
   "infoChk": "2026-12-13",
-  "noImg": "2026-12-13",
-  "noLinks": "2026-12-13",
   "sets": [
    {
     "t": "A.N.I. @HÖR BERLIN / SPECIAL SET / XONE 92 MK2 MIXER RELEASE / 09.10.2024",
