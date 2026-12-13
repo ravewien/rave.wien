@@ -1863,5 +1863,18 @@ window.PRUEF=[
     "links.sp": "https://open.spotify.com/artist/65py7eOUPso5Uw7Np0DdAK"
    }
   }
+ },
+ {
+  "id": "hinweis-24-12-yulemorph-vs-18-12-silent-night-expedition-gleiche-goabase-id",
+  "ts": "2026-12-13",
+  "lauf": "luecken-e57",
+  "typ": "hinweis",
+  "titel": "24.12. YULEMORPH vs. 18.12. SILENT NIGHT EXPEDITION – gleiche goabase-ID",
+  "text": "Die goabase-Seite 118724 (früher YULEMORPH, 24.12., The Chamber) zeigt jetzt SILENT NIGHT EXPEDITION am 18.12. (gleicher Veranstalter Unstoppable Organizerteam). Möglicherweise wurde YULEMORPH ersetzt/verschoben – bitte prüfen, ob beide Events bestehen.",
+  "links": [
+   "https://www.goabase.net/party/yulemorph/118724",
+   "https://www.goabase.net/party/silent-night-expedition/118724"
+  ],
+  "karten": []
  }
 ];
