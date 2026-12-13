@@ -1780,5 +1780,43 @@ window.PRUEF=[
    "https://www.goabase.net/party/silent-night-expedition/118724"
   ],
   "karten": []
+ },
+ {
+  "id": "ort-19-12-2026-loose-rhythms-im-enzo-location-unklar",
+  "ts": "2026-12-13",
+  "lauf": "tiefensuche",
+  "typ": "ort",
+  "titel": "19.12.2026 LOOSE RHYTHMS im „Enzo“ – Location unklar",
+  "text": "Techno Airlines und RA (Event 2606444) führen LOOSE RHYTHMS am 19.12. ab 22:00 im „Enzo“ – vermutlich ENZO Pizzeria-Café-Bar; Adresse und Lineup unbelegt, daher nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/loose-rhythms-enzo-2026-12-19",
+   "https://ra.co/events/2606444",
+   "https://oazis.app/en/event/loose-rhythms-vienna"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-19-12-2026-donermeister-shpilki-mit-scharf-eintragen",
+  "ts": "2026-12-13",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "19.12.2026 Dönermeister × SHPILKI: Mit Scharf – eintragen?",
+  "text": "Punsch, Döner & House Music mit SHPILKI-DJs im Dönermeister (Neubaugürtel 38, 1070), 19:00–22:00, Eintritt frei. Eher Bar-Veranstaltung als Clubevent – daher nur zur Entscheidung.",
+  "links": [
+   "https://shpilki.com"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-quelle-aufnehmen-isleofsummer-at",
+  "ts": "2026-12-13",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "Quelle aufnehmen: isleofsummer.at",
+  "text": "Isle of Summer (Donauinsel, 31.07.2027) fehlte im Kalender; die Festival-Website kündigt Lineup-Drops laufend an. Vorschlag: isleofsummer.at in quellen.json aufnehmen.",
+  "links": [
+   "https://www.isleofsummer.at/"
+  ],
+  "karten": []
  }
 ];
