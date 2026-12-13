@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-11-taktgefuhl-vol-2@rave.wien
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=Europe/Vienna:20261211T233000
-DTEND;TZID=Europe/Vienna:20261212T050000
-SUMMARY:TAKTGEFÜHL Vol. 2
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:KWEEN BEE\, Chiara Allnutt\, L.O.S.S.\nVeranstalter: Taktgef
- ühl\nEintritt: 12–15 €\n\nDie Reihe Taktgefühl geht im Club Lucia 
- in die zweite Runde und verbindet Trance und Techno. Hinter den Decks st
- ehen KWEEN BEE\, Chiara Allnutt und L.O.S.S. Die Nacht läuft von 23:30 
- bis 05:00 Uhr im Club Lucia in den Stadtbahnbögen. Tickets gibt es übe
- r Eventjet\, Einlass ab 18 Jahren.\n\nhttps://rave.wien/e/2026-12-11-tak
- tgefuhl-vol-2
-URL:https://rave.wien/e/2026-12-11-taktgefuhl-vol-2
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-12-4girls1deck-x-lucia-fest@rave.wien
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Vienna:20261212T233000
@@ -103,6 +87,24 @@ DESCRIPTION:Sequent\n\nSilvesternacht „INFRACT“ im Club Lucia in Rudo
  hno Airlines bzw. RA noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
  2026-12-31-infract
 URL:https://rave.wien/e/2026-12-31-infract
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-fuelized-friends-first-strike-2027@rave.wien
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Vienna:20270102T220000
+DTEND;TZID=Europe/Vienna:20270103T050000
+SUMMARY:FUELIZED & FRIENDS – First Strike 2027
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Escapism\, ICY.DJ\, Incognito\, Invasive\, M4YB3\, Shaxoron\n
+ Veranstalter: Fuelized\nEintritt: AK 10 €\n\nFuelized startet mit „F
+ irst Strike 2027“ ins neue Jahr: eine Drum-&-Bass-Nacht in den Bögen 
+ des Club Lucia ganz mit lokalen Acts\, von Deep Rollers bis zu energiege
+ ladenen Sets. Angekündigt sind das Produzenten-Duo Invasive mit eigenen
+  Produktionen und der Wiener DJ Escapism\, dazu die Fuelized-Stammgäste
+  ICY.DJ\, Incognito\, M4YB3 und Shaxoron. 22:00–05:00\, Abendkasse 10 
+ €.\n\nhttps://rave.wien/e/2027-01-02-fuelized-friends-first-strike-202
+ 7
+URL:https://rave.wien/e/2027-01-02-fuelized-friends-first-strike-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-black-signal@rave.wien
@@ -1184,5 +1186,21 @@ DESCRIPTION:Eminelli\, MX Wioler\, ninon\nVeranstalter: ALERT[A] Vienna\,
  echen gute Stimmung und starke Musik.\n\nhttps://rave.wien/e/2026-12-07-
  alert-a-x-exceso
 URL:https://rave.wien/e/2026-12-07-alert-a-x-exceso
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-taktgefuhl-vol-2@rave.wien
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Vienna:20261211T233000
+DTEND;TZID=Europe/Vienna:20261212T050000
+SUMMARY:TAKTGEFÜHL Vol. 2
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:KWEEN BEE\, Chiara Allnutt\, L.O.S.S.\nVeranstalter: Taktgef
+ ühl\nEintritt: 12–15 €\n\nDie Reihe Taktgefühl geht im Club Lucia 
+ in die zweite Runde und verbindet Trance und Techno. Hinter den Decks st
+ ehen KWEEN BEE\, Chiara Allnutt und L.O.S.S. Die Nacht läuft von 23:30 
+ bis 05:00 Uhr im Club Lucia in den Stadtbahnbögen. Tickets gibt es übe
+ r Eventjet\, Einlass ab 18 Jahren.\n\nhttps://rave.wien/e/2026-12-11-tak
+ tgefuhl-vol-2
+URL:https://rave.wien/e/2026-12-11-taktgefuhl-vol-2
 END:VEVENT
 END:VCALENDAR

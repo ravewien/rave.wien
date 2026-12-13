@@ -41,6 +41,21 @@ DESCRIPTION:Nunø\, Klamauk\, PAUNA\nEintritt: 10–15 €\n\n„Lampenfi
 URL:https://rave.wien/e/2026-12-25-lampenfieber
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-alert-a@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:ALERT[A]
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Isabel Soto\, Eminelli\, ninon.\, PAUNA\, VOLTMARIE\nVeransta
+ lter: ALERT[A] Vienna\n\nNeue Ausgabe der Wiener Techno-Reihe ALERT[A]\,
+  diesmal im FLUCC am Praterstern\, Beginn 23 Uhr. Laut Techno Airlines b
+ zw. RA spielen Isabel Soto\, Eminelli\, ninon.\, PAUNA und VOLTMARIE. Ti
+ ckets über RA\; Floor und Preis sind noch nicht veröffentlicht.\n\nhtt
+ ps://rave.wien/e/2027-01-22-alert-a
+URL:https://rave.wien/e/2027-01-22-alert-a
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-02-19-deep-cut-w-neoom-pauna-pezel@rave.wien
 DTSTAMP:20260219T000000Z
 DTSTART;VALUE=DATE:20260219

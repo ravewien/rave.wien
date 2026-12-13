@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Tiësto · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-05-26-tiesto@rave.wien
+DTSTAMP:20270526T000000Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270527
+SUMMARY:Tiësto
+LOCATION:TMNL Vienna\, Brunner Straße 83\, 1230 Wien
+DESCRIPTION:Tiësto\n\nTiësto kommt am 26. Mai 2027 ins TMNL Vienna in L
+ iesing. Der niederländische DJ und Produzent aus Breda prägt die Dance
+  Music seit über zwei Jahrzehnten – von Trance-Hymnen wie „Adagio f
+ or Strings“ bis zu Hits wie „Red Lights“ und „The Business“\; 
+ er spielte die Eröffnungsfeier der Olympischen Spiele 2004 in Athen und
+  gewann einen Grammy für seinen Remix von John Legends „All of Me“.
+  Uhrzeit\, Preise und weitere Acts sind noch nicht bekannt\, der Vorverk
+ auf startet laut TMNL in Kürze.\n\nhttps://rave.wien/e/2027-05-26-tiest
+ o
+URL:https://rave.wien/e/2027-05-26-tiesto
+END:VEVENT
+END:VCALENDAR

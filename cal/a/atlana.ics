@@ -26,6 +26,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-13-flut-x-callshop-radio-week-50@rave.wien
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Vienna:20261213T140000
+DTEND;TZID=Europe/Vienna:20261213T200000
+SUMMARY:FLUT x Callshop Radio – Week 50
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Adi Baba\, MONA\, DF Tram\, Harry Knaypp\, DJ Can't Commit\, 
+ Atlana\nVeranstalter: Callshop Radio\, Spumante Records\, PURRR\nEintrit
+ t frei\n\nSonntags-DJ-Session der Reihe FLUT (FLUCC Transmitter) auf dem
+  FLUCC Deck\, 14:00–20:00\, Eintritt frei. FLUT entsteht in Kooperatio
+ n mit Callshop Radio und wird inzwischen von Spumante Records aus Wien k
+ uratiert\, die diese Ausgabe auch hosten\; gestreamt wird über Stream 2
+  von Callshop Radio. Es spielen Adi Baba\, MONA\, DF Tram\, Harry Knaypp
+  und DJ Can't Commit\, dazu das Kollektiv PURRR mit Atlana. Während des
+  Streams ist die Deck-Bar geöffnet.\n\nhttps://rave.wien/e/2026-12-13-f
+ lut-x-callshop-radio-week-50
+URL:https://rave.wien/e/2026-12-13-flut-x-callshop-radio-week-50
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-05-purrr-x-technolot@rave.wien
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Vienna:20261205T220000

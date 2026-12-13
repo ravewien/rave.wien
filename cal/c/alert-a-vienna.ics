@@ -32,11 +32,12 @@ DTSTART;TZID=Europe/Vienna:20270122T230000
 DTEND;TZID=Europe/Vienna:20270123T040000
 SUMMARY:ALERT[A]
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Veranstalter: ALERT[A] Vienna\n\nNeue Ausgabe der Wiener Tech
- no-Reihe ALERT[A]\, diesmal im FLUCC am Praterstern. Beginn 23 Uhr\; Lin
- eup\, Floor\, Preis und Flyer sind noch nicht veröffentlicht – bisher
-  nur über Techno Airlines bzw. RA angekündigt.\n\nhttps://rave.wien/e/
- 2027-01-22-alert-a
+DESCRIPTION:Isabel Soto\, Eminelli\, ninon.\, PAUNA\, VOLTMARIE\nVeransta
+ lter: ALERT[A] Vienna\n\nNeue Ausgabe der Wiener Techno-Reihe ALERT[A]\,
+  diesmal im FLUCC am Praterstern\, Beginn 23 Uhr. Laut Techno Airlines b
+ zw. RA spielen Isabel Soto\, Eminelli\, ninon.\, PAUNA und VOLTMARIE. Ti
+ ckets über RA\; Floor und Preis sind noch nicht veröffentlicht.\n\nhtt
+ ps://rave.wien/e/2027-01-22-alert-a
 URL:https://rave.wien/e/2027-01-22-alert-a
 END:VEVENT
 BEGIN:VEVENT

@@ -26,28 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-11-votiv-session-with-mathilda-malounadou-rehorn@rave.wien
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=Europe/Vienna:20261211T230000
-DTEND;TZID=Europe/Vienna:20261212T060000
-SUMMARY:votiv session with Mathilda\, Malounadou\, Rehorn
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Mathilda\, Malounadou\, Rehorn\nVeranstalter: Votiv Session\n
- Eintritt: 10–15 €\n\nNach mehr als einem halben Jahr kehrt die Wiene
- r Partyreihe Votiv Session\, die für funky Sounds\, Progressive House u
- nd Deep Grooves steht\, ins SASS Music Club zurück. Die Crew hat Die Ma
- thilda und Malou Nadou (Malounadou\, u. a. mit regelmäßigen Sendungen 
- bei vlan.radio) eingeladen\, dazu kommt Resident Max Rehorn – von 23 b
- is 6 Uhr. Davor gibt es von 20 bis 22 Uhr ein Prelistening im SCHATZ IMH
- OF mit Ardalan Allaf bei freiem Eintritt. Im SASS kostet der Eintritt 10
- –15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltungen werde
- n von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- und Ta
- schenkontrolle.\n\nhttps://rave.wien/e/2026-12-11-votiv-session-with-mat
- hilda-malounadou-rehorn
-URL:https://rave.wien/e/2026-12-11-votiv-session-with-mathilda-malounadou
- -rehorn
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-12-nachtflug@rave.wien
 DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Vienna:20261212T230000
@@ -159,14 +137,15 @@ DTSTART;TZID=Europe/Vienna:20261224T230000
 DTEND;TZID=Europe/Vienna:20261225T060000
 SUMMARY:Donnerstag Nacht – Ho Ho Housetiere
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Reinhard Zach\nVeranstalter: Housetiere\nEintritt: 10–15 
- € / Studierende 0–5 €\n\nHeiligabend im SASS Music Club: Die Donne
- rstag Nacht wird zu „Ho Ho Housetiere“ – laut Club wird der Heilig
- e Abend „housy“. Es spielen Housetiere und Reinhard Zach\, von 23 bi
- s 6 Uhr. Eintritt regulär 10–15 € inklusive Willkommensgetränk\, S
- tudierende 0–5 €. Alle SASS-Veranstaltungen werden von einem Awarene
- ss-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026-12-24-don
- nerstag-nacht-ho-ho-housetiere
+DESCRIPTION:Reinhard Zach\, Duplikate\nVeranstalter: Housetiere\nEintritt
+ : 10–15 € / Studierende 0–5 €\n\nHeiligabend im SASS Music Club:
+  Die Donnerstag Nacht wird zur Housetiere-Weihnachtsfeier „Ho Ho House
+ tiere“ – „House Music ist uns heilig“\, statt Stille Nacht gibt 
+ es laut Club tiefe Grooves bis in die Morgenstunden. Es spielen Reinhard
+  Zach und Duplikate\, von 23 bis 6 Uhr. Eintritt regulär 10–15 € in
+ klusive Willkommensgetränk\, Studierende 0–5 €. Alle SASS-Veranstal
+ tungen werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhtt
+ ps://rave.wien/e/2026-12-24-donnerstag-nacht-ho-ho-housetiere
 URL:https://rave.wien/e/2026-12-24-donnerstag-nacht-ho-ho-housetiere
 END:VEVENT
 BEGIN:VEVENT
@@ -3852,5 +3831,27 @@ DESCRIPTION:j.around\, LizN\, Aylean\, Anni Herzer\nVeranstalter: HERZZZ\
  nacht-herzzz-weihnachtspunsch
 URL:https://rave.wien/e/2026-12-10-donnerstag-nacht-herzzz-weihnachtspuns
  ch
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-votiv-session-with-mathilda-malounadou-rehorn@rave.wien
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Vienna:20261211T230000
+DTEND;TZID=Europe/Vienna:20261212T060000
+SUMMARY:votiv session with Mathilda\, Malounadou\, Rehorn
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mathilda\, Malounadou\, Rehorn\nVeranstalter: Votiv Session\n
+ Eintritt: 10–15 €\n\nNach mehr als einem halben Jahr kehrt die Wiene
+ r Partyreihe Votiv Session\, die für funky Sounds\, Progressive House u
+ nd Deep Grooves steht\, ins SASS Music Club zurück. Die Crew hat Die Ma
+ thilda und Malou Nadou (Malounadou\, u. a. mit regelmäßigen Sendungen 
+ bei vlan.radio) eingeladen\, dazu kommt Resident Max Rehorn – von 23 b
+ is 6 Uhr. Davor gibt es von 20 bis 22 Uhr ein Prelistening im SCHATZ IMH
+ OF mit Ardalan Allaf bei freiem Eintritt. Im SASS kostet der Eintritt 10
+ –15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltungen werde
+ n von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- und Ta
+ schenkontrolle.\n\nhttps://rave.wien/e/2026-12-11-votiv-session-with-mat
+ hilda-malounadou-rehorn
+URL:https://rave.wien/e/2026-12-11-votiv-session-with-mathilda-malounadou
+ -rehorn
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-02-fuelized-friends-first-strike-2027@rave.wien
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Vienna:20270102T220000
+DTEND;TZID=Europe/Vienna:20270103T050000
+SUMMARY:FUELIZED & FRIENDS – First Strike 2027
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Escapism\, ICY.DJ\, Incognito\, Invasive\, M4YB3\, Shaxoron\n
+ Veranstalter: Fuelized\nEintritt: AK 10 €\n\nFuelized startet mit „F
+ irst Strike 2027“ ins neue Jahr: eine Drum-&-Bass-Nacht in den Bögen 
+ des Club Lucia ganz mit lokalen Acts\, von Deep Rollers bis zu energiege
+ ladenen Sets. Angekündigt sind das Produzenten-Duo Invasive mit eigenen
+  Produktionen und der Wiener DJ Escapism\, dazu die Fuelized-Stammgäste
+  ICY.DJ\, Incognito\, M4YB3 und Shaxoron. 22:00–05:00\, Abendkasse 10 
+ €.\n\nhttps://rave.wien/e/2027-01-02-fuelized-friends-first-strike-202
+ 7
+URL:https://rave.wien/e/2027-01-02-fuelized-friends-first-strike-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-13-drum-bassick-x-radiance@rave.wien
 DTSTAMP:20261113T000000Z
 DTSTART;TZID=Europe/Vienna:20261113T235500

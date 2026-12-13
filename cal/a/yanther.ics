@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2025-02-14-acid-lambada-invites-yanther@rave.wien
+DTSTAMP:20250214T000000Z
+DTSTART;VALUE=DATE:20250214
+DTEND;VALUE=DATE:20250215
+SUMMARY:Acid Lambada invites Yanther
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Yanther\nVeranstalter: Acid Lambada\n\nhttps://rave.wien/e/20
+ 25-02-14-acid-lambada-invites-yanther
+URL:https://rave.wien/e/2025-02-14-acid-lambada-invites-yanther
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-11-shuttle-service-by-non-funxion@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T220000
@@ -40,16 +51,5 @@ DESCRIPTION:Yanther\, DIM T.\nVeranstalter: Non Funxion\n\nNeue Clubnacht
  er RA-Eventseite\, die Techno Airlines verlinkt.\n\nhttps://rave.wien/e/
  2026-12-11-shuttle-service-by-non-funxion
 URL:https://rave.wien/e/2026-12-11-shuttle-service-by-non-funxion
-END:VEVENT
-BEGIN:VEVENT
-UID:2025-02-14-acid-lambada-invites-yanther@rave.wien
-DTSTAMP:20250214T000000Z
-DTSTART;VALUE=DATE:20250214
-DTEND;VALUE=DATE:20250215
-SUMMARY:Acid Lambada invites Yanther
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Yanther\nVeranstalter: Acid Lambada\n\nhttps://rave.wien/e/20
- 25-02-14-acid-lambada-invites-yanther
-URL:https://rave.wien/e/2025-02-14-acid-lambada-invites-yanther
 END:VEVENT
 END:VCALENDAR

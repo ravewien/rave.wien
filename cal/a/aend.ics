@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:AEND · rave.wien
+X-WR-CALNAME:Aend · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,39 +26,36 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2024-11-23-aftermath-vol-6@rave.wien
-DTSTAMP:20241123T000000Z
-DTSTART;TZID=Europe/Vienna:20241123T230000
-DTEND;TZID=Europe/Vienna:20241124T040000
-SUMMARY:AFTERMATH Vol. 6
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Kim Swim\, Fumi\, Serafina\, Davyboi\, AEND\, DJ.org\, Ivan\,
-  Ice Scholle\, Lelo\, Stoneturner\, Ypsy\n\nhttps://rave.wien/e/2024-11-
- 23-aftermath-vol-6
-URL:https://rave.wien/e/2024-11-23-aftermath-vol-6
-END:VEVENT
-BEGIN:VEVENT
-UID:2025-04-30-aftermath-by-radio-rudina@rave.wien
-DTSTAMP:20250430T000000Z
-DTSTART;VALUE=DATE:20250430
-DTEND;VALUE=DATE:20250501
-SUMMARY:Aftermath by Radio Rudina
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Emilija\, Toximami\, DJ Cringey\, AEND\, Travis Allen\, Raven
-  Karijo\, Rob Black\nVeranstalter: Radio Rudina\n\nhttps://rave.wien/e/2
- 025-04-30-aftermath-by-radio-rudina
-URL:https://rave.wien/e/2025-04-30-aftermath-by-radio-rudina
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-10-radio-rudina@rave.wien
-DTSTAMP:20261010T000000Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-SUMMARY:Radio Rudina
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Bambi-S\, AEND\, DJ Lelo\, Ivan\, DJ.org\, Vivienna\, Cherche
- s\, COBRA\nVeranstalter: Radio Rudina\n\nhttps://rave.wien/e/2026-10-10-
- radio-rudina
-URL:https://rave.wien/e/2026-10-10-radio-rudina
+UID:2027-01-22-tmnl-opening-festival@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T200000
+DTEND;TZID=Europe/Vienna:20270123T060000
+SUMMARY:TMNL Opening Festival
+LOCATION:TMNL Vienna\, Brunner Straße 83\, 1230 Wien
+DESCRIPTION:Reinier Zonneveld\, Gordo\, Agents of Time\, Oliver Koletzki\
+ , Biia\, Mija\, Alycia Bezgo\, 2hot2play\, Wolfram\nFloor – Kollektiv 
+ Ost:West: David Radi\, Chris Freud\, Matthias Kaiser\nFloor – Radio Ru
+ dina: Lelo\, Aend\nFloor – Techno Entgleist: Tomagan\nFloor – Du Tan
+ zt Mich Mal: Adrian Tronic\nFloor – PRST: Stipo\nVeranstalter: Kollekt
+ iv Ost:West\, Radio Rudina\, Techno Entgleist\, Du Tanzt Mich Mal\nEintr
+ itt: Super Early Bird 29\,49 € (Einlass bis 23:00) / Early Bird 39\,50
+  € / VIP 124\,95 € / Stage Access 198\,45 € (inkl. Gebühren)\n\nE
+ röffnung des TMNL Vienna in der Brunner Straße 83 in Liesing\, das sic
+ h als erster Superclub Österreichs versteht: eine Halle mit 5.000 m²\,
+  drei Floors\, Secret Areas\, Chillout und Open-Air-Bereich\, 20:00 bis 
+ 06:00. Im Lineup stehen u. a. Reinier Zonneveld (Karren Maar\, 2025 Plat
+ z 22 im DJ-Mag-Top-100-Poll)\, Gordo (House- und Techno-Projekt des frü
+ her als Carnage bekannten Produzenten)\, das italienische Live-Duo Agent
+ s of Time (Afterlife\, Ellum\, eigenes Label Time Machine)\, Oliver Kole
+ tzki\, die portugiesische Techno-DJ Biia\, Mija\, die Brüsseler Hardgro
+ ove-/Trance-DJ Alycia Bezgo\, 2hot2play\, der Wiener Produzent Wolfram\;
+  dazu spielen David Radi b2b Chris Freud b2b Matthias Kaiser vom Kollekt
+ iv Ost:West. Kein Parkplatz vor Ort: Gratis-Shuttle alle 15 Minuten ab U
+ 6 Perfektastraße bzw. P+R Perfektastraße. Bargeldlose Location\, ab 18
+ . Weitere Floors laut TMNL: Lelo b2b Aend (Radio Rudina)\, Tomagan (Tech
+ no Entgleist)\, Adrian Tronic (Du Tanzt Mich Mal) und Stipo (PRST) – 
+ „and many more“.\n\nhttps://rave.wien/e/2027-01-22-tmnl-opening-fest
+ ival
+URL:https://rave.wien/e/2027-01-22-tmnl-opening-festival
 END:VEVENT
 END:VCALENDAR
