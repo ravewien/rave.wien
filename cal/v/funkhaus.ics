@@ -123,6 +123,20 @@ DESCRIPTION:Veranstalter: created-on-earth\n\nWeitere Ausgabe der Clubnac
 URL:https://rave.wien/e/2027-03-19-traveling-without-moving
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-04-24-traveling-without-moving@rave.wien
+DTSTAMP:20270424T000000Z
+DTSTART;TZID=Europe/Vienna:20270424T220000
+DTEND;TZID=Europe/Vienna:20270425T060000
+SUMMARY:traveling without moving
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Veranstalter: created-on-earth\n\nWeitere Ausgabe der Clubnac
+ ht „traveling without moving“ von created-on-earth im Funkhaus in de
+ r Argentinierstraße\, ab 22:00. Lineup\, Preis und Flyer sind noch nich
+ t angekündigt\; Tickets und Details laufen über RA.\n\nhttps://rave.wi
+ en/e/2027-04-24-traveling-without-moving
+URL:https://rave.wien/e/2027-04-24-traveling-without-moving
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-06-cafe-mondo-invites-mama-demba@rave.wien
 DTSTAMP:20261106T000000Z
 DTSTART;TZID=Europe/Vienna:20261106T220000

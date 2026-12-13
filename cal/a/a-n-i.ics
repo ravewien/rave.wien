@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:A.n.i · rave.wien
+X-WR-CALNAME:A.N.I. · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,36 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2025-05-09-zuckerwatt-w-a-n-i-x-void-x-donau-rave@rave.wien
-DTSTAMP:20250509T000000Z
-DTSTART;VALUE=DATE:20250509
-DTEND;VALUE=DATE:20250510
-SUMMARY:ZUCKERWATT w/ A.N.I. x VOID x DONAU RAVE
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:A.n.i\, VOID\nVeranstalter: Zuckerwatt\n\nhttps://rave.wien/e
- /2025-05-09-zuckerwatt-w-a-n-i-x-void-x-donau-rave
-URL:https://rave.wien/e/2025-05-09-zuckerwatt-w-a-n-i-x-void-x-donau-rave
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-daytime-rav@rave.wien
-DTSTAMP:20261208T000000Z
-DTSTART;TZID=Europe/Vienna:20261208T140000
-DTEND;TZID=Europe/Vienna:20261208T230000
-SUMMARY:Verknallt x TUFF w/ A.N.I. & DJ Dreckisch – Daytime Rave
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:DJ Dreckisch\, A.n.i\, Naij\, Oryma\, Serafin\, Sutter Cane\n
- Veranstalter: Verknallt\, TUFF\nEintritt: VVK 29\,50 € (Phase 1)\n\nDa
- ytime Rave am Feiertag (Dienstag\, 8. Dezember) im Club Exil in Vösendo
- rf: Die Reihen Verknallt und TUFF – letztere nach eigener Beschreibung
-  „Viennas bounce hub“ – übernehmen gemeinsam das Exil („2 famil
- ies collide“)\, musikalisch geht es um Hard Techno und Bounce. Auf dem
-  Mainfloor (Big Hall) spielt DJ Dreckisch (auch Maxlion)\, DJ und Produz
- ent aus Deutschland\, von 17:00 bis 19:00\, danach A.N.I. von 19:00 bis 
- 20:30\; dazu kommen Naij\, Oryma\, Serafin und Sutter Cane. Beginn 14:00
- \, eine Endzeit ist nicht angegeben. Tickets im Exil-Ticketshop: Phase 1
-  um 29\,50 €.\n\nhttps://rave.wien/e/2026-12-08-verknallt-x-tuff-w-a-n
- -i-dj-dreckisch-daytime-rav
-URL:https://rave.wien/e/2026-12-08-verknallt-x-tuff-w-a-n-i-dj-dreckisch-
- daytime-rav
+UID:2027-07-31-isle-of-summer-vienna-2027@rave.wien
+DTSTAMP:20270731T000000Z
+DTSTART;TZID=Europe/Vienna:20270731T110000
+DTEND;TZID=Europe/Vienna:20270731T160000
+SUMMARY:Isle of Summer Vienna 2027
+LOCATION:Donauinsel\, Donauinsel bei U6 Neue Donau\, 1210 Wien
+DESCRIPTION:HUGEL\, A.N.I.\, Schrotthagen\, Fantasm\, Ely Oaks\nEintritt:
+  ab 69\,90 €\n\nZweite Ausgabe des eintägigen Elektro-Open-Airs Isle 
+ of Summer auf der Donauinsel – mit über 30 Artists auf fünf Bühnen\
+ , laut Veranstalter von Melodic Techno über Hard Techno bis Trance. Das
+  Gelände liegt bei der U6-Station Neue Donau\, südlich vom Georg-Danze
+ r-Steg bis etwa zur Brigittenauer Brücke. Als erste Namen stehen der fr
+ anzösische Produzent HUGEL (bekannt durch „Morenita“\, Afro-/Latin-
+ House)\, A.N.I.\, das österreichische Duo SCHROTTHAGEN\, Fantasm und El
+ y Oaks fest\; weitere Acts folgen. Einlass ab 11:00\, Tickets ab 69\,90 
+ € im eigenen Ticketshop.\n\nhttps://rave.wien/e/2027-07-31-isle-of-sum
+ mer-vienna-2027
+URL:https://rave.wien/e/2027-07-31-isle-of-summer-vienna-2027
 END:VEVENT
 END:VCALENDAR

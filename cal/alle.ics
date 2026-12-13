@@ -2808,6 +2808,20 @@ DESCRIPTION:RADICE\, INDACORUNA\, RADIRUNA\, KINETIC FLUX\nVeranstalter:
 URL:https://rave.wien/e/2027-04-10-endless-insanity-psycore-edition
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-04-24-traveling-without-moving@rave.wien
+DTSTAMP:20270424T000000Z
+DTSTART;TZID=Europe/Vienna:20270424T220000
+DTEND;TZID=Europe/Vienna:20270425T060000
+SUMMARY:traveling without moving
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Veranstalter: created-on-earth\n\nWeitere Ausgabe der Clubnac
+ ht „traveling without moving“ von created-on-earth im Funkhaus in de
+ r Argentinierstraße\, ab 22:00. Lineup\, Preis und Flyer sind noch nich
+ t angekündigt\; Tickets und Details laufen über RA.\n\nhttps://rave.wi
+ en/e/2027-04-24-traveling-without-moving
+URL:https://rave.wien/e/2027-04-24-traveling-without-moving
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-05-15-mahlwerk-gleis19@rave.wien
 DTSTAMP:20270515T000000Z
 DTSTART;VALUE=DATE:20270515
@@ -2868,6 +2882,26 @@ DESCRIPTION:The Chemical Brothers\n\nDie britischen Big-Beat-Pioniere The
  TAStadt-Gelände in Floridsdorf.\n\nhttps://rave.wien/e/2027-07-09-the-c
  hemical-brothers-open-air
 URL:https://rave.wien/e/2027-07-09-the-chemical-brothers-open-air
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-07-31-isle-of-summer-vienna-2027@rave.wien
+DTSTAMP:20270731T000000Z
+DTSTART;TZID=Europe/Vienna:20270731T110000
+DTEND;TZID=Europe/Vienna:20270731T160000
+SUMMARY:Isle of Summer Vienna 2027
+LOCATION:Donauinsel\, Donauinsel bei U6 Neue Donau\, 1210 Wien
+DESCRIPTION:HUGEL\, A.N.I.\, Schrotthagen\, Fantasm\, Ely Oaks\nEintritt:
+  ab 69\,90 €\n\nZweite Ausgabe des eintägigen Elektro-Open-Airs Isle 
+ of Summer auf der Donauinsel – mit über 30 Artists auf fünf Bühnen\
+ , laut Veranstalter von Melodic Techno über Hard Techno bis Trance. Das
+  Gelände liegt bei der U6-Station Neue Donau\, südlich vom Georg-Danze
+ r-Steg bis etwa zur Brigittenauer Brücke. Als erste Namen stehen der fr
+ anzösische Produzent HUGEL (bekannt durch „Morenita“\, Afro-/Latin-
+ House)\, A.N.I.\, das österreichische Duo SCHROTTHAGEN\, Fantasm und El
+ y Oaks fest\; weitere Acts folgen. Einlass ab 11:00\, Tickets ab 69\,90 
+ € im eigenen Ticketshop.\n\nhttps://rave.wien/e/2027-07-31-isle-of-sum
+ mer-vienna-2027
+URL:https://rave.wien/e/2027-07-31-isle-of-summer-vienna-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-09-02-kruder-dorfmeister@rave.wien
