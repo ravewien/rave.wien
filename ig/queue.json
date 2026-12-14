@@ -1,20 +1,19 @@
 {
  "posts": [
   {
-   "datum": "2026-12-13",
-   "posten_ab": "2026-12-12T16:00:00+01:00",
+   "datum": "2026-12-16",
+   "posten_ab": "2026-12-15T16:00:00+01:00",
    "bilder": [
-    "ig/2026-12-13/1.jpg",
+    "ig/2026-12-16/1.jpg",
     "ig/extra/space/1.mp4"
    ],
-   "text": "SONNTAG 13.12. – 3 Events in Wien 🖤\n\n06:00 Morgengymnastik × Entrance\n📍 @sassmusicclub · Morgengymnastik · Entrance\n\n12:00 Dayrave – Christmas & Birthday Celebration\n📍 Vitality Base\n\n14:00 FLUT x Callshop Radio – Week 50\n📍 @fluccvienna · @callshopradio · @spumanterecords\n\nAlle Lineups, Preise & Tickets auf rave.wien 🔗 Link in Bio\n\n#ravewien #techno #wien #vienna #rave #wienwochenende #viennanightlife #clubbing",
+   "text": "MITTWOCH 16.12. – 2 Events in Wien 🖤\n\n19:00 sama recordings pres. schweben\n📍 Westbahn Studios · @sama_recordings\n\n23:00 Rave am Mittwoch\n📍 @daswerk_wien · @rave_am_mittwoch\n\nAlle Lineups, Preise & Tickets auf rave.wien 🔗 Link in Bio\n\n#ravewien #techno #wien #vienna #rave #viennanightlife #clubbing",
    "erwaehnt": [
-    "@sassmusicclub",
-    "@fluccvienna",
-    "@callshopradio",
-    "@spumanterecords"
+    "@sama_recordings",
+    "@daswerk_wien",
+    "@rave_am_mittwoch"
    ],
-   "events": 3
+   "events": 2
   }
  ]
 }
