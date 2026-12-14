@@ -44,7 +44,7 @@ import json, os, sys, time, random, logging, urllib.request, urllib.error, hashl
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-VERSION = "2026-12-08.1"
+VERSION = "2026-12-14.1"
 BASE = os.environ.get("RW_BASE", "https://rave.wien/")
 SELF = Path(__file__).resolve()
 UPDATE_ALLE = timedelta(hours=1)
@@ -518,6 +518,8 @@ def abruf_starten():
     if DEPLOY_KEY.exists() and auftraege_offen(a):
         hintergrund("auftrag")
 
+BROWSER_MAX = 40   # Seiten pro Abruf, die zusätzlich im Browser versucht werden (Ersatz für den Laptop-Lauf)
+
 def _hole(url, timeout=25, binary=False):
     """Ein Abruf ohne Cookies (jedes Mal frisch, keine Anmeldung)."""
     req = urllib.request.Request(url, headers={"User-Agent": UA_WEB, "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
@@ -573,6 +575,22 @@ def seiten_abrufen(urls, ordner, merken=False):
             idx.append([u, str(st), str(len(body)), f, err, ge])
     with ThreadPoolExecutor(6) as ex:
         list(ex.map(eins, enumerate(urls, 1)))
+    # Ersatz für den Laptop-Lauf (vom Betreiber am 14.12.2026 gewünscht): Seiten, die ohne Browser scheitern (406, Zeitüberschreitung,
+    # Verbindungsfehler, leer), einmal in einem frischen Browser ohne Cookies öffnen. NICHT bei Schutzseiten/Captcha, 404, ra.co, Instagram –
+    # zeigt der Browser eine Schutzseite, wird sie verworfen (nichts umgehen). Höchstens BROWSER_MAX Seiten pro Abruf, nacheinander.
+    nb = 0
+    for r in idx:
+        u, err = r[0], r[4]
+        if not err or nb >= BROWSER_MAX or "Schutzseite" in err or err == "HTTP 404" or re.search(r"(^|\.)(ra\.co|instagram\.com|facebook\.com)$", urlparse(u).netloc): continue
+        nb += 1; time.sleep(3)
+        try: body = browser_dom(u, 5000) or ""
+        except Exception: body = ""
+        if not body or (SCHUTZ.search(body[:20000]) and len(body) < 60000): continue
+        f = f"{idx.index(r)+1:04d}_b_{_slug(u)}.html"
+        (ordner / "seiten" / f).write_text(f"ADRESSE: {u}\nABGERUFEN: {datetime.now(timezone.utc).isoformat()}\nTYP: text/html (Browser)\n\n{body}", encoding="utf-8")
+        r[1], r[2], r[3], r[4] = "200", str(len(body)), f, ""
+        if merken: neu[u] = [finger(body), heute]
+    if nb: say(f"Browser-Ersatz: {nb} Seiten versucht, {sum(1 for r in idx if r[3].count('_b_'))} gelesen")
     idx.sort(key=lambda r: (r[3], r[0]))
     (ordner / "index.tsv").write_text("adresse\tstatus\tzeichen\tdatei\tfehler\tgeaendert\n" + "\n".join("\t".join(r) for r in idx) + "\n", encoding="utf-8")
     if merken: HASHES.write_text(json.dumps(neu))
