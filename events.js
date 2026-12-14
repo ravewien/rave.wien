@@ -7216,7 +7216,8 @@ const CI={
   "infoChk": "2026-12-12",
   "rules": {
    "nophoto": 1
-  }
+  },
+  "logo": "https://rave.wien/logos/ig/donaurave.wien.jpg"
  }
 };
 const VI={
