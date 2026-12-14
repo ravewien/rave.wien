@@ -1933,5 +1933,30 @@ window.PRUEF=[
    "https://ra.co/events/2597253"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-19-12-sometimes-we-need-help-rhiz-genre-fehlt",
+  "ts": "2026-12-14",
+  "lauf": "luecken-e59",
+  "typ": "genre",
+  "titel": "19.12. Sometimes We Need Help (Rhiz) – Genre fehlt",
+  "text": "Weder Techno Airlines noch eine Suche nach dem DJ Ybsole liefern ein Genre. Bitte bei Gelegenheit einordnen.",
+  "links": [
+   "https://www.technoairlines.com/event/sometimes-we-need-help-rhiz-2026-12-19"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-24-12-yulemorph-quelle-zeigt-auf-anderes-event",
+  "ts": "2026-12-14",
+  "lauf": "luecken-e59",
+  "typ": "hinweis",
+  "titel": "24.12. YULEMORPH – Quelle zeigt auf anderes Event",
+  "text": "Die goabase-Quelle von YULEMORPH (Party-ID 118724) liefert laut Abruf die Daten von SILENT NIGHT EXPEDITION am 18.12. – die Quelle ist vermutlich falsch zugeordnet.",
+  "links": [
+   "https://www.goabase.net/party/yulemorph/118724",
+   "https://www.goabase.net/party/silent-night-expedition/118724"
+  ],
+  "karten": []
  }
 ];
