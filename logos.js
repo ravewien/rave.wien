@@ -103,6 +103,7 @@ const LOGOBOX={
 "https://rave.wien/logos/ig/civic_collective.jpg":[320,320,0,0,306,318,"#000000"],
 "https://rave.wien/logos/ig/connectingpeople.vienna.jpg":[320,320,83,63,233,279,"#ffffff"],
 "https://rave.wien/logos/ig/deepdive.vie.jpg":[320,320,0,0,320,320,"#000000"],
+"https://rave.wien/logos/ig/donaurave.wien.jpg":[320,320,0,0,320,320,"#ffffff"],
 "https://rave.wien/logos/ig/drumandbassick.jpg":[320,320,38,79,292,242,"#000000"],
 "https://rave.wien/logos/ig/dutanztmichmal.at.jpg":[320,320,83,19,238,317,"#000000"],
 "https://rave.wien/logos/ig/electricgallery.vie.jpg":[320,320,0,0,320,320,"#000000"],
