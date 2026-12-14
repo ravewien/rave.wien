@@ -1,0 +1,2 @@
+# Sonderlauf Events – Liste e61 (1) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen
+2027-01-09-psytrance-werk	2027-01-09	Das Werk	Psytrance @ Werk	price,lineup,flyer,tickets	2026-12-13	https://www.goabase.net/de/party/psytrance-werk/118294 https://www.goabase.net/api/party/json/118294
