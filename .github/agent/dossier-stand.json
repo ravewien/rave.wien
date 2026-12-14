@@ -132,7 +132,7 @@
 "2026-12-31-infract":{"fp":"133ed3bb7dac33a9","d":"2026-12-14","fehlt":"price"},
 "2026-12-31-auslander-haus-new-year-s-party":{"fp":"da39a3ee5e6b4b0d","d":"2026-12-14","fehlt":"lineup,flyer"},
 "2026-12-31-new-year-s-eve":{"fp":"9b83c62ba1d89a70","d":"2026-12-14","fehlt":"lineup"},
-"2026-12-31-silvester-im-werk":{"fp":"f91df6ed49e6d694","d":"2026-12-14","fehlt":"price,lineup,flyer"},
+"2026-12-31-silvester-im-werk":{"fp":"f91df6ed49e6d694","d":"2026-12-14","fehlt":"price,lineup,flyer,tickets"},
 "2026-12-31-nye-gala":{"fp":"c2b1519a5942f1f2","d":"2026-12-14","fehlt":"flyer,tickets"},
 "2026-12-31-ashida-park-x-underworld-nye-2027":{"fp":"1a85cc115f48e0de","d":"2026-12-14","fehlt":"price,flyer"},
 "2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester":{"fp":"2f87c9080e2b03fb","d":"2026-12-14","fehlt":"price,lineup,flyer"},
@@ -142,4 +142,5 @@
 "2027-01-08-nachtschicht-revival-deluxe-edition":{"fp":"6f49f0b826894d66","d":"2026-12-14","fehlt":"tickets"},
 "2027-01-08-loose-rhythms":{"fp":"aaba420e1d66747f","d":"2026-12-14","fehlt":"genres,price,lineup,flyer"},
 "2027-01-08-high-voltage-fairies-in-the-pit":{"fp":"da7526d0adf4cae8","d":"2026-12-14","fehlt":"price,tickets"},
-"2027-01-09-303-presents-let-it-roll-winter-warm-up-2027":{"fp":"2ffa43f1b77883a6","d":"2026-12-14","fehlt":"price,lineup,tickets"}}
+"2027-01-09-303-presents-let-it-roll-winter-warm-up-2027":{"fp":"2ffa43f1b77883a6","d":"2026-12-14","fehlt":"price,lineup,tickets"},
+"2027-01-09-psytrance-werk":{"fp":"06055095db412d2d","d":"2026-12-14","fehlt":"price,lineup,flyer,tickets"}}
