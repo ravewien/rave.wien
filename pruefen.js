@@ -1876,5 +1876,37 @@ window.PRUEF=[
    "https://www.goabase.net/party/silent-night-expedition/118724"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-19-12-sometimes-we-need-help-rhiz-genres",
+  "ts": "2026-12-14",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "19.12. Sometimes We Need Help (Rhiz) – Genres",
+  "text": "Weder Techno Airlines noch Suchtreffer nennen Genres; zu Ybsole fand sich kein Profil.",
+  "links": [
+   "https://www.technoairlines.com/event/sometimes-we-need-help-rhiz-2026-12-19"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-08-01-loose-rhythms-funkhaus-genres",
+  "ts": "2026-12-14",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "08.01. LOOSE RHYTHMS (Funkhaus) – Genres",
+  "text": "Lineup und Genres noch nicht veröffentlicht, RA nicht lesbar, Suche ohne Treffer.",
+  "links": [],
+  "karten": []
+ },
+ {
+  "id": "genre-22-01-semmelweisklinik-open-decks-genres",
+  "ts": "2026-12-14",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "22.01. Semmelweisklinik Open Decks – Genres",
+  "text": "Open Decks ohne festgelegtes Genre (abgeleiteter Regeltermin). Evtl. allgemein elektronisch einordnen.",
+  "links": [],
+  "karten": []
  }
 ];
