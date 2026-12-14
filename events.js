@@ -8597,7 +8597,10 @@ const VI={
   ],
   "src": [
    "https://shpilki.com/"
-  ]
+  ],
+  "infoChk": "2026-12-14",
+  "noLogo": "2026-12-14",
+  "accChk": "2026-12-14"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -13302,7 +13305,8 @@ const AR={
    "ra": "https://ra.co/dj/qaoz",
    "sc": "https://soundcloud.com/qaoz",
    "ig": "https://www.instagram.com/byqaoz",
-   "web": "https://qaoz.me"
+   "web": "https://qaoz.me",
+   "sp": "https://open.spotify.com/artist/61ogt9lsiy8lSYNyegzE0j"
   },
   "from": {
    "de": "Österreich",
@@ -13325,7 +13329,9 @@ const AR={
    "https://ra.co/events/2353351",
    "https://ra.co/dj/qaoz"
   ],
-  "infoChk": "2026-10-31"
+  "infoChk": "2026-10-31",
+  "setsChecked": "2026-12-14",
+  "spChk": "2026-12-14"
  },
  "Drum Dad & Bass Boy": {
   "img": "https://i.scdn.co/image/ab6761610000e5eb4ff7471ebb471b57166b4093",
@@ -17942,7 +17948,8 @@ const AR={
  "Kandy": {
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-14"
  },
  "Mariephi": {
   "infoChk": "2026-11-27",
@@ -37863,7 +37870,8 @@ const AR={
    "https://soundcloud.com/celi-trummer"
   ],
   "noImg": "2026-11-04",
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "spChk": "2026-12-14"
  },
  "JO Trauner": {
   "img": "https://static.ra.co/images/profiles/square/jotrauner.jpg?dateUpdated=1742952010000",
@@ -50593,7 +50601,8 @@ const AR={
   "infoChk": "2026-11-07",
   "src": [
    "https://ra.co/dj/vierzudrei"
-  ]
+  ],
+  "spChk": "2026-12-14"
  },
  "DETOXX": {
   "img": "https://static.ra.co/images/profiles/square/detoxx.jpg?dateUpdated=1776181185633",
@@ -61106,6 +61115,161 @@ const AR={
   "infoChk": "2026-12-13",
   "src": [
    "https://ra.co/dj/elyoaks"
+  ]
+ },
+ "Crave": {
+  "genres": [
+   "Hard Techno"
+  ],
+  "noImg": "2026-12-14",
+  "noLinks": "2026-12-14",
+  "infoChk": "2026-12-14",
+  "spChk": "2026-12-14",
+  "src": [
+   "https://www.daswerk.org/"
+  ]
+ },
+ "Nikki030": {
+  "genres": [
+   "Hard Techno"
+  ],
+  "noImg": "2026-12-14",
+  "noLinks": "2026-12-14",
+  "infoChk": "2026-12-14",
+  "spChk": "2026-12-14",
+  "src": [
+   "https://www.daswerk.org/"
+  ]
+ },
+ "Melissah": {
+  "genres": [
+   "Hard Techno"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/melissa624715380"
+  },
+  "bio": {
+   "de": "Melissah ist eine Hard-Techno-DJ aus der österreichischen Szene. Auf ihrem SoundCloud-Profil finden sich Sets von der Linzer Reihe Stahlstadttechno.",
+   "en": "Melissah is a hard techno DJ from the Austrian scene. Her SoundCloud profile features sets from the Linz series Stahlstadttechno."
+  },
+  "sets": [
+   {
+    "t": "Melissah @ Stahlstadttechno (16.11.2024)",
+    "u": "https://soundcloud.com/melissa624715380/stahlstadttechno-16-11-24"
+   },
+   {
+    "t": "Melissah @ Stahlstadttechno (09.03.2024)",
+    "u": "https://soundcloud.com/melissa624715380/melissah-stahlstadttechno-09-03-24"
+   }
+  ],
+  "setsChecked": "2026-12-14",
+  "noImg": "2026-12-14",
+  "infoChk": "2026-12-14",
+  "spChk": "2026-12-14",
+  "src": [
+   "https://soundcloud.com/melissa624715380"
+  ]
+ },
+ "Fronsi": {
+  "genres": [
+   "Hard Bounce"
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/fronsi"
+  },
+  "bio": {
+   "de": "Fronsi ist im Hard-Bounce-Umfeld aktiv und veröffentlichte u. a. gemeinsam mit DJ Achim Feuervogel und zwilling. auf Galactic Harmony (z. B. „SIE IST GEIL“, „What You Need“). Bei Herzfrequenz tritt Fronsi gemeinsam mit AMØN auf.",
+   "en": "Fronsi is active in the hard bounce scene and has released tracks with DJ Achim Feuervogel and zwilling. on Galactic Harmony (e.g. 'SIE IST GEIL', 'What You Need'). At Herzfrequenz Fronsi performs together with AMØN."
+  },
+  "noImg": "2026-12-14",
+  "infoChk": "2026-12-14",
+  "spChk": "2026-12-14",
+  "src": [
+   "https://ra.co/dj/fronsi",
+   "https://soundcloud.com/galactic-harmony-records/zwilling-x-dj-achim-feuervogel-x-fronsi-sie-ist-geil"
+  ]
+ },
+ "Sektor69": {
+  "genres": [
+   "Techno"
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/sektor69",
+   "sc": "https://soundcloud.com/sektormusic-506636143"
+  },
+  "bio": {
+   "de": "SEKTOR69 ist ein Techno-DJ, der laut RA u. a. bei Partys im Berliner OST und im ://about blank spielt.",
+   "en": "SEKTOR69 is a techno DJ who, according to RA, has played parties at OST and ://about blank in Berlin, among others."
+  },
+  "sets": [
+   {
+    "t": "NonStop No. 133 – Sektor69 (Nonchalance Music)",
+    "u": "https://soundcloud.com/nonchalance_music/nonstop-no-133-sektor69"
+   }
+  ],
+  "setsChecked": "2026-12-14",
+  "noImg": "2026-12-14",
+  "infoChk": "2026-12-14",
+  "spChk": "2026-12-14",
+  "src": [
+   "https://ra.co/dj/sektor69",
+   "https://ra.co/events/2356094",
+   "https://ra.co/events/2492667"
+  ]
+ },
+ "Yohan.aif": {
+  "genres": [
+   "Hard Techno",
+   "Schranz"
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/yohan.aif",
+   "sc": "https://soundcloud.com/yohandotaif",
+   "sp": "https://open.spotify.com/artist/2aP8dvzzluVSggQXwtYy0W"
+  },
+  "bio": {
+   "de": "yohan.aif ist ein DJ und Produzent aus dem schnellen Techno-Umfeld mit Schranz- und Hardcore-Einflüssen; Releases u. a. „Stockholm Syndrome“ (MASSVA), „Partially Broken Partially Fine“ (H33 Records) und „Brutality 101“. Er spielt regelmäßig in Stockholm und war mehrfach bei Herzfrequenz im Das Werk zu Gast.",
+   "en": "yohan.aif is a DJ and producer from the fast techno scene with schranz and hardcore influences; releases include 'Stockholm Syndrome' (MASSVA), 'Partially Broken Partially Fine' (H33 Records) and 'Brutality 101'. He plays regularly in Stockholm and has guested at Herzfrequenz in Das Werk several times."
+  },
+  "sets": [
+   {
+    "t": "Ancap b2b yohan.aif Live @ Technoverkstan (Psy-Set)",
+    "u": "https://soundcloud.com/yohandotaif/psy-set-elliptic-orbit-b2b-yhan-live-technoverkstan"
+   }
+  ],
+  "setsChecked": "2026-12-14",
+  "noImg": "2026-12-14",
+  "infoChk": "2026-12-14",
+  "spChk": "2026-12-14",
+  "src": [
+   "https://ra.co/dj/yohan.aif",
+   "https://ra.co/events/1870543",
+   "https://ra.co/events/2082961",
+   "https://soundcloud.com/yohandotaif"
+  ]
+ },
+ "Discosoda": {
+  "genres": [
+   "Techno"
+  ],
+  "noImg": "2026-12-14",
+  "noLinks": "2026-12-14",
+  "infoChk": "2026-12-14",
+  "spChk": "2026-12-14",
+  "src": [
+   "https://www.daswerk.org/program"
+  ]
+ },
+ "DJ WiFi Nikilist": {
+  "genres": [
+   "Techno"
+  ],
+  "noImg": "2026-12-14",
+  "noLinks": "2026-12-14",
+  "infoChk": "2026-12-14",
+  "spChk": "2026-12-14",
+  "src": [
+   "https://www.daswerk.org/program"
   ]
  }
 };
