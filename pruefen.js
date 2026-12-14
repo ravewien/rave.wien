@@ -1908,5 +1908,30 @@ window.PRUEF=[
   "text": "Open Decks ohne festgelegtes Genre (abgeleiteter Regeltermin). Evtl. allgemein elektronisch einordnen.",
   "links": [],
   "karten": []
+ },
+ {
+  "id": "hinweis-rave-on-vienna-nachstes-event-rave-on-x-mess",
+  "ts": "2026-12-14",
+  "lauf": "laptop-lauf",
+  "typ": "hinweis",
+  "titel": "Rave On Vienna: nächstes Event „RAVE ON X-MESS“",
+  "text": "Der Linktree von Rave On Vienna nennt als nächstes Event „RAVE ON X-MESS“ (Link nur zu Facebook, ohne Datum/Ort). In events.js gibt es kein Rave-On-Event – bitte Datum und Location prüfen und ggf. eintragen.",
+  "links": [
+   "https://linktr.ee/raveonvienna"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-18-12-f-cken-plus-temudo-fehlt-im-grelle-forelle-programm",
+  "ts": "2026-12-14",
+  "lauf": "laptop-lauf",
+  "typ": "hinweis",
+  "titel": "18.12. F*CKEN PLUS – Temudo fehlt im Grelle-Forelle-Programm",
+  "text": "Das Programm auf grelleforelle.com (Stand 14.12.) beginnt erst mit 19/12 (15YRS Malugi) und führt F*cken Plus am 18.12. nicht. Das Event steht nur über Techno Airlines/RA drin – bitte prüfen, ob es noch stattfindet bzw. verlegt wurde.",
+  "links": [
+   "https://www.grelleforelle.com/programm/",
+   "https://ra.co/events/2597253"
+  ],
+  "karten": []
  }
 ];
