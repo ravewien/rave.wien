@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-redivider-pres-audrey-danza@rave.wien
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T230000
-DTEND;TZID=Europe/Vienna:20261213T060000
-SUMMARY:REDIVIDER pres. Audrey Danza
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Audrey Danza\, Apua\, DJ Deadlift\, Dreya\, Tezibel\nVeransta
- lter: Redivider\n\nDie Wiener Techno-Reihe Redivider holt Audrey Danza i
- ns PRST. Die Schweizer DJ ist mit Proxima und Motel Campo verbunden und 
- spielt regelmäßig international\, u. a. in Turin und Köln. Dazu legen
-  Apua\, DJ Deadlift\, Dreya und Tezibel aus dem Redivider-Umfeld auf. Be
- ginn 23:00\, Tickets über RA\; Preis und Ende sind noch offen.\n\nhttps
- ://rave.wien/e/2026-12-12-redivider-pres-audrey-danza
-URL:https://rave.wien/e/2026-12-12-redivider-pres-audrey-danza
-END:VEVENT
-BEGIN:VEVENT
 UID:2024-04-26-ki-ki-turbo-x-redivider@rave.wien
 DTSTAMP:20240426T000000Z
 DTSTART;VALUE=DATE:20240426
@@ -183,5 +167,21 @@ DESCRIPTION:Apua\, DJ Deadlift\nVeranstalter: Redivider\, Morgengymnastik
  reness-Team ist vor Ort.\n\nhttps://rave.wien/e/2026-11-15-morgengymnast
  ik-with-redivider
 URL:https://rave.wien/e/2026-11-15-morgengymnastik-with-redivider
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-redivider-pres-audrey-danza@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T230000
+DTEND;TZID=Europe/Vienna:20261213T060000
+SUMMARY:REDIVIDER pres. Audrey Danza
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Audrey Danza\, Apua\, DJ Deadlift\, Dreya\, Tezibel\nVeransta
+ lter: Redivider\n\nDie Wiener Techno-Reihe Redivider holt Audrey Danza i
+ ns PRST. Die Schweizer DJ ist mit Proxima und Motel Campo verbunden und 
+ spielt regelmäßig international\, u. a. in Turin und Köln. Dazu legen
+  Apua\, DJ Deadlift\, Dreya und Tezibel aus dem Redivider-Umfeld auf. Be
+ ginn 23:00\, Tickets über RA\; Preis und Ende sind noch offen.\n\nhttps
+ ://rave.wien/e/2026-12-12-redivider-pres-audrey-danza
+URL:https://rave.wien/e/2026-12-12-redivider-pres-audrey-danza
 END:VEVENT
 END:VCALENDAR

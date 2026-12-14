@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-nachtflug@rave.wien
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T230000
-DTEND;TZID=Europe/Vienna:20261213T050000
-SUMMARY:Nachtflug
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Seba\, Alice\, Emina\, Ameur\nEintritt: 10–15 €\n\nSamsta
- gnacht im SASS Music Club am Karlsplatz unter dem Titel „Nachtflug“ 
- (zuvor als „Samso Night“ angekündigt)\, von 23 bis 5 Uhr. Es legen 
- die Wiener DJs Seba\, Alice und Emina (Ameur) auf. Eintritt 10–15 € 
- nach dem SASS-Staffelpreis\, Mindestalter 18\; wie alle SASS-Abende vom 
- Awareness-Team begleitet.\n\nhttps://rave.wien/e/2026-12-12-nachtflug
-URL:https://rave.wien/e/2026-12-12-nachtflug
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-13-morgengymnastik-entrance@rave.wien
 DTSTAMP:20261213T000000Z
 DTSTART;TZID=Europe/Vienna:20261213T060000
@@ -3853,5 +3838,20 @@ DESCRIPTION:Mathilda\, Malounadou\, Rehorn\nVeranstalter: Votiv Session\n
  hilda-malounadou-rehorn
 URL:https://rave.wien/e/2026-12-11-votiv-session-with-mathilda-malounadou
  -rehorn
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-nachtflug@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T230000
+DTEND;TZID=Europe/Vienna:20261213T050000
+SUMMARY:Nachtflug
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Seba\, Alice\, Emina\, Ameur\nEintritt: 10–15 €\n\nSamsta
+ gnacht im SASS Music Club am Karlsplatz unter dem Titel „Nachtflug“ 
+ (zuvor als „Samso Night“ angekündigt)\, von 23 bis 5 Uhr. Es legen 
+ die Wiener DJs Seba\, Alice und Emina (Ameur) auf. Eintritt 10–15 € 
+ nach dem SASS-Staffelpreis\, Mindestalter 18\; wie alle SASS-Abende vom 
+ Awareness-Team begleitet.\n\nhttps://rave.wien/e/2026-12-12-nachtflug
+URL:https://rave.wien/e/2026-12-12-nachtflug
 END:VEVENT
 END:VCALENDAR

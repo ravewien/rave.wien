@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-innermotion@rave.wien
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T235500
-DTEND;TZID=Europe/Vienna:20261213T040000
-SUMMARY:Innermotion
-LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Avespectrum\, Fede Fröstl\nVeranstalter: Kollektiv Birdhouse
- \nEintritt: Freie Spende\n\n„Innermotion“ heißt die neue Nacht des 
- Wiener Kollektivs Birdhouse in der Loop Bar in den U6-Bögen am Gürtel\
- , von 23:55 bis 4 Uhr – der frühere Programmeintrag „Bird house“ 
- wurde von der Loop durch diesen Eintrag ersetzt. Auf dem Programm steht 
- Progressive House von Avespectrum und Fede Fröstl\, der in Wien auch Ro
- oftop-House-Sessions spielt. Das Kollektiv Birdhouse steht seit Jahren f
- ür alternative Clubnächte mit Electroclash\, Indie Dance und Undergrou
- nd-Beats. Eintritt gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-12
- -innermotion
-URL:https://rave.wien/e/2026-12-12-innermotion
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-psyjungle-new-year-s-eve@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T220000
@@ -108,6 +89,20 @@ DESCRIPTION:CRASTY\, Acidic Juice\, Incognito\, M4YB3\, M4X0\, FrechDachs
  llektiv sowie M4X0 (FF) und FrechDachs (FF). Eintritt gegen freie Spende
  .\n\nhttps://rave.wien/e/2027-01-15-forbidden-frequency
 URL:https://rave.wien/e/2027-01-15-forbidden-frequency
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-shadow-yard-4-0@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T190000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:Shadow Yard 4.0
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Eintritt: freie Spende\n\nVierte Ausgabe der Reihe Shadow Yar
+ d im Loop in den Stadtbahnbögen am Lerchenfelder Gürtel\, von 19 bis 4
+  Uhr. Das Loop kündigt den Abend mit Drum & Bass und Reggae an\; Acts s
+ ind noch nicht genannt. Eintritt gegen freie Spende.\n\nhttps://rave.wie
+ n/e/2027-01-22-shadow-yard-4-0
+URL:https://rave.wien/e/2027-01-22-shadow-yard-4-0
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-black-signal@rave.wien
@@ -278,5 +273,24 @@ DESCRIPTION:Wisteria\, Hawara\, Miss Undertaker\, Brida\, Ones\, R2D3\nVe
   neunerhaus und lokale Wohnungslose.\n\nhttps://rave.wien/e/2026-12-11-h
  omesounds-local-djs-for-local-homeless
 URL:https://rave.wien/e/2026-12-11-homesounds-local-djs-for-local-homeless
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-innermotion@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T235500
+DTEND;TZID=Europe/Vienna:20261213T040000
+SUMMARY:Innermotion
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Avespectrum\, Fede Fröstl\nVeranstalter: Kollektiv Birdhouse
+ \nEintritt: Freie Spende\n\n„Innermotion“ heißt die neue Nacht des 
+ Wiener Kollektivs Birdhouse in der Loop Bar in den U6-Bögen am Gürtel\
+ , von 23:55 bis 4 Uhr – der frühere Programmeintrag „Bird house“ 
+ wurde von der Loop durch diesen Eintrag ersetzt. Auf dem Programm steht 
+ Progressive House von Avespectrum und Fede Fröstl\, der in Wien auch Ro
+ oftop-House-Sessions spielt. Das Kollektiv Birdhouse steht seit Jahren f
+ ür alternative Clubnächte mit Electroclash\, Indie Dance und Undergrou
+ nd-Beats. Eintritt gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-12
+ -innermotion
+URL:https://rave.wien/e/2026-12-12-innermotion
 END:VEVENT
 END:VCALENDAR

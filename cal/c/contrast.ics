@@ -26,33 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-contrast-pres-dance-macabre-w-simula-enei-skantia@rave.wien
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T230000
-DTEND;TZID=Europe/Vienna:20261213T060000
-SUMMARY:Contrast pres. Dance Macabre w/ Simula + Enei + Skantia
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Simula\, Jakes\, Enei\, Skantia\, En:vy\, Wingz\, 
- Contrast Residents\nKitchen (hosted by Feli Nightingale): Armin Hermann\
- , Rantom\, Nikilist\, Softi\, Feli Nightingale\nVeranstalter: Contrast\n
- Eintritt: Early Bird 18 € (nur 100 Tickets) / VVK 24 € / AK 28 €\n
- \nDie Wiener Drum-&-Bass-Reihe Contrast präsentiert in der Grelle Forel
- le zum letzten Mal 2026 eine „Dance Macabre“-Nacht\, benannt nach de
- m Label von Simula – laut Eventbrite die erste Dance-Macabre-Nacht in 
- der Grelle Forelle. Am Mainfloor spielen Simula und Jakes gemeinsam (Sim
- ula x Jakes\, UK\, Critical Music / Dance Macabre)\, Enei (RU\, Critical
-  Music) und Skantia (UK\, Ram Records)\, dazu die in Wien aufgewachsenen
-  En:vy (Critical Music\, Gemini Gemini\, Dial 1) und Wingz (Overview Mus
- ic\, Gemini Gemini) sowie die Contrast Residents. Die Kitchen wird von F
- eli Nightingale gehostet und bringt „Finest Techno / Trance“ mit Arm
- in Hermann\, Rantom\, Nikilist\, Softi und Feli Nightingale. 23:00–06:
- 00\, ab 18 mit Ausweis\; Early Bird 18 € (nur 100 Tickets)\, Vorverkau
- f 24 €\, Abendkassa 28 €.\n\nhttps://rave.wien/e/2026-12-12-contrast
- -pres-dance-macabre-w-simula-enei-skantia
-URL:https://rave.wien/e/2026-12-12-contrast-pres-dance-macabre-w-simula-e
- nei-skantia
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-16-contrast-pres-the-return-of-noisia@rave.wien
 DTSTAMP:20270116T000000Z
 DTSTART;TZID=Europe/Vienna:20270116T230000
@@ -88,16 +61,17 @@ BEGIN:VEVENT
 UID:2027-03-13-andy-c@rave.wien
 DTSTAMP:20270313T000000Z
 DTSTART;TZID=Europe/Vienna:20270313T230000
-DTEND;TZID=Europe/Vienna:20270314T040000
+DTEND;TZID=Europe/Vienna:20270314T060000
 SUMMARY:Andy C
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Andy C\, Tonn Piper\nVeranstalter: Contrast\nEintritt: 23\,87
-  € (Eventbrite)\n\nDrum-&-Bass-Nacht der Reihe Contrast in der Grelle 
+DESCRIPTION:Andy C\, Tonn Piper\nVeranstalter: Contrast\nEintritt: 22–2
+ 5 €\, AK 30 €\n\nDrum-&-Bass-Nacht der Reihe Contrast in der Grelle 
  Forelle mit Andy C\, dem britischen Pionier des Genres und Mitgründer v
  on RAM Records\, der seit den 1990ern zu den prägendsten DJs der Szene 
- zählt. Am Mikro begleitet ihn MC Tonn Piper. Beginn 23 Uhr\; Tickets gi
- bt es über Eventbrite\, der Preis ist noch nicht bekannt.\n\nhttps://ra
- ve.wien/e/2027-03-13-andy-c
+ zählt. Am Mikro begleitet ihn MC Tonn Piper\, dazu kommt ein noch nicht
+  bekanntes lokales Line-up. Von 23 bis 6 Uhr\; Early Bird 22 € (100 Ti
+ ckets)\, Vorverkauf 25 €\, Abendkassa 30 €\, Tickets über Eventbrit
+ e.\n\nhttps://rave.wien/e/2027-03-13-andy-c
 URL:https://rave.wien/e/2027-03-13-andy-c
 END:VEVENT
 BEGIN:VEVENT
@@ -479,5 +453,31 @@ DESCRIPTION:DJ Marky\, Pola & Bryson\, En:vy\, Armin Karmin\, Stan Matan\
   Nacht. Ab 18\, Ausweis mitbringen.\n\nhttps://rave.wien/e/2026-11-21-co
  ntrast-pres-dj-marky-pola-bryson
 URL:https://rave.wien/e/2026-11-21-contrast-pres-dj-marky-pola-bryson
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-contrast-pres-dance-macabre-w-simula-enei-skantia@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T230000
+DTEND;TZID=Europe/Vienna:20261213T060000
+SUMMARY:Contrast pres. Dance Macabre w/ Simula + Enei + Skantia
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Simula\, Jakes\, Enei\, Skantia\, En:vy\, Wingz\, Contrast Re
+ sidents\, Armin Hermann\, Rantom\, Nikilist\, Softi\, Feli Nightingale\n
+ Veranstalter: Contrast\nEintritt: Early Bird 18 € (nur 100 Tickets) / 
+ VVK 24 € / AK 28 €\n\nDie Wiener Drum-&-Bass-Reihe Contrast präsent
+ iert in der Grelle Forelle zum letzten Mal 2026 eine „Dance Macabre“
+ -Nacht\, benannt nach dem Label von Simula – laut Eventbrite die erste
+  Dance-Macabre-Nacht in der Grelle Forelle. Am Mainfloor spielen Simula 
+ und Jakes gemeinsam (Simula x Jakes\, UK\, Critical Music / Dance Macabr
+ e)\, Enei (RU\, Critical Music) und Skantia (UK\, Ram Records)\, dazu di
+ e in Wien aufgewachsenen En:vy (Critical Music\, Gemini Gemini\, Dial 1)
+  und Wingz (Overview Music\, Gemini Gemini) sowie die Contrast Residents
+ . Die Kitchen wird von Feli Nightingale gehostet und bringt „Finest Te
+ chno / Trance“ mit Armin Hermann\, Rantom\, Nikilist\, Softi und Feli 
+ Nightingale. 23:00–06:00\, ab 18 mit Ausweis\; Early Bird 18 € (nur 
+ 100 Tickets)\, Vorverkauf 24 €\, Abendkassa 28 €.\n\nhttps://rave.wi
+ en/e/2026-12-12-contrast-pres-dance-macabre-w-simula-enei-skantia
+URL:https://rave.wien/e/2026-12-12-contrast-pres-dance-macabre-w-simula-e
+ nei-skantia
 END:VEVENT
 END:VCALENDAR

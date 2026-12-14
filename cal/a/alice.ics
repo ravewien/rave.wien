@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-nachtflug@rave.wien
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T230000
-DTEND;TZID=Europe/Vienna:20261213T050000
-SUMMARY:Nachtflug
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Seba\, Alice\, Emina\, Ameur\nEintritt: 10–15 €\n\nSamsta
- gnacht im SASS Music Club am Karlsplatz unter dem Titel „Nachtflug“ 
- (zuvor als „Samso Night“ angekündigt)\, von 23 bis 5 Uhr. Es legen 
- die Wiener DJs Seba\, Alice und Emina (Ameur) auf. Eintritt 10–15 € 
- nach dem SASS-Staffelpreis\, Mindestalter 18\; wie alle SASS-Abende vom 
- Awareness-Team begleitet.\n\nhttps://rave.wien/e/2026-12-12-nachtflug
-URL:https://rave.wien/e/2026-12-12-nachtflug
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-nye2027-grelle-forelle@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T220000
@@ -111,5 +96,20 @@ DESCRIPTION:Alice\, Stefan Hofer\, Clem Vital\nVeranstalter: Frieden & Li
  von einem Awareness-Team begleitet\; Einlass ab 18 mit Ausweis- und Tasc
  henkontrolle.\n\nhttps://rave.wien/e/2026-11-27-vivid-frieden-liebe
 URL:https://rave.wien/e/2026-11-27-vivid-frieden-liebe
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-nachtflug@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T230000
+DTEND;TZID=Europe/Vienna:20261213T050000
+SUMMARY:Nachtflug
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Seba\, Alice\, Emina\, Ameur\nEintritt: 10–15 €\n\nSamsta
+ gnacht im SASS Music Club am Karlsplatz unter dem Titel „Nachtflug“ 
+ (zuvor als „Samso Night“ angekündigt)\, von 23 bis 5 Uhr. Es legen 
+ die Wiener DJs Seba\, Alice und Emina (Ameur) auf. Eintritt 10–15 € 
+ nach dem SASS-Staffelpreis\, Mindestalter 18\; wie alle SASS-Abende vom 
+ Awareness-Team begleitet.\n\nhttps://rave.wien/e/2026-12-12-nachtflug
+URL:https://rave.wien/e/2026-12-12-nachtflug
 END:VEVENT
 END:VCALENDAR

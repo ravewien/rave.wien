@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-civic-pressure@rave.wien
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T230000
-DTEND;TZID=Europe/Vienna:20261213T060000
-SUMMARY:CIVIC: Pressure
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:LUZZT\, Bludhound\nVeranstalter: CIVIC\nEintritt: AK 15 €\n
- \nNeue Nacht der Wiener Reihe CIVIC (Civic Collective) im FLUCC unter de
- m Motto „Pressure“\, laut RA mit Techno und Bass von 23:00 bis 06:00
- \, ab 18 Jahren\; Tickets über RA. Lineup und Floor sind noch nicht ang
- ekündigt\, einen Preis nennen die lesbaren Quellen nicht.\n\nhttps://ra
- ve.wien/e/2026-12-12-civic-pressure
-URL:https://rave.wien/e/2026-12-12-civic-pressure
-END:VEVENT
-BEGIN:VEVENT
 UID:2024-09-13-nachtschub-luzzt-birthday-bash@rave.wien
 DTSTAMP:20240913T000000Z
 DTSTART;VALUE=DATE:20240913
@@ -111,5 +96,20 @@ DESCRIPTION:LUZZT\, Audio 303\, Trugbild\, DJ Wolle\nVeranstalter: GDN\nE
  röffentlicht.\n\nhttps://rave.wien/e/2026-12-07-hit-it-hard-hosted-by-g
  dn
 URL:https://rave.wien/e/2026-12-07-hit-it-hard-hosted-by-gdn
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-civic-pressure@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T230000
+DTEND;TZID=Europe/Vienna:20261213T060000
+SUMMARY:CIVIC: Pressure
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:LUZZT\, Bludhound\nVeranstalter: CIVIC\nEintritt: AK 15 €\n
+ \nNeue Nacht der Wiener Reihe CIVIC (Civic Collective) im FLUCC unter de
+ m Motto „Pressure“\, laut RA mit Techno und Bass von 23:00 bis 06:00
+ \, ab 18 Jahren\; Tickets über RA. Lineup und Floor sind noch nicht ang
+ ekündigt\, einen Preis nennen die lesbaren Quellen nicht.\n\nhttps://ra
+ ve.wien/e/2026-12-12-civic-pressure
+URL:https://rave.wien/e/2026-12-12-civic-pressure
 END:VEVENT
 END:VCALENDAR

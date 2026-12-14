@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-innermotion@rave.wien
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T235500
-DTEND;TZID=Europe/Vienna:20261213T040000
-SUMMARY:Innermotion
-LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Avespectrum\, Fede Fröstl\nVeranstalter: Kollektiv Birdhouse
- \nEintritt: Freie Spende\n\n„Innermotion“ heißt die neue Nacht des 
- Wiener Kollektivs Birdhouse in der Loop Bar in den U6-Bögen am Gürtel\
- , von 23:55 bis 4 Uhr – der frühere Programmeintrag „Bird house“ 
- wurde von der Loop durch diesen Eintrag ersetzt. Auf dem Programm steht 
- Progressive House von Avespectrum und Fede Fröstl\, der in Wien auch Ro
- oftop-House-Sessions spielt. Das Kollektiv Birdhouse steht seit Jahren f
- ür alternative Clubnächte mit Electroclash\, Indie Dance und Undergrou
- nd-Beats. Eintritt gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-12
- -innermotion
-URL:https://rave.wien/e/2026-12-12-innermotion
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-17-progressive@rave.wien
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Vienna:20261217T220000
@@ -164,5 +145,24 @@ DESCRIPTION:Fede Frostl\nEintritt frei\n\nWeitere Ausgabe der Rooftop Ser
  ressive House spielt. Beginn 20:00\, Ende 23:00\, Eintritt frei.\n\nhttp
  s://rave.wien/e/2026-12-05-rooftop-series-at-mariatrink
 URL:https://rave.wien/e/2026-12-05-rooftop-series-at-mariatrink
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-innermotion@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T235500
+DTEND;TZID=Europe/Vienna:20261213T040000
+SUMMARY:Innermotion
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Avespectrum\, Fede Fröstl\nVeranstalter: Kollektiv Birdhouse
+ \nEintritt: Freie Spende\n\n„Innermotion“ heißt die neue Nacht des 
+ Wiener Kollektivs Birdhouse in der Loop Bar in den U6-Bögen am Gürtel\
+ , von 23:55 bis 4 Uhr – der frühere Programmeintrag „Bird house“ 
+ wurde von der Loop durch diesen Eintrag ersetzt. Auf dem Programm steht 
+ Progressive House von Avespectrum und Fede Fröstl\, der in Wien auch Ro
+ oftop-House-Sessions spielt. Das Kollektiv Birdhouse steht seit Jahren f
+ ür alternative Clubnächte mit Electroclash\, Indie Dance und Undergrou
+ nd-Beats. Eintritt gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-12
+ -innermotion
+URL:https://rave.wien/e/2026-12-12-innermotion
 END:VEVENT
 END:VCALENDAR

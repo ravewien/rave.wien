@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Amøn · rave.wien
+X-WR-CALNAME:AMØN · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -32,15 +32,31 @@ DTSTART;TZID=Europe/Vienna:20261219T230000
 DTEND;TZID=Europe/Vienna:20261220T060000
 SUMMARY:HERZFREQUENZ WEEKENDER: DAY 2
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Joey\, Amøn\nVeranstalter: Herzfrequenz\nEintritt: 20 € (S
- aturday Ticket\, Limited Presale)\n\nDas Herzfrequenz Weekender geht im 
- Werk über zwei Nächte\, Day 2 startet am Samstag um 23:00 Uhr. Im Mitt
- elpunkt steht Joey\, der österreichische DJ Johannes Turpel\, der auf d
- en Labels The Finest Techno und HERZFREQUENZ vertreten ist und unter dem
-  Motto „Loud & Louder. Hard & Harder.“ für harten\, lauten Techno s
- teht. Dazu spielt Amøn. Bereits am Vorabend (18.12.) läuft Day 1 mit J
- oey\, Kø:lab\, carlo kalu\, HNAS und weiteren Acts.\n\nhttps://rave.wie
- n/e/2026-12-19-herzfrequenz-weekender-day-2
+DESCRIPTION:Joey\, AMØN\, Fronsi\, Nikki030\, Sektor69\, adrialin\, Arma
+ n Shadow\, CI_RED\, DJ Parkverbot\, Feli Nightingale\, Rantom\, VIERZUDR
+ EI\, WO.IZZY\, Yohan.aif\nVeranstalter: Herzfrequenz\nEintritt: 20 € (
+ Saturday Ticket\, Limited Presale)\n\nDas Herzfrequenz Weekender geht im
+  Werk über zwei Nächte\, Day 2 startet am Samstag um 23:00 Uhr. Im Mit
+ telpunkt steht Joey\, der österreichische DJ Johannes Turpel\, der auf 
+ den Labels The Finest Techno und HERZFREQUENZ vertreten ist und unter de
+ m Motto „Loud & Louder. Hard & Harder.“ für harten\, lauten Techno 
+ steht. Laut Programm des Werks spielen außerdem AMØN feat. Fronsi\, Ni
+ kki030\, Sektor69\, adrialin\, Arman Shadow\, CI_RED\, DJ Parkverbot\, F
+ eli Nightingale\, Rantom\, VIERZUDREI\, WO.IZZY und Yohan.aif. Bereits a
+ m Vorabend (18.12.) läuft Day 1 mit Joey\, Kø:lab\, carlo kalu\, HNAS 
+ und weiteren Acts.\n\nhttps://rave.wien/e/2026-12-19-herzfrequenz-weeken
+ der-day-2
 URL:https://rave.wien/e/2026-12-19-herzfrequenz-weekender-day-2
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-09-05-mixed-vienna-w-alba-franch-am-n@rave.wien
+DTSTAMP:20260905T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:MIXED VIENNA w/ ALBA FRANCH & AMØN
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Alba Franch\, AMØN\nVeranstalter: Mixed\n\nhttps://rave.wien
+ /e/2026-09-05-mixed-vienna-w-alba-franch-am-n
+URL:https://rave.wien/e/2026-09-05-mixed-vienna-w-alba-franch-am-n
 END:VEVENT
 END:VCALENDAR

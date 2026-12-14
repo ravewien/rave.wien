@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-klangkuenstler@rave.wien
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T220000
-DTEND;TZID=Europe/Vienna:20261213T050000
-SUMMARY:KlangKuenstler
-LOCATION:Multiversum Schwechat\, Möhringgasse 2/4\, 2320 Schwechat Wien
-DESCRIPTION:KlangKuenstler\, SHDW\, Svetec\, Karolina\nVeranstalter: VOID
- \nEintritt: 60 € (aktuelle Phase\; 49\,90 € und 55 € ausverkauft)\
- n\nDer deutsche Techno-Produzent KlangKuenstler kehrt nach Wien zurück 
- – angekündigt als „eine der prägenden Kräfte des modernen Techno
- “ – und spielt im Multiversum Schwechat. Dazu kommen SHDW\, Svetec u
- nd Karolina. Veranstalter ist laut RA void.vienna. 22:00–05:00\, Ticke
- ts über Tickethead: die Phasen zu 49\,90 € und 55 € sind ausverkauf
- t\, aktuell 60 €\, ab 18.\n\nhttps://rave.wien/e/2026-12-12-klangkuens
- tler
-URL:https://rave.wien/e/2026-12-12-klangkuenstler
-END:VEVENT
-BEGIN:VEVENT
 UID:2024-06-21-dax-j-shdw-turbo@rave.wien
 DTSTAMP:20240621T000000Z
 DTSTART;VALUE=DATE:20240621
@@ -64,5 +46,23 @@ LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Alarico\, SHDW\, Alex Maurer\, Violetta\n\nhttps://rave.wien/
  e/2026-07-24-grelle-forelle-sommerfest
 URL:https://rave.wien/e/2026-07-24-grelle-forelle-sommerfest
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-klangkuenstler@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T220000
+DTEND;TZID=Europe/Vienna:20261213T050000
+SUMMARY:KlangKuenstler
+LOCATION:Multiversum Schwechat\, Möhringgasse 2/4\, 2320 Schwechat Wien
+DESCRIPTION:KlangKuenstler\, SHDW\, Svetec\, Karolina\nVeranstalter: VOID
+ \nEintritt: 60 € (aktuelle Phase\; 49\,90 € und 55 € ausverkauft)\
+ n\nDer deutsche Techno-Produzent KlangKuenstler kehrt nach Wien zurück 
+ – angekündigt als „eine der prägenden Kräfte des modernen Techno
+ “ – und spielt im Multiversum Schwechat. Dazu kommen SHDW\, Svetec u
+ nd Karolina. Veranstalter ist laut RA void.vienna. 22:00–05:00\, Ticke
+ ts über Tickethead: die Phasen zu 49\,90 € und 55 € sind ausverkauf
+ t\, aktuell 60 €\, ab 18.\n\nhttps://rave.wien/e/2026-12-12-klangkuens
+ tler
+URL:https://rave.wien/e/2026-12-12-klangkuenstler
 END:VEVENT
 END:VCALENDAR

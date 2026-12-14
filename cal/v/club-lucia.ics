@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-12-4girls1deck-x-lucia-fest@rave.wien
-DTSTAMP:20261212T000000Z
-DTSTART;TZID=Europe/Vienna:20261212T233000
-DTEND;TZID=Europe/Vienna:20261213T043000
-SUMMARY:4girls1deck x Lucia Fest
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:\nClubnacht „4girls1deck x Lucia Fest“ im Club Lucia am L
- erchenfelder Gürtel ab 23:30. Der Titel verweist auf ein Format\, bei d
- em vier DJs gemeinsam an einem Pult auflegen\, kombiniert mit dem Lucia-
- Fest des Clubs. Lineup\, Genres und Preis waren beim Eintragen noch nich
- t veröffentlicht\; Tickets laufen über Resident Advisor.\n\nhttps://ra
- ve.wien/e/2026-12-12-4girls1deck-x-lucia-fest
-URL:https://rave.wien/e/2026-12-12-4girls1deck-x-lucia-fest
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-vvax-vinyl-only-techno-1-year-anniversary@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T233000
@@ -1202,5 +1187,20 @@ DESCRIPTION:KWEEN BEE\, Chiara Allnutt\, L.O.S.S.\nVeranstalter: Taktgef
  r Eventjet\, Einlass ab 18 Jahren.\n\nhttps://rave.wien/e/2026-12-11-tak
  tgefuhl-vol-2
 URL:https://rave.wien/e/2026-12-11-taktgefuhl-vol-2
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-4girls1deck-x-lucia-fest@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T233000
+DTEND;TZID=Europe/Vienna:20261213T043000
+SUMMARY:4girls1deck x Lucia Fest
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:\nClubnacht „4girls1deck x Lucia Fest“ im Club Lucia am L
+ erchenfelder Gürtel ab 23:30. Der Titel verweist auf ein Format\, bei d
+ em vier DJs gemeinsam an einem Pult auflegen\, kombiniert mit dem Lucia-
+ Fest des Clubs. Lineup\, Genres und Preis waren beim Eintragen noch nich
+ t veröffentlicht\; Tickets laufen über Resident Advisor.\n\nhttps://ra
+ ve.wien/e/2026-12-12-4girls1deck-x-lucia-fest
+URL:https://rave.wien/e/2026-12-12-4girls1deck-x-lucia-fest
 END:VEVENT
 END:VCALENDAR
