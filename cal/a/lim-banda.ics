@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-18-prst-invites-the-trip@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:PRST invites The Trip
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:The Trip\, Bambi-S\, Lim Banda\nEintritt: ab 15 € (Early Bi
+ rd 12 € vergriffen)\n\nDie PRST holt im Rahmen ihrer Reihe „PRST inv
+ ites“ The Trip in den Club in der Praterstraße\; The Trip war bereits
+  im Februar 2026 Gast einer gleichnamigen Nacht. Beginn ist um 23 Uhr. I
+ m PRST-Ticketshop gibt es Tickets inzwischen ab 15 €\, die Early-Bird-
+ Tickets zu 12 € sind vergriffen\; weitere Acts\, Ende und Beschreibung
+  sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst
+ -invites-the-trip
+URL:https://rave.wien/e/2026-12-18-prst-invites-the-trip
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-20-fish-market-w-altinbas-annika-stein-gerald-vdh@rave.wien
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Vienna:20261120T230000

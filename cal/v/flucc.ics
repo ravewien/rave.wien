@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-13-flut-x-callshop-radio-week-50@rave.wien
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Vienna:20261213T140000
-DTEND;TZID=Europe/Vienna:20261213T200000
-SUMMARY:FLUT x Callshop Radio – Week 50
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Adi Baba\, MONA\, DF Tram\, Harry Knaypp\, DJ Can't Commit\, 
- Atlana\nVeranstalter: Callshop Radio\, Spumante Records\, PURRR\nEintrit
- t frei\n\nSonntags-DJ-Session der Reihe FLUT (FLUCC Transmitter) auf dem
-  FLUCC Deck\, 14:00–20:00\, Eintritt frei. FLUT entsteht in Kooperatio
- n mit Callshop Radio und wird inzwischen von Spumante Records aus Wien k
- uratiert\, die diese Ausgabe auch hosten\; gestreamt wird über Stream 2
-  von Callshop Radio. Es spielen Adi Baba\, MONA\, DF Tram\, Harry Knaypp
-  und DJ Can't Commit\, dazu das Kollektiv PURRR mit Atlana. Während des
-  Streams ist die Deck-Bar geöffnet.\n\nhttps://rave.wien/e/2026-12-13-f
- lut-x-callshop-radio-week-50
-URL:https://rave.wien/e/2026-12-13-flut-x-callshop-radio-week-50
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-hypertrash-loud-queer-annoying@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T235900
@@ -107,12 +88,16 @@ DTSTART;TZID=Europe/Vienna:20261219T230000
 DTEND;TZID=Europe/Vienna:20261220T040000
 SUMMARY:Gesindel der Nacht
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Veranstalter: GDN\n\nDas Wiener Kollektiv Gesindel der Nacht 
- kehrt in die FLUCC Wanne zurück\, Beginn 23 Uhr. Die Crew veranstaltet 
- seit Jahren Clubnächte im FLUCC und im Das Werk (u. a. „Nachtschub“
-  und die DEAD END Showcases). Line-up\, Preis und Flyer sind auf der FLU
- CC-Seite noch nicht veröffentlicht\; mehr Infos auf gesindeldernacht.at
- .\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
+DESCRIPTION:dorothyyy\, COMRADE MARTIN\, DJ WIFI\, NONI DANOTA\, Pinkloti
+ on\nVeranstalter: GDN\, AUDIO303\nEintritt: 10 € bis 00:00\, danach 15
+  € / VVK ab 8 €\n\nLetztes Event 2026 von Gesindel der Nacht: Unter 
+ dem Titel „Nachtschub – Last Dance of the Year“ kehrt die Reihe Na
+ chtschub in die FLUCC Wanne zurück. Laut FLUCC gibt es Techno und Bounc
+ e von Residents und Freund*innen der Crew – AUDIO303\, COMRADE MARTIN\
+ , DJ WIFI\, NONI DANOTA und pinklotion –\, Special Guest ist dorothyyy
+  (SK)\, Resident bei NEUZGANG in Bratislava. Eintritt 10 € bis Mittern
+ acht\, danach 15 €\, Vorverkauf ab 8 € über die Website von Gesinde
+ l der Nacht.\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
 URL:https://rave.wien/e/2026-12-19-gesindel-der-nacht
 END:VEVENT
 BEGIN:VEVENT
@@ -185,6 +170,21 @@ DESCRIPTION:Wanne: Nya Nyx\, David Phoenix\, Esmaeili\, Eren Duman\nVeran
  it-fortuna-im-freudentaumel-new-years-eve-day-14
 URL:https://rave.wien/e/2026-12-31-mit-fortuna-im-freudentaumel-new-years
  -eve-day-14
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-panzerschokolade@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T220000
+DTEND;TZID=Europe/Vienna:20270116T030000
+SUMMARY:Panzerschokolade
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: Panzerschokolade\n\nNeue Ausgabe der Wiener Par
+ tyreihe Panzerschokolade\, seit 2010 Treffpunkt für Breakcore\, Jungle\
+ , Gabber und experimentelle Clubmusik\, diesmal im FLUCC Deck ab 22:00. 
+ Lineup und Eintritt standen bei der Prüfung noch nicht auf der FLUCC-We
+ bsite\; bei der letzten Ausgabe im Dezember war der Eintritt eine freie 
+ Spende.\n\nhttps://rave.wien/e/2027-01-15-panzerschokolade
+URL:https://rave.wien/e/2027-01-15-panzerschokolade
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-alert-a@rave.wien
@@ -4146,5 +4146,24 @@ DESCRIPTION:LUZZT\, Bludhound\nVeranstalter: CIVIC\nEintritt: AK 15 €\n
  ekündigt\, einen Preis nennen die lesbaren Quellen nicht.\n\nhttps://ra
  ve.wien/e/2026-12-12-civic-pressure
 URL:https://rave.wien/e/2026-12-12-civic-pressure
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-flut-x-callshop-radio-week-50@rave.wien
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Vienna:20261213T140000
+DTEND;TZID=Europe/Vienna:20261213T200000
+SUMMARY:FLUT x Callshop Radio – Week 50
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Adi Baba\, MONA\, DF Tram\, Harry Knaypp\, DJ Can't Commit\, 
+ Atlana\nVeranstalter: Callshop Radio\, Spumante Records\, PURRR\nEintrit
+ t frei\n\nSonntags-DJ-Session der Reihe FLUT (FLUCC Transmitter) auf dem
+  FLUCC Deck\, 14:00–20:00\, Eintritt frei. FLUT entsteht in Kooperatio
+ n mit Callshop Radio und wird inzwischen von Spumante Records aus Wien k
+ uratiert\, die diese Ausgabe auch hosten\; gestreamt wird über Stream 2
+  von Callshop Radio. Es spielen Adi Baba\, MONA\, DF Tram\, Harry Knaypp
+  und DJ Can't Commit\, dazu das Kollektiv PURRR mit Atlana. Während des
+  Streams ist die Deck-Bar geöffnet.\n\nhttps://rave.wien/e/2026-12-13-f
+ lut-x-callshop-radio-week-50
+URL:https://rave.wien/e/2026-12-13-flut-x-callshop-radio-week-50
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-16-bestand-pres-larm@rave.wien
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Vienna:20261216T190000
+DTEND;TZID=Europe/Vienna:20261217T000000
+SUMMARY:Bestand pres. Lärm
+LOCATION:Coco Bar\, Lerchenfelder Gürtel Stadtbahnbogen 34–35\, 1080 W
+ ien
+DESCRIPTION:Veranstalter: Bestand\n\nDas Wiener Kollektiv Bestand – Kun
+ st- und Kulturinitiative mit Fokus auf experimentelle Musik und Do-it-to
+ gether-Ansätze\, sonst u. a. mit den Reihen „infra“ und „syn_“ 
+ unterwegs – präsentiert am Mittwochabend „Lärm“ in der Coco Bar 
+ am Lerchenfelder Gürtel\, ab 19:00. Lineup\, Eintritt und Flyer waren b
+ ei der Prüfung noch nicht veröffentlicht\; die Details laufen über Re
+ sident Advisor.\n\nhttps://rave.wien/e/2026-12-16-bestand-pres-larm
+URL:https://rave.wien/e/2026-12-16-bestand-pres-larm
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-06-up-or-with-nexus-live-k-means-sami-dj-fred-zey@rave.wien
 DTSTAMP:20261106T000000Z
 DTSTART;TZID=Europe/Vienna:20261106T210000

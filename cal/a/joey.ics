@@ -93,6 +93,23 @@ DESCRIPTION:Laster: Arman Shadow\, Trugbild\, Rantom\, Joey\, DJ Wolle\,
 URL:https://rave.wien/e/2026-12-31-silvester-im-werk
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-herzfrequenz-resident-flinta-showcase@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:HERZFREQUENZ: Resident FLINTA* Showcase
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Crystal O\, Joey\nVeranstalter: Herzfrequenz\n\nDer Wiener Dr
+ ag-Rave HERZFREQUENZ\, bekannt für Hard Techno\, Hard Bounce und Drag-K
+ unst\, startet ins neue Jahr mit einem Showcase seiner FLINTA*-Residents
+  im Werk an der Spittelauer Lände\, ab 23:00. Angekündigt sind bisher 
+ Crystal O und Joey\, weitere Namen dürften folgen. Preise und Flyer war
+ en bei der Prüfung noch nicht veröffentlicht\; Tickets und Details üb
+ er Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
+ dent-flinta-showcase
+URL:https://rave.wien/e/2027-01-08-herzfrequenz-resident-flinta-showcase
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-29-mahlwerk-supergloss-dj-hyperdrive@rave.wien
 DTSTAMP:20270129T000000Z
 DTSTART;TZID=Europe/Vienna:20270129T230000

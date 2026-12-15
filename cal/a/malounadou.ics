@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T200000
+DTEND;TZID=Europe/Vienna:20270110T010000
+SUMMARY:LESBEN WRESTLEN ARM X OCCUPY THE GAZE
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:DJ Lucy Bakanal\, anxxxious_t\, Malounadou\n\nLesbisches Armd
+ rücken trifft Clubnacht: „Lesben wrestlen Arm“ gemeinsam mit Occupy
+  the Gaze im Funkhaus Wien in der Argentinierstraße\, ab 20:00. Für di
+ e Musik sorgen DJ Lucy Bakanal\, anxxxious_t und Malounadou. Mit über 4
+ 00 Zusagen auf Resident Advisor eines der gefragtesten Events im Jänner
+ \; Eintritt und Flyer waren bei der Prüfung noch nicht veröffentlicht.
+ \n\nhttps://rave.wien/e/2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze
+URL:https://rave.wien/e/2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-01-20-gaze-w-chris-cruse-malounadou-jorkes-rumi-von-bai@rave.wien
 DTSTAMP:20240120T000000Z
 DTSTART;VALUE=DATE:20240120

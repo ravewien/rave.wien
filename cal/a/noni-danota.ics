@@ -1,0 +1,47 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:NONI DANOTA · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-19-gesindel-der-nacht@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:Gesindel der Nacht
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:dorothyyy\, COMRADE MARTIN\, DJ WIFI\, NONI DANOTA\, Pinkloti
+ on\nVeranstalter: GDN\, AUDIO303\nEintritt: 10 € bis 00:00\, danach 15
+  € / VVK ab 8 €\n\nLetztes Event 2026 von Gesindel der Nacht: Unter 
+ dem Titel „Nachtschub – Last Dance of the Year“ kehrt die Reihe Na
+ chtschub in die FLUCC Wanne zurück. Laut FLUCC gibt es Techno und Bounc
+ e von Residents und Freund*innen der Crew – AUDIO303\, COMRADE MARTIN\
+ , DJ WIFI\, NONI DANOTA und pinklotion –\, Special Guest ist dorothyyy
+  (SK)\, Resident bei NEUZGANG in Bratislava. Eintritt 10 € bis Mittern
+ acht\, danach 15 €\, Vorverkauf ab 8 € über die Website von Gesinde
+ l der Nacht.\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
+URL:https://rave.wien/e/2026-12-19-gesindel-der-nacht
+END:VEVENT
+END:VCALENDAR

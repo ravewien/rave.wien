@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-15-panzerschokolade@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T220000
+DTEND;TZID=Europe/Vienna:20270116T030000
+SUMMARY:Panzerschokolade
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: Panzerschokolade\n\nNeue Ausgabe der Wiener Par
+ tyreihe Panzerschokolade\, seit 2010 Treffpunkt für Breakcore\, Jungle\
+ , Gabber und experimentelle Clubmusik\, diesmal im FLUCC Deck ab 22:00. 
+ Lineup und Eintritt standen bei der Prüfung noch nicht auf der FLUCC-We
+ bsite\; bei der letzten Ausgabe im Dezember war der Eintritt eine freie 
+ Spende.\n\nhttps://rave.wien/e/2027-01-15-panzerschokolade
+URL:https://rave.wien/e/2027-01-15-panzerschokolade
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-05-panzerschokolade@rave.wien
 DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Vienna:20261205T220000

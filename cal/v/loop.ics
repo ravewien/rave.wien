@@ -105,6 +105,19 @@ DESCRIPTION:Eintritt: freie Spende\n\nVierte Ausgabe der Reihe Shadow Yar
 URL:https://rave.wien/e/2027-01-22-shadow-yard-4-0
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-29-phase-01@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T235900
+DTEND;TZID=Europe/Vienna:20270130T045900
+SUMMARY:PHASE 01
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:N.D.\, Mücke\n\nErste Ausgabe der Clubnacht PHASE in der Loo
+ p Bar in den Gürtelbögen\, ab Mitternacht mit N.D. und Mücke. Eintrit
+ t und Flyer waren bei der Prüfung noch nicht veröffentlicht\; Details 
+ über Resident Advisor.\n\nhttps://rave.wien/e/2027-01-29-phase-01
+URL:https://rave.wien/e/2027-01-29-phase-01
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-31-black-signal@rave.wien
 DTSTAMP:20261031T000000Z
 DTSTART;TZID=Europe/Vienna:20261031T233000

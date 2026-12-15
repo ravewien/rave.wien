@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Dj Wifi · rave.wien
+X-WR-CALNAME:DJ WIFI · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,123 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-herzfrequenz-weekender-day-1@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:HERZFREQUENZ WEEKENDER: DAY 1
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Joey\, Kø:lab\, carlo kalu\, HNAS\, Kat Ze\, Crystal O\, Ben
-  Parker 030\, YØNDER\, Grafus\, JO Trauner\, keha\, Crave\, Dj Wifi\, D
- J Wolle\, Melissah\nVeranstalter: Herzfrequenz\nEintritt: 20 € (Friday
-  Ticket\, Limited Presale)\n\nAuftakt des zweitägigen HERZFREQUENZ Week
- enders im Werk (Tag 1\, ab 23:00). Angekündigt sind Joey\, Kø:lab\, ca
- rlo kalu\, HNAS\, Kat Ze\, Crystal O\, YØNDER\, Grafus\, JO Trauner und
-  keha\; am Folgetag (19.12.) geht der Weekender mit Joey und Amøn weite
- r. Preise sind noch nicht veröffentlicht\, Tickets über Resident Advis
- or. Laut Ticketshop eine „Shirts off“-Nacht mit Hard Bounce\, Hard T
- echno und Drag-Kunst\, gefeiert werden die Geburtstage von Joey und Crys
- tal O\; Dresscode „Come as you are“.\n\nhttps://rave.wien/e/2026-12-
- 18-herzfrequenz-weekender-day-1
-URL:https://rave.wien/e/2026-12-18-herzfrequenz-weekender-day-1
-END:VEVENT
-BEGIN:VEVENT
-UID:2025-03-08-dj-wifi-birthday-bash@rave.wien
-DTSTAMP:20250308T000000Z
-DTSTART;VALUE=DATE:20250308
-DTEND;VALUE=DATE:20250309
-SUMMARY:DJ WIFI BIRTHDAY BASH
+UID:2026-12-19-gesindel-der-nacht@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:Gesindel der Nacht
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Dj Wifi\n\nhttps://rave.wien/e/2025-03-08-dj-wifi-birthday-ba
- sh
-URL:https://rave.wien/e/2025-03-08-dj-wifi-birthday-bash
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-08-29-civic-body-control-reloaded@rave.wien
-DTSTAMP:20260829T000000Z
-DTSTART;TZID=Europe/Vienna:20260829T230000
-DTEND;TZID=Europe/Vienna:20260830T040000
-SUMMARY:CIVIC: Body Control Reloaded
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Menessy\, Gridlock\, Dj Wifi\nVeranstalter: CIVIC\n\nhttps://
- rave.wien/e/2026-08-29-civic-body-control-reloaded
-URL:https://rave.wien/e/2026-08-29-civic-body-control-reloaded
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-31-halloween-special@rave.wien
-DTSTAMP:20261031T000000Z
-DTSTART;TZID=Europe/Vienna:20261031T230000
-DTEND;TZID=Europe/Vienna:20261101T040000
-SUMMARY:Halloween Special
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Joey\, Crystal O\, Rantom\, LUZZT\, Dj Wifi\, Arman Shadow\, 
- Nikilist\, Qaoz\, Trugbild\, KRISTUS\, Feli Nightingale\nEintritt: 12–
- 20 € (Early Bird VVK 12 €\, AK 20 €)\n\nHalloween-Nacht im Werk (a
- uf der Website als „Halloween Rave“ gelistet) ab 23:00 auf zwei Floo
- rs: Am Main Floor spielen Joey\, Crystal O\, Rantom b2b LUZZT\, Dj Wifi 
- und Arman Shadow\, am Luster Floor Nikilist\, Qaoz\, Trugbild b2b KRISTU
- S und Feli Nightingale. Early-Bird-Vorverkauf 12 €\, Abendkassa 20 €
-  (oeticket listete zuvor ab 22\,20 € inkl. Gebühren). Eine Endzeit un
- d einen Beschreibungstext veröffentlicht die Location nicht.\n\nhttps:/
- /rave.wien/e/2026-10-31-halloween-special
-URL:https://rave.wien/e/2026-10-31-halloween-special
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-dj-wifi-presents-hotspot@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T180000
-DTEND;TZID=Europe/Vienna:20261127T230000
-SUMMARY:DJ WIFI presents HOTSPOT
-LOCATION:Wiener Würstelstand\, U-Bahn-Station Spittelau\, 1090 Wien
-DESCRIPTION:Dj Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick\, Aleta\n\n„HOT
- SPOT“ ist ein Abend von DJ Wifi & Friends am Wiener Würstelstand bei 
- der U4-Station Spittelau – einem Bio-Würstelstand\, an dem regelmäß
- ig DJs auflegen (Reihe „Auflegerei“). Laut Eventprogramm des Würste
- lstands spielen DJ Wifi\, DJ Wolle\, Bebesotas\, DJ Bissick und Aleta. B
- eginn 18:00\; Preis und Ende sind nicht angegeben.\n\nhttps://rave.wien/
- e/2026-11-27-dj-wifi-presents-hotspot
-URL:https://rave.wien/e/2026-11-27-dj-wifi-presents-hotspot
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-resident-night-golpe-detoxx@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Resident Night: GOLPE // DETOXX
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:DETOXX\, Golpe\, Dj Wifi\, Kingsmo\, Nikilist\, Arman Shadow\
- , Rantom\nVeranstalter: AUDIO303\nEintritt: 12–20 €\n\nResident Nigh
- t im Werk mit den Residents DETOXX und Golpe\, die gemeinsam mit DJ Wifi
-  den Main Floor bespielen. Auf dem Luster Floor legen Kingsmo\, NIKLIST\
- , Arman Shadow und Rantom auf. Musikalisch stehen laut Ankündigung Schr
- anz\, Hardtechno und Bounce im Mittelpunkt\; die Visuals kommen von itsc
- atherines. Die Nacht läuft von 23 bis 6 Uhr\, Einlass ab 18\, Tickets k
- osten 12–20 €. Das Werk weist unter dem Motto „Respect the Club“
-  darauf hin\, dass Sexismus\, Rassismus\, Homophobie und Transphobie kei
- nen Platz haben.\n\nhttps://rave.wien/e/2026-11-27-resident-night-golpe-
- detoxx
-URL:https://rave.wien/e/2026-11-27-resident-night-golpe-detoxx
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-28-dead-end-showcase-with-paralich-pres-by-gdn@rave.wien
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Vienna:20261128T230000
-DTEND;TZID=Europe/Vienna:20261129T060000
-SUMMARY:DEAD END Showcase with Paralich pres. by GDN
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Paralich\, THIRD 2HIFT\, Valenthin\, SAYA\, catercarlo\, Dj W
- ifi\, Kristus\, LUZZT\, ANER\, Rantom\nVeranstalter: GDN\nEintritt: 18 
- € (Phase 2\; Early Bird und Phase 1 vergriffen)\n\nGDN (Gesindel der N
- acht) präsentiert im Werk einen Label-Showcase von DEAD END Records aus
-  Budapest mit Paralich. Auf dem Mainfloor spielen die DEAD-END-Residents
-  Paralich\, THIRD 2HIFT sowie Valenthin b2b SAYA\, den zweiten Floor bes
- pielen GDN-Residents und Freunde (catercarlo\, DJ Wifi\, Kristus\, LUZZT
-  b2b ANER\, Rantom). Es gilt eine strikte No-Photo-Policy: Handykameras 
- werden abgeklebt\, vor Ort gibt es eine Fotobox. Ein geschultes Awarenes
- s-Team ist anwesend\, erkennbar an roten Teufelshörnern und Leuchtbänd
- ern am Arm.\n\nhttps://rave.wien/e/2026-11-28-dead-end-showcase-with-par
- alich-pres-by-gdn
-URL:https://rave.wien/e/2026-11-28-dead-end-showcase-with-paralich-pres-b
- y-gdn
+DESCRIPTION:dorothyyy\, COMRADE MARTIN\, DJ WIFI\, NONI DANOTA\, Pinkloti
+ on\nVeranstalter: GDN\, AUDIO303\nEintritt: 10 € bis 00:00\, danach 15
+  € / VVK ab 8 €\n\nLetztes Event 2026 von Gesindel der Nacht: Unter 
+ dem Titel „Nachtschub – Last Dance of the Year“ kehrt die Reihe Na
+ chtschub in die FLUCC Wanne zurück. Laut FLUCC gibt es Techno und Bounc
+ e von Residents und Freund*innen der Crew – AUDIO303\, COMRADE MARTIN\
+ , DJ WIFI\, NONI DANOTA und pinklotion –\, Special Guest ist dorothyyy
+  (SK)\, Resident bei NEUZGANG in Bratislava. Eintritt 10 € bis Mittern
+ acht\, danach 15 €\, Vorverkauf ab 8 € über die Website von Gesinde
+ l der Nacht.\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
+URL:https://rave.wien/e/2026-12-19-gesindel-der-nacht
 END:VEVENT
 END:VCALENDAR

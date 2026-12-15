@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-08-park-it-here-w-skalah-uk@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:PARK IT HERE w/ Skalah (UK)
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Skalah\, COBRA\, Cherches\, Keeo.fm\, Paul Mile\nVeranstalter
+ : Park It Here\n\nDie Wiener UK-Sound-Reihe Park It Here (UK Garage\, Ba
+ ssline\, Grime\, Drum & Bass) startet im PRST ins Jahr 2027. Special Gue
+ st ist Skalah aus Großbritannien\, dazu spielen die Park-It-Here-Stammg
+ äste Cobra\, Cherches und Keeo.fm sowie Paul Mile. Beginn 23:00\; Preis
+  und Flyer waren bei der Prüfung noch nicht veröffentlicht\, Details 
+ über Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-park-it-here-w
+ -skalah-uk
+URL:https://rave.wien/e/2027-01-08-park-it-here-w-skalah-uk
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-07-park-it-here-pres-lamsi-uk@rave.wien
 DTSTAMP:20261107T000000Z
 DTSTART;TZID=Europe/Vienna:20261107T230000

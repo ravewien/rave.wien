@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BACKROOM · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-16-backroom-invites-vitess-paris@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:BACKROOM invites Vitess (Paris)
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Vitess\, SUE (AT)\nVeranstalter: BACKROOM\n\nDie Reihe BACKRO
+ OM holt Vitess aus Paris ins PRST in der Praterstraße. Support kommt vo
+ n SUE aus Wien. Beginn 23:00\; Preis und Flyer waren bei der Prüfung no
+ ch nicht veröffentlicht\, Details über Resident Advisor.\n\nhttps://ra
+ ve.wien/e/2027-01-16-backroom-invites-vitess-paris
+URL:https://rave.wien/e/2027-01-16-backroom-invites-vitess-paris
+END:VEVENT
+END:VCALENDAR

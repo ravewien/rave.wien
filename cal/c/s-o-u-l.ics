@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-08-s-o-u-l-utopia-lviii-supersexynova@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:S.O.U.L. Utopia LVIII – SUPERsexyNOVA
+DESCRIPTION:Veranstalter: S.O.U.L.\n\n58. Ausgabe der sexpositiven Partyr
+ eihe S.O.U.L. Utopia des Wiener Vereins Soul Events\, diesmal unter dem 
+ Motto „SUPERsexyNOVA“. Wie bei den bisherigen Ausgaben wird der Vera
+ nstaltungsort erst mit dem Ticket bekanntgegeben\; Tickets gibt es im Vo
+ rverkauf über Tickethead. DJ-Lineup\, Beginn und Preise standen bei der
+  Prüfung noch nicht auf der Website (bei der November-Ausgabe: 23:59–
+ 07:59\, ab 21\, 42 € bzw. S.O.U.L.-Tarif 32 €).\n\nhttps://rave.wien
+ /e/2027-01-08-s-o-u-l-utopia-lviii-supersexynova
+URL:https://rave.wien/e/2027-01-08-s-o-u-l-utopia-lviii-supersexynova
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-13-s-o-u-l-utopia-lvi-wild-things@rave.wien
 DTSTAMP:20261113T000000Z
 DTSTART;TZID=Europe/Vienna:20261113T235900

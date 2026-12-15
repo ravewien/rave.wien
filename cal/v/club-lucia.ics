@@ -92,6 +92,19 @@ DESCRIPTION:Escapism\, ICY.DJ\, Incognito\, Invasive\, M4YB3\, Shaxoron\n
 URL:https://rave.wien/e/2027-01-02-fuelized-friends-first-strike-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-demolition-de-la-blithe@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T235900
+DTEND;TZID=Europe/Vienna:20270109T045900
+SUMMARY:Démolition de la Blithe
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:\nClubnacht „Démolition de la Blithe“ im Club Lucia in d
+ en Gürtelbögen\, ab Mitternacht. Lineup\, Eintritt und Flyer waren bei
+  der Prüfung noch nicht veröffentlicht\; Details über Resident Adviso
+ r.\n\nhttps://rave.wien/e/2027-01-08-demolition-de-la-blithe
+URL:https://rave.wien/e/2027-01-08-demolition-de-la-blithe
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-16-black-signal@rave.wien
 DTSTAMP:20270116T000000Z
 DTSTART;TZID=Europe/Vienna:20270116T230000

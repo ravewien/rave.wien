@@ -26,63 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-13-morgengymnastik-entrance@rave.wien
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Vienna:20261213T060000
-DTEND;TZID=Europe/Vienna:20261213T110000
-SUMMARY:Morgengymnastik × Entrance
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:foxloe\, Kon\, Eye F\nVeranstalter: Morgengymnastik\, Entranc
- e\nEintritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS 
- Music Club\, wird von 6 bis 11 Uhr von den DJs des Wiener Kollektivs Ent
- rance übernommen. Eine nähere Beschreibung ist noch nicht veröffentli
- cht. Eintritt 15 €. Alle SASS-Veranstaltungen werden von einem Awarene
- ss-Team begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\n
- https://rave.wien/e/2026-12-13-morgengymnastik-entrance
-URL:https://rave.wien/e/2026-12-13-morgengymnastik-entrance
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-dayrave-christmas-birthday-celebration@rave.wien
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Vienna:20261213T120000
-DTEND;TZID=Europe/Vienna:20261213T170000
-SUMMARY:Dayrave – Christmas & Birthday Celebration
-LOCATION:Vitality Base\, Leberstraße 118A\, 1110 Wien
-DESCRIPTION:Victoria Marx\, Ion Mikado\nVeranstalter: Vitality Base\nEint
- ritt: Freie Spende\n\nSonntäglicher Day-Rave der Vitality Base in Simme
- ring zum Jahresabschluss\, zugleich Geburtstagsfeier von Gastgeberin Vic
- . Das Format versteht sich als Sober Rave mitten am Tag: fünf Stunden W
- ohnzimmer-Atmosphäre mit elektronischer Musik\, damit man abends zufrie
- den ins Bett fällt und ohne Kater in die Woche startet. Victoria Marx u
- nd Ion Mikado legen auf einer 360°-DJ-Stage inmitten der Tanzenden auf\
- , dazu kommen Live-Instrumente und Vocals. Die angekündigte Musikreise 
- reicht von Breakbeat und Drum & Bass über Melodic Techno\, Tribal und f
- unky House bis Tech House\, Progressive Psy und Bouncy Techno. Außerdem
-  gibt es eine Energy-Shot- und Kakao-Bar sowie eine Chill-&-Cuddle-Area\
- ; Eintritt gegen freie Spende (Anmeldung über Eventbrite).\n\nhttps://r
- ave.wien/e/2026-12-13-dayrave-christmas-birthday-celebration
-URL:https://rave.wien/e/2026-12-13-dayrave-christmas-birthday-celebration
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-flut-x-callshop-radio-week-50@rave.wien
-DTSTAMP:20261213T000000Z
-DTSTART;TZID=Europe/Vienna:20261213T140000
-DTEND;TZID=Europe/Vienna:20261213T200000
-SUMMARY:FLUT x Callshop Radio – Week 50
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Adi Baba\, MONA\, DF Tram\, Harry Knaypp\, DJ Can't Commit\, 
- Atlana\nVeranstalter: Callshop Radio\, Spumante Records\, PURRR\nEintrit
- t frei\n\nSonntags-DJ-Session der Reihe FLUT (FLUCC Transmitter) auf dem
-  FLUCC Deck\, 14:00–20:00\, Eintritt frei. FLUT entsteht in Kooperatio
- n mit Callshop Radio und wird inzwischen von Spumante Records aus Wien k
- uratiert\, die diese Ausgabe auch hosten\; gestreamt wird über Stream 2
-  von Callshop Radio. Es spielen Adi Baba\, MONA\, DF Tram\, Harry Knaypp
-  und DJ Can't Commit\, dazu das Kollektiv PURRR mit Atlana. Während des
-  Streams ist die Deck-Bar geöffnet.\n\nhttps://rave.wien/e/2026-12-13-f
- lut-x-callshop-radio-week-50
-URL:https://rave.wien/e/2026-12-13-flut-x-callshop-radio-week-50
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-16-sama-recordings-pres-schweben@rave.wien
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Vienna:20261216T190000
@@ -105,6 +48,23 @@ DESCRIPTION:balans\, Grubi\nVeranstalter: sama recordings\nEintritt: 15
 URL:https://rave.wien/e/2026-12-16-sama-recordings-pres-schweben
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-16-bestand-pres-larm@rave.wien
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Vienna:20261216T190000
+DTEND;TZID=Europe/Vienna:20261217T000000
+SUMMARY:Bestand pres. Lärm
+LOCATION:Coco Bar\, Lerchenfelder Gürtel Stadtbahnbogen 34–35\, 1080 W
+ ien
+DESCRIPTION:Veranstalter: Bestand\n\nDas Wiener Kollektiv Bestand – Kun
+ st- und Kulturinitiative mit Fokus auf experimentelle Musik und Do-it-to
+ gether-Ansätze\, sonst u. a. mit den Reihen „infra“ und „syn_“ 
+ unterwegs – präsentiert am Mittwochabend „Lärm“ in der Coco Bar 
+ am Lerchenfelder Gürtel\, ab 19:00. Lineup\, Eintritt und Flyer waren b
+ ei der Prüfung noch nicht veröffentlicht\; die Details laufen über Re
+ sident Advisor.\n\nhttps://rave.wien/e/2026-12-16-bestand-pres-larm
+URL:https://rave.wien/e/2026-12-16-bestand-pres-larm
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-16-rave-am-mittwoch@rave.wien
 DTSTAMP:20261216T000000Z
 DTSTART;TZID=Europe/Vienna:20261216T230000
@@ -119,6 +79,22 @@ DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am
  ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
  12-16-rave-am-mittwoch
 URL:https://rave.wien/e/2026-12-16-rave-am-mittwoch
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-fluffig-punsch-party@rave.wien
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Vienna:20261217T180000
+DTEND;TZID=Europe/Vienna:20261217T230000
+SUMMARY:Fluffig Punsch Party
+LOCATION:Club U\, Karlsplatz\, 1010 Wien
+DESCRIPTION:Anna Ullrich\, DJ Parkverbot\, Dimitrios\, WO.IZZY\nVeranstal
+ ter: Fluffig\n\nVorweihnachtliche Punsch Party der Wiener Trance- und Te
+ chno-Crew Fluffig im Club U am Karlsplatz\, ab 18:00. An den Decks stehe
+ n Anna Ullrich\, die im PRST eine eigene Trance- und Techno-Reihe betrei
+ bt\, DJ Parkverbot\, Dimitrios und WO.IZZY. Eintritt und Flyer waren bei
+  der Prüfung noch nicht veröffentlicht\; Details über Resident Adviso
+ r.\n\nhttps://rave.wien/e/2026-12-17-fluffig-punsch-party
+URL:https://rave.wien/e/2026-12-17-fluffig-punsch-party
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-heavy-listening-5-season-closing@rave.wien
@@ -185,13 +161,14 @@ DTSTART;TZID=Europe/Vienna:20261218T190000
 DTEND;TZID=Europe/Vienna:20261219T060000
 SUMMARY:Disco Pisco w/ Leo (live)
 LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
-DESCRIPTION:Leo\, WO.IZZY\, Der Parkverbot\n\nClubnacht „Disco Pisco“
-  im Celeste von 19 bis 6 Uhr. Laut Programm der Location spielt Leo live
- \, danach legen WO.IZZY und Der Parkverbot auf – beide sind sonst vor 
- allem in der harten Wiener Techno-Szene zu hören (u. a. bei HERZFREQUEN
- Z und in der Grellen Forelle). Preis\, Tickets und Flyer sind noch nicht
-  veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-disco-pisco-w-leo-li
- ve
+DESCRIPTION:Leo\, WO.IZZY\, Der Parkverbot\, Aleta\, DJ Bissick\, Trancis
+ \n\nFreitag im Celeste in der Hamburgerstraße: Ab 19:00 spielt Leo ein 
+ Live-Set\, ab 22:00 übernimmt die Disco-Pisco-Nacht mit den DJs WO.IZZY
+ \, Der Parkverbot\, Aleta\, DJ Bissick und Trancis bis 06:00. WO.IZZY un
+ d Der Parkverbot sind sonst vor allem in der Wiener Rave- und Trance-Sze
+ ne unterwegs (u. a. Herzfrequenz und Fluffig). Eintritt und Flyer sind a
+ uf der Website des Celeste nicht angegeben.\n\nhttps://rave.wien/e/2026-
+ 12-18-disco-pisco-w-leo-live
 URL:https://rave.wien/e/2026-12-18-disco-pisco-w-leo-live
 END:VEVENT
 BEGIN:VEVENT
@@ -381,13 +358,14 @@ DTSTART;TZID=Europe/Vienna:20261218T230000
 DTEND;TZID=Europe/Vienna:20261219T040000
 SUMMARY:PRST invites The Trip
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:The Trip\nEintritt: ab 15 € (Early Bird 12 € vergriffen)\
- n\nDie PRST holt im Rahmen ihrer Reihe „PRST invites“ The Trip in de
- n Club in der Praterstraße\; The Trip war bereits im Februar 2026 Gast 
- einer gleichnamigen Nacht. Beginn ist um 23 Uhr. Im PRST-Ticketshop gibt
-  es Tickets inzwischen ab 15 €\, die Early-Bird-Tickets zu 12 € sind
-  vergriffen\; weitere Acts\, Ende und Beschreibung sind noch nicht verö
- ffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst-invites-the-trip
+DESCRIPTION:The Trip\, Bambi-S\, Lim Banda\nEintritt: ab 15 € (Early Bi
+ rd 12 € vergriffen)\n\nDie PRST holt im Rahmen ihrer Reihe „PRST inv
+ ites“ The Trip in den Club in der Praterstraße\; The Trip war bereits
+  im Februar 2026 Gast einer gleichnamigen Nacht. Beginn ist um 23 Uhr. I
+ m PRST-Ticketshop gibt es Tickets inzwischen ab 15 €\, die Early-Bird-
+ Tickets zu 12 € sind vergriffen\; weitere Acts\, Ende und Beschreibung
+  sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst
+ -invites-the-trip
 URL:https://rave.wien/e/2026-12-18-prst-invites-the-trip
 END:VEVENT
 BEGIN:VEVENT
@@ -782,12 +760,16 @@ DTSTART;TZID=Europe/Vienna:20261219T230000
 DTEND;TZID=Europe/Vienna:20261220T040000
 SUMMARY:Gesindel der Nacht
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Veranstalter: GDN\n\nDas Wiener Kollektiv Gesindel der Nacht 
- kehrt in die FLUCC Wanne zurück\, Beginn 23 Uhr. Die Crew veranstaltet 
- seit Jahren Clubnächte im FLUCC und im Das Werk (u. a. „Nachtschub“
-  und die DEAD END Showcases). Line-up\, Preis und Flyer sind auf der FLU
- CC-Seite noch nicht veröffentlicht\; mehr Infos auf gesindeldernacht.at
- .\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
+DESCRIPTION:dorothyyy\, COMRADE MARTIN\, DJ WIFI\, NONI DANOTA\, Pinkloti
+ on\nVeranstalter: GDN\, AUDIO303\nEintritt: 10 € bis 00:00\, danach 15
+  € / VVK ab 8 €\n\nLetztes Event 2026 von Gesindel der Nacht: Unter 
+ dem Titel „Nachtschub – Last Dance of the Year“ kehrt die Reihe Na
+ chtschub in die FLUCC Wanne zurück. Laut FLUCC gibt es Techno und Bounc
+ e von Residents und Freund*innen der Crew – AUDIO303\, COMRADE MARTIN\
+ , DJ WIFI\, NONI DANOTA und pinklotion –\, Special Guest ist dorothyyy
+  (SK)\, Resident bei NEUZGANG in Bratislava. Eintritt 10 € bis Mittern
+ acht\, danach 15 €\, Vorverkauf ab 8 € über die Website von Gesinde
+ l der Nacht.\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
 URL:https://rave.wien/e/2026-12-19-gesindel-der-nacht
 END:VEVENT
 BEGIN:VEVENT
@@ -1554,6 +1536,85 @@ DESCRIPTION:EmZee\nVeranstalter: High Voltage Fairies\n\nWiens einzige Me
 URL:https://rave.wien/e/2027-01-08-high-voltage-fairies-in-the-pit
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-herzfrequenz-resident-flinta-showcase@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:HERZFREQUENZ: Resident FLINTA* Showcase
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Crystal O\, Joey\nVeranstalter: Herzfrequenz\n\nDer Wiener Dr
+ ag-Rave HERZFREQUENZ\, bekannt für Hard Techno\, Hard Bounce und Drag-K
+ unst\, startet ins neue Jahr mit einem Showcase seiner FLINTA*-Residents
+  im Werk an der Spittelauer Lände\, ab 23:00. Angekündigt sind bisher 
+ Crystal O und Joey\, weitere Namen dürften folgen. Preise und Flyer war
+ en bei der Prüfung noch nicht veröffentlicht\; Tickets und Details üb
+ er Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
+ dent-flinta-showcase
+URL:https://rave.wien/e/2027-01-08-herzfrequenz-resident-flinta-showcase
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-park-it-here-w-skalah-uk@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:PARK IT HERE w/ Skalah (UK)
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Skalah\, COBRA\, Cherches\, Keeo.fm\, Paul Mile\nVeranstalter
+ : Park It Here\n\nDie Wiener UK-Sound-Reihe Park It Here (UK Garage\, Ba
+ ssline\, Grime\, Drum & Bass) startet im PRST ins Jahr 2027. Special Gue
+ st ist Skalah aus Großbritannien\, dazu spielen die Park-It-Here-Stammg
+ äste Cobra\, Cherches und Keeo.fm sowie Paul Mile. Beginn 23:00\; Preis
+  und Flyer waren bei der Prüfung noch nicht veröffentlicht\, Details 
+ über Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-park-it-here-w
+ -skalah-uk
+URL:https://rave.wien/e/2027-01-08-park-it-here-w-skalah-uk
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-demolition-de-la-blithe@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T235900
+DTEND;TZID=Europe/Vienna:20270109T045900
+SUMMARY:Démolition de la Blithe
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:\nClubnacht „Démolition de la Blithe“ im Club Lucia in d
+ en Gürtelbögen\, ab Mitternacht. Lineup\, Eintritt und Flyer waren bei
+  der Prüfung noch nicht veröffentlicht\; Details über Resident Adviso
+ r.\n\nhttps://rave.wien/e/2027-01-08-demolition-de-la-blithe
+URL:https://rave.wien/e/2027-01-08-demolition-de-la-blithe
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-s-o-u-l-utopia-lviii-supersexynova@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:S.O.U.L. Utopia LVIII – SUPERsexyNOVA
+DESCRIPTION:Veranstalter: S.O.U.L.\n\n58. Ausgabe der sexpositiven Partyr
+ eihe S.O.U.L. Utopia des Wiener Vereins Soul Events\, diesmal unter dem 
+ Motto „SUPERsexyNOVA“. Wie bei den bisherigen Ausgaben wird der Vera
+ nstaltungsort erst mit dem Ticket bekanntgegeben\; Tickets gibt es im Vo
+ rverkauf über Tickethead. DJ-Lineup\, Beginn und Preise standen bei der
+  Prüfung noch nicht auf der Website (bei der November-Ausgabe: 23:59–
+ 07:59\, ab 21\, 42 € bzw. S.O.U.L.-Tarif 32 €).\n\nhttps://rave.wien
+ /e/2027-01-08-s-o-u-l-utopia-lviii-supersexynova
+URL:https://rave.wien/e/2027-01-08-s-o-u-l-utopia-lviii-supersexynova
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T200000
+DTEND;TZID=Europe/Vienna:20270110T010000
+SUMMARY:LESBEN WRESTLEN ARM X OCCUPY THE GAZE
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:DJ Lucy Bakanal\, anxxxious_t\, Malounadou\n\nLesbisches Armd
+ rücken trifft Clubnacht: „Lesben wrestlen Arm“ gemeinsam mit Occupy
+  the Gaze im Funkhaus Wien in der Argentinierstraße\, ab 20:00. Für di
+ e Musik sorgen DJ Lucy Bakanal\, anxxxious_t und Malounadou. Mit über 4
+ 00 Zusagen auf Resident Advisor eines der gefragtesten Events im Jänner
+ \; Eintritt und Flyer waren bei der Prüfung noch nicht veröffentlicht.
+ \n\nhttps://rave.wien/e/2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze
+URL:https://rave.wien/e/2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-09-303-presents-let-it-roll-winter-warm-up-2027@rave.wien
 DTSTAMP:20270109T000000Z
 DTSTART;TZID=Europe/Vienna:20270109T220000
@@ -1579,6 +1640,21 @@ DESCRIPTION:Veranstalter: FromDuskTillDawn\n\nMonatliche Psytrance-Nacht
  von FromDuskTillDawn im Werk. Das Line-up ist noch nicht veröffentlicht
  .\n\nhttps://rave.wien/e/2027-01-09-psytrance-werk
 URL:https://rave.wien/e/2027-01-09-psytrance-werk
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-panzerschokolade@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T220000
+DTEND;TZID=Europe/Vienna:20270116T030000
+SUMMARY:Panzerschokolade
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: Panzerschokolade\n\nNeue Ausgabe der Wiener Par
+ tyreihe Panzerschokolade\, seit 2010 Treffpunkt für Breakcore\, Jungle\
+ , Gabber und experimentelle Clubmusik\, diesmal im FLUCC Deck ab 22:00. 
+ Lineup und Eintritt standen bei der Prüfung noch nicht auf der FLUCC-We
+ bsite\; bei der letzten Ausgabe im Dezember war der Eintritt eine freie 
+ Spende.\n\nhttps://rave.wien/e/2027-01-15-panzerschokolade
+URL:https://rave.wien/e/2027-01-15-panzerschokolade
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-klangkarussell@rave.wien
@@ -1714,6 +1790,20 @@ DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\n\nTechno-Nacht im Club Luc
  ia mit MIKE MYSTIK\, Techflex und Reika_Dj.\n\nhttps://rave.wien/e/2027-
  01-16-black-signal
 URL:https://rave.wien/e/2027-01-16-black-signal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-backroom-invites-vitess-paris@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:BACKROOM invites Vitess (Paris)
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Vitess\, SUE (AT)\nVeranstalter: BACKROOM\n\nDie Reihe BACKRO
+ OM holt Vitess aus Paris ins PRST in der Praterstraße. Support kommt vo
+ n SUE aus Wien. Beginn 23:00\; Preis und Flyer waren bei der Prüfung no
+ ch nicht veröffentlicht\, Details über Resident Advisor.\n\nhttps://ra
+ ve.wien/e/2027-01-16-backroom-invites-vitess-paris
+URL:https://rave.wien/e/2027-01-16-backroom-invites-vitess-paris
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-shadow-yard-4-0@rave.wien
@@ -2016,6 +2106,19 @@ DESCRIPTION:Mainfloor: Supergloss\, DJ Hyperdrive\, MARØ\, Max Wagner\,
  al O\, Joey\, DJ Wolle\, YØNDER). Ab 21.\n\nhttps://rave.wien/e/2027-01
  -29-mahlwerk-supergloss-dj-hyperdrive
 URL:https://rave.wien/e/2027-01-29-mahlwerk-supergloss-dj-hyperdrive
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-phase-01@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T235900
+DTEND;TZID=Europe/Vienna:20270130T045900
+SUMMARY:PHASE 01
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:N.D.\, Mücke\n\nErste Ausgabe der Clubnacht PHASE in der Loo
+ p Bar in den Gürtelbögen\, ab Mitternacht mit N.D. und Mücke. Eintrit
+ t und Flyer waren bei der Prüfung noch nicht veröffentlicht\; Details 
+ über Resident Advisor.\n\nhttps://rave.wien/e/2027-01-29-phase-01
+URL:https://rave.wien/e/2027-01-29-phase-01
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-paradise-winter-festival-2027-nacht-2@rave.wien
@@ -30360,5 +30463,62 @@ DESCRIPTION:Avespectrum\, Fede Fröstl\nVeranstalter: Kollektiv Birdhouse
  nd-Beats. Eintritt gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-12
  -innermotion
 URL:https://rave.wien/e/2026-12-12-innermotion
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-morgengymnastik-entrance@rave.wien
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Vienna:20261213T060000
+DTEND;TZID=Europe/Vienna:20261213T110000
+SUMMARY:Morgengymnastik × Entrance
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:foxloe\, Kon\, Eye F\nVeranstalter: Morgengymnastik\, Entranc
+ e\nEintritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS 
+ Music Club\, wird von 6 bis 11 Uhr von den DJs des Wiener Kollektivs Ent
+ rance übernommen. Eine nähere Beschreibung ist noch nicht veröffentli
+ cht. Eintritt 15 €. Alle SASS-Veranstaltungen werden von einem Awarene
+ ss-Team begleitet\; Einlass ab 18 mit Ausweis- und Taschenkontrolle.\n\n
+ https://rave.wien/e/2026-12-13-morgengymnastik-entrance
+URL:https://rave.wien/e/2026-12-13-morgengymnastik-entrance
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-dayrave-christmas-birthday-celebration@rave.wien
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Vienna:20261213T120000
+DTEND;TZID=Europe/Vienna:20261213T170000
+SUMMARY:Dayrave – Christmas & Birthday Celebration
+LOCATION:Vitality Base\, Leberstraße 118A\, 1110 Wien
+DESCRIPTION:Victoria Marx\, Ion Mikado\nVeranstalter: Vitality Base\nEint
+ ritt: Freie Spende\n\nSonntäglicher Day-Rave der Vitality Base in Simme
+ ring zum Jahresabschluss\, zugleich Geburtstagsfeier von Gastgeberin Vic
+ . Das Format versteht sich als Sober Rave mitten am Tag: fünf Stunden W
+ ohnzimmer-Atmosphäre mit elektronischer Musik\, damit man abends zufrie
+ den ins Bett fällt und ohne Kater in die Woche startet. Victoria Marx u
+ nd Ion Mikado legen auf einer 360°-DJ-Stage inmitten der Tanzenden auf\
+ , dazu kommen Live-Instrumente und Vocals. Die angekündigte Musikreise 
+ reicht von Breakbeat und Drum & Bass über Melodic Techno\, Tribal und f
+ unky House bis Tech House\, Progressive Psy und Bouncy Techno. Außerdem
+  gibt es eine Energy-Shot- und Kakao-Bar sowie eine Chill-&-Cuddle-Area\
+ ; Eintritt gegen freie Spende (Anmeldung über Eventbrite).\n\nhttps://r
+ ave.wien/e/2026-12-13-dayrave-christmas-birthday-celebration
+URL:https://rave.wien/e/2026-12-13-dayrave-christmas-birthday-celebration
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-flut-x-callshop-radio-week-50@rave.wien
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Vienna:20261213T140000
+DTEND;TZID=Europe/Vienna:20261213T200000
+SUMMARY:FLUT x Callshop Radio – Week 50
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Adi Baba\, MONA\, DF Tram\, Harry Knaypp\, DJ Can't Commit\, 
+ Atlana\nVeranstalter: Callshop Radio\, Spumante Records\, PURRR\nEintrit
+ t frei\n\nSonntags-DJ-Session der Reihe FLUT (FLUCC Transmitter) auf dem
+  FLUCC Deck\, 14:00–20:00\, Eintritt frei. FLUT entsteht in Kooperatio
+ n mit Callshop Radio und wird inzwischen von Spumante Records aus Wien k
+ uratiert\, die diese Ausgabe auch hosten\; gestreamt wird über Stream 2
+  von Callshop Radio. Es spielen Adi Baba\, MONA\, DF Tram\, Harry Knaypp
+  und DJ Can't Commit\, dazu das Kollektiv PURRR mit Atlana. Während des
+  Streams ist die Deck-Bar geöffnet.\n\nhttps://rave.wien/e/2026-12-13-f
+ lut-x-callshop-radio-week-50
+URL:https://rave.wien/e/2026-12-13-flut-x-callshop-radio-week-50
 END:VEVENT
 END:VCALENDAR
