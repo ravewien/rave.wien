@@ -7337,7 +7337,8 @@ const VI={
   "infoChk": "2026-11-03",
   "logo": "https://club-u.at/wp-content/uploads/2022/07/LOGO_big_n22-1024x579.jpg",
   "man": 1,
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-15"
  },
  "Coco Bar": {
   "de": "Bar in den Stadtbahnbögen am Lerchenfelder Gürtel mit gelegentlichen DJ- und Listening-Abenden.",
@@ -7348,8 +7349,10 @@ const VI={
   "src": [
    "https://ra.co/events/2573316"
   ],
-  "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "infoChk": "2026-12-15",
+  "noLogo": "2026-12-15",
+  "soundChk": "2026-12-15",
+  "accChk": "2026-12-15"
  },
  "Wiener Würstelstand": {
   "alias": [
@@ -7487,7 +7490,8 @@ const VI={
    "FLUC",
    "Fluc Wanne"
   ],
-  "ig": "https://www.instagram.com/fluccvienna/"
+  "ig": "https://www.instagram.com/fluccvienna/",
+  "soundChk": "2026-12-15"
  },
  "SASS Music Club": {
   "web": "https://sassvienna.com/",
@@ -7506,7 +7510,8 @@ const VI={
   "logoBg": "#ffffff",
   "man": 1,
   "ig": "https://www.instagram.com/sassmusicclub/",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-15"
  },
  "PRST": {
   "alias": [
@@ -7571,7 +7576,8 @@ const VI={
   "infoChk": "2026-11-02",
   "logo": "https://static.ra.co/images/clubs/kramladen.jpeg?dateUpdated=1716563846587",
   "man": 1,
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-15"
  },
  "Celeste": {
   "opened": "2014",
@@ -7586,11 +7592,12 @@ const VI={
   "io": [
    "Indoor"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-15",
   "web": "https://www.celeste.co.at/",
   "logo": "https://www.celeste.co.at/img/logosmall.png",
   "ig": "https://www.instagram.com/celeste_wien/",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-15"
  },
  "Weberknecht": {
   "web": "https://weberknecht.at/",
@@ -7633,10 +7640,11 @@ const VI={
   "io": [
    "Indoor"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-15",
   "logo": "https://fra1.digitaloceanspaces.com/ntry2prod/org_images/290816/small/tagada_logo.png?1701099871",
   "accChk": "2026-11-23",
-  "ig": "https://www.instagram.com/tagada.club/"
+  "ig": "https://www.instagram.com/tagada.club/",
+  "soundChk": "2026-12-15"
  },
  "Club Lucia": {
   "web": "https://www.clublucia.at/",
@@ -7654,9 +7662,10 @@ const VI={
   "de": "Live-Musik- und Club-Location in den Stadtbahnbögen 24/25 am Gürtel (1080, nahe U6 Thaliastraße), seit August 2025 – Konzerte unter der Woche, am Wochenende Clubnächte mit House, Techno und Drum & Bass.",
   "en": "Live music and club venue in railway arches 24/25 on the Gürtel (1080, near U6 Thaliastraße), open since August 2025 – concerts on weeknights, club nights with house, techno and drum & bass at weekends.",
   "opened": "2025",
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-15",
   "ig": "https://www.instagram.com/lucia.vienna/",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-15"
  },
  "O der Klub": {
   "web": "https://o-klub.at/",
@@ -7686,7 +7695,8 @@ const VI={
   ],
   "man": 1,
   "ig": "https://www.instagram.com/o_der_klub/",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-15"
  },
  "Libelle": {
   "web": "https://www.libelle.at/",
@@ -7932,7 +7942,8 @@ const VI={
    "Club Area"
   ],
   "accChk": "2026-11-23",
-  "ig": "https://www.instagram.com/funkhaus_official/"
+  "ig": "https://www.instagram.com/funkhaus_official/",
+  "soundChk": "2026-12-15"
  },
  "Rhiz": {
   "src": [
@@ -7979,14 +7990,15 @@ const VI={
    "https://ntry.at/schweben17",
    "https://www.esel.at/de/location/loc_02w3FIR8YozISSzzcBoSbR"
   ],
-  "noLogo": "2026-11-15",
+  "noLogo": "2026-12-15",
   "io": [
    "Indoor"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-15",
   "de": "Studio in der Preysinggasse in Rudolfsheim-Fünfhaus (1150). Spielort u. a. der Konzertreihe schweben von sama recordings und der Abschlussperformances der Eardrum-Residency von Ventil Records.",
   "en": "Studio on Preysinggasse in Rudolfsheim-Fünfhaus (1150). Venue for, among others, the concert series schweben by sama recordings and the closing performances of Ventil Records' Eardrum residency.",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-15"
  },
  "Prater Dome": {
   "src": [
@@ -8138,9 +8150,10 @@ const VI={
    "Indoor"
   ],
   "logo": "https://loop.co.at/wp-content/uploads/2022/02/copy-loop-logo_white.jpg",
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-15",
   "ig": "https://www.instagram.com/loopwien/",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-15"
  },
  "Jaz in the City": {
   "de": "Hotel Jaz in the City in der Windmühlgasse (Mariahilf) mit der Dachbar Mariatrink, in der die Rooftop Series mit DJ-Sets stattfindet.",
