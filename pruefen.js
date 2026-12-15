@@ -1958,5 +1958,42 @@ window.PRUEF=[
    "https://www.goabase.net/party/silent-night-expedition/118724"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-09-01-2027-lesben-wrestlen-arm-x-occupy-the-gaze-genres",
+  "ts": "2026-12-15",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "09.01.2027 LESBEN WRESTLEN ARM X OCCUPY THE GAZE – Genres",
+  "text": "Für das Event im Funkhaus (DJ Lucy Bakanal, anxxxious_t, Malounadou) nennt keine Quelle Genres, die DJs haben keine Profile mit Genres.",
+  "links": [
+   "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-08-01-2027-s-o-u-l-utopia-lviii-genres",
+  "ts": "2026-12-15",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "08.01.2027 S.O.U.L. Utopia LVIII – Genres",
+  "text": "Sexpositive Party, Lineup noch nicht veröffentlicht; frühere Ausgaben ohne belegte Genres.",
+  "links": [
+   "https://www.soul-events.at/"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-19-12-2026-loose-rhythms-im-enzo-location-unbekannt",
+  "ts": "2026-12-15",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "19.12.2026 LOOSE RHYTHMS im Enzo – Location unbekannt",
+  "text": "Techno Airlines/RA führen eine LOOSE-RHYTHMS-Ausgabe am 19.12. ab 22:00 im „Enzo“; Adresse des Enzo nicht auffindbar, daher nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/loose-rhythms-enzo-2026-12-19",
+   "https://ra.co/events/2606444"
+  ],
+  "karten": []
  }
 ];
