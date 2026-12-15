@@ -1995,5 +1995,62 @@ window.PRUEF=[
    "https://ra.co/events/2606444"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-paul-mile-links-sp",
+  "ts": "2026-12-15",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Paul Mile – Spotify-Profil?",
+  "text": "Spotify-Artist-Seite mit exakt dem Namen „Paul Mile“ gefunden, außerdem ein Track mit woofa kid und Clara Marie. Die Seite ließ sich nicht abrufen, daher nicht belegt, dass es der Wiener House-/UKG-DJ ist.",
+  "links": [
+   "https://open.spotify.com/artist/2nqCxcbdYKFqqKaKWIWZ2u",
+   "https://open.spotify.com/track/6NeqlLHE0Pb5JXNgHd8DwQ"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Paul Mile",
+   "title": "Paul Mile",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/2nqCxcbdYKFqqKaKWIWZ2u"
+   }
+  }
+ },
+ {
+  "id": "spotify-art-vitess-links-sp",
+  "ts": "2026-12-15",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Vitess (Paris) – Spotify-Profil?",
+  "text": "Ein Spotify-Embed „Vitess“ und Releases wie „V World“, „Celebrity“, „Emulator EP“ gefunden. Ob das der Pariser House-Produzent (Bandcamp vitess.bandcamp.com) ist, ließ sich ohne Seitenabruf nicht belegen.",
+  "links": [
+   "https://open.spotify.com/embed/artist/5DIVjY3STr8n4tEoN0dmui",
+   "https://open.spotify.com/album/2wb5OBiJl8ATYjbIJatg8i"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Vitess",
+   "title": "Vitess",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/5DIVjY3STr8n4tEoN0dmui"
+   }
+  }
+ },
+ {
+  "id": "spotify-skalah-spotify-artist-id-fehlt",
+  "ts": "2026-12-15",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Skalah – Spotify-Artist-ID fehlt",
+  "text": "Spotify-Releases von SKALAH passen klar zur Bio (Steady ft. Capo Lee, Thriller in Manila mit Riko Dan), die Artist-Adresse war aber in keinem Treffer zu sehen. Bitte die Artist-ID aus der Single-Seite übernehmen.",
+  "links": [
+   "https://open.spotify.com/album/6CRyXNYyH9Vn8lsZYirVGP",
+   "https://open.spotify.com/track/2ir9VrFfUFq1AdOqKSKLPS"
+  ],
+  "karten": []
  }
 ];

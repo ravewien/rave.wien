@@ -7221,6 +7221,18 @@ const CI={
    "nophoto": 1
   },
   "logo": "https://rave.wien/logos/ig/donaurave.wien.jpg"
+ },
+ "BACKROOM": {
+  "de": "BACKROOM ist eine Clubreihe im PRST in der Praterstraße, die internationale House-Gäste nach Wien einlädt – im Jänner 2027 etwa Vitess aus Paris.",
+  "en": "BACKROOM is a club series at PRST on Praterstraße that brings international house guests to Vienna – in January 2027, for example, Vitess from Paris.",
+  "type": [
+   "Reihe"
+  ],
+  "noLogo": "2026-12-15",
+  "infoChk": "2026-12-15",
+  "src": [
+   "https://www.technoairlines.com/event/backroom-invites-vitess-paris-vienna-prst-2027-01-16"
+  ]
  }
 };
 const VI={
@@ -9935,7 +9947,8 @@ const AR={
    "Gleis19"
   ],
   "img": "https://static.ra.co/images/profiles/square/paulmile.jpg?dateUpdated=1743382326000",
-  "linksOk": "2026-10-29"
+  "linksOk": "2026-10-29",
+  "spChk": "2026-12-15"
  },
  "Telicho": {
   "links": {
@@ -10558,7 +10571,8 @@ const AR={
    "en": "Bambi-S is a Berlin-based DJ and producer. The sound blends groove-driven house, Detroit influences, old-school techno and contemporary cuts. Releases on Miura Records and La Zic."
   },
   "infoChk": "2026-10-31",
-  "lt": "http://linktr.ee/bambi_berlin"
+  "lt": "http://linktr.ee/bambi_berlin",
+  "spChk": "2026-12-15"
  },
  "Anatol": {
   "links": {
@@ -25766,7 +25780,8 @@ const AR={
   "src": [
    "https://ra.co/dj/cobra-at"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-15"
  },
  "Patrick Pulsinger": {
   "img": "https://static.ra.co/images/profiles/patrickpulsinger.jpg?dateUpdated=1256896032000",
@@ -30426,7 +30441,8 @@ const AR={
    "ra": "https://ra.co/dj/skala-uk",
    "bc": "https://skalaa.bandcamp.com",
    "ig": "https://www.instagram.com/skala_uk"
-  }
+  },
+  "spChk": "2026-12-15"
  },
  "Jolie P": {
   "img": "https://static.ra.co/images/profiles/square/joliep.jpg?dateUpdated=1791542127000",
@@ -34335,7 +34351,8 @@ const AR={
  "Cherches": {
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "spChk": "2026-12-15"
  },
  "LEAH": {
   "infoChk": "2026-11-03",
@@ -50166,7 +50183,8 @@ const AR={
   "links": {
    "ra": "https://ra.co/dj/keeo.fm",
    "sc": "https://www.soundcloud.com/keeo-fm",
-   "ig": "https://www.instagram.com/keeo.fm"
+   "ig": "https://www.instagram.com/keeo.fm",
+   "sp": "https://open.spotify.com/artist/1lfMApKQnay6OZV1bStll6"
   },
   "bio": {
    "de": "Keeo.fm ist ein DJ aus Wien, seit 2026 auf RA gelistet. Er spielte 2026 u. a. bei der Park It Here Summer Edition, bei Palais Session und beim Paradies Garten Festival.",
@@ -50175,7 +50193,9 @@ const AR={
   "infoChk": "2026-11-05",
   "src": [
    "https://ra.co/dj/keeo.fm"
-  ]
+  ],
+  "spChk": "2026-12-15",
+  "setsChecked": "2026-12-15"
  },
  "Liquidsound": {
   "from": {
@@ -61279,7 +61299,111 @@ const AR={
   "genres": [
    "House"
   ],
-  "from": "Paris"
+  "from": {
+   "de": "Paris, Frankreich",
+   "en": "Paris, France"
+  },
+  "alias": [
+   "Grand V"
+  ],
+  "bio": {
+   "de": "Vitess ist ein Pariser Produzent und gelernter Schlagzeuger, der zur neuen Welle französischer House-Artists gezählt wird. Er veröffentlichte u. a. auf Up the Stuss, Locus, Dansu Discs, Houseum Records und Hoarder und ist vor allem für seine Live-Sets bekannt – warmer Groove und perkussiver House. Unter dem Alias Grand V erscheinen zusätzlich rave-lastigere Edits.",
+   "en": "Vitess is a Paris-based producer and trained drummer, counted among the new wave of French house artists. He has released on Up the Stuss, Locus, Dansu Discs, Houseum Records and Hoarder and is known above all for his live sets – warm groove and percussive house. Under the alias Grand V he also releases more rave-leaning edits."
+  },
+  "labels": [
+   "Up the Stuss",
+   "Locus",
+   "Dansu Discs",
+   "Houseum Records",
+   "Hoarder"
+  ],
+  "img": "https://f4.bcbits.com/img/0042980450_23.jpg",
+  "links": {
+   "ra": "https://ra.co/dj/vitess",
+   "sc": "https://soundcloud.com/vitess1",
+   "bc": "https://vitess.bandcamp.com"
+  },
+  "sets": [
+   {
+    "t": "Vitess @ Chevry Show, Sacré Paris (27.04.2021)",
+    "u": "https://m.soundcloud.com/chevryagency/dj-set-vitess-chevry-show-05-270421"
+   },
+   {
+    "t": "Trommel.184 - Vitess (live)",
+    "u": "https://soundcloud.com/trommelmusic/trommel184-vitess-live"
+   },
+   {
+    "t": "Les Îlots #26 - Vitess live (26.05.2019)",
+    "u": "https://soundcloud.com/lesilots/les-ilots-26-vitess-live-26-05-2019"
+   }
+  ],
+  "setsChecked": "2026-12-15",
+  "spChk": "2026-12-15",
+  "infoChk": "2026-12-15",
+  "src": [
+   "https://vitess.bandcamp.com/music",
+   "https://ra.co/dj/vitess"
+  ]
+ },
+ "Mücke": {
+  "links": {
+   "ra": "https://ra.co/dj/mucke",
+   "sc": "https://soundcloud.com/mucke68",
+   "ig": "https://www.instagram.com/mucke68/"
+  },
+  "noImg": "2026-12-15",
+  "infoChk": "2026-12-15",
+  "setsChecked": "2026-12-15",
+  "spChk": "2026-12-15",
+  "src": [
+   "https://ra.co/dj/mucke",
+   "https://soundcloud.com/mucke68/sets/phase-vault"
+  ]
+ },
+ "dorothyyy": {
+  "genres": [
+   "Techno",
+   "Bounce"
+  ],
+  "noImg": "2026-12-15",
+  "noLinks": "2026-12-15",
+  "infoChk": "2026-12-15",
+  "spChk": "2026-12-15",
+  "src": [
+   "https://ra.co/events/2577426"
+  ]
+ },
+ "NONI DANOTA": {
+  "genres": [
+   "Techno",
+   "Bounce"
+  ],
+  "noImg": "2026-12-15",
+  "noLinks": "2026-12-15",
+  "infoChk": "2026-12-15",
+  "spChk": "2026-12-15"
+ },
+ "Trancis": {
+  "noImg": "2026-12-15",
+  "noLinks": "2026-12-15",
+  "infoChk": "2026-12-15",
+  "spChk": "2026-12-15"
+ },
+ "SUE (AT)": {
+  "from": {
+   "de": "Österreich",
+   "en": "Austria"
+  },
+  "noImg": "2026-12-15",
+  "noLinks": "2026-12-15",
+  "infoChk": "2026-12-15",
+  "spChk": "2026-12-15"
+ },
+ "N.D.": {
+  "noImg": "2026-12-15",
+  "noLinks": "2026-12-15",
+  "infoChk": "2026-12-15",
+  "spChk": "2026-12-15"
  }
 };
 
