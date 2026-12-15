@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-icpwdh6h8lwz3MHLzhUZcrcPzuijVRYhRPPaY+hzDW0=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-erd8uRgzQ5eKQuKUuu33yVneog+wXY9fcuQ8PDqNtfY=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Alle Techno-, House- und Rave-Events in Wien auf einen Blick: Lineups, Timetables, Preise, Locations, Kollektive und Artists – täglich aktualisiert.">
 <meta property="og:site_name" content="rave.wien">
@@ -2214,8 +2214,8 @@ function renderVen(vd,n){
   const topA=Object.entries(ca).filter(([a])=>!res.includes(a)).sort((a,b)=>b[1]-a[1]).slice(0,18).map(x=>x[0]);
   const g={};up.forEach(e=>e.genres.forEach(x=>g[x]=(g[x]||0)+1));const tg=Object.entries(g).sort((a,b)=>b[1]-a[1]).slice(0,5).map(x=>x[0]);
   const snd=vr.sound;const fls=vi.floors||(snd&&snd.floors?Object.keys(snd.floors):[]);
-  const fsnd=f=>{if(!snd||!snd.floors)return null;const k=Object.keys(snd.floors).find(k=>fold(f).includes(k));return k?snd.floors[k]:null};
-  const floorsH=fls.length?fls.map((f,i)=>{const s=fsnd(f);return `<div class="pad"><span class="key" style="background:var(--cue${CUE[i%8]})">${CUE[i%8]}</span><div><div class="fl">${esc(f)}</div>${s?`<div style="font-size:13px">${esc(s[st.lang]||s.de)}</div>`:""}</div></div>`}).join("")+(snd&&!snd.floors?`<div class="sndline"><span class="sndk">SOUND</span>${esc(snd[st.lang]||snd.de)}</div>`:""):snd?`<div class="sndline"><span class="sndk">SOUND</span>${esc(snd[st.lang]||snd.de)}</div>`:"";
+  const fsnd=f=>{if(!snd||!snd.floors)return null;const k=Object.keys(snd.floors).find(k=>fold(f).replace(/\s+/g,"").includes(fold(k).replace(/\s+/g,"")));return k?snd.floors[k]:null};
+  const floorsH=fls.length?fls.map((f,i)=>{const s=fsnd(f);return `<div class="pad"><span class="key" style="background:var(--cue${CUE[i%8]})">${CUE[i%8]}</span><div><div class="fl">${esc(f)}</div>${s?`<div style="font-size:13px">${esc(s[st.lang]||s.de)}</div>`:""}</div></div>`}).join("")+(snd&&(!snd.floors||!fls.some(f=>fsnd(f)))?`<div class="sndline"><span class="sndk">SOUND</span>${esc(snd.floors&&!snd.de?Object.values(snd.floors).map(x=>x[st.lang]||x.de).join(" · "):(snd[st.lang]||snd.de))}</div>`:""):snd?`<div class="sndline"><span class="sndk">SOUND</span>${esc(snd[st.lang]||snd.de)}</div>`:"";
   const q=encodeURIComponent(n+" Wien");
   const route="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(n+(addr?", "+addr:"")+", Wien");
   const links=[];if(vi.web)links.push(["web",vi.web]);if(vi.ig)links.push(["ig",vi.ig]);
@@ -2370,7 +2370,7 @@ function renderEv(dk,id){
   if(!e){dk.innerHTML=`<div class="dhead"><button class="close" data-close aria-label="${l.close}">×</button><div class="deck-empty"><div>${l.gone}</div></div></div>`;return}
   const hasTimes=e.floors.some(f=>f.a.some(a=>a.includes("|")));
   const sfl=e.sound&&e.sound.floors?e.sound.floors:null;
-  const fsound=f=>{if(!sfl)return null;const k=Object.keys(sfl).find(k=>fold(f.f||"").includes(k));return k?sfl[k]:null};
+  const fsound=f=>{if(!sfl)return null;const k=Object.keys(sfl).find(k=>fold(f.f||"").replace(/\s+/g,"").includes(fold(k).replace(/\s+/g,"")));return k?sfl[k]:null};
   const anyFloorSound=sfl&&e.floors.some(f=>fsound(f));
   const pads=e.floors.length?e.floors.map((f,i)=>{
     const inner=f.a.some(a=>a.includes("|"))
