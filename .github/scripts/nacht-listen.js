@@ -6,7 +6,7 @@
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const R = path.resolve(__dirname, "..", ".."), L = path.join(R, ".github/agent/listen");
 const arg = (k, d) => { const i = process.argv.indexOf("--" + k); return i > 0 ? +process.argv[i + 1] : d; };
-const c = {}; vm.runInNewContext(fs.readFileSync(path.join(R, "events.js"), "utf8").replace(/^(const|let) /gm, "var ") + ";this.AR=AR;this.CI=CI;this.VI=VI", c);
+const c = {}; vm.runInNewContext(fs.readFileSync(path.join(R, "events.js"), "utf8").replace(/^(const|let) /gm, "var ") + ";this.AR=AR;this.CI=CI;this.VI=VI;this.VR=VR", c);
 const heute = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Vienna" });
 const tage = d => d ? Math.round((Date.parse(heute) - Date.parse(String(d).slice(0, 10))) / 864e5) : 9999;
 const sperre = arg("tage-seit-suche", 14);
@@ -54,7 +54,7 @@ schreibe("c", "# Sonderlauf Veranstalter – Liste {id} ({n}). Format: Name<TAB>
 const ven = new Map(); for (const e of up) { const v = e.venue; if (!v || /^(TBA|Secret Location)$/i.test(v)) continue; if (!ven.has(v)) ven.set(v, []); ven.get(v).push(e); }
 const O = [];
 for (const [n, evs] of [...ven].sort((a, b) => b[1].length - a[1].length)) { const i = c.VI[n] || {}; const f = [];
-  if (!(i.de || i.txt)) f.push("text"); if (!i.web) f.push("web"); if (!i.logo && !i.img && tage(i.noLogo) >= sperre) f.push("logo"); if (!i.opened) f.push("opened"); if (!i.io) f.push("io");
+  if (!(i.de || i.txt)) f.push("text"); if (!i.web) f.push("web"); if (!i.logo && !i.img && tage(i.noLogo) >= sperre) f.push("logo"); if (!i.opened) f.push("opened"); if (!i.io) f.push("io"); if (!((c.VR || {})[n] || {}).sound && tage(i.soundChk) >= sperre) f.push("sound");
   if (f.length && tage(i.infoChk) >= sperre) O.push(`${n}\t${f.join(",")}\t${i.infoChk || ""}\t${[(c.V || {})[n] && "Adresse: " + c.V[n], i.web && "web: " + i.web].filter(Boolean).join(" · ")}\t${evs.slice(0, 2).map(e => e.d + " " + e.title).join(" | ")}`); }
 schreibe("o", "# Sonderlauf Locations – Liste {id} ({n}). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Events bei uns", O, arg("o", 12));
 console.log(`Artists offen ${B.length}, Sets/Spotify offen ${S.length}, Veranstalter offen ${C.length}, Locations offen ${O.length}`);

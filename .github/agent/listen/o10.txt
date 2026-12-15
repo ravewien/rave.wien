@@ -1,0 +1,2 @@
+# Sonderlauf Locations – Liste o10 (1). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Events bei uns
+Ottakringer Brauerei	sound	2026-11-02	Adresse: Ottakringer Platz 1, 1160 · web: https://www.ottakringerbrauerei.at	2027-10-31 Halloween Rave | Ottakringer Brauerei

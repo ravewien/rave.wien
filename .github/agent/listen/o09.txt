@@ -1,0 +1,13 @@
+# Sonderlauf Locations – Liste o09 (12). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Events bei uns
+The Chamber	web,logo,opened,sound	2026-11-15	Adresse: Hernalser Gürtel 18, 1080	2026-12-18 NachtAktiv presents PsyJungle | 2026-12-24 YULEMORPH – Awakening the Long Night
+Weberknecht	opened,sound	2026-11-15	Adresse: Lerchenfelder Gürtel 47, 1160 · web: https://weberknecht.at/	2026-12-24 Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psytrance Night | 2026-12-25 Bassproduction – Christmas Psytrance & Hi-Tech Experience: Hi-Tech Night
+WUK	sound	2026-11-15	Adresse: Währinger Straße 59, 1090 · web: https://www.wuk.at	2026-12-31 Zirkus Neujahr | 2027-03-05 Max Cooper
+BC Vienna Arena	logo,sound	2026-11-15	Adresse: Gutheil-Schoder-Gasse 9, 1100 · web: https://www.hallmann-dome.at/	2027-01-29 Paradise Winter Festival 2027 – Nacht 1 | 2027-01-30 Paradise Winter Festival 2027 – Nacht 2
+Altia Skybar – DC Tower	logo,opened,sound	2026-11-02	Adresse: Donau-City-Straße 7, 1220 · web: https://www.melia.com/de/hotels/osterreich/wien/melia-vienna/restaurants/altia-skybar	2027-01-30 AWSM. Skyscraper Edition | 2027-02-27 AWSM. Skyscraper Edition – Februar
+Rhiz	opened,sound	2026-11-15	Adresse: Lerchenfelder Gürtel, U-Bahnbogen 37-38, 1080 · web: https://rhiz.wien/	2026-12-19 Sometimes We Need Help
+Oktogon am Himmel	logo,opened,io,sound	2026-11-19	Adresse: Himmelstraße 125, 1190 · web: https://www.himmel.at/restaurant-oktogon/	2026-12-31 AWSM. NYE Skyline Edition
+Schloss Cobenzl	opened,sound	2026-11-20	Adresse: Am Cobenzl 94, 1190 · web: https://weitsichtcobenzl.at	2026-12-31 The Grand NYE
+Semmelweisklinik	opened,sound	2026-11-15	Adresse: Hockegasse 37, 1180 · web: https://www.semmelweisklinik.at	2027-01-22 Semmelweisklinik Open Decks
+Libelle	opened,sound	2026-11-15	Adresse: Tellgasse 25/1, 1150 · web: https://www.libelle.at/	2027-01-22 Ungeniert Vol. 6
+Gleis 19	web,logo,opened,sound	2026-11-15	Adresse: Gunoldstraße 12, 1190	2027-05-15 MAHLWERK @ Gleis19
+Metastadt	logo,opened,sound	2026-11-15	Adresse: Dr.-Otto-Neurath-Gasse 3, 1220 · web: https://www.metastadt.at/	2027-07-09 The Chemical Brothers Open Air

@@ -1,0 +1,13 @@
+# Sonderlauf Locations – Liste o08 (12). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Events bei uns
+FLUCC	sound	2026-10-31	Adresse: Praterstern 5, 1020 · web: https://flucc.at/	2026-12-18 HYPERTRASH – loud, queer & annoying | 2026-12-19 techNOage, from three o'clock clubbing #33
+SASS Music Club	opened	2026-11-02	Adresse: Karlsplatz 1, 1010 · web: https://sassvienna.com/	2026-12-17 Donnerstag Nacht – Apua & Friends | 2026-12-18 Joyce Muniz im Wohnzimmer
+O der Klub	sound	2026-10-31	Adresse: Opernring/Operngasse, 1010 · web: https://o-klub.at/	2026-12-18 December-Transmission | 2026-12-31 New Year's Eve
+Club Lucia	sound	2026-11-15	Adresse: U-Bahnbogen 24–25, 1080 · web: https://www.clublucia.at/	2026-12-18 VVAX – Vinyl Only Techno – 1 Year Anniversary | 2026-12-19 Drumworks presents Geostatic
+Funkhaus	opened,sound	2026-11-02	Adresse: Argentinierstraße 30a, 1040 · web: https://www.funkhaus.wien	2026-12-18 LOVEDANCIN' Vienna | 2026-12-19 traveling without moving
+Kramladen	web,sound	2026-11-02	Adresse: U-Bahnbogen 39–40, Lerchenfelder Gürtel, 1080	2026-12-18 Acidic Juice x NOTYOURORDINARY – Live | 2026-12-18 technolog SPECIAL with Techflex
+Loop	opened,sound	2026-11-15	Adresse: Lerchenfelder Gürtel, Stadtbahnbogen 27, 1080 · web: https://loop.co.at	2026-12-31 PsyJungle New Year's Eve | 2027-01-02 Tiefklang Sound System – Rebrand Reveal
+Celeste	sound	2026-11-15	Adresse: Hamburgerstraße 18, 1050 · web: https://www.celeste.co.at/	2026-12-18 Disco Pisco w/ Leo (live) | 2026-12-19 sama recordings pres. schweben
+Tagada	opened,sound	2026-11-15	Adresse: Brunnengasse 76, 1160 · web: https://www.instagram.com/tagada.club	2026-12-17 Progressive | 2026-12-18 Housetiere with POSI FLO
+Westbahn Studios	web,logo,opened,sound	2026-11-15	Adresse: Adresse noch TBA	2026-12-16 sama recordings pres. schweben | 2026-12-21 Ventil Records pres. Eardrum Residency w/ Mariam Rezaei
+Coco Bar	web,logo,opened,sound	2026-11-15	Adresse: Lerchenfelder Gürtel Stadtbahnbogen 34–35, 1080	2026-12-16 Bestand pres. Lärm | 2026-12-17 HEAVY LISTENING #5 – Season Closing
+Club U	opened,sound	2026-11-03	Adresse: Karlsplatz, 1010 · web: https://club-u.at	2026-12-17 Fluffig Punsch Party | 2026-12-19 Du Tanzt Mich Mal – Winter Open Air: Punsch Rave
