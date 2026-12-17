@@ -8009,7 +8009,8 @@ const VI={
   "de": "Studio in der Preysinggasse in Rudolfsheim-Fünfhaus (1150). Spielort u. a. der Konzertreihe schweben von sama recordings und der Abschlussperformances der Eardrum-Residency von Ventil Records.",
   "en": "Studio on Preysinggasse in Rudolfsheim-Fünfhaus (1150). Venue for, among others, the concert series schweben by sama recordings and the closing performances of Ventil Records' Eardrum residency.",
   "accChk": "2026-11-23",
-  "soundChk": "2026-12-15"
+  "soundChk": "2026-12-15",
+  "web": "https://westbahnstudios.at/"
  },
  "Prater Dome": {
   "src": [
