@@ -42,6 +42,20 @@ DESCRIPTION:Anna Ullrich\, DJ Parkverbot\, Dimitrios\, WO.IZZY\nVeranstal
 URL:https://rave.wien/e/2026-12-17-fluffig-punsch-party
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T030000
+SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Anna Ullrich\nEintritt: 10 €\n\nAm Stefanitag lädt Anna Ul
+ lrich zu ihrer „Achterbahn Allstars“-Nacht in den Club Praterstraße
+ . Weitere Acts sind noch nicht genannt. Beginn 22 Uhr\, Tickets ab 10 
+ € über ticket.io.\n\nhttps://rave.wien/e/2026-12-26-anna-ullrich-pres
+ -achterbahn-allstars
+URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-02-02-fluffig-monster-anna-ullrich-sungdi@rave.wien
 DTSTAMP:20240202T000000Z
 DTSTART;VALUE=DATE:20240202

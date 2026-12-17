@@ -61,6 +61,20 @@ URL:https://rave.wien/e/2026-12-19-red-groove-social-club-presents-christ
  mas-homecom
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T030000
+SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Anna Ullrich\nEintritt: 10 €\n\nAm Stefanitag lädt Anna Ul
+ lrich zu ihrer „Achterbahn Allstars“-Nacht in den Club Praterstraße
+ . Weitere Acts sind noch nicht genannt. Beginn 22 Uhr\, Tickets ab 10 
+ € über ticket.io.\n\nhttps://rave.wien/e/2026-12-26-anna-ullrich-pres
+ -achterbahn-allstars
+URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900

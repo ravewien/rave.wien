@@ -95,15 +95,29 @@ DTEND;TZID=Europe/Vienna:20270109T040000
 SUMMARY:George Radsport | Grelle Forelle Club Night
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Mainfloor: George Radsport\, Alexis Hera\, Suitside\nVeransta
- lter: PUSH\n\nClub Night in der Grellen Forelle: Auf dem Mainfloor spiel
- t George Radsport (früher GEORGE aka DR.RADSPORT)\, der deutsche Produz
- ent hinter Bounce-Techno-Hits wie „Sternzeichen Wasserwaage“ und „
- Krater“\, dazu die Wiener DJs Alexis Hera und Suitside. Die Kitchen ge
- staltet die FLINTA*-Initiative PUSH. Einlass ab 23 Uhr\, Tickets im Vorv
- erkauf über Eventim Light und an der Abendkassa.\n\nhttps://rave.wien/e
- /2027-01-08-george-radsport-grelle-forelle-club-night
+ lter: PUSH\nEintritt: 13 €\n\nClub Night in der Grellen Forelle: Auf d
+ em Mainfloor spielt George Radsport (früher GEORGE aka DR.RADSPORT)\, d
+ er deutsche Produzent hinter Bounce-Techno-Hits wie „Sternzeichen Wass
+ erwaage“ und „Krater“\, dazu die Wiener DJs Alexis Hera und Suitsi
+ de. Die Kitchen gestaltet die FLINTA*-Initiative PUSH. Einlass ab 23 Uhr
+ \, Tickets im Vorverkauf über Eventim Light und an der Abendkassa.\n\nh
+ ttps://rave.wien/e/2027-01-08-george-radsport-grelle-forelle-club-night
 URL:https://rave.wien/e/2027-01-08-george-radsport-grelle-forelle-club-ni
  ght
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-klang909-w-morgan-seatree@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T040000
+SUMMARY:KLANG909 w/ Morgan Seatree
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Morgan Seatree\nEintritt: 22\,20 € (VVK inkl. Gebühr)\n\nD
+ ie Reihe KLANG909 holt Morgan Seatree in die Grelle Forelle. Weitere Act
+ s und die Floor-Aufteilung sind noch nicht bekannt. Beginn 23 Uhr\, Vorv
+ erkauf über oeticket.\n\nhttps://rave.wien/e/2027-01-09-klang909-w-morg
+ an-seatree
+URL:https://rave.wien/e/2027-01-09-klang909-w-morgan-seatree
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-fish-market-w-oscar-mulero@rave.wien

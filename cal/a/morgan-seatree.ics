@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Morgan Seatree · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-09-klang909-w-morgan-seatree@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T040000
+SUMMARY:KLANG909 w/ Morgan Seatree
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Morgan Seatree\nEintritt: 22\,20 € (VVK inkl. Gebühr)\n\nD
+ ie Reihe KLANG909 holt Morgan Seatree in die Grelle Forelle. Weitere Act
+ s und die Floor-Aufteilung sind noch nicht bekannt. Beginn 23 Uhr\, Vorv
+ erkauf über oeticket.\n\nhttps://rave.wien/e/2027-01-09-klang909-w-morg
+ an-seatree
+URL:https://rave.wien/e/2027-01-09-klang909-w-morgan-seatree
+END:VEVENT
+END:VCALENDAR

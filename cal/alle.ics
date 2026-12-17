@@ -1034,6 +1034,20 @@ DESCRIPTION:DJ Soup\, Laebn\, dj ayran\, Meander\, Peter Spielmann\, Turs
 URL:https://rave.wien/e/2026-12-26-patches
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T030000
+SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Anna Ullrich\nEintritt: 10 €\n\nAm Stefanitag lädt Anna Ul
+ lrich zu ihrer „Achterbahn Allstars“-Nacht in den Club Praterstraße
+ . Weitere Acts sind noch nicht genannt. Beginn 22 Uhr\, Tickets ab 10 
+ € über ticket.io.\n\nhttps://rave.wien/e/2026-12-26-anna-ullrich-pres
+ -achterbahn-allstars
+URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-synergy@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T230000
@@ -1467,16 +1481,16 @@ DTEND;TZID=Europe/Vienna:20270103T040000
 SUMMARY:TECHNO OBSCENE #37 – NINE O NINE x LSH
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Albin Brezlan\, Dana Melissa\, Huebl\nVeranstalter: Nine O Ni
- ne\, LSH\, Techno Obscene\n\nDie 37. Ausgabe von TECHNO OBSCENE\, der Te
- chno-Reihe von Nine O Nine und LSH (Les Suspects Habituels) im Das Werk\
- , eröffnet das Jahr 2027\, Beginn 23 Uhr. Die Reihe versteht sich als S
- afe Space für Menschen aller Hautfarben und bespielt meist zwei Floors 
- mit Rave-Techno und groovigeren Spielarten. Angekündigt sind Albin Brez
- lan\, Wiener DJ\, Produzent und Remixer mit Releases auf zahlreichen Tec
- hno-Labels\, Dana Melissa und Huebl\, einer der Wiener Techno-DJs rund u
- m die Grelle Forelle und das LSH-Umfeld. Das vollständige Line-up und P
- reise folgen laut RA.\n\nhttps://rave.wien/e/2027-01-02-techno-obscene-3
- 7-nine-o-nine-x-lsh
+ ne\, LSH\, Techno Obscene\nEintritt: 9\,09 €\n\nDie 37. Ausgabe von TE
+ CHNO OBSCENE\, der Techno-Reihe von Nine O Nine und LSH (Les Suspects Ha
+ bituels) im Das Werk\, eröffnet das Jahr 2027\, Beginn 23 Uhr. Die Reih
+ e versteht sich als Safe Space für Menschen aller Hautfarben und bespie
+ lt meist zwei Floors mit Rave-Techno und groovigeren Spielarten. Angekü
+ ndigt sind Albin Brezlan\, Wiener DJ\, Produzent und Remixer mit Release
+ s auf zahlreichen Techno-Labels\, Dana Melissa und Huebl\, einer der Wie
+ ner Techno-DJs rund um die Grelle Forelle und das LSH-Umfeld. Das vollst
+ ändige Line-up und Preise folgen laut RA.\n\nhttps://rave.wien/e/2027-0
+ 1-02-techno-obscene-37-nine-o-nine-x-lsh
 URL:https://rave.wien/e/2027-01-02-techno-obscene-37-nine-o-nine-x-lsh
 END:VEVENT
 BEGIN:VEVENT
@@ -1578,13 +1592,13 @@ DTEND;TZID=Europe/Vienna:20270109T040000
 SUMMARY:George Radsport | Grelle Forelle Club Night
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Mainfloor: George Radsport\, Alexis Hera\, Suitside\nVeransta
- lter: PUSH\n\nClub Night in der Grellen Forelle: Auf dem Mainfloor spiel
- t George Radsport (früher GEORGE aka DR.RADSPORT)\, der deutsche Produz
- ent hinter Bounce-Techno-Hits wie „Sternzeichen Wasserwaage“ und „
- Krater“\, dazu die Wiener DJs Alexis Hera und Suitside. Die Kitchen ge
- staltet die FLINTA*-Initiative PUSH. Einlass ab 23 Uhr\, Tickets im Vorv
- erkauf über Eventim Light und an der Abendkassa.\n\nhttps://rave.wien/e
- /2027-01-08-george-radsport-grelle-forelle-club-night
+ lter: PUSH\nEintritt: 13 €\n\nClub Night in der Grellen Forelle: Auf d
+ em Mainfloor spielt George Radsport (früher GEORGE aka DR.RADSPORT)\, d
+ er deutsche Produzent hinter Bounce-Techno-Hits wie „Sternzeichen Wass
+ erwaage“ und „Krater“\, dazu die Wiener DJs Alexis Hera und Suitsi
+ de. Die Kitchen gestaltet die FLINTA*-Initiative PUSH. Einlass ab 23 Uhr
+ \, Tickets im Vorverkauf über Eventim Light und an der Abendkassa.\n\nh
+ ttps://rave.wien/e/2027-01-08-george-radsport-grelle-forelle-club-night
 URL:https://rave.wien/e/2027-01-08-george-radsport-grelle-forelle-club-ni
  ght
 END:VEVENT
@@ -1659,6 +1673,20 @@ DESCRIPTION:Veranstalter: FromDuskTillDawn\n\nMonatliche Psytrance-Nacht
  von FromDuskTillDawn im Werk. Das Line-up ist noch nicht veröffentlicht
  .\n\nhttps://rave.wien/e/2027-01-09-psytrance-werk
 URL:https://rave.wien/e/2027-01-09-psytrance-werk
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-klang909-w-morgan-seatree@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T040000
+SUMMARY:KLANG909 w/ Morgan Seatree
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Morgan Seatree\nEintritt: 22\,20 € (VVK inkl. Gebühr)\n\nD
+ ie Reihe KLANG909 holt Morgan Seatree in die Grelle Forelle. Weitere Act
+ s und die Floor-Aufteilung sind noch nicht bekannt. Beginn 23 Uhr\, Vorv
+ erkauf über oeticket.\n\nhttps://rave.wien/e/2027-01-09-klang909-w-morg
+ an-seatree
+URL:https://rave.wien/e/2027-01-09-klang909-w-morgan-seatree
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-panzerschokolade@rave.wien
@@ -2411,6 +2439,19 @@ DESCRIPTION:Hybrid Minds\, Tempza\nVeranstalter: Contrast\nEintritt: 22
  2027-02-20-contrast-12th-anniversary-hybrid-minds-tempza
 URL:https://rave.wien/e/2027-02-20-contrast-12th-anniversary-hybrid-minds
  -tempza
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-26-signal-presents-hi-lo@rave.wien
+DTSTAMP:20270226T000000Z
+DTSTART;TZID=Europe/Vienna:20270226T230000
+DTEND;TZID=Europe/Vienna:20270227T040000
+SUMMARY:SIGNAL presents HI-LO
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:HI-LO\nVeranstalter: SIGNAL\n\nDie Reihe SIGNAL holt HI-LO in
+  den O der Klub – das Techno-Projekt des niederländischen Produzenten
+  Oliver Heldens. Beginn 23 Uhr\; Preis noch nicht bekannt.\n\nhttps://ra
+ ve.wien/e/2027-02-26-signal-presents-hi-lo
+URL:https://rave.wien/e/2027-02-26-signal-presents-hi-lo
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-zuckerwatt-w-laurent-garnier@rave.wien
