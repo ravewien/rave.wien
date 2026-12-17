@@ -46,6 +46,24 @@ DESCRIPTION:Oben: Who is Ela¿\, MARØ\, Aschenbrenner\, Suitside\, Dizzy
 URL:https://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-george-radsport-grelle-forelle-club-night@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:George Radsport | Grelle Forelle Club Night
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mainfloor: George Radsport\, Alexis Hera\, Suitside\nVeransta
+ lter: PUSH\n\nClub Night in der Grellen Forelle: Auf dem Mainfloor spiel
+ t George Radsport (früher GEORGE aka DR.RADSPORT)\, der deutsche Produz
+ ent hinter Bounce-Techno-Hits wie „Sternzeichen Wasserwaage“ und „
+ Krater“\, dazu die Wiener DJs Alexis Hera und Suitside. Die Kitchen ge
+ staltet die FLINTA*-Initiative PUSH. Einlass ab 23 Uhr\, Tickets im Vorv
+ erkauf über Eventim Light und an der Abendkassa.\n\nhttps://rave.wien/e
+ /2027-01-08-george-radsport-grelle-forelle-club-night
+URL:https://rave.wien/e/2027-01-08-george-radsport-grelle-forelle-club-ni
+ ght
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-22-mixed-w-dj-guestlist@rave.wien
 DTSTAMP:20270122T000000Z
 DTSTART;TZID=Europe/Vienna:20270122T230000
