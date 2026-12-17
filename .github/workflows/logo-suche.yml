@@ -1,0 +1,22 @@
+name: Logo-Suche
+# Holt Logo-Kandidaten von den Websites in .github/agent/logo-suche.json und legt sie als Workflow-Artefakt ab.
+# Trägt nichts ein – die Auswahl passiert danach von Hand bzw. durch Claude.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  suche:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm i --no-save sharp@0.33.5
+      - run: node .github/scripts/logo-suche.js .github/agent/logo-suche.json /tmp/logos
+      - uses: actions/upload-artifact@v4
+        with:
+          name: logo-kandidaten
+          path: /tmp/logos
+          retention-days: 7
