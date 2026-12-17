@@ -36,5 +36,9 @@
   "tage_vorher": 1,
   "uhrzeit": "16:00"
  },
- "schnee_ab": "2026-11-26"
+ "schnee_ab": "2026-11-26",
+ "_ausnahmen_info": "Einmalige Abweichungen: Eventtag JJJJ-MM-TT → genaue Postzeit (ISO mit Zeitzone). Gilt nur für diesen einen Tag.",
+ "ausnahmen": {
+  "2026-12-19": "2026-12-18T08:00:00+01:00"
+ }
 }

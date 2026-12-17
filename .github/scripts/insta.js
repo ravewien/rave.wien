@@ -114,7 +114,7 @@ function caption(EVS,label,dd,mm,wd){
  const jobs=[];
  if(only){jobs.push({d:only,at:new Date()})}
  else for(let k=-1;k<=7;k++){const d=addDays(today,k);const r=plan[WD[wdOf(d)]];if(!r||r.aktiv===false)continue;
-  const at=vienna(addDays(d,-(+r.tage_vorher||0)),r.uhrzeit||'18:00');
+  const ax=(plan.ausnahmen||{})[d];const at=ax?new Date(ax):vienna(addDays(d,-(+r.tage_vorher||0)),r.uhrzeit||'18:00');
   if(at.getTime()>now.getTime()-6*3600e3&&at.getTime()<now.getTime()+40*3600e3)jobs.push({d,at})}
  const b=await chromium.launch();
  // Daten genau so aufbereiten wie die Website
@@ -161,7 +161,7 @@ function caption(EVS,label,dd,mm,wd){
  let old=[];try{old=JSON.parse(fs.readFileSync(OUT+'/queue.json','utf8')).posts||[]}catch(_){}
  // Plan-Posts nur behalten, wenn sie noch zur aktuellen Planung passen (sonst würden alte Zeiten nach einer Planänderung weiterlaufen);
  // von Hand erzeugte Posts (node insta.js DATUM) bleiben, bis sie 24 h alt sind.
- const planAt=d=>{const r=plan[WD[wdOf(d)]];return r&&r.aktiv!==false?iso(vienna(addDays(d,-(+r.tage_vorher||0)),r.uhrzeit||'19:00')):null};
+ const planAt=d=>{const r=plan[WD[wdOf(d)]];if(r&&r.aktiv!==false&&(plan.ausnahmen||{})[d])return iso(new Date(plan.ausnahmen[d]));return r&&r.aktiv!==false?iso(vienna(addDays(d,-(+r.tage_vorher||0)),r.uhrzeit||'19:00')):null};
  const keep=old.filter(p=>!queue.find(q=>q.datum===p.datum)&&fs.existsSync(OUT+'/'+p.datum)&&new Date(p.posten_ab).getTime()>now.getTime()-24*3600e3&&(p.manuell||planAt(p.datum)===p.posten_ab));
  for(const p of old)if(!keep.includes(p)&&!queue.find(q=>q.datum===p.datum))fs.rmSync(OUT+'/'+p.datum,{recursive:true,force:true});
  // Zwischenposts aus ig/extras.json: ab 3 Tage vorher bis 24 h nachher in der Warteschlange
