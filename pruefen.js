@@ -2052,5 +2052,17 @@ window.PRUEF=[
    "https://open.spotify.com/track/2ir9VrFfUFq1AdOqKSKLPS"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-genres-fehlen-19-12-sometimes-we-need-help-rhiz",
+  "ts": "2026-12-17",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres fehlen: 19.12. Sometimes We Need Help – Rhiz",
+  "text": "Techno-Airlines-Seite nennt nur Ybsole, keine Genres; Suche ergab nichts Belastbares.",
+  "links": [
+   "https://www.technoairlines.com/event/sometimes-we-need-help-rhiz-2026-12-19"
+  ],
+  "karten": []
  }
 ];
