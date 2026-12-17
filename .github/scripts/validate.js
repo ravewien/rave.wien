@@ -68,5 +68,7 @@ if (c.PAST !== undefined) {
   });
 }
 
+// SoundCloud-Kurzlinks (on.soundcloud.com) spielt der eingebettete Player nicht ab → volle soundcloud.com-Adresse eintragen.
+{ const AR = c.AR || {}; for (const k of Object.keys(AR)) for (const x of (AR[k] && AR[k].sets) || []) if (/on\.soundcloud\.com|snd\.sc\//i.test((x && x.u) || "")) note("SoundCloud-Kurzlink im Set (volle soundcloud.com-Adresse nötig, sonst spielt der Player nicht)", "AR " + k, x.u); }
 if (bad.length) { console.log("Daten-Prüfung fehlgeschlagen:\n" + bad.join("\n")); process.exit(1); }
 console.log(`Daten in Ordnung (${n} Texte geprüft).`);
