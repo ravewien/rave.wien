@@ -8710,7 +8710,8 @@ const AR={
   },
   "keinBio": 1,
   "real": "Marco",
-  "man": 1
+  "man": 1,
+  "spChk": "2026-12-17"
  },
  "SHOKI287": {
   "from": {
@@ -27986,7 +27987,8 @@ const AR={
   "src": [
    "https://ra.co/dj/alexishera"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-17"
  },
  "Smuf": {
   "infoChk": "2026-11-03",
@@ -34231,12 +34233,14 @@ const AR={
    "de": "Reika ist eine Techno-DJ aus Österreich mit rohem, tiefem und hypnotischem Sound – dunkle Atmosphären und unerbittlicher Puls. In Wien spielte sie u. a. bei KONZEPT im FLUCC und bei „5 Years Exil“ mit Rødhåd im Club Exil.",
    "en": "Reika is an Austrian techno DJ with a raw, deep and hypnotic sound – dark atmospheres and a relentless pulse. In Vienna she has played KONZEPT at FLUCC and \"5 Years Exil\" with Rødhåd at Club Exil."
   },
-  "infoChk": "2026-11-03",
+  "infoChk": "2026-12-17",
   "src": [
-   "https://ra.co/dj/reika_dj"
+   "https://ra.co/dj/reika_dj",
+   "https://www.technoairlines.com/event/konzept-x-dark-pressure-kramladen-2026-11-26"
   ],
-  "spChk": "2026-11-20",
-  "setsChecked": "2026-11-20"
+  "spChk": "2026-12-17",
+  "setsChecked": "2026-11-20",
+  "noImg": "2026-12-17"
  },
  "Stoik": {
   "links": {
@@ -61449,7 +61453,104 @@ const AR={
    "https://soundcloud.com/technogeorge1",
    "https://ra.co/dj/georgede"
   ],
-  "infoChk": "2026-12-17"
+  "infoChk": "2026-12-17",
+  "sets": [
+   {
+    "t": "GEORGE @ Jungle of Hell – Opus Rave (02.09.2023)",
+    "u": "https://soundcloud.com/technogeorge1/george-jungle-of-hell-opus-rave-020923"
+   },
+   {
+    "t": "DNB SET by GEORGE aka DR.RADSPORT",
+    "u": "https://soundcloud.com/technogeorge1/dnb-set-george"
+   }
+  ],
+  "setsChecked": "2026-12-17"
+ },
+ "Morgan Seatree": {
+  "from": {
+   "de": "Manchester, Großbritannien",
+   "en": "Manchester, United Kingdom"
+  },
+  "genres": [
+   "House",
+   "Techno"
+  ],
+  "labels": [
+   "Name Dropper",
+   "Too Many Rules",
+   "Stress Records"
+  ],
+  "bio": {
+   "de": "In Manchester geborener DJ und Produzent zwischen House und Techno. Releases u. a. auf Mark Jenkyns’ Name Dropper, Javi Boras Too Many Rules und Stress Records; seine Tracks verbinden Oldschool-Vocals mit schweren Drums und hohem Tempo. Dazu Remixe etwa für Florence + The Machine, Calvin Harris und Sonny Fodera.",
+   "en": "Manchester-born DJ and producer working between house and techno. Releases on Mark Jenkyns’ Name Dropper, Javi Bora’s Too Many Rules and Stress Records; his productions combine old-school vocals, heavy drums and a fast, energetic feel. Remixes for Florence + The Machine, Calvin Harris and Sonny Fodera among others."
+  },
+  "img": "https://i.scdn.co/image/ab6761610000e5eb00f1107e5179a92a503046af",
+  "links": {
+   "ra": "https://ra.co/dj/morganseatree",
+   "sc": "https://soundcloud.com/morganseatree",
+   "sp": "https://open.spotify.com/artist/0GInfEJXl2kGPhSsVqEqXh"
+  },
+  "sets": [
+   {
+    "t": "Morgan Seatree – Live from Warehouse Project Manchester 2023",
+    "u": "https://soundcloud.com/morganseatree/morgan-seatree-live-from-warehouse-project-manchester-2023"
+   },
+   {
+    "t": "Morgan Seatree – 100% Unreleased Own Records Mix",
+    "u": "https://soundcloud.com/morganseatree/100-unreleased-own-records-mix"
+   }
+  ],
+  "setsChecked": "2026-12-17",
+  "spChk": "2026-12-17",
+  "infoChk": "2026-12-17",
+  "src": [
+   "https://ra.co/dj/morganseatree/tour-dates",
+   "https://www.ukfestivalguides.com/artists/morgan-seatree",
+   "https://recentmusic.com/artist/0GInfEJXl2kGPhSsVqEqXh",
+   "https://soundcloud.com/morganseatree"
+  ]
+ },
+ "HI-LO": {
+  "from": {
+   "de": "Rotterdam, Niederlande",
+   "en": "Rotterdam, Netherlands"
+  },
+  "real": "Olivier J. L. Heldens",
+  "genres": [
+   "Techno"
+  ],
+  "labels": [
+   "HILOMATIK"
+  ],
+  "bio": {
+   "de": "HI-LO ist das Techno-Alias des niederländischen House-Stars Oliver Heldens aus Rotterdam. 2023 gründete er sein eigenes Label HILOMATIK für „Future Techno“, auf dem u. a. „Pura Vida“, „Hypomania“ und „Rhythm of Life“ erschienen; Auftritte etwa bei Tomorrowland, Ultra Miami (Resistance) und mit einem BBC Radio 1 Essential Mix.",
+   "en": "HI-LO is the techno alias of Dutch house star Oliver Heldens from Rotterdam. In 2023 he launched his own label HILOMATIK for “future techno”, home to releases like “Pura Vida”, “Hypomania” and “Rhythm of Life”; he has played Tomorrowland, Ultra Miami (Resistance) and recorded a BBC Radio 1 Essential Mix."
+  },
+  "noImg": "2026-12-17",
+  "links": {
+   "ra": "https://ra.co/dj/hi-lo",
+   "sc": "https://soundcloud.com/official-hilo",
+   "sp": "https://open.spotify.com/artist/0ETJQforv5OXgDgidQv9qd"
+  },
+  "sets": [
+   {
+    "t": "HI-LO b2b testpilot @ Ultra Miami 2023 (Resistance Megastructure)",
+    "u": "https://soundcloud.com/official-hilo/hi-lo-b2b-testpilot-ultra-miami-2023-resistance"
+   },
+   {
+    "t": "HI-LO @ Tomorrowland 2022 (Filth on Acid, Atmosphere Stage)",
+    "u": "https://soundcloud.com/official-hilo/hi-lo-tomorrowland-2022-filthonacid-atmosphere-stage"
+   }
+  ],
+  "setsChecked": "2026-12-17",
+  "spChk": "2026-12-17",
+  "infoChk": "2026-12-17",
+  "src": [
+   "https://ra.co/dj/hi-lo",
+   "https://www.technoairlines.com/artist/hi-lo",
+   "https://www.edmtunes.com/2026/05/hi-lo-returns-to-hilomatik-with-rhythm-of-life/",
+   "https://weraveyou.com/2023/01/hi-lo-pura-vida/"
+  ]
  }
 };
 
