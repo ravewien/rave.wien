@@ -7352,7 +7352,9 @@ const VI={
   "infoChk": "2026-12-15",
   "noLogo": "2026-12-15",
   "soundChk": "2026-12-15",
-  "accChk": "2026-12-15"
+  "accChk": "2026-12-15",
+  "logo": "https://rave.wien/logos/v/coco-bar.jpg",
+  "web": "https://coco-bar.at/"
  },
  "Wiener Würstelstand": {
   "alias": [
@@ -7777,7 +7779,9 @@ const VI={
   "io": [
    "Outdoor"
   ],
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/v/the-popp-im-prater.svg",
+  "web": "https://www.thepopp.at/"
  },
  "The Loft": {
   "web": "https://www.theloft.at/",
@@ -7825,7 +7829,8 @@ const VI={
   "infoChk": "2026-11-15",
   "opened": "1982",
   "web": "https://conferencehotelgroup.com/hotels/299/Eventhotel-Pyramide---Congress-Center",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "logo": "https://rave.wien/logos/v/pyramide-vosendorf.png"
  },
  "Flex": {
   "src": [
@@ -7892,7 +7897,9 @@ const VI={
   "en": "Shopping centre founded by Richard Lugner in Vienna's 15th district (Rudolfsheim-Fünfhaus), opened in September 1990, now around 25,000 m² with more than 100 shops; in late October 2026 it hosted its first Halloween drum & bass night.",
   "opened": "1990",
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/v/lugner-city.png",
+  "web": "https://www.lugner.at/"
  },
  "U4": {
   "src": [
@@ -7984,7 +7991,8 @@ const VI={
   "en": "Cultural association/collective activating vacant spaces; since October 2025 in Pavilion 21 of the Otto Wagner Areal (Steinhof, Penzing), previously in Ottakring. Programme of concerts, festivals, exhibitions, film and workshops.",
   "web": "https://kollektiv-kaorle.at",
   "infoChk": "2026-11-15",
-  "ig": "https://www.instagram.com/kollektiv_kaorle/"
+  "ig": "https://www.instagram.com/kollektiv_kaorle/",
+  "logo": "https://rave.wien/logos/v/kollektiv-kaorle.png"
  },
  "Westbahn Studios": {
   "src": [
@@ -8108,7 +8116,8 @@ const VI={
    "https://meeting.vienna.info/en/event-planning/venue-finder/metastadt-congress-326114"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "logo": "https://rave.wien/logos/v/metastadt.png"
  },
  "Prater (Calafatiplatz)": {
   "io": [
@@ -8122,7 +8131,8 @@ const VI={
    "https://www.selux.com/NOR/en/cases/calafatiplatz-in-the-prater-vienna-austria"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/v/prater-calafatiplatz.png"
  },
  "Otto Wagner Areal": {
   "io": [
@@ -8178,7 +8188,8 @@ const VI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "logo": "https://rave.wien/logos/v/jaz-in-the-city.svg"
  },
  "Stiftskeller Klosterneuburg": {
   "de": "Gewölbekeller mit hohen Decken und Ziegelwänden unter dem Stiftsrestaurant Leopold in Klosterneuburg.",
@@ -8192,7 +8203,8 @@ const VI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "web": "https://www.stiftsrestaurant-leopold.at/"
+  "web": "https://www.stiftsrestaurant-leopold.at/",
+  "logo": "https://rave.wien/logos/v/stiftskeller-klosterneuburg.svg"
  },
  "Multiversum Schwechat": {
   "de": "Veranstaltungszentrum in Schwechat südöstlich von Wien.",
@@ -8213,7 +8225,8 @@ const VI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "logo": "https://rave.wien/logos/v/multiversum-schwechat.png"
  },
  "The Inner Circle": {
   "de": "Club in der Altmannsdorfer Straße in Liesing (23. Bezirk), der sich selbst als „einziger Underground-Techno-Club Wiens“ bezeichnet; Eintritt nur für registrierte Mitglieder. Mit Techno- und House-Nächten, Crêpes-Stand, Retro-Games und einem Garten mit Lagerfeuer.",
@@ -8260,7 +8273,8 @@ const VI={
   ],
   "infoChk": "2026-11-15",
   "web": "https://www.fanialive.at/",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "logo": "https://rave.wien/logos/v/fanialive-wien.webp"
  },
  "Angewandte PSK": {
   "de": "Ehemaliges Postsparkassen-Gebäude (Otto Wagner) am Georg-Coch-Platz, heute Standort der Universität für angewandte Kunst; dort findet u. a. die Clubnacht Clubgewandte statt.",
@@ -8273,7 +8287,8 @@ const VI={
   ],
   "web": "https://angewandte.at",
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "logo": "https://rave.wien/logos/v/angewandte-psk.jpg"
  },
  "Einbaumöbel": {
   "io": [
@@ -8389,7 +8404,8 @@ const VI={
   "web": "https://www.lot.wien/",
   "noLogo": "2026-11-16",
   "infoChk": "2026-11-16",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "logo": "https://rave.wien/logos/v/das-lot.jpg"
  },
  "Oktogon am Himmel": {
   "de": "Eventlocation am Himmel in Wien-Döbling (Himmelstraße 125, 1190).",
@@ -8497,7 +8513,9 @@ const VI={
   "en": "Club in Vienna's Wieden district, listed on RA as a club venue.",
   "noLogo": "2026-12-03",
   "infoChk": "2026-12-03",
-  "accChk": "2026-12-03"
+  "accChk": "2026-12-03",
+  "logo": "https://rave.wien/logos/v/opera-club.png",
+  "web": "https://www.operaclub.at/"
  },
  "Palais Auersperg": {
   "io": [
@@ -8512,7 +8530,9 @@ const VI={
   "en": "Baroque city palace in Josefstadt near the Ring, now used as an event venue for balls, concerts and parties.",
   "noLogo": "2026-12-03",
   "infoChk": "2026-12-03",
-  "accChk": "2026-12-03"
+  "accChk": "2026-12-03",
+  "logo": "https://rave.wien/logos/v/palais-auersperg.png",
+  "web": "https://www.auersperg.com/"
  },
  "Vitality Base": {
   "web": "https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592",
@@ -8526,7 +8546,8 @@ const VI={
   "en": "Event space of Vitality Base on Leberstraße in Simmering, home to sober day raves with a 360° DJ stage in the middle of the dancers.",
   "noLogo": "2026-12-04",
   "infoChk": "2026-12-04",
-  "accChk": "2026-12-04"
+  "accChk": "2026-12-04",
+  "logo": "https://rave.wien/logos/v/vitality-base.png"
  },
  "Soulkitchen": {
   "src": [
@@ -8545,7 +8566,9 @@ const VI={
   ],
   "infoChk": "2026-12-06",
   "accChk": "2026-12-06",
-  "noLogo": "2026-12-06"
+  "noLogo": "2026-12-06",
+  "logo": "https://rave.wien/logos/v/soulkitchen.svg",
+  "web": "https://www.soulkitchenvienna.at/"
  },
  "Weltraum": {
   "de": "Kleine Bar in der Heumühlgasse im 4. Bezirk, nahe Naschmarkt – „das Wohnzimmer des Universums“. Geöffnet Do–Sa ab 18 Uhr.",
@@ -8572,7 +8595,9 @@ const VI={
   ],
   "infoChk": "2026-12-10",
   "noLogo": "2026-12-10",
-  "accChk": "2026-12-10"
+  "accChk": "2026-12-10",
+  "logo": "https://rave.wien/logos/v/motorenwerk.svg",
+  "web": "https://www.motorenwerk.at/"
  },
  "Szene Wien": {
   "de": "Konzert- und Clublokal in Simmering.",
