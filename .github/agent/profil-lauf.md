@@ -122,3 +122,5 @@ Die Abschluss-Nachricht zusätzlich als Datei ins Repo legen, damit die täglich
 - KOORDINATEN (Pflicht für jede Location mit kommenden Events): Steht eine Location weder in `VG` (events.js) noch in geo.js (`GEO2`), trag ihre Koordinaten in `const VG={"Location": [Breite, Länge]}` ein (5 Nachkommastellen, aus Adresse/Karte/Quelle; bei „Adresse TBA“ den bekannten Ort bzw. Stadtteil). Ohne Koordinaten gibt es für Outdoor-Events kein Wetter und keinen Punkt auf der Karte. TBA/Secret Location ausgenommen.
 
 **WARTESCHLANGE MIT RESTBUDGET (vom Betreiber am 10.12.2026 verlangt):** Ist die eigentliche Arbeit dieses Profil-Laufs erledigt und noch Budget da, die Warteschlange `.github/agent/nacht-queue.txt` abarbeiten – genau wie in `.github/agent/luecken-lauf.md` (Schritte 1–3, höchstens 1 Auftrag pro Lauf). Erst den eigenen Daten-Commit und Bericht pushen, dann den Auftrag.
+
+**keinBio:1** bei einem Artist (vom Betreiber gesetzt): NIE eine Bio ergänzen, auch nicht als leeres Feld befüllen.
