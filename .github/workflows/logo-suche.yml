@@ -4,7 +4,7 @@ name: Logo-Suche
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   suche:
     runs-on: ubuntu-latest
@@ -15,8 +15,9 @@ jobs:
           node-version: 20
       - run: npm i --no-save sharp@0.33.5
       - run: node .github/scripts/logo-suche.js .github/agent/logo-suche.json /tmp/logos
-      - uses: actions/upload-artifact@v4
-        with:
-          name: logo-kandidaten
-          path: /tmp/logos
-          retention-days: 7
+      - name: Kandidaten auf Branch logo-kandidaten ablegen
+        run: |
+          cd /tmp/logos && git init -q && git checkout -q -b logo-kandidaten
+          git config user.name "rave.wien Logo-Suche" && git config user.email "ravewien@users.noreply.github.com"
+          git add -A && git commit -q -m "Logo-Kandidaten $(date -u +%F)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" logo-kandidaten
