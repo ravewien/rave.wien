@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-EMIGB6FYNdUPJPoF8GdJG6d+Gf2t8AHwxpzExGsO7QI=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-I6lBst0hlFzLhZ7WSG6GarpN4vLhpqpWUKzLxKZu2NY=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Alle Techno-, House- und Rave-Events in Wien auf einen Blick: Lineups, Timetables, Preise, Locations, Kollektive und Artists – täglich aktualisiert.">
 <meta property="og:site_name" content="rave.wien">
@@ -2141,12 +2141,12 @@ function renderColl(cd,n){
     ${topV.length?`<div class="tags">${topV.map(v=>`<button class="tag ve" data-vopen="${esc(v)}">${IPIN}${esc(v)}</button>`).join("")}</div>`:""}
   </div>${statsHTML([[l.since,c.founded?(c.foundedNote?"≈":"")+c.founded:"–",1],[l.djs,String(mem.length)],[l.upShortU,String(evs.length)],[l.archive,String(pastC.length)]])}</div>
   ${c[st.lang]?`<div class="note">${esc(c[st.lang])}</div>`:""}
-  <div>${secH(l.upcoming,evs.length)}${upList(evs,"col")}</div>
+  <div>${secH(l.upShortU,evs.length)}${upList(evs,"col")}</div>${pastC.length?`<div>${secH(l.pastU,pastC.length)}${pastList(pastC,"col",n)}</div>`:""}
   ${mem.length?`<div>${secH(l.members,mem.length)}${namesHTML(mem,12,1)}</div>`:""}
   ${c.friends?`<div>${secH(l.friends,c.friends.length)}${namesHTML(c.friends.map(canon),8)}</div>`:""}
   ${c.label?`<div>${secH(l.labelArt,c.label.length)}${namesHTML(c.label.map(canon),8)}</div>`:""}
   ${guests.length?`<div>${secH(l.guests,guests.length)}${namesHTML(guests,8)}</div>`:""}
-  ${pastC.length?`<div>${secH(l.pastEv,pastC.length)}${pastList(pastC,"col",n)}</div>`:""}
+  
   ${c.foundedNote?`<div class="src">≈ ${l.approx}</div>`:""}${srcHTML(c.src)}
   ${barHTML(links,reportURL(l.colKind+" "+n,""),prim,shareK("c",n))}`;
 }
@@ -2229,10 +2229,10 @@ function renderVen(vd,n){
   ${vi[st.lang]?`<div class="note">${esc(vi[st.lang])}</div>`:""}${vr.accNote?`<div class="note acnote">${vr.access?`<span class="flag ac"><i class="ico ac">${FLAGS.find(f=>f[0]==="access")[4]}</i>${esc(l.fAc)}</span> `:"♿︎ "}${esc(vr.accNote[st.lang]||vr.accNote.de)}</div>`:""}
   ${floorsH?`<div>${secH(l.floorsSound)}${floorsH}</div>`:""}
   ${res.length?`<div>${secH(l.residents,res.length)}${namesHTML(res)}</div>`:""}
-  <div>${secH(l.nextEv,up.length)}${upList(up,"ven",5)}</div>
+  <div>${secH(l.upShortU,up.length)}${upList(up,"ven",5)}</div>${past.length?`<div>${secH(l.pastU,past.length)}${pastList(past,"ven",n)}</div>`:""}
   ${topC.length?`<div>${secH(l.topColl)}<div class="tags">${topC.map(([c,k])=>`<button class="tag co" data-coll="${esc(c)}">${ICOL}${esc(c)} <small style="opacity:.7">${k}</small></button>`).join("")}</div></div>`:""}
-  ${topA.length?`<div>${secH(l.topArt)}${namesHTML(topA,10)}</div>`:""}
-  ${past.length?`<div>${secH(l.pastEv,past.length)}${pastList(past,"ven",n)}</div>`:""}
+  
+  
   ${srcHTML([...(vi.src||[]),...(vi.resSrc||[]),...(snd&&snd.src?[snd.src]:[])])}
   ${barHTML(links,reportURL(l.vKind+" "+n,""),addr||n?[l.routeS,route]:null,shareK("v",n))}`;
 }
