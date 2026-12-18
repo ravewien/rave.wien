@@ -2139,5 +2139,30 @@ window.PRUEF=[
    "https://volumo.com/artist/140004-tsodor/about"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-yulemorph-24-12-the-chamber-goabase-quelle-zeigt-jetzt-anderes-event",
+  "ts": "2026-12-18",
+  "lauf": "luecken-e65",
+  "typ": "hinweis",
+  "titel": "YULEMORPH 24.12. (The Chamber): goabase-Quelle zeigt jetzt anderes Event",
+  "text": "Die goabase-Adresse /party/yulemorph/118724 liefert inzwischen „SILENT NIGHT EXPEDITION“ (18.12., Wien, gleicher Veranstalter Unstoppable Organizerteam). Möglicherweise wurde YULEMORPH ersetzt oder abgesagt – bitte prüfen.",
+  "links": [
+   "https://www.goabase.net/party/yulemorph/118724",
+   "https://www.goabase.net/api/party/json/118724"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-stefanitanz-26-12-sass-event-heisst-beim-club-jetzt-stefanie",
+  "ts": "2026-12-18",
+  "lauf": "luecken-e65",
+  "typ": "hinweis",
+  "titel": "Stefanitanz 26.12. (SASS): Event heißt beim Club jetzt „stefanie“",
+  "text": "Die SASS-Eventseite (neue Adresse …/stefanietanzt) führt das Event unter dem Titel „stefanie“ mit unverändertem Lineup und Preis. Titel ggf. anpassen.",
+  "links": [
+   "https://sassvienna.com/de/programm/event/stefanietanzt"
+  ],
+  "karten": []
  }
 ];
