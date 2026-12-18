@@ -28,8 +28,8 @@ Nur Änderungen: Der Pi merkt sich je Seite einen Fingerabdruck des Texts und me
 Warteschlange: Alle 10 Minuten schaut der Pi im GitHub-Branch „abruf-auftrag“ nach Aufträgen (Linklisten der automatischen Läufe) und liefert
 sie in „abruf-<id>-pi“ ab. Zwischendateien liegen im Arbeitsspeicher (/dev/shm) und werden nach jedem Lauf gelöscht.
 
-Story: Tagesposts gehen am Vortag um ca. 16 Uhr raus, ihre Story kurz nach Mitternacht am Veranstaltungstag (zufällig 00:02–00:20),
-damit die Story am Tag des Programms läuft; Zwischenposts 10–45 Minuten nach dem Post. Geteilt wird bei Tagesposts mit allen
+Story: Tagesposts gehen am Vortag um ca. 8 Uhr raus, ihre Story am selben Tag um ca. 16 Uhr (Zeit kommt als "story_ab" aus der
+Warteschlange, siehe ig/plan.json; ohne "story_ab": kurz nach Mitternacht am Veranstaltungstag); Zwischenposts 10–45 Minuten nach dem Post. Geteilt wird bei Tagesposts mit allen
 Event-Bildern (höchstens 4, im Abstand von einigen Minuten), bei Zwischenposts mit dem ersten Bild; angehängte Extra-Bilder
 kommen nicht in die Story. Jede Story hat einen antippbaren Verweis auf den Post. Abschalten: STORY=nein in ~/.rave-insta/config.
 
@@ -44,7 +44,7 @@ import json, os, sys, time, random, logging, urllib.request, urllib.error, hashl
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-VERSION = "2026-12-14.1"
+VERSION = "2026-12-18.1"
 BASE = os.environ.get("RW_BASE", "https://rave.wien/")
 SELF = Path(__file__).resolve()
 UPDATE_ALLE = timedelta(hours=1)
@@ -306,7 +306,7 @@ def publish(post, cl=None, state=None):
     media = hochladen(cl, paths, text)
     url = f"https://www.instagram.com/p/{media.code}/"
     if state is not None and story_an() and post.get("story") is not False:
-        due = story_zeit(post["datum"], datetime.now(timezone.utc), post.get("story_nach_min"))
+        due = story_zeit(post["datum"], datetime.now(timezone.utc), post.get("story_nach_min"), post.get("story_ab"))
         # Tagesposts: alle Event-Bilder (ohne angehängte Extra-Bilder), Zwischenposts: nur das erste Bild
         paths = [pa.with_suffix(".jpg") for pa in paths]; bilder_rel = [r[:-4] + ".jpg" if r.endswith(".mp4") else r for r in post["bilder"]]   # Story nur mit Standbildern
         paare = [(str(pa), rel) for pa, rel in zip(paths, bilder_rel) if "/extra/" not in rel] or [(str(paths[0]), bilder_rel[0])]
@@ -316,7 +316,7 @@ def publish(post, cl=None, state=None):
         paare = paare[:STORY_MAX_BILDER]
         state.setdefault("stories", {})[post["datum"]] = {"pk": str(media.pk), "bild": paare[0][0], "bilder": [a for a, _ in paare],
                                                          "rel": [b for _, b in paare], "fertig": 0, "url": url,
-                                                         "faellig": due.isoformat(), "status": "offen"}
+                                                         "faellig": due.isoformat(), "status": "offen", "story_ab": post.get("story_ab")}
     return url
 
 def story_bild(src, ziel):
@@ -343,9 +343,16 @@ def story_bild(src, ziel):
 def story_an():
     return load_config().get("STORY", "ja").lower() not in ("nein", "no", "0", "aus")
 
-def story_zeit(datum, now, nach_min=None):
-    """Wann die Story fällig ist: Tagespost → kurz nach Mitternacht am Veranstaltungstag (Wiener Zeit), sonst kurz nach dem Post.
+def story_zeit(datum, now, nach_min=None, story_ab=None):
+    """Wann die Story fällig ist: Steht im Post "story_ab" (seit 18.12.2026: Tagesposts am Posttag um 16 Uhr), gilt diese Zeit
+    (+0–10 Minuten; schon vorbei → in 1–3 Minuten). Sonst: Tagespost → kurz nach Mitternacht am Veranstaltungstag, sonst kurz nach dem Post.
     nach_min = [von, bis] Minuten nach dem Post (nur Zwischenposts, z. B. [170, 200] = rund 3 Stunden später)."""
+    if story_ab:
+        try:
+            t = datetime.fromisoformat(str(story_ab).replace("Z", "+00:00")).astimezone(timezone.utc)
+            return t + timedelta(minutes=random.randint(0, 10)) if t > now else now + timedelta(minutes=random.randint(1, 3))
+        except Exception:
+            pass
     if nach_min and datum.startswith("extra-"):
         try:
             lo, hi = int(nach_min[0]), int(nach_min[1])
@@ -367,6 +374,15 @@ def story_zeit(datum, now, nach_min=None):
         except Exception:
             pass
     return now + timedelta(minutes=random.randint(*STORY_NACH_MIN))
+
+def stories_planen(queue, state, now):
+    """Ändert sich "story_ab" eines schon geposteten Tags in der Warteschlange (z. B. „Story jetzt posten“), wird die offene Story neu angesetzt."""
+    for p in queue.get("posts", []):
+        d, ab = p.get("datum"), p.get("story_ab")
+        s = state.get("stories", {}).get(d)
+        if ab and s and s.get("status") == "offen" and not s.get("fertig") and s.get("story_ab") != ab:
+            due = story_zeit(d, now, None, ab); s["faellig"] = due.isoformat(); s["story_ab"] = ab; s["versuche"] = 0
+            say(f"{d}: Story neu angesetzt (ca. {due.astimezone().strftime('%H:%M')})")
 
 def stories_nachholen(state, now):
     """Posts für kommende Tage, die noch keine Story haben (z. B. vor Einführung der Story gepostet), bekommen eine."""
@@ -989,7 +1005,7 @@ def main():
     # normaler Lauf
     if PAUSE.exists():
         return
-    todo = due_posts(queue, state, now); stories_nachholen(state, now); save_state(state)
+    todo = due_posts(queue, state, now); stories_planen(queue, state, now); stories_nachholen(state, now); save_state(state)
     stories = stories_faellig(state, now)
     if not todo and not stories:
         return

@@ -114,7 +114,7 @@ function caption(EVS,label,dd,mm,wd){
  const jobs=[];
  if(only){jobs.push({d:only,at:new Date()})}
  else for(let k=-1;k<=7;k++){const d=addDays(today,k);const r=plan[WD[wdOf(d)]];if(!r||r.aktiv===false)continue;
-  const ax=(plan.ausnahmen||{})[d];const at=ax?new Date(ax):vienna(addDays(d,-(+r.tage_vorher||0)),r.uhrzeit||'18:00');
+  const ax=(plan.ausnahmen||{})[d];const at=ax?new Date(ax):vienna(addDays(d,-(+r.tage_vorher||0)),r.uhrzeit||'18:00');const sx=(plan.story_ausnahmen||{})[d];let sAt=sx?new Date(sx):(plan.story_uhrzeit?vienna(addDays(d,-(+r.tage_vorher||0)),plan.story_uhrzeit):null);if(sAt&&!sx&&sAt<=at)sAt=new Date(at.getTime()+30*60e3);
   if(at.getTime()>now.getTime()-6*3600e3&&at.getTime()<now.getTime()+40*3600e3)jobs.push({d,at})}
  const b=await chromium.launch();
  // Daten genau so aufbereiten wie die Website
@@ -148,7 +148,7 @@ function caption(EVS,label,dd,mm,wd){
   // Feiertags-Zusatzbild (z. B. 20. April) als letztes Bild; liegt unter ig/extra/, damit es nicht in die Story-Serie kommt
   try{const Z=THEMEN.zusatz(d,CSS,POSES.length?POSES[0].u:ASTRO);if(Z){const zd=OUT+'/extra/'+Z.name;fs.mkdirSync(zd,{recursive:true});await page.setContent(Z.html);await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);await page.evaluate(SCHNEE_FREI);
    fs.writeFileSync(zd+'/1.jpg',await page.screenshot({type:'jpeg',quality:92}));anh.push(`ig/extra/${Z.name}/1.jpg`)}}catch(e){console.error('Zusatzbild:',e)}
-  const post={datum:d,posten_ab:iso(at),...(only?{manuell:true}:{}),bilder:[...files.map(f=>`ig/${d}/${f}`),...anh].slice(0,10),text:cap.text,erwaehnt:cap.inText,events:EVS.length};
+  const post={datum:d,posten_ab:iso(at),...(sAt?{story_ab:iso(sAt)}:{}),...(only?{manuell:true}:{}),bilder:[...files.map(f=>`ig/${d}/${f}`),...anh].slice(0,10),text:cap.text,erwaehnt:cap.inText,events:EVS.length};
   fs.writeFileSync(dir+'/post.json',JSON.stringify(post,null,1));fs.writeFileSync(dir+'/text.txt',cap.text);
   queue.push(post);console.log(d,'→',files.length,'Bild(er), posten ab',post.posten_ab)}
  // Geburtstag (28. Oktober): ab 25. Oktober Bild mit der Zahl der Events des Jahres erzeugen
