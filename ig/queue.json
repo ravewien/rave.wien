@@ -1,40 +1,6 @@
 {
  "posts": [
   {
-   "datum": "2026-12-18",
-   "posten_ab": "2026-12-17T16:00:00+01:00",
-   "bilder": [
-    "ig/2026-12-18/1.jpg",
-    "ig/2026-12-18/2.jpg",
-    "ig/2026-12-18/3.jpg",
-    "ig/extra/space/1.mp4"
-   ],
-   "text": "FREITAG 18.12. – 18 Events in Wien 🖤\n\n19:00 Disco Pisco w/ Leo (live)\n📍 @celeste_wien\n\n20:00 Acidic Juice x NOTYOURORDINARY – Live\n📍 Kramladen · @acidicjuice2000 · @notyourordinary.official\n\n20:00 X-RAVE by Verum Gaudium w/ Julia Prunk\n📍 TBA · Verum Gaudium\n\n22:00 LOVEDANCIN' Vienna\n📍 @funkhaus_official · LOVEDANCIN'\n\n22:00 Housetiere with POSI FLO\n📍 @tagada.club · @housetiere_vienna\n\n22:00 NachtAktiv presents PsyJungle\n📍 The Chamber · NachtAktiv\n\n22:00 Noir D´Orient\n📍 Palais Auersperg\n\n22:00 SILENT NIGHT EXPEDITION\n📍 TBA · Unstoppable Organizerteam\n\n23:00 HERZFREQUENZ WEEKENDER: DAY 1\n📍 @daswerk_wien · @herzfrequenz.techno\n\n23:00 CYBERTRIBE pres. CLUB GSPUSI\n📍 @theloftvienna · Cybertribe\n\n23:00 RITUAL x YN w/ Chris Liebing\n📍 @club_exil · @yn_collective · Ritual\n\n23:00 PRST invites The Trip\n📍 @prst.club\n\n23:00 December-Transmission\n📍 @o_der_klub\n\n23:00 Joyce Muniz im Wohnzimmer\n📍 @sassmusicclub · Wohnzimmer\n\n23:00 F*CKEN PLUS – Temudo\n📍 @grelle_forelle · F*cken Plus\n\n23:00 technolog SPECIAL with Techflex\n📍 Kramladen · @_technolog__\n\n23:30 VVAX – Vinyl Only Techno – 1 Year Anniversary\n📍 @lucia.vienna · @vvax.collective\n\n23:59 HYPERTRASH – loud, queer & annoying\n📍 @fluccvienna · @hyp3rtr4sh\n\nAlle Lineups, Preise & Tickets auf rave.wien 🔗 Link in Bio\n\n#ravewien #techno #wien #vienna #rave #wienwochenende #viennanightlife #clubbing",
-   "erwaehnt": [
-    "@celeste_wien",
-    "@acidicjuice2000",
-    "@notyourordinary.official",
-    "@funkhaus_official",
-    "@tagada.club",
-    "@housetiere_vienna",
-    "@daswerk_wien",
-    "@herzfrequenz.techno",
-    "@theloftvienna",
-    "@club_exil",
-    "@yn_collective",
-    "@prst.club",
-    "@o_der_klub",
-    "@sassmusicclub",
-    "@grelle_forelle",
-    "@_technolog__",
-    "@lucia.vienna",
-    "@vvax.collective",
-    "@fluccvienna",
-    "@hyp3rtr4sh"
-   ],
-   "events": 18
-  },
-  {
    "datum": "2026-12-19",
    "posten_ab": "2026-12-18T08:00:00+01:00",
    "bilder": [
@@ -71,7 +37,8 @@
   },
   {
    "datum": "2026-12-20",
-   "posten_ab": "2026-12-19T16:00:00+01:00",
+   "posten_ab": "2026-12-19T08:00:00+01:00",
+   "story_ab": "2026-12-19T16:00:00+01:00",
    "bilder": [
     "ig/2026-12-20/1.jpg",
     "ig/extra/space/1.mp4"
