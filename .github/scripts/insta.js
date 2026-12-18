@@ -115,7 +115,7 @@ function caption(EVS,label,dd,mm,wd){
  if(only){jobs.push({d:only,at:new Date()})}
  else for(let k=-1;k<=7;k++){const d=addDays(today,k);const r=plan[WD[wdOf(d)]];if(!r||r.aktiv===false)continue;
   const ax=(plan.ausnahmen||{})[d];const at=ax?new Date(ax):vienna(addDays(d,-(+r.tage_vorher||0)),r.uhrzeit||'18:00');const sx=(plan.story_ausnahmen||{})[d];let sAt=sx?new Date(sx):(plan.story_uhrzeit?vienna(addDays(d,-(+r.tage_vorher||0)),plan.story_uhrzeit):null);if(sAt&&!sx&&sAt<=at)sAt=new Date(at.getTime()+30*60e3);
-  if(at.getTime()>now.getTime()-6*3600e3&&at.getTime()<now.getTime()+40*3600e3)jobs.push({d,at})}
+  if(at.getTime()>now.getTime()-6*3600e3&&at.getTime()<now.getTime()+40*3600e3)jobs.push({d,at,sAt})}
  const b=await chromium.launch();
  // Daten genau so aufbereiten wie die Website
  const ctx=await b.newContext();await ctx.route('**/*',r=>{const u=new URL(r.request().url());if(u.host==='rave.wien'){const f=R+(u.pathname==='/'?'/index.html':u.pathname);
@@ -123,7 +123,7 @@ function caption(EVS,label,dd,mm,wd){
  const pg=await ctx.newPage();await pg.goto('https://rave.wien/');await pg.waitForFunction(()=>typeof EV!=='undefined'&&EV.length>0,null,{timeout:30000});
  const page=await b.newPage({viewport:{width:1080,height:1350}});
  const queue=[];
- for(const {d,at} of jobs){
+ for(const {d,at,sAt} of jobs){
   const EVS=await pg.evaluate(d=>{const ig=o=>{const m=JSON.stringify(o||{}).match(/instagram\.com\/([A-Za-z0-9._]+)/);return m&&!/^(p|reel|explore|stories)$/.test(m[1])?'@'+m[1].replace(/\.$/,''):''};
    return EV.filter(e=>e.d===d&&!e.cancel).map(e=>({wx:(()=>{try{const w=typeof wxOf==='function'?wxOf(e):null;return w?{k:w.k,T:w.T,P:w.P,G:w.G,svg:WXI[w.k]}:null}catch(_){return null}})(),t:e.title,s:e.s,e:e.e||'',v:e.venue,p:e.price||'',c:e.coll||[],vig:ig(VINFO[e.venue]),cig:(e.coll||[]).map(x=>[x,ig(CINFO[x])])}))},d);
   const dir=OUT+'/'+d;fs.rmSync(dir,{recursive:true,force:true});
