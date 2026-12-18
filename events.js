@@ -17165,7 +17165,8 @@ const AR={
    "en": "Xavior™ (formerly ephemer) is a DJ and producer playing in Vienna, e.g. at ORF-Funkhaus. Releases, remixes (such as Charli XCX's “Club Classics”) and recorded sets are on SoundCloud."
   },
   "alias": [
-   "ephemer"
+   "ephemer",
+   "Xavior™"
   ],
   "labels": [
    "Ashida Park"
@@ -22837,7 +22838,8 @@ const AR={
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
-  "act": 1
+  "act": 1,
+  "spChk": "2026-12-18"
  },
  "MØCK": {
   "infoChk": "2026-11-03",
@@ -61576,6 +61578,92 @@ const AR={
    "https://www.technoairlines.com/artist/hi-lo",
    "https://www.edmtunes.com/2026/05/hi-lo-returns-to-hilomatik-with-rhythm-of-life/",
    "https://weraveyou.com/2023/01/hi-lo-pura-vida/"
+  ]
+ },
+ "Rumi de Baires": {
+  "alias": [
+   "Rumi von Baires"
+  ],
+  "real": "Romualdo Ramos",
+  "from": {
+   "de": "Buenos Aires, lebt seit 2016 in Wien",
+   "en": "Buenos Aires, based in Vienna since 2016"
+  },
+  "genres": [
+   "House",
+   "Disco",
+   "Breakbeat",
+   "Techno"
+  ],
+  "bio": {
+   "de": "Rumi de Baires (auch Rumi von Baires) ist in Buenos Aires in einer kapverdischen Familie aufgewachsen und lebt seit 2016 in Wien, wo er zunächst in der Ballroom-Szene aktiv war. In seinen Sets bewegt er sich zwischen House, Disco, Breaks und Techno, mit Jazz-Elementen, souligen Vocals und afro-lateinamerikanischen Rhythmen. Seine Radioshow „GEMS“ lief u. a. auf Refuge Worldwide; 2025 spielte er bei Kiosk Radio.",
+   "en": "Rumi de Baires (also Rumi von Baires) grew up in Buenos Aires in a Cape Verdean family and has lived in Vienna since 2016, where he was first active in the ballroom scene. His sets move between house, disco, breaks and techno, with jazz elements, soulful vocals and Afro-Latin rhythms. His radio show 'GEMS' aired on Refuge Worldwide, among others; in 2025 he played Kiosk Radio."
+  },
+  "img": "https://images.ctfassets.net/cp7twrvu7vxo/1iXWdCWkqaPkRU3VPfmeVo/f405728c3c1959b4cb7544606e9470a2/IMG_9903.jpeg",
+  "links": {
+   "sc": "https://soundcloud.com/rumivonbaires",
+   "mc": "https://www.mixcloud.com/rumivonbaires/"
+  },
+  "sets": [
+   {
+    "t": "Rumi de Baires @ Kiosk Radio (07.02.2025)",
+    "u": "https://soundcloud.com/kioskradio/rumi-de-baires-kiosk-radio-07"
+   },
+   {
+    "t": "Rumi von Baires @ vlan.radio (18.11.2022)",
+    "u": "https://soundcloud.com/vlanradio/rumivonbaires-181122"
+   }
+  ],
+  "setsChecked": "2026-12-18",
+  "spChk": "2026-12-18",
+  "infoChk": "2026-12-18",
+  "src": [
+   "https://kioskradio.com/episode/2025-02-07/rumi-de-baires",
+   "https://refugeworldwide.com/artists/rumi-von-baires",
+   "https://dev2.elevate.at/en/music/artists/rumi_von_baires"
+  ]
+ },
+ "Tsodor": {
+  "real": "Theodor Striese",
+  "from": {
+   "de": "Braunschweig, Deutschland, lebt auf Ibiza",
+   "en": "Braunschweig, Germany, based in Ibiza"
+  },
+  "genres": [
+   "House",
+   "Minimal"
+  ],
+  "labels": [
+   "Cocoon Recordings",
+   "Microbrew Records"
+  ],
+  "bio": {
+   "de": "Tsodor (Theodor Striese) ist DJ, Produzent und Toningenieur aus Deutschland mit klassischer Ausbildung in Klavier, Komposition und Dirigieren. Er lebt auf Ibiza, spielt House und Minimal, hat u. a. auf Cocoon Recordings veröffentlicht und das Label Microbrew Records mitgegründet.",
+   "en": "Tsodor (Theodor Striese) is a German DJ, producer and audio engineer with a classical background in piano, composition and conducting. Based in Ibiza, he plays house and minimal, has released on Cocoon Recordings among others and co-founded the label Microbrew Records."
+  },
+  "img": "https://volumo.com/img/size/1400x0/1bd9bd68-cd0b-4a59-b59a-9bbe07a071d0.jpg",
+  "links": {
+   "sc": "https://soundcloud.com/tsodor",
+   "ra": "https://ra.co/dj/tsodor",
+   "ig": "https://www.instagram.com/tsodormusic/"
+  },
+  "sets": [
+   {
+    "t": "Woodland Features w/ Tsodor – Threads x Hanoi Community Radio (08.2024)",
+    "u": "https://soundcloud.com/mr-squirrel/woodland-features-wtsodor-threads-x-hanoi-community-radio-takeover-set-aug-24"
+   },
+   {
+    "t": "Woodland Features Ep. 26: Guest Mix – Tsodor",
+    "u": "https://soundcloud.com/mr-squirrel/woodland-features-w-skwirl-ep-26-tsodor"
+   }
+  ],
+  "setsChecked": "2026-12-18",
+  "spChk": "2026-12-18",
+  "infoChk": "2026-12-18",
+  "src": [
+   "https://volumo.com/artist/140004-tsodor/about",
+   "https://ra.co/dj/tsodor",
+   "https://sassvienna.com/de/programm/event/selektion"
   ]
  }
 };

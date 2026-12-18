@@ -2126,5 +2126,18 @@ window.PRUEF=[
    "https://ra.co/events/2611845"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-tsodor-spotify-artist-link-fehlt",
+  "ts": "2026-12-18",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Tsodor – Spotify-Artist-Link fehlt",
+  "text": "Auf Spotify gibt es Releases von Tsodor (z. B. Album „Diffused Nocturne“, Tracks mit Defex/Claudio Ricci), die Artist-ID war aber aus den Suchtreffern nicht lesbar. Bitte Artist-Link von der Album-Seite übernehmen.",
+  "links": [
+   "https://open.spotify.com/album/40k3z5DGzmQgy70LiGX3bz",
+   "https://volumo.com/artist/140004-tsodor/about"
+  ],
+  "karten": []
  }
 ];
