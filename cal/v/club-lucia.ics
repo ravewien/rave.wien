@@ -117,6 +117,21 @@ DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\n\nTechno-Nacht im Club Luc
 URL:https://rave.wien/e/2027-01-16-black-signal
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-funkloch-charged-003@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T235900
+DTEND;TZID=Europe/Vienna:20270123T060000
+SUMMARY:Funkloch Charged 003
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:MEIOSISS\n\nDritte Ausgabe der Reihe „Funkloch Charged“ i
+ m Club Lucia in den Gürtelbögen bei der Thaliastraße\, Beginn kurz vo
+ r Mitternacht und laut Techno Airlines bis etwa 6 Uhr. Bisher ist MEIOSI
+ SS als Act angekündigt\; weitere Namen\, Preis und Flyer standen noch a
+ us. Tickets gibt es über Resident Advisor.\n\nhttps://rave.wien/e/2027-
+ 01-22-funkloch-charged-003
+URL:https://rave.wien/e/2027-01-22-funkloch-charged-003
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
 DTSTAMP:20270123T000000Z
 DTSTART;TZID=Europe/Vienna:20270123T233000

@@ -61,6 +61,21 @@ URL:https://rave.wien/e/2026-12-19-red-groove-social-club-presents-christ
  mas-homecom
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-23-tocame-release-party@rave.wien
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Vienna:20261223T210000
+DTEND;TZID=Europe/Vienna:20261224T030000
+SUMMARY:TÓCAME Release Party
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:JP Bechamel\, Rumi de Baires\n\nRelease-Party „TÓCAME“ a
+ m Mittwoch vor Weihnachten im Club Praterstraße\, laut Techno Airlines 
+ von 21 bis 3 Uhr. Es legen JP Bechamel und Rumi de Baires auf. Welche Ve
+ röffentlichung gefeiert wird\, Preis und Flyer waren bei Redaktionsschl
+ uss noch nicht bekannt\; Tickets laufen über Resident Advisor.\n\nhttps
+ ://rave.wien/e/2026-12-23-tocame-release-party
+URL:https://rave.wien/e/2026-12-23-tocame-release-party
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T220000

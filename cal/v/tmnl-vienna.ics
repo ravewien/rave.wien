@@ -61,19 +61,19 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-26-tiesto@rave.wien
 DTSTAMP:20270526T000000Z
-DTSTART;VALUE=DATE:20270526
-DTEND;VALUE=DATE:20270527
+DTSTART;TZID=Europe/Vienna:20270526T210000
+DTEND;TZID=Europe/Vienna:20270527T020000
 SUMMARY:Tiësto
 LOCATION:TMNL Vienna\, Brunner Straße 83\, 1230 Wien
-DESCRIPTION:Tiësto\n\nTiësto kommt am 26. Mai 2027 ins TMNL Vienna in L
- iesing. Der niederländische DJ und Produzent aus Breda prägt die Dance
-  Music seit über zwei Jahrzehnten – von Trance-Hymnen wie „Adagio f
- or Strings“ bis zu Hits wie „Red Lights“ und „The Business“\; 
- er spielte die Eröffnungsfeier der Olympischen Spiele 2004 in Athen und
-  gewann einen Grammy für seinen Remix von John Legends „All of Me“.
-  Uhrzeit\, Preise und weitere Acts sind noch nicht bekannt\, der Vorverk
- auf startet laut TMNL in Kürze.\n\nhttps://rave.wien/e/2027-05-26-tiest
- o
+DESCRIPTION:Tiësto\nEintritt: 61\,95 €\n\nTiësto kommt am 26. Mai 202
+ 7 ins TMNL Vienna in Liesing. Der niederländische DJ und Produzent aus 
+ Breda prägt die Dance Music seit über zwei Jahrzehnten – von Trance-
+ Hymnen wie „Adagio for Strings“ bis zu Hits wie „Red Lights“ und
+  „The Business“\; er spielte die Eröffnungsfeier der Olympischen Sp
+ iele 2004 in Athen und gewann einen Grammy für seinen Remix von John Le
+ gends „All of Me“. Uhrzeit\, Preise und weitere Acts sind noch nicht
+  bekannt\, der Vorverkauf startet laut TMNL in Kürze.\n\nhttps://rave.w
+ ien/e/2027-05-26-tiesto
 URL:https://rave.wien/e/2027-05-26-tiesto
 END:VEVENT
 END:VCALENDAR
