@@ -2064,5 +2064,67 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/sometimes-we-need-help-rhiz-2026-12-19"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-ev-2026-12-23-tocame-release-party-genres",
+  "ts": "2026-12-18",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "TÓCAME Release Party 23.12. (PRST) ohne Genre",
+  "text": "Techno Airlines nennt nur JP Bechamel und Rumi de Baires, keine Genres; Suche ergab nichts Belastbares.",
+  "links": [
+   "https://www.technoairlines.com/event/tocame-release-party-prst-2026-12-23",
+   "https://ra.co/events/2610598"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-23-tocame-release-party",
+   "title": "TÓCAME Release Party",
+   "data": {
+    "genres": [
+     "House"
+    ]
+   }
+  }
+ },
+ {
+  "id": "genre-sometimes-we-need-help-19-12-rhiz-ohne-genre",
+  "ts": "2026-12-18",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Sometimes We Need Help 19.12. (Rhiz) ohne Genre",
+  "text": "Nur DJ Ybsole bekannt; keine Genre-Angabe auffindbar.",
+  "links": [
+   "https://www.technoairlines.com/event/sometimes-we-need-help-rhiz-2026-12-19"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-loose-rhythms-19-12-im-enzo-location-fehlt-in-v",
+  "ts": "2026-12-18",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "LOOSE RHYTHMS 19.12. im Enzo – Location fehlt in V",
+  "text": "Techno Airlines/RA listen LOOSE RHYTHMS am 19.12. ab 22 Uhr im „Enzo“ (40 Zusagen), ohne Lineup. Enzo ist keine bekannte Location (Adresse unbekannt), daher nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/loose-rhythms-enzo-2026-12-19",
+   "https://ra.co/events/2606444"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-apartment-acht-in-store-46-mit-zyklop-18-12",
+  "ts": "2026-12-18",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Apartment Acht In-store 46 mit Zyklop 18.12.",
+  "text": "In-store-Session bei Apartment Acht (16–22 Uhr, Kormos, Nick Hanzo, Sam Gittis) laut Techno Airlines; Adresse des Ladens unbekannt und unklar, ob Clubevent – nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/apartment-acht-in-store-46-with-zyklop-apartment-acht-2026-12-18",
+   "https://ra.co/events/2611845"
+  ],
+  "karten": []
  }
 ];
