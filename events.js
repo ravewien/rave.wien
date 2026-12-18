@@ -7797,7 +7797,7 @@ const VI={
    "https://www.theloft.at/",
    "https://www.wien.info/de/essen-trinken/bars-clubs/clubs-discos/the-loft-361056"
   ],
-  "logo": "https://www.theloft.at/wp-content/uploads/2022/02/loft-logo.svg",
+  "logo": "https://rave.wien/logos/v/the-loft.svg",
   "io": [
    "Indoor"
   ],
