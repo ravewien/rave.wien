@@ -193,6 +193,7 @@ const LOGOBOX={
 "https://rave.wien/logos/v/pyramide-vosendorf.png":[3000,3000,0,0,3000,3000,"#ffffff"],
 "https://rave.wien/logos/v/soulkitchen.svg":[1250,1250,0,0,1250,1250,"#ffffff"],
 "https://rave.wien/logos/v/stiftskeller-klosterneuburg.svg":[1429,208,1,0,1428,207,"#ffffff"],
+"https://rave.wien/logos/v/the-loft.svg":[319,69,0,0,319,69,"#ffffff"],
 "https://rave.wien/logos/v/the-popp-im-prater.svg":[100,100,1,0,99,98,"#000000"],
 "https://rave.wien/logos/v/vitality-base.png":[1434,1262,0,0,1434,1262,"#ffffff"],
 "https://rave.wien/logos/zuckerwatt.png":[600,788,18,18,582,770,"#000000"],
@@ -247,7 +248,6 @@ const LOGOBOX={
 "https://www.paradiesgartenfestival.at/assets/website/images/logo/paradies-garten.d1836a4e.svg":[704,83,7,0,697,83,"#ffffff"],
 "https://www.soul-events.at/wp-content/uploads/2023/02/cropped-Logo_regenbogenkreis-min.jpg":[512,512,12,15,495,498,"#ffffff"],
 "https://www.technovienna.com/wp-content/uploads/2021/06/Logo_nl_2.png":[1173,373,13,11,1158,362,"#000000"],
-"https://www.theloft.at/wp-content/uploads/2022/02/loft-logo.svg":[319,69,0,0,319,69,"#ffffff"],
 "https://www.ttbb.at/wp-content/uploads/2026/03/Schriftzug-weiss.svg":[760,2813,163,200,627,2608,"#000000"],
 "https://www.wienmodern.at/images/Logo.png":[226,57,0,0,226,57,"#000000"],
 "https://www.wuk.at/_assets/328332009003ebcdcb057b608a3f893a/Images/logo.svg":[275,171,0,0,275,171,"#ffffff"]
