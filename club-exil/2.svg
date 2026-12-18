@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="EXIL">
+  <!-- Wordmark glyphs, one scale. E bars and L foot matched to X width. -->
+  <rect width="100" height="100" fill="#000"/>
+  <g fill="#fff">
+    <g transform="translate(28.0000 28.0000) scale(0.294577) translate(-59.6950 -80.9650)">
+      <path d="M93.58,88.51 H2.96 V68.87 H93.58 V33.19 H4.66 V13.75 H116.43 V148.18 H2.96 V128.73 H93.58 Z"/>
+    </g>
+    <g transform="translate(72.0000 28.0000) scale(0.294577) translate(-560.8050 -80.9650)">
+      <polygon points="617.54 13.75 590.92 13.75 560.81 60.36 530.69 13.75 504.07 13.75 547.4 81.11 504.07 148.18 531.07 148.18 560.81 101.95 590.54 148.18 617.54 148.18 574.21 81.11 617.54 13.75"/>
+    </g>
+    <g transform="translate(28.0000 72.0000) scale(0.294577) translate(-1004.7750 -80.9650)">
+      <polygon points="974.66 13.75 948.04 13.75 1034.51 148.18 1061.51 148.18 974.66 13.75"/>
+    </g>
+    <g transform="translate(72.0000 72.0000) scale(0.294577) translate(-1459.8750 -80.9600)">
+      <path d="M1425.99,127.97 H1516.61 V148.17 H1403.14 V13.75 H1425.99 Z"/>
+    </g>
+  </g>
+</svg>

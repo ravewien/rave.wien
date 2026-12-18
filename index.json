@@ -1,0 +1,1841 @@
+{
+ "Semmelweisklinik": {
+  "dir": "semmelweisklinik",
+  "seiten": [
+   {
+    "u": "https://www.semmelweisklinik.at",
+    "final": "https://www.semmelweisklinik.at/",
+    "title": ""
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://imgproxy.ra.co/_/quality:66/h:180/w:180/extend:1/rt:fill/enlarge:1/aHR0cHM6Ly9zdGF0aWMucmEuY28vaW1hZ2VzL2NsdWJzL3NlbW1lbHdlaXNrbGluaWsuanBnP2RhdGVVcGRhdGVkPTE3MjYwODc4Mzc0MzM=",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 180,
+    "h": 180,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "Arena Wien": {
+  "dir": "arena-wien",
+  "seiten": [
+   {
+    "u": "https://arena.wien",
+    "final": "https://arena.wien/",
+    "title": "Arena Wien"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://arena.wien/Portals/_default/Skins/ArenaWien/media/logo.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 145,
+    "h": 107,
+    "format": "png"
+   },
+   {
+    "u": "https://arena.wien/Portals/_default/Skins/ArenaWien/media/MA13_Bildung_Jugend_Logo.jpg",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.jpg",
+    "w": 640,
+    "h": 159,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "Himmel und Wasser": {
+  "dir": "himmel-und-wasser",
+  "seiten": [
+   {
+    "u": "https://www.himmelundwasser.at",
+    "final": "https://www.himmelundwasser.at/",
+    "title": "Home - Himmel und Wasser"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.himmelundwasser.at/wp-content/uploads/2024/04/LOGO-COLOR-NO-STARS-No-Background-300x300.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 300,
+    "h": 300,
+    "format": "png"
+   },
+   {
+    "u": "https://www.himmelundwasser.at/wp-content/uploads/2024/04/himmelundwasserlogo_whitebg.png",
+    "why": "schema",
+    "n": 2,
+    "datei": "2.png",
+    "w": 130,
+    "h": 130,
+    "format": "png"
+   },
+   {
+    "u": "https://www.himmelundwasser.at/wp-content/uploads/2024/04/logo_himmelundwasser_black.svg",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.svg",
+    "w": 1063,
+    "h": 1052,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.himmelundwasser.at/wp-content/uploads/2024/04/LOGO-COLOR-NO-STARS-No-Background-150x150.png",
+    "why": "icon",
+    "n": 4,
+    "datei": "4.png",
+    "w": 150,
+    "h": 150,
+    "format": "png"
+   },
+   {
+    "u": "https://www.himmelundwasser.at/wp-content/uploads/2024/04/HimmelundWasser_HighRes-2-2000.jpg",
+    "why": "og",
+    "n": 5,
+    "datei": "5.jpg",
+    "w": 2000,
+    "h": 1333,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.himmelundwasser.at/2000",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://www.himmelundwasser.at/1333",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://www.himmelundwasser.at/image/jpeg",
+    "why": "og",
+    "err": "HTTP 404"
+   }
+  ]
+ },
+ "Club U": {
+  "dir": "club-u",
+  "seiten": [
+   {
+    "u": "https://club-u.at",
+    "final": "https://club-u.at/",
+    "title": "CLUB-U - Der Club in der Künstlerpassage direk am Karlsplatz 1010 Wien"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://club-u.at/wp-content/uploads/2022/07/LOGO_big_n22-1024x579.jpg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 1024,
+    "h": 579,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://club-u.at/wp-content/uploads/2019/04/cropped-Club-U-Wien-Logo.jpg",
+    "why": "schema",
+    "n": 2,
+    "datei": "2.jpg",
+    "w": 673,
+    "h": 476,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://club-u.at/wp-content/uploads/2022/07/LOGO_big.jpg",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.jpg",
+    "w": 815,
+    "h": 461,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://club-u.at/wp-content/plugins/gdpr-cookie-compliance/dist/images/gdpr-logo.png",
+    "why": "img-logo",
+    "n": 4,
+    "datei": "4.png",
+    "w": 350,
+    "h": 233,
+    "format": "png"
+   },
+   {
+    "u": "https://club-u.at/wp-content/uploads/2019/04/Club-u-event-club-wien.jpg",
+    "why": "og",
+    "n": 5,
+    "datei": "5.jpg",
+    "w": 960,
+    "h": 960,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://club-u.at/960",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://club-u.at/image/jpeg",
+    "why": "og",
+    "err": "HTTP 404"
+   }
+  ]
+ },
+ "Wiener Würstelstand": {
+  "dir": "wiener-wu-rstelstand",
+  "seiten": [
+   {
+    "u": "https://www.wienerwue.at/",
+    "final": "https://linktr.ee/wienerwuerstelstand",
+    "title": "Viennese Sausage Stand Restaurant - See Menu - See Food on Instagram | Linktree"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://ugc.production.linktr.ee/8f565329-36a3-464a-be52-218c9b2e5bee_Vergrunisierung-Pfeilgasse-Wurstelstand-credit-stefan-olah--1-.jpeg?io=true&size=thumbnail-feature-v1_0",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 900,
+    "h": 506,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.ico",
+    "why": "shortcut icon",
+    "err": "kein Bild"
+   },
+   {
+    "u": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon.svg",
+    "why": "icon",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 1042,
+    "h": 1042,
+    "format": "svg"
+   },
+   {
+    "u": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/favicon-96x96.png",
+    "why": "icon",
+    "n": 3,
+    "datei": "3.png",
+    "w": 96,
+    "h": 96,
+    "format": "png"
+   },
+   {
+    "u": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/web-app-manifest-192x192.png",
+    "why": "icon",
+    "n": 4,
+    "datei": "4.png",
+    "w": 192,
+    "h": 192,
+    "format": "png"
+   },
+   {
+    "u": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/web-app-manifest-512x512.png",
+    "why": "icon",
+    "n": 5,
+    "datei": "5.png",
+    "w": 512,
+    "h": 512,
+    "format": "png"
+   },
+   {
+    "u": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/apple-icon-180x180.png",
+    "why": "apple-touch-icon",
+    "n": 6,
+    "datei": "6.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   },
+   {
+    "u": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/apple-icon-152x152.png",
+    "why": "apple-touch-icon",
+    "n": 7,
+    "datei": "7.png",
+    "w": 152,
+    "h": 152,
+    "format": "png"
+   }
+  ]
+ },
+ "Hofburg Vienna": {
+  "dir": "hofburg-vienna",
+  "seiten": [
+   {
+    "u": "https://www.hofburg.com/en",
+    "final": "https://www.hofburg.com/en",
+    "title": "HOFBURG Kongresszentrum Vienna - Hofburg Home"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://hofburg.com/jart/prj3/hofburg/resources/images/hofburg-white.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 152,
+    "h": 74,
+    "format": "png"
+   },
+   {
+    "u": "https://www.hofburg.com/jart/prj3/hofburg/resources/images/BMW_logo_hofburg_EN.svg",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 577,
+    "h": 150,
+    "format": "svg"
+   }
+  ]
+ },
+ "Grelle Forelle": {
+  "dir": "grelle-forelle",
+  "seiten": [
+   {
+    "u": "https://www.grelleforelle.com/",
+    "final": "https://www.grelleforelle.com/",
+    "title": "GRELLE FORELLE"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.grelleforelle.com/wp-content/uploads/2016/08/cropped-favicon-270x270.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 270,
+    "h": 270,
+    "format": "png"
+   },
+   {
+    "u": "http://www.grelleforelle.com/wp-content/uploads/2016/08/Logo_Forelle.png",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 228,
+    "h": 94,
+    "format": "png"
+   },
+   {
+    "u": "https://www.grelleforelle.com/schuppenkleid_neu/wp-content/uploads/2016/08/cropped-favicon.png",
+    "why": "shortcut icon",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://www.grelleforelle.com/wp-content/uploads/2016/08/cropped-favicon-192x192.png",
+    "why": "icon",
+    "n": 3,
+    "datei": "3.png",
+    "w": 192,
+    "h": 192,
+    "format": "png"
+   },
+   {
+    "u": "https://www.grelleforelle.com/wp-content/uploads/2016/08/cropped-favicon-180x180.png",
+    "why": "apple-touch-icon-precomposed",
+    "n": 4,
+    "datei": "4.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "Das Werk": {
+  "dir": "das-werk",
+  "seiten": [
+   {
+    "u": "https://www.daswerk.org/",
+    "final": "https://www.daswerk.org/",
+    "title": "Das Werk Vienna | Club Nights, Events &amp; Tickets since 2006"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://imgproxy.ra.co/_/quality:66/h:180/w:180/extend:1/rt:fill/enlarge:1/aHR0cHM6Ly9zdGF0aWMucmEuY28vaW1hZ2VzL2NsdWJzL2F0LXdlcmsuanBnP2RhdGVVcGRhdGVkPTE2NTY5NDc0NzkyOTc=",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 180,
+    "h": 180,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.daswerk.org/icon.png?icon.9447f903.png",
+    "why": "icon",
+    "n": 2,
+    "datei": "2.png",
+    "w": 750,
+    "h": 750,
+    "format": "png"
+   },
+   {
+    "u": "https://www.daswerk.org/apple-icon.png?apple-icon.9447f903.png",
+    "why": "apple-touch-icon",
+    "n": 3,
+    "datei": "3.png",
+    "w": 750,
+    "h": 750,
+    "format": "png"
+   }
+  ]
+ },
+ "FLUCC": {
+  "dir": "flucc",
+  "seiten": [
+   {
+    "u": "https://flucc.at/",
+    "final": "https://flucc.at/",
+    "title": "Himmel"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://imgproxy.ra.co/_/quality:66/h:180/w:180/extend:1/rt:fill/enlarge:1/aHR0cHM6Ly9zdGF0aWMucmEuY28vaW1hZ2VzL2NsdWJzL2ZsdWNjLnBuZz9kYXRlVXBkYXRlZD0xNzIyODY4Mzk5NDMz",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   },
+   {
+    "u": "https://assets-flucc-at.fra1.digitaloceanspaces.com/flucc-at-static/images/logo-klima-energie-fonds.0e11c906f321.png",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 1028,
+    "h": 884,
+    "format": "png"
+   },
+   {
+    "u": "https://assets-flucc-at.fra1.digitaloceanspaces.com/flucc-at-static/favicon-192x192.c4788b0b7864.png",
+    "why": "icon",
+    "n": 3,
+    "datei": "3.png",
+    "w": 192,
+    "h": 192,
+    "format": "png"
+   },
+   {
+    "u": "https://assets-flucc-at.fra1.digitaloceanspaces.com/flucc-at-static/favicon-180x180.8ced47126491.png",
+    "why": "apple-touch-icon-precomposed",
+    "n": 4,
+    "datei": "4.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "SASS Music Club": {
+  "dir": "sass-music-club",
+  "seiten": [
+   {
+    "u": "https://sassvienna.com/",
+    "final": "https://sassvienna.com/de/",
+    "title": "SASS Music Club"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://vorteilsclub.wien.at/file/vorteilsclub/partner/logo-image/logo-image_sass-music-club.5d005c62855e8d0243bdb2c27012cc61.jpeg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 768,
+    "h": 768,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://sassvienna.com/apple-touch-icon.png",
+    "why": "apple-touch-icon",
+    "n": 2,
+    "datei": "2.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   },
+   {
+    "u": "https://sassvienna.com/safari-pinned-tab.svg",
+    "why": "mask-icon",
+    "n": 3,
+    "datei": "3.svg",
+    "w": 1067,
+    "h": 1067,
+    "format": "svg"
+   },
+   {
+    "u": "https://sassvienna.com/files/layout/sassmusicclub_OG_image.jpg",
+    "why": "og",
+    "n": 4,
+    "datei": "4.jpg",
+    "w": 1200,
+    "h": 630,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "PRST": {
+  "dir": "prst",
+  "seiten": [
+   {
+    "u": "https://www.praterstrasse.wien/",
+    "final": "https://www.praterstrasse.wien/de/",
+    "title": "Praterstrasse"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://imgproxy.ra.co/_/quality:66/h:180/w:180/extend:1/rt:fill/enlarge:1/aHR0cHM6Ly9zdGF0aWMucmEuY28vaW1hZ2VzL2NsdWJzL3Byc3RfcmFfbG9nb196ZWljaGVuZmxhLWNoZS0xLnBuZz9kYXRlVXBkYXRlZD0xNzc0NTM1MzAzNTkw",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   },
+   {
+    "u": "https://pagestrip-static.s3.amazonaws.com/img/favicon_blank.ico",
+    "why": "shortcut icon",
+    "err": "kein Bild"
+   }
+  ]
+ },
+ "Club Exil": {
+  "dir": "club-exil",
+  "seiten": [
+   {
+    "u": "https://www.club-exil.at/",
+    "final": "https://www.club-exil.at/",
+    "title": "EXIL Wien — Upcoming Events"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.club-exil.at/logo.svg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.svg",
+    "w": 3150,
+    "h": 337,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.club-exil.at/favicon.svg?v=3",
+    "why": "icon",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 208,
+    "h": 208,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.club-exil.at/og-exil.png",
+    "why": "og",
+    "n": 3,
+    "datei": "3.png",
+    "w": 1200,
+    "h": 1200,
+    "format": "png"
+   },
+   {
+    "u": "https://www.club-exil.at/EXIL",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://www.club-exil.at/image/png",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://www.club-exil.at/1200",
+    "why": "og",
+    "err": "HTTP 404"
+   }
+  ]
+ },
+ "Kramladen": {
+  "dir": "kramladen",
+  "seiten": [],
+  "kand": [
+   {
+    "u": "https://static.ra.co/images/clubs/kramladen.jpeg?dateUpdated=1716563846587",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 500,
+    "h": 500,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "Celeste": {
+  "dir": "celeste",
+  "seiten": [
+   {
+    "u": "https://www.celeste.co.at/",
+    "final": "https://www.celeste.co.at/",
+    "title": "Celeste"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.celeste.co.at/img/logosmall.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 50,
+    "h": 51,
+    "format": "png"
+   },
+   {
+    "u": "https://www.celeste.co.at/img/logoSmall.png",
+    "why": "icon",
+    "err": "HTTP 404"
+   }
+  ]
+ },
+ "Weberknecht": {
+  "dir": "weberknecht",
+  "seiten": [
+   {
+    "u": "https://weberknecht.at/",
+    "final": "https://weberknecht.at/",
+    "title": "WEBERKNECHT • Club • Lounge • Livestage"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://weberknecht.at/wp-content/uploads/2018/06/cropped-grunge-plus-1-270x270.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 270,
+    "h": 270,
+    "format": "png"
+   },
+   {
+    "u": "https://weberknecht.at/wp-content/uploads/2018/06/cropped-grunge-plus-1-192x192.png",
+    "why": "icon",
+    "n": 2,
+    "datei": "2.png",
+    "w": 192,
+    "h": 192,
+    "format": "png"
+   },
+   {
+    "u": "https://weberknecht.at/wp-content/uploads/2018/06/cropped-grunge-plus-1-180x180.png",
+    "why": "apple-touch-icon",
+    "n": 3,
+    "datei": "3.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "Tagada": {
+  "dir": "tagada",
+  "seiten": [
+   {
+    "u": "https://www.instagram.com/tagada.club",
+    "err": "HTTP 429"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://fra1.digitaloceanspaces.com/ntry2prod/org_images/290816/small/tagada_logo.png?1701099871",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 100,
+    "h": 33,
+    "format": "png"
+   }
+  ]
+ },
+ "Club Lucia": {
+  "dir": "club-lucia",
+  "seiten": [
+   {
+    "u": "https://www.clublucia.at/",
+    "final": "https://www.clublucia.at/",
+    "title": "LIVE | MUSIC | DANCING | ART – Club LUCIA"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.clublucia.at/wp-content/uploads/2025/05/LUCIA-FINAL-white-1-1024x968.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 1024,
+    "h": 968,
+    "format": "png"
+   },
+   {
+    "u": "https://www.clublucia.at/wp-content/uploads/2025/05/Vector-1.svg",
+    "why": "schema",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 329,
+    "h": 81,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.clublucia.at/wp-content/uploads/2026/03/lucia_branding_photos_session2_c_alexander_galler_0011-1-1024x683.jpg",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.jpg",
+    "w": 1024,
+    "h": 683,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.clublucia.at/wp-content/uploads/2026/03/lucia_branding_photos_session2_c_alexander_galler_0002-1024x683.jpg",
+    "why": "img-logo",
+    "n": 4,
+    "datei": "4.jpg",
+    "w": 1024,
+    "h": 683,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.clublucia.at/wp-content/uploads/2025/05/cropped-LUCIA-FINAL-black-1-192x192.png",
+    "why": "icon",
+    "n": 5,
+    "datei": "5.png",
+    "w": 192,
+    "h": 192,
+    "format": "png"
+   },
+   {
+    "u": "https://www.clublucia.at/wp-content/uploads/2025/05/cropped-LUCIA-FINAL-black-1-180x180.png",
+    "why": "apple-touch-icon",
+    "n": 6,
+    "datei": "6.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   },
+   {
+    "u": "https://www.clublucia.at/wp-content/uploads/2026/03/daisychain_at_lucia_c_alexander_galler0040.jpg",
+    "why": "og",
+    "n": 7,
+    "datei": "7.jpg",
+    "w": 2048,
+    "h": 1365,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.clublucia.at/2048",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://www.clublucia.at/1365",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://www.clublucia.at/image/jpeg",
+    "why": "og",
+    "err": "HTTP 404"
+   }
+  ]
+ },
+ "O der Klub": {
+  "dir": "o-der-klub",
+  "seiten": [
+   {
+    "u": "https://o-klub.at/wp-content/uploads/2022/09/Logo_w.svg",
+    "final": "https://o-klub.at/wp-content/uploads/2022/09/Logo_w.svg",
+    "title": "Einen Moment bitte …"
+   },
+   {
+    "u": "https://o-klub.at/",
+    "final": "https://o-klub.at/",
+    "title": "Einen Moment bitte …"
+   }
+  ],
+  "kand": []
+ },
+ "Libelle": {
+  "dir": "libelle",
+  "seiten": [
+   {
+    "u": "https://www.libelle.at/",
+    "final": "https://www.libelle.at/de/",
+    "title": "Libelle Wien – Wiens erste sexpositive Location"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2024/03/cropped-Libelle_Logo-270x270.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 270,
+    "h": 270,
+    "format": "png"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2026/11/libelle-logo-white.png",
+    "why": "schema",
+    "n": 2,
+    "datei": "2.png",
+    "w": 742,
+    "h": 319,
+    "format": "png"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2026/11/strict-logo-white.webp",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.webp",
+    "w": 904,
+    "h": 460,
+    "format": "webp"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2025/02/gayt-logo.png",
+    "why": "img-logo",
+    "n": 4,
+    "datei": "4.png",
+    "w": 240,
+    "h": 242,
+    "format": "png"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2025/02/DFK_logo_RGB_pos_RZ-1024x576.png",
+    "why": "img-logo",
+    "n": 5,
+    "datei": "5.png",
+    "w": 1024,
+    "h": 576,
+    "format": "png"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2025/02/PFFV25-Logo-v1-500x500-1.png",
+    "why": "img-logo",
+    "n": 6,
+    "datei": "6.png",
+    "w": 500,
+    "h": 500,
+    "format": "png"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2025/01/SOUL-400x-min.jpg",
+    "why": "img-logo",
+    "n": 7,
+    "datei": "7.jpg",
+    "w": 400,
+    "h": 152,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2024/07/COURAGE_LOGO_RGB-300x244-1.jpg",
+    "why": "img-logo",
+    "n": 8,
+    "datei": "8.jpg",
+    "w": 300,
+    "h": 244,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2024/07/ahw-logo-standard_circle_300ppi-300x300-1.jpg",
+    "why": "img-logo",
+    "n": 9,
+    "datei": "9.jpg",
+    "w": 300,
+    "h": 300,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2019/09/2019-09-03-00-31-www.mistersize.at_.png",
+    "why": "img-logo",
+    "n": 10,
+    "datei": "10.png",
+    "w": 171,
+    "h": 163,
+    "format": "png"
+   },
+   {
+    "u": "https://www.libelle.at/wp-content/uploads/2021/02/liebenswert.jpg",
+    "why": "img-logo",
+    "n": 11,
+    "datei": "11.jpg",
+    "w": 400,
+    "h": 400,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "Usus am Wasser": {
+  "dir": "usus-am-wasser",
+  "seiten": [
+   {
+    "u": "https://amwasser.wien",
+    "final": "https://amwasser.wien/",
+    "title": "USUS am Wasser"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://assets-s3.welocally.at/shrine/store/fdb7dbe8a7bf036d6f0ac22885b8b3d2.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 400,
+    "h": 400,
+    "format": "png"
+   },
+   {
+    "u": "https://amwasser.wien/web/image/website/1/logo/USUS%20am%20Wasser?unique=ad98b5b",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 693,
+    "h": 148,
+    "format": "png"
+   },
+   {
+    "u": "https://amwasser.wien/web/image/145672-ee676f9a/FM4_Logo_4c.png",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.png",
+    "w": 256,
+    "h": 235,
+    "format": "png"
+   },
+   {
+    "u": "https://amwasser.wien/web/image/website/1/favicon?unique=ad98b5b",
+    "why": "shortcut icon",
+    "err": "kein Bild"
+   },
+   {
+    "u": "https://amwasser.wien/web/image/127326-b25fe078/210915_baldachin-95.jpg",
+    "why": "og",
+    "n": 4,
+    "datei": "4.jpg",
+    "w": 1920,
+    "h": 1277,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "The Loft": {
+  "dir": "the-loft",
+  "seiten": [
+   {
+    "u": "https://www.theloft.at/wp-content/uploads/2022/02/loft-logo.svg",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://www.theloft.at/",
+    "final": "https://www.theloft.at/",
+    "title": "The Loft Wien – Club, Konzerte &amp; Partys am Gürtel"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.theloft.at/wp-content/uploads/2024/02/loft-logo.svg",
+    "why": "img-logo",
+    "n": 1,
+    "datei": "1.svg",
+    "w": 319,
+    "h": 69,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.theloft.at/wp-content/uploads/2026/12/cropped-loft_logo_favicon.webp",
+    "why": "icon",
+    "n": 2,
+    "datei": "2.webp",
+    "w": 512,
+    "h": 512,
+    "format": "webp"
+   },
+   {
+    "u": "https://www.theloft.at/wp-content/uploads/2026/09/1-c-mila-zytka-loft_final-50.webp",
+    "why": "og",
+    "n": 3,
+    "datei": "3.webp",
+    "w": 2048,
+    "h": 1365,
+    "format": "webp"
+   },
+   {
+    "u": "https://www.theloft.at/2048",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://www.theloft.at/1365",
+    "why": "og",
+    "err": "HTTP 404"
+   }
+  ]
+ },
+ "Flex": {
+  "dir": "flex",
+  "seiten": [
+   {
+    "u": "https://flex.at/",
+    "final": "https://flex.at/",
+    "title": "Flex"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://flex.at/wp-content/uploads/2022/05/Flex-Logo-weiss.svg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.svg",
+    "w": 2067,
+    "h": 325,
+    "format": "svg"
+   },
+   {
+    "u": "https://flex.at/wp-content/uploads/2023/05/Flex-Logo-weiss_700.png",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 110,
+    "h": 700,
+    "format": "png"
+   },
+   {
+    "u": "https://flex.at/wp-content/uploads/2022/05/Flex-Logo-weiss.png",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.png",
+    "w": 4129,
+    "h": 649,
+    "format": "png"
+   },
+   {
+    "u": "https://flex.at/wp-content/uploads/2022/05/cropped-Flex-Logo-weiss-192x192.png",
+    "why": "icon",
+    "n": 4,
+    "datei": "4.png",
+    "w": 192,
+    "h": 192,
+    "format": "png"
+   },
+   {
+    "u": "https://flex.at/wp-content/uploads/2022/05/cropped-Flex-Logo-weiss-180x180.png",
+    "why": "apple-touch-icon",
+    "n": 5,
+    "datei": "5.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "Ottakringer Brauerei": {
+  "dir": "ottakringer-brauerei",
+  "seiten": [
+   {
+    "u": "https://www.ottakringerbrauerei.at",
+    "final": "https://www.ottakringerbrauerei.at/de/",
+    "title": "Ottakringer Brauerei | Brauhandwerk im Herzen Wiens"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://schoenborngasse.vbs.ac.at/wp-content/uploads/sites/14/2022/11/ottakringer-brauerei-logo-768x768.jpg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 768,
+    "h": 768,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/themes/ottakringer/assets/images/logo.svg?v=1797329834",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 921,
+    "h": 230,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/themes/ottakringer/assets/images/footer-logo.svg",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.svg",
+    "w": 400,
+    "h": 208,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/uploads/sites/6/2023/04/Brauerei_simply_noClaim_1c_gruen.svg",
+    "why": "img-in-logo",
+    "n": 4,
+    "datei": "4.svg",
+    "w": 646,
+    "h": 354,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/themes/ottakringer/assets/images/favicon/apple-icon-57x57.png?v=1797329834",
+    "why": "apple-touch-icon",
+    "n": 5,
+    "datei": "5.png",
+    "w": 57,
+    "h": 57,
+    "format": "png"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/themes/ottakringer/assets/images/favicon/apple-icon-60x60.png?v=1797329834",
+    "why": "apple-touch-icon",
+    "n": 6,
+    "datei": "6.png",
+    "w": 60,
+    "h": 60,
+    "format": "png"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/themes/ottakringer/assets/images/favicon/apple-icon-72x72.png?v=1797329834",
+    "why": "apple-touch-icon",
+    "n": 7,
+    "datei": "7.png",
+    "w": 72,
+    "h": 72,
+    "format": "png"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/themes/ottakringer/assets/images/favicon/apple-icon-76x76.png?v=1797329834",
+    "why": "apple-touch-icon",
+    "n": 8,
+    "datei": "8.png",
+    "w": 76,
+    "h": 76,
+    "format": "png"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/themes/ottakringer/assets/images/favicon/apple-icon-114x114.png?v=1797329834",
+    "why": "apple-touch-icon",
+    "n": 9,
+    "datei": "9.png",
+    "w": 114,
+    "h": 114,
+    "format": "png"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/themes/ottakringer/assets/images/favicon/apple-icon-120x120.png?v=1797329834",
+    "why": "apple-touch-icon",
+    "n": 10,
+    "datei": "10.png",
+    "w": 120,
+    "h": 120,
+    "format": "png"
+   },
+   {
+    "u": "https://www.ottakringerbrauerei.at/de/wp-content/themes/ottakringer/assets/images/favicon/apple-icon-144x144.png?v=1797329834",
+    "why": "apple-touch-icon",
+    "n": 11,
+    "datei": "11.png",
+    "w": 144,
+    "h": 144,
+    "format": "png"
+   }
+  ]
+ },
+ "U4": {
+  "dir": "u4",
+  "seiten": [
+   {
+    "u": "https://www.u4.at/",
+    "final": "https://www.u4.at/",
+    "title": "Einen Moment bitte …"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://falco.net/wp-content/uploads/2017/01/u4logo-1-678x381.jpg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 678,
+    "h": 381,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "Funkhaus": {
+  "dir": "funkhaus",
+  "seiten": [
+   {
+    "u": "https://www.funkhaus.wien/images/site/logo_white.svg",
+    "err": "fetch failed"
+   },
+   {
+    "u": "https://www.funkhaus.wien",
+    "err": "fetch failed"
+   }
+  ],
+  "kand": []
+ },
+ "Rhiz": {
+  "dir": "rhiz",
+  "seiten": [
+   {
+    "u": "https://rhiz.wien/",
+    "final": "https://rhiz.wien/",
+    "title": "RHIZ &#8211; -&gt; contemporary underground"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://rhiz.wien/wp-content/uploads/2026/01/cropped-favicon-270x270.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 270,
+    "h": 270,
+    "format": "png"
+   },
+   {
+    "u": "https://dev.rhizosphere.vision/wp-content/uploads/2024/11/rhiz_red-1.png",
+    "why": "img-in-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 664,
+    "h": 222,
+    "format": "png"
+   },
+   {
+    "u": "https://rhiz.wien/wp-content/uploads/2026/01/cropped-favicon-192x192.png",
+    "why": "icon",
+    "n": 3,
+    "datei": "3.png",
+    "w": 192,
+    "h": 192,
+    "format": "png"
+   },
+   {
+    "u": "https://rhiz.wien/wp-content/uploads/2026/01/cropped-favicon-180x180.png",
+    "why": "apple-touch-icon",
+    "n": 4,
+    "datei": "4.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "Prater Dome": {
+  "dir": "prater-dome",
+  "seiten": [
+   {
+    "u": "https://www.praterdome.at",
+    "final": "https://praterdome.at/",
+    "title": "PRATER DOME WIEN | MOST IMPORTANT CLUB @ TOWN"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://praterdome.at/media/default/_targets/override/images/praterdome-logo.png?v=1793200157",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 2433,
+    "h": 272,
+    "format": "png"
+   },
+   {
+    "u": "https://praterdome.at/media/default/_targets/override/images/praterdome-logo.png?v=1795620361",
+    "why": "schema",
+    "n": 2,
+    "datei": "2.png",
+    "w": 2433,
+    "h": 272,
+    "format": "png"
+   },
+   {
+    "u": "https://prater-dome.disco2app.com/images/logo-prater-dome.png",
+    "why": "schema",
+    "n": 3,
+    "datei": "3.png",
+    "w": 4718,
+    "h": 527,
+    "format": "png"
+   },
+   {
+    "u": "https://praterdome.at/media/default/_targets/override/images/praterdome-logo-dark.png?v=1795620361",
+    "why": "img-logo",
+    "n": 4,
+    "datei": "4.png",
+    "w": 2112,
+    "h": 236,
+    "format": "png"
+   },
+   {
+    "u": "https://praterdome.at/favicon/apple-icon-180x180.png?v=1789573893",
+    "why": "apple-touch-icon",
+    "n": 5,
+    "datei": "5.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "Loop": {
+  "dir": "loop",
+  "seiten": [
+   {
+    "u": "https://loop.co.at",
+    "final": "https://loop.co.at/",
+    "title": "LOOP // bar | club | live musik"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://loop.co.at/wp-content/uploads/2022/02/copy-loop-logo_white.jpg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 200,
+    "h": 231,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://loop.co.at/wp-content/uploads/2026/12/Spielplan_Dezember_26-728x1030.jpg",
+    "why": "og",
+    "n": 2,
+    "datei": "2.jpg",
+    "w": 728,
+    "h": 1030,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "The Inner Circle": {
+  "dir": "the-inner-circle",
+  "seiten": [
+   {
+    "u": "https://theinnercircle.at/",
+    "final": "https://theinnercircle.at/",
+    "title": "the inner circle"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://theinnercircle.at/circlelogo.svg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.svg",
+    "w": 365,
+    "h": 357,
+    "format": "svg"
+   },
+   {
+    "u": "https://theinnercircle.at/favicon/favicon-96x96.png",
+    "why": "icon",
+    "n": 2,
+    "datei": "2.png",
+    "w": 96,
+    "h": 96,
+    "format": "png"
+   },
+   {
+    "u": "https://theinnercircle.at/favicon/favicon.svg",
+    "why": "icon",
+    "n": 3,
+    "datei": "3.svg",
+    "w": 2083,
+    "h": 2083,
+    "format": "svg"
+   },
+   {
+    "u": "https://theinnercircle.at/favicon/favicon.ico",
+    "why": "shortcut icon",
+    "err": "kein Bild"
+   },
+   {
+    "u": "https://theinnercircle.at/favicon/apple-touch-icon.png",
+    "why": "apple-touch-icon",
+    "n": 4,
+    "datei": "4.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "WUK": {
+  "dir": "wuk",
+  "seiten": [
+   {
+    "u": "https://www.wuk.at",
+    "final": "https://www.wuk.at/",
+    "title": "Das WUK - Werkstätten- und Kulturhaus"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.wuk.at/_assets/328332009003ebcdcb057b608a3f893a/Images/logo.svg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.svg",
+    "w": 275,
+    "h": 171,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.wuk.at/typo3temp/assets/_processed_/5/1/csm_wuk-magazin-logo_4fd24a799e.png",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 77,
+    "h": 62,
+    "format": "png"
+   },
+   {
+    "u": "https://www.wuk.at/fileadmin/_processed_/a/c/csm_StadtWien_Logo_WEB_0316aaa54d.png",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.png",
+    "w": 94,
+    "h": 38,
+    "format": "png"
+   },
+   {
+    "u": "https://www.wuk.at/fileadmin/_processed_/1/b/csm_BMWKMS_Logo_srgb_b461162671.png",
+    "why": "img-logo",
+    "n": 4,
+    "datei": "4.png",
+    "w": 117,
+    "h": 38,
+    "format": "png"
+   },
+   {
+    "u": "https://www.wuk.at/fileadmin/_processed_/7/f/csm_AMS_e907752d63.png",
+    "why": "img-logo",
+    "n": 5,
+    "datei": "5.png",
+    "w": 100,
+    "h": 38,
+    "format": "png"
+   },
+   {
+    "u": "https://www.wuk.at/fileadmin/_processed_/e/e/csm_BMBWF_f70417b785.png",
+    "why": "img-logo",
+    "n": 6,
+    "datei": "6.png",
+    "w": 112,
+    "h": 38,
+    "format": "png"
+   },
+   {
+    "u": "https://www.wuk.at/fileadmin/_processed_/1/8/csm_Logo_Sozialministeriumservice_01_70d991ed28.png",
+    "why": "img-logo",
+    "n": 7,
+    "datei": "7.png",
+    "w": 155,
+    "h": 38,
+    "format": "png"
+   },
+   {
+    "u": "https://www.wuk.at/fileadmin/_processed_/a/8/csm_Logo_DER_STANDARD_01_e9e19fdda4.png",
+    "why": "img-logo",
+    "n": 8,
+    "datei": "8.png",
+    "w": 124,
+    "h": 38,
+    "format": "png"
+   },
+   {
+    "u": "https://www.wuk.at/fileadmin/_processed_/6/8/csm_neba_dachmarke_3ddc74f46a.png",
+    "why": "img-logo",
+    "n": 9,
+    "datei": "9.png",
+    "w": 82,
+    "h": 38,
+    "format": "png"
+   },
+   {
+    "u": "https://www.wuk.at/fileadmin/_processed_/a/5/csm_arbeitplus_b5b1d21cfc.png",
+    "why": "img-logo",
+    "n": 10,
+    "datei": "10.png",
+    "w": 92,
+    "h": 38,
+    "format": "png"
+   }
+  ]
+ },
+ "Kruger Club": {
+  "dir": "kruger-club",
+  "seiten": [
+   {
+    "u": "https://www.krugerclub.at/",
+    "final": "https://www.krugerclub.at/",
+    "title": "Kruger Club – Where Vienna Comes to Party | Nightclub in Vienna&#039;s 1st District"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.krugerclub.at/wp-content/uploads/2026/06/KrugerClub_Site_Logo.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 260,
+    "h": 125,
+    "format": "png"
+   },
+   {
+    "u": "https://www.krugerclub.at/wp-content/uploads/2026/06/KrugerClub_favicon-2.png",
+    "why": "schema",
+    "n": 2,
+    "datei": "2.png",
+    "w": 512,
+    "h": 512,
+    "format": "png"
+   },
+   {
+    "u": "https://www.krugerclub.at/wp-content/uploads/2026/06/KrugerClub_Site_Logo.png.pagespeed.ce.wnG3xBrwrb.png",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.png",
+    "w": 260,
+    "h": 125,
+    "format": "png"
+   },
+   {
+    "u": "https://www.krugerclub.at/wp-content/uploads/2026/06/KrugerClub_favicon-3-150x150.png.pagespeed.ce.YvvQtLAT4D.png",
+    "why": "icon",
+    "n": 4,
+    "datei": "4.png",
+    "w": 150,
+    "h": 150,
+    "format": "png"
+   },
+   {
+    "u": "https://www.krugerclub.at/wp-content/uploads/2026/06/KrugerClub_favicon-3-300x300.png.pagespeed.ce.PdPW9LCZ5j.png",
+    "why": "icon",
+    "n": 5,
+    "datei": "5.png",
+    "w": 300,
+    "h": 300,
+    "format": "png"
+   }
+  ]
+ },
+ "Cupra City Garage": {
+  "dir": "cupra-city-garage",
+  "seiten": [
+   {
+    "u": "https://www.cupraofficial.com/brand/experiences/new-cupra-city-garage-vienna",
+    "final": "https://www.cupra.com/en/brand/experiences/new-cupra-city-garage-vienna",
+    "title": "CUPRA Global Expansion Continues with Vienna City Garage | CUPRA"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.cupraofficial.com/etc.clientlibs/cupra-website/components/clientlibs/resources/icons/logos/logo-cupra.svg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.svg",
+    "w": 402,
+    "h": 83,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.cupra.com/etc.clientlibs/cupra-website/components/clientlibs/resources/icons/logos/logo-cupra.svg",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 402,
+    "h": 83,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.cupra.com/content/dam/public/cupra-website/brand/article-hero/x-large/cupra-city-garage-showroom-vienna.jpg",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.jpg",
+    "w": 2872,
+    "h": 1200,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://www.cupra.com/etc/designs/cupra/favicon.ico",
+    "why": "icon",
+    "err": "kein Bild"
+   },
+   {
+    "u": "https://www.cupra.com/en/brand/experiences/300",
+    "why": "og",
+    "err": "HTTP 404"
+   }
+  ]
+ },
+ "Schloss Cobenzl": {
+  "dir": "schloss-cobenzl",
+  "seiten": [
+   {
+    "u": "https://weitsichtcobenzl.at",
+    "final": "https://weitsichtcobenzl.at/",
+    "title": "Weitsicht Cobenzl &ndash; Die Eventlocation mit Weitblick"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://weitsichtcobenzl.at/wp-content/uploads/2022/02/weitsichtcobenzl_logo_01.svg",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.svg",
+    "w": 953,
+    "h": 266,
+    "format": "svg"
+   },
+   {
+    "u": "https://weitsichtcobenzl.at/wp-content/uploads/2022/04/cropped-weitsichtcobenzl_favicon.jpg",
+    "why": "schema",
+    "n": 2,
+    "datei": "2.jpg",
+    "w": 512,
+    "h": 512,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://weitsichtcobenzl.at/wp-content/uploads/2022/02/weitsichtcobenzlevents_logo_01.svg",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.svg",
+    "w": 864,
+    "h": 684,
+    "format": "svg"
+   },
+   {
+    "u": "https://weitsichtcobenzl.at/wp-content/uploads/2026/08/desktop_rondell_rahmen_mitlogo.png",
+    "why": "img-logo",
+    "n": 4,
+    "datei": "4.png",
+    "w": 690,
+    "h": 1016,
+    "format": "png"
+   },
+   {
+    "u": "https://weitsichtcobenzl.at/wp-content/uploads/2026/08/mobile_rondell_rahmen_mitlogo_phone.png",
+    "why": "img-logo",
+    "n": 5,
+    "datei": "5.png",
+    "w": 690,
+    "h": 632,
+    "format": "png"
+   },
+   {
+    "u": "https://weitsichtcobenzl.at/wp-content/uploads/2026/08/rondell_logo_unten.png",
+    "why": "img-logo",
+    "n": 6,
+    "datei": "6.png",
+    "w": 1532,
+    "h": 487,
+    "format": "png"
+   },
+   {
+    "u": "https://weitsichtcobenzl.at/wp-content/uploads/2022/02/weitsichtcobenzl_logo_02.svg",
+    "why": "img-logo",
+    "n": 7,
+    "datei": "7.svg",
+    "w": 1450,
+    "h": 792,
+    "format": "svg"
+   },
+   {
+    "u": "https://weitsichtcobenzl.at/wp-content/uploads/2022/02/weitsichtcobenzl_logo_04.svg",
+    "why": "img-logo",
+    "n": 8,
+    "datei": "8.svg",
+    "w": 361,
+    "h": 368,
+    "format": "svg"
+   },
+   {
+    "u": "https://weitsichtcobenzl.at/wp-content/uploads/2022/04/cropped-weitsichtcobenzl_favicon-192x192.jpg",
+    "why": "icon",
+    "n": 9,
+    "datei": "9.jpg",
+    "w": 192,
+    "h": 192,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "Babenberger Passage": {
+  "dir": "babenberger-passage",
+  "seiten": [
+   {
+    "u": "https://www.club-passage.at/",
+    "final": "https://www.babenbergerpassage.at/",
+    "title": "Club | Babenberger Passage | Wien"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://static.wixstatic.com/media/b563df_d6fbd0c1a9b642ab9783a57b6d91b0ff~mv2.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 4872,
+    "h": 2644,
+    "format": "png"
+   },
+   {
+    "u": "https://static.wixstatic.com/media/b563df_c0abdb8680ca472eaa279482059d1c72~mv2.png/v1/crop/x_0,y_0,w_5813,h_441/fill/w_489,h_37,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo_BP_breit_grey.png",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 489,
+    "h": 37,
+    "format": "png"
+   },
+   {
+    "u": "https://static.wixstatic.com/media/b563df_d6fbd0c1a9b642ab9783a57b6d91b0ff~mv2.png/v1/fill/w_235,h_238,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo_BP.png",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.png",
+    "w": 235,
+    "h": 238,
+    "format": "png"
+   },
+   {
+    "u": "https://static.parastorage.com/client/pfavico.ico",
+    "why": "icon",
+    "err": "kein Bild"
+   }
+  ]
+ },
+ "Weltraum": {
+  "dir": "weltraum",
+  "seiten": [
+   {
+    "u": "https://weltraumbar.at/",
+    "final": "https://weltraumbar.at/",
+    "title": "WELTRAUM | 1040 Wien"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://weltraumbar.at/assets/logo.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 1000,
+    "h": 643,
+    "format": "png"
+   },
+   {
+    "u": "https://weltraumbar.at/favicon.ico",
+    "why": "icon",
+    "err": "kein Bild"
+   },
+   {
+    "u": "https://weltraumbar.at/favicon.svg",
+    "why": "icon",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 2137,
+    "h": 2137,
+    "format": "svg"
+   },
+   {
+    "u": "https://weltraumbar.at/apple-touch-icon.png",
+    "why": "apple-touch-icon",
+    "n": 3,
+    "datei": "3.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "TMNL Vienna": {
+  "dir": "tmnl-vienna",
+  "seiten": [
+   {
+    "u": "https://tmnl.live/",
+    "final": "https://tmnl.live/",
+    "title": "TMNL Vienna · Multipurpose Venue, Brunner Straße 83"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://tmnl.live/img/logo-tmnl.png",
+    "why": "direkt",
+    "n": 1,
+    "datei": "1.png",
+    "w": 900,
+    "h": 193,
+    "format": "png"
+   },
+   {
+    "u": "https://tmnl.live/img/sponsor-logo.png?v=mxs0jp08",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 900,
+    "h": 301,
+    "format": "png"
+   },
+   {
+    "u": "https://tmnl.live/img/favicon.svg",
+    "why": "icon",
+    "n": 3,
+    "datei": "3.svg",
+    "w": 67,
+    "h": 67,
+    "format": "svg"
+   },
+   {
+    "u": "https://tmnl.live/img/og-tmnl.jpg",
+    "why": "og",
+    "n": 4,
+    "datei": "4.jpg",
+    "w": 1200,
+    "h": 630,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://tmnl.live/1200",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://tmnl.live/630",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://tmnl.live/image/jpeg",
+    "why": "og",
+    "err": "HTTP 404"
+   },
+   {
+    "u": "https://tmnl.live/TMNL%20Vienna",
+    "why": "og",
+    "err": "HTTP 404"
+   }
+  ]
+ }
+}
