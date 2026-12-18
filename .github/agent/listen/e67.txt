@@ -1,0 +1,5 @@
+# Sonderlauf Events – Liste e67 (4) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen
+2027-01-09-psytrance-werk	2027-01-09	Das Werk	Psytrance @ Werk	price,lineup,flyer,tickets	2026-12-14	https://www.goabase.net/de/party/psytrance-werk/118294 https://www.goabase.net/api/party/json/118294
+2027-01-15-panzerschokolade	2027-01-15	FLUCC	Panzerschokolade	price,lineup,flyer,tickets	2026-12-15	https://flucc.at/events/CmyyLb-panzerschokolade/ https://flucc.at/
+2027-01-15-paradies-garten-with-james-creed-the-ghost	2027-01-15	PRST	Paradies Garten with James Creed (The Ghost)	price,flyer	2026-12-11	https://www.technoairlines.com/event/paradies-garten-with-james-creed-the-ghost-prst-prst-2027-01-15 https://ra.co/events/2605397
+2027-01-15-forbidden-frequency	2027-01-15	Loop	Forbidden Frequency	flyer	2026-12-13	https://loop.co.at/event/forbidden-frequency_15_1_27/ https://loop.co.at/events/kategorie/club/
