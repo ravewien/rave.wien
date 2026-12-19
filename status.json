@@ -1,0 +1,14 @@
+{
+ "zeit": "2026-12-19T05:42:44.821Z",
+ "adressen": 12,
+ "ok": 2,
+ "fehler": 10,
+ "hosts": {
+  "www.technoairlines.com": {
+   "n": 10,
+   "grund": [
+    "fetch failed"
+   ]
+  }
+ }
+}
