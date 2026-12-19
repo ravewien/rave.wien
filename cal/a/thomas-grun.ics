@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester@rave.wien
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Vienna:20270101T010000
+DTEND;TZID=Europe/Vienna:20270101T070000
+SUMMARY:Auf der Lauer – The Greatest of All Time Silvester
+DESCRIPTION:Florian Scheibein\, Scheibosan\, Thomas Grün\, Seba Kayan\nV
+ eranstalter: Auf der Lauer\n\nSilvester-Ausgabe der Wiener Partyreihe Au
+ f der Lauer (treibender House\, Tech House und dunkle Grooves) unter dem
+  Motto „The Greatest of All Time“ – Beginn in der Neujahrsnacht um
+  1 Uhr\, Ende um 7 Uhr. Die Location ist noch nicht angekündigt\; im Vo
+ rjahr feierte die Reihe ihre Silvestersause im Funkhaus. Line-up und Pre
+ ise folgen\, Tickets laufen über RA.\n\nhttps://rave.wien/e/2027-01-01-
+ auf-der-lauer-the-greatest-of-all-time-silvester
+URL:https://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-time
+ -silvester
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-07-13-flashback-techno-classics-pompadour-grelle-forell@rave.wien
 DTSTAMP:20240713T000000Z
 DTSTART;TZID=Europe/Vienna:20240713T230000
