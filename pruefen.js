@@ -2252,5 +2252,90 @@ window.PRUEF=[
    "https://ra.co/events/2607785"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-dlv-links-sp",
+  "ts": "2026-12-19",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "DLV – Spotify-Profil?",
+  "text": "Spotify-Suche mit Labels (Exhale, Voxnox) liefert den Artist „DLV“; der Track „Rave Instructor“ (auf DLVs Bandcamp genannt) ist auf Spotify von „DLV“. Artist-ID nicht direkt belegt.",
+  "links": [
+   "https://open.spotify.com/artist/7AkaRihy2hr1tjUXsjYK9x",
+   "https://open.spotify.com/track/0Py0wDeEgTQJp2QC706sxd",
+   "https://dlvmusic.bandcamp.com"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "DLV",
+   "title": "Spotify-Link für DLV",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/7AkaRihy2hr1tjUXsjYK9x"
+   }
+  }
+ },
+ {
+  "id": "link-art-mija-links-ra-links-sp-from-de-from-en",
+  "ts": "2026-12-19",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "Mija (TMNL Opening 22.01.2027) – die US-DJ Mija?",
+  "text": "Im Lineup neben Reinier Zonneveld, Oliver Koletzki u. a. steht „Mija“. Vermutlich die US-DJ Mija (Amber Giles, Phoenix), die auch mit MCR-T auftritt – nicht eindeutig belegt.",
+  "links": [
+   "https://ra.co/dj/mija",
+   "https://en.wikipedia.org/wiki/Mija_(DJ)",
+   "https://open.spotify.com/artist/1NpKmfDYMhw1KJIIUCsX4O",
+   "https://tmnl.live/event/opening-festival/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Mija",
+   "title": "Links für Mija (US)",
+   "data": {
+    "links.ra": "https://ra.co/dj/mija",
+    "links.sp": "https://open.spotify.com/artist/1NpKmfDYMhw1KJIIUCsX4O",
+    "from.de": "Phoenix, USA",
+    "from.en": "Phoenix, USA"
+   }
+  }
+ },
+ {
+  "id": "link-art-penglord-links-sc",
+  "ts": "2026-12-19",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "Penglord – SoundCloud soundcloud.com/penglord?",
+  "text": "SoundCloud-Konto „penglord“ (Produktionen für viko63) taucht in der Hard-Techno-Suche auf; ob es derselbe Penglord wie auf RA ist, ist nicht belegt.",
+  "links": [
+   "https://soundcloud.com/penglord",
+   "https://ra.co/dj/penglord"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Penglord",
+   "title": "SoundCloud für Penglord",
+   "data": {
+    "links.sc": "https://soundcloud.com/penglord"
+   }
+  }
+ },
+ {
+  "id": "hinweis-red-groove-system-prst-19-12-2026-ist-wohl-die-resident-crew",
+  "ts": "2026-12-19",
+  "lauf": "profil-lauf",
+  "typ": "hinweis",
+  "titel": "RED GROOVE SYSTEM (PRST 19.12.2026) ist wohl die Resident-Crew",
+  "text": "Auf RA tritt bei Red Groove (Social Club) das „Red Groove-Soundsystem“ auf – das ist eher die Crew/Residents des Veranstalters als ein eigener Artist (Rollenregel).",
+  "links": [
+   "https://ra.co/events/2116396",
+   "https://ra.co/events/2599573"
+  ],
+  "karten": []
  }
 ];
