@@ -2164,5 +2164,93 @@ window.PRUEF=[
    "https://sassvienna.com/de/programm/event/stefanietanzt"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-ev-2026-12-26-salvation-disko-genres",
+  "ts": "2026-12-19",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "26.12. Salvation Disko (Tagada) – Genres",
+  "text": "Neue Clubnacht aus Techno Airlines/RA ohne Lineup und ohne Genre-Angabe; Name legt Disco nahe, belegt ist nichts.",
+  "links": [
+   "https://www.technoairlines.com/event/salvation-disko-tagada-2026-12-26",
+   "https://ra.co/events/2612372"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-26-salvation-disko",
+   "title": "Salvation Disko",
+   "data": {
+    "genres": [
+     "Disco",
+     "House"
+    ]
+   }
+  }
+ },
+ {
+  "id": "genre-ev-2027-03-26-aos-x-votiv90-w-pau-penglord-many-more-genres",
+  "ts": "2026-12-19",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "26.03. AOS X votiv90 (PRST) – Genres",
+  "text": "Lineup PAU, Penglord, Talia Dorr, EliaHaze laut Techno Airlines, aber keine Genre-Angabe und keine Artist-Profile mit Genres.",
+  "links": [
+   "https://www.technoairlines.com/event/aos-x-votiv90-w-pau-penglord-many-more-prst-2027-03-26",
+   "https://ra.co/events/2612564"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-03-26-aos-x-votiv90-w-pau-penglord-many-more",
+   "title": "AOS X votiv90 w/ PAU, Penglord & many more",
+   "data": {
+    "genres": [
+     "Techno"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hinweis-22-01-bass-bussi-the-loft-entfernt",
+  "ts": "2026-12-19",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "22.01. BASS BUSSI (The Loft) entfernt",
+  "text": "Die Loft-Eventseite bass-bussi-4 zeigt jetzt Fr. 26.11.2027, im Stager-Shop fehlt der 22.01. – Termin am 22.01. daher entfernt. Ob 26.11.2027 ein echter Termin oder ein Platzhalter ist, bitte prüfen.",
+  "links": [
+   "https://www.theloft.at/event/bass-bussi-4/",
+   "https://theloft.stager.co/shop/default/events/111685674"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-19-12-loose-rhythms-im-enzo-nicht-eingetragen",
+  "ts": "2026-12-19",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "19.12. LOOSE RHYTHMS im Enzo nicht eingetragen",
+  "text": "Techno Airlines/RA (41 going) listen LOOSE RHYTHMS heute ab 22:00 im Enzo – laut Suche eine Pizzeria/Café-Bar, Adresse nicht gesichert; daher nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/loose-rhythms-enzo-2026-12-19",
+   "https://ra.co/events/2606444"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-31-12-silvester-am-badeschiff-nicht-eingetragen",
+  "ts": "2026-12-19",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "31.12. Silvester am Badeschiff nicht eingetragen",
+  "text": "Auf Techno Airlines/RA gelistet (ab 18:30), aber ohne Lineup und Musikrichtung; Badeschiff ist bisher keine Location in rave.wien.",
+  "links": [
+   "https://www.technoairlines.com/event/silvester-am-badeschiff-badeschiff-2026-12-31",
+   "https://ra.co/events/2607785"
+  ],
+  "karten": []
  }
 ];
