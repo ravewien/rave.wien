@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-I6lBst0hlFzLhZ7WSG6GarpN4vLhpqpWUKzLxKZu2NY=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-Gt9G18fMcASmhF6kjJLewdg1iCFs0/VulsLyfh7ZxeI=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Alle Techno-, House- und Rave-Events in Wien auf einen Blick: Lineups, Timetables, Preise, Locations, Kollektive und Artists – täglich aktualisiert.">
 <meta property="og:site_name" content="rave.wien">
@@ -383,7 +383,7 @@ iframe.sc{width:100%;height:166px;border:0;margin-bottom:6px;border-radius:3px;b
 .dock .dhd{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:12px}
 .dock .dpt{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--fg);font-weight:600}
 .dock .dhd a,.dock .dx{color:var(--mute);background:none;border:1px solid var(--line);border-radius:3px;width:26px;height:26px;display:grid;place-items:center;text-decoration:none;font-size:14px;cursor:pointer}
-.dock iframe{display:block;width:100%;height:100px;border:0;border-radius:3px;background:#000}.dock iframe.sp{height:152px;border-radius:12px}
+.dock iframe{display:block;width:100%;height:100px;border:0;border-radius:3px;background:#000}.dock iframe.sp{height:152px;border-radius:12px}.dock iframe.scd{height:166px}
 @media (min-width:1200px){.dock{left:auto;right:16px;bottom:16px;width:420px;border:1px solid var(--line);border-radius:6px}.dock iframe{height:120px}}
 .set.play{width:100%;text-align:left;cursor:pointer;font:inherit}
 .set.play.on{border-color:var(--accent);color:var(--fg)}.set.play.on b{color:var(--accent)}
@@ -1961,7 +1961,7 @@ if(EMBED){try{window.goatcounter={no_onload:false};const sc=document.createEleme
     if(src==="geteilt"){const h=decodeURIComponent(location.hash.slice(1)).slice(0,90);GCQ.push({path:"geteilt/"+(h||"start"),title:"Geteilter Link geöffnet"+(h?": "+h:""),event:true})}
     else if(src){const k=src==="st"?"sticker":src.toLowerCase().replace(/[^a-z0-9äöüß_-]+/g,"-");GCQ.push({path:k==="sticker"?"sticker":"quelle/"+k,title:k==="sticker"?"QR-Sticker gescannt":"Quelle: "+src,event:true})}
     try{if(src)history.replaceState(history.state,"",location.pathname+location.hash)}catch(_){}}sc.onload=()=>{setTimeout(()=>{while(GCQ.length&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count(GCQ.shift())},300)};document.head.appendChild(sc)}catch(_){}}
-const scEmbed=u=>`<iframe class="sc" title="SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&color=%231f8bff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"></iframe>`;
+const scEmbed=u=>`<iframe class="sc" title="SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&color=%231f8bff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false"></iframe>`;
 
 const PH=t=>`<span class="ph">${t}</span>`;
 const LEGAL={
@@ -2014,7 +2014,7 @@ function dockPlay(u,t){const l=L();if(!consentOK())consentSet("all");const d=$("
   {const nm={sc:"SoundCloud",mc:"Mixcloud",sp:"Spotify"}[kind]||"SoundCloud";gc("player/"+nm.toLowerCase(),"Player: "+nm,true)}
   d.innerHTML=`<div class="dhd"><span class="dpt">▶ ${esc(t)}</span><a href="${esc(su(u))}" target="_blank" rel="noopener" aria-label="${mc?"Mixcloud":sp?"Spotify":"SoundCloud"}">↗</a><button type="button" class="dx" data-dockx aria-label="${l.close}">×</button></div>`+
     (sp&&spm?`<iframe class="sp" title="Spotify" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/${spm[1].toLowerCase()}/${spm[2]}?utm_source=generator&theme=0"></iframe>`:mc?`<iframe title="Mixcloud" allow="autoplay" src="https://player-widget.mixcloud.com/widget/iframe/?hide_cover=1&mini=1&autoplay=1&feed=${encodeURIComponent(u.replace(/^https?:\/\/(www\.)?mixcloud\.com/,""))}"></iframe>`
-        :`<iframe title="SoundCloud" allow="autoplay" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&color=%231f8bff&auto_play=true&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=true"></iframe>`);
+        :`<iframe class="scd" title="SoundCloud" allow="autoplay" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&color=%231f8bff&auto_play=true&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false"></iframe>`);
   d.hidden=false;dockSize();renderDeck()}
 function dockClose(){DOCK.u=null;const d=$("dock");d.innerHTML="";d.hidden=true;dockSize();renderDeck()}
 function dockSize(){const d=$("dock");DOCKH=d.hidden?0:d.offsetHeight;document.documentElement.style.setProperty("--dockh",DOCKH+"px")}
