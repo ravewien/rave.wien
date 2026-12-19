@@ -24421,7 +24421,8 @@ const AR={
    "https://ra.co/dj/pau-6",
    "https://ra.co/events/2153024"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-19"
  },
  "Nugi": {
   "img": "https://static.ra.co/images/profiles/square/nugi.jpg?dateUpdated=1744249723000",
