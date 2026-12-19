@@ -2277,33 +2277,6 @@ window.PRUEF=[
   }
  },
  {
-  "id": "link-art-mija-links-ra-links-sp-from-de-from-en",
-  "ts": "2026-12-19",
-  "lauf": "profil-lauf",
-  "typ": "link",
-  "titel": "Mija (TMNL Opening 22.01.2027) – die US-DJ Mija?",
-  "text": "Im Lineup neben Reinier Zonneveld, Oliver Koletzki u. a. steht „Mija“. Vermutlich die US-DJ Mija (Amber Giles, Phoenix), die auch mit MCR-T auftritt – nicht eindeutig belegt.",
-  "links": [
-   "https://ra.co/dj/mija",
-   "https://en.wikipedia.org/wiki/Mija_(DJ)",
-   "https://open.spotify.com/artist/1NpKmfDYMhw1KJIIUCsX4O",
-   "https://tmnl.live/event/opening-festival/"
-  ],
-  "karten": [],
-  "vorschlag": {
-   "kind": "art",
-   "op": "edit",
-   "key": "Mija",
-   "title": "Links für Mija (US)",
-   "data": {
-    "links.ra": "https://ra.co/dj/mija",
-    "links.sp": "https://open.spotify.com/artist/1NpKmfDYMhw1KJIIUCsX4O",
-    "from.de": "Phoenix, USA",
-    "from.en": "Phoenix, USA"
-   }
-  }
- },
- {
   "id": "link-art-penglord-links-sc",
   "ts": "2026-12-19",
   "lauf": "profil-lauf",
