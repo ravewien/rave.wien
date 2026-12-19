@@ -2310,5 +2310,18 @@ window.PRUEF=[
    "https://ra.co/events/2599573"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-24-12-yulemorph-goabase-id-118724-zeigt-jetzt-anderes-event",
+  "ts": "2026-12-19",
+  "lauf": "luecken-e68",
+  "typ": "hinweis",
+  "titel": "24.12. YULEMORPH: goabase-ID 118724 zeigt jetzt anderes Event",
+  "text": "Die goabase-Seite/API 118724 führt inzwischen „SILENT NIGHT EXPEDITION“ am 18.12. (gleicher Veranstalter Unstoppable Organizerteam). Bitte prüfen, ob YULEMORPH am 24.12. in The Chamber noch stattfindet.",
+  "links": [
+   "https://www.goabase.net/party/yulemorph/118724",
+   "https://www.goabase.net/api/party/json/118724"
+  ],
+  "karten": []
  }
 ];
