@@ -26,80 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-17-fluffig-punsch-party@rave.wien
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=Europe/Vienna:20261217T180000
-DTEND;TZID=Europe/Vienna:20261217T230000
-SUMMARY:Fluffig Punsch Party
-LOCATION:Club U\, Karlsplatz\, 1010 Wien
-DESCRIPTION:Anna Ullrich\, DJ Parkverbot\, Dimitrios\, WO.IZZY\nVeranstal
- ter: Fluffig\n\nVorweihnachtliche Punsch Party der Wiener Trance- und Te
- chno-Crew Fluffig im Club U am Karlsplatz\, ab 18:00. An den Decks stehe
- n Anna Ullrich\, die im PRST eine eigene Trance- und Techno-Reihe betrei
- bt\, DJ Parkverbot\, Dimitrios und WO.IZZY. Eintritt und Flyer waren bei
-  der Prüfung noch nicht veröffentlicht\; Details über Resident Adviso
- r.\n\nhttps://rave.wien/e/2026-12-17-fluffig-punsch-party
-URL:https://rave.wien/e/2026-12-17-fluffig-punsch-party
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-heavy-listening-5-season-closing@rave.wien
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=Europe/Vienna:20261217T200000
-DTEND;TZID=Europe/Vienna:20261218T010000
-SUMMARY:HEAVY LISTENING #5 – Season Closing
-LOCATION:Coco Bar\, Lerchenfelder Gürtel Stadtbahnbogen 34–35\, 1080 W
- ien
-DESCRIPTION:DJ Ebhardy\, A_Phan\nVeranstalter: VLAN\n\nSaisonabschluss de
- r Listening-Reihe HEAVY LISTENING (VLAN) mit der fünften Ausgabe in der
-  Coco Bar in den Gürtelbögen\, ab 20 Uhr. Es spielen DJ Ebhardy und A_
- Phan. Die Reihe stellt experimentelle\, dubbige und abstrakte elektronis
- che Musik in einem Hör-Setting vor\; die letzte Ausgabe am 19.11. koste
- te 15 €. Preis und Ende für diesen Termin sind noch nicht veröffentl
- icht.\n\nhttps://rave.wien/e/2026-12-17-heavy-listening-5-season-closing
-URL:https://rave.wien/e/2026-12-17-heavy-listening-5-season-closing
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-progressive@rave.wien
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=Europe/Vienna:20261217T220000
-DTEND;TZID=Europe/Vienna:20261218T030000
-SUMMARY:Progressive
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:Edictum\, LAVO\, Fede Frostl\, Noe Bortolussi\n\nDonnerstagab
- end im Tagada in Ottakring unter dem schlichten Titel „Progressive“ 
- – der Name lässt auf eine Nacht mit Progressive House schließen\, di
- e Quellen nennen aber kein Genre. Es spielen Edictum\, ein österreichis
- cher Produzent und DJ (seit 2002 aktiv\, melodische elektronische Musik\
- , lange Vinyl-Sets)\, Fede Frostl\, ein in Österreich lebender Progress
- ive-House-DJ aus Argentinien (u. a. Reihe Pure Progressive)\, sowie LAVO
-  und Noe Bortolussi. Beginn 22:00\; Preis\, Ende und Flyer sind noch nic
- ht bekannt (RA-Seite für uns nicht lesbar).\n\nhttps://rave.wien/e/2026
- -12-17-progressive
-URL:https://rave.wien/e/2026-12-17-progressive
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-17-donnerstag-nacht-apua-friends@rave.wien
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=Europe/Vienna:20261217T230000
-DTEND;TZID=Europe/Vienna:20261218T060000
-SUMMARY:Donnerstag Nacht – Apua & Friends
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Apua\, Marco Monaco\, Rayya\nEintritt: 10–15 € / Studiere
- nde 0–5 €\n\nDonnerstag Nacht im SASS mit Apua & Friends – Münche
- n\, Wien und Graz an einem Pult. Apua\, gebürtiger Grazer in Wien\, ist
-  Mitgründer von VIE.W und des Labels Kopf Bei Fuss\, rund um „Next Ti
- me Big Time“ auf Radio Superfly aktiv und hat u. a. auf Pager Records 
- und Kopf Bei Fuss veröffentlicht. Marco Monaco kommt aus der Frankfurte
- r Clubkultur\, lebt in München und veranstaltet mit dem Kollektiv Oyste
- r Hour Events in Frankfurt\, Berlin und München\; seine Sets gelten als
-  warm und treibend. Rayya lebt in Wien\, sammelte Erfahrung bei Festklub
-  und Amore AG und bringt viel Liebe zur französischen Musikszene mit. E
- intritt 10–15 € (Studierende 0–5 €)\, Willkommensgetränk inklus
- ive\, Awareness-Team vor Ort.\n\nhttps://rave.wien/e/2026-12-17-donnerst
- ag-nacht-apua-friends
-URL:https://rave.wien/e/2026-12-17-donnerstag-nacht-apua-friends
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-disco-pisco-w-leo-live@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T190000
@@ -972,6 +898,20 @@ DESCRIPTION:Flip\, MARRE\, ARX\, PR0N0IA\nVeranstalter: Forbidden Frequen
  otsdam\, dazu spielen Flip\, ARX und PR0N0IA aus der Crew.\n\nhttps://ra
  ve.wien/e/2026-12-25-forbidden-frequency-kramladen
 URL:https://rave.wien/e/2026-12-25-forbidden-frequency-kramladen
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-salvation-disko@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T210000
+DTEND;TZID=Europe/Vienna:20261227T020000
+SUMMARY:Salvation Disko
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:\nClubnacht „Salvation Disko“ am Stefanitag im Tagada\, l
+ aut Techno Airlines ab 21 Uhr. Lineup\, Preis\, Musikrichtung und Flyer 
+ waren beim Eintragen noch nicht veröffentlicht\; Tickets und Details la
+ ufen über Resident Advisor.\n\nhttps://rave.wien/e/2026-12-26-salvation
+ -disko
+URL:https://rave.wien/e/2026-12-26-salvation-disko
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-patches@rave.wien
@@ -1931,19 +1871,6 @@ DESCRIPTION:Ueberrest\nVeranstalter: SIGNAL\nEintritt: 15–19 € (Secon
 URL:https://rave.wien/e/2027-01-22-ueberrest
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-22-bass-bussi@rave.wien
-DTSTAMP:20270122T000000Z
-DTSTART;TZID=Europe/Vienna:20270122T230000
-DTEND;TZID=Europe/Vienna:20270123T040000
-SUMMARY:BASS BUSSI
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:\nWeitere Ausgabe von BASS BUSSI im The Loft auf den Floors O
- ben und Unten\, Beginn 23:00. Die Location taggt den Abend mit Trance\; 
- Lineup und Eintritt sind noch „tba“. Reservierungen laufen über den
-  Stager-Shop des Loft.\n\nhttps://rave.wien/e/2027-01-22-bass-bussi
-URL:https://rave.wien/e/2027-01-22-bass-bussi
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-22-access-another-atmosphere-w-andrew-rayel-ben-gold@rave.wien
 DTSTAMP:20270122T000000Z
 DTSTART;TZID=Europe/Vienna:20270122T230000
@@ -2033,6 +1960,20 @@ DESCRIPTION:MEIOSISS\n\nDritte Ausgabe der Reihe „Funkloch Charged“ i
  us. Tickets gibt es über Resident Advisor.\n\nhttps://rave.wien/e/2027-
  01-22-funkloch-charged-003
 URL:https://rave.wien/e/2027-01-22-funkloch-charged-003
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-switch@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T040000
+SUMMARY:SWITCH!
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Veranstalter: Switch!\n\nDie Wiener Drum-&-Bass-Reihe Switch!
+  kommt im Jänner erneut ins Flex am Donaukanal\, nur einen Monat nach d
+ er Dezember-Ausgabe. Beginn ist um 23 Uhr. Lineup\, Eintritt und Flyer h
+ at das Flex noch nicht veröffentlicht\; Tickets laufen wie üblich übe
+ r den ticket.io-Shop der Reihe.\n\nhttps://rave.wien/e/2027-01-23-switch
+URL:https://rave.wien/e/2027-01-23-switch
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
@@ -2261,6 +2202,28 @@ DESCRIPTION:Veranstalter: Empyreon\nEintritt: Freie Spende\n\nFünfte Aus
 URL:https://rave.wien/e/2027-02-05-empyreon-vol-v
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-05-push-w-gigi-fm@rave.wien
+DTSTAMP:20270205T000000Z
+DTSTART;TZID=Europe/Vienna:20270205T230000
+DTEND;TZID=Europe/Vienna:20270206T060000
+SUMMARY:PUSH w/ GiGi FM
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Mainfloor: GiGi FM\, Mischa Beton\, GYDAH\, Karolina\, Pink O
+ paque\nKitchen: Malou\, Tonks\, WO.IZZY\nVeranstalter: PUSH\nEintritt: V
+ VK 13\,50–16\,50 € (Phase 1/2\; Super Early Bird 9 € und Early Bir
+ d 11 € vergriffen)\n\nDie Wiener Reihe PUSH (push Network) holt GiGi F
+ M für ihr Wien-Debüt in die Grelle Forelle. Die in Berlin lebende Kün
+ stlerin ist DJ\, Tänzerin und Produzentin und für ihren emotionalen\, 
+ genreübergreifenden Zugang zu elektronischer Musik bekannt. Am Mainfloo
+ r spielen außerdem Mischa Beton\, GYDAH und Karolina\, eröffnet wird m
+ it einem Live-Set von Pink Opaque\; in der Kitchen legen Malou\, Tonks u
+ nd WO.IZZY auf. Hausregeln: kein Fotografieren oder Filmen\, Shirts blei
+ ben an\, Awareness-Team vor Ort. Achtung Datum: Die Grelle Forelle nennt
+  den 06.02.\, der Ticketshop ntry dagegen Freitag\, 05.02.2027\, 23:00
+ –06:00.\n\nhttps://rave.wien/e/2027-02-05-push-w-gigi-fm
+URL:https://rave.wien/e/2027-02-05-push-w-gigi-fm
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-06-sama-recordings-pres-schweben@rave.wien
 DTSTAMP:20270206T000000Z
 DTSTART;TZID=Europe/Vienna:20270206T210000
@@ -2294,26 +2257,22 @@ DESCRIPTION:Veranstalter: Collapse\nEintritt: VVK Phase 2 32 €\n\nDas N
 URL:https://rave.wien/e/2027-02-06-collapse-eatbrain-night-vienna-edition
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-02-06-push-w-gigi-fm@rave.wien
+UID:2027-02-06-step-forward-pres-mcr-t@rave.wien
 DTSTAMP:20270206T000000Z
 DTSTART;TZID=Europe/Vienna:20270206T230000
-DTEND;TZID=Europe/Vienna:20270207T060000
-SUMMARY:PUSH w/ GiGi FM
+DTEND;TZID=Europe/Vienna:20270207T040000
+SUMMARY:Step Forward pres. MCR-T
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: GiGi FM\, Mischa Beton\, GYDAH\, Karolina\, Pink O
- paque\nKitchen: Malou\, Tonks\, WO.IZZY\nVeranstalter: PUSH\nEintritt: V
- VK 13\,50–16\,50 € (Phase 1/2\; Super Early Bird 9 € und Early Bir
- d 11 € vergriffen)\n\nDie Wiener Reihe PUSH (push Network) holt GiGi F
- M für ihr Wien-Debüt in die Grelle Forelle. Die in Berlin lebende Kün
- stlerin ist DJ\, Tänzerin und Produzentin und für ihren emotionalen\, 
- genreübergreifenden Zugang zu elektronischer Musik bekannt. Am Mainfloo
- r spielen außerdem Mischa Beton\, GYDAH und Karolina\, eröffnet wird m
- it einem Live-Set von Pink Opaque\; in der Kitchen legen Malou\, Tonks u
- nd WO.IZZY auf. Hausregeln: kein Fotografieren oder Filmen\, Shirts blei
- ben an\, Awareness-Team vor Ort. Achtung Datum: Die Grelle Forelle nennt
-  den 06.02.\, der Ticketshop ntry dagegen Freitag\, 05.02.2027\, 23:00
- –06:00.\n\nhttps://rave.wien/e/2027-02-06-push-w-gigi-fm
-URL:https://rave.wien/e/2027-02-06-push-w-gigi-fm
+DESCRIPTION:MCR-T\, GEN97\, Who is ela¿\, BRX\, Paul Mile\, Aleta\, COLD
+  ASS ICE\, Mischkonsum\nVeranstalter: Step Forward\n\nStep Forward holt 
+ MCR-T in die Grelle Forelle – der Produzent und DJ war schon 2022 und 
+ 2023 bei Step Forward im PRST zu Gast und steht für schnellen Ghettotec
+ h und Electro. Dazu spielen laut Techno Airlines GEN97\, Who is ela¿\, 
+ BRX\, Paul Mile\, Aleta\, COLD ASS ICE und Mischkonsum. Beginn ist um 23
+  Uhr\; Tickets laufen über Resident Advisor\, Preis und Flyer waren bei
+ m Eintragen noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-06-step-f
+ orward-pres-mcr-t
+URL:https://rave.wien/e/2027-02-06-step-forward-pres-mcr-t
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-progressive-madness@rave.wien
@@ -2388,6 +2347,24 @@ DESCRIPTION:Veranstalter: FromDuskTillDawn\n\nMonatliche Psytrance-Nacht
 URL:https://rave.wien/e/2027-02-13-psytrance-werk
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-13-techno-in-der-strasse-with-dlv-misguided@rave.wien
+DTSTAMP:20270213T000000Z
+DTSTART;TZID=Europe/Vienna:20270213T230000
+DTEND;TZID=Europe/Vienna:20270214T040000
+SUMMARY:TECHNO IN DER STRASSE with DLV [misguided]
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:DLV\, Albin Brezlan\, Dana Melissa\, Huebl\, Telicho\n\n„Te
+ chno in der Straße“ im Club Praterstraße mit DLV als Hauptact – de
+ r in Berlin und Wien lebende DJ und Produzent betreibt das Label Misguid
+ ed und ist für druckvollen\, hypnotischen Techno bekannt. Außerdem spi
+ elen Albin Brezlan\, Dana Melissa\, Huebl und Telicho. Beginn 23 Uhr\; T
+ ickets über Resident Advisor\, Preis und Flyer waren beim Eintragen noc
+ h nicht veröffentlicht.\n\nhttps://rave.wien/e/2027-02-13-techno-in-der
+ -strasse-with-dlv-misguided
+URL:https://rave.wien/e/2027-02-13-techno-in-der-strasse-with-dlv-misguid
+ ed
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-19-pegassi@rave.wien
 DTSTAMP:20270219T000000Z
 DTSTART;TZID=Europe/Vienna:20270219T230000
@@ -2451,6 +2428,28 @@ DESCRIPTION:HI-LO\nVeranstalter: SIGNAL\n\nDie Reihe SIGNAL holt HI-LO in
   Oliver Heldens. Beginn 23 Uhr\; Preis noch nicht bekannt.\n\nhttps://ra
  ve.wien/e/2027-02-26-signal-presents-hi-lo
 URL:https://rave.wien/e/2027-02-26-signal-presents-hi-lo
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-27-cosmic-alliance@rave.wien
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=Europe/Vienna:20270227T223000
+DTEND;TZID=Europe/Vienna:20270228T060000
+SUMMARY:COSMIC ALLIANCE
+LOCATION:The Chamber\, Hernalser Gürtel 18\, 1080 Wien
+DESCRIPTION:Baltazar\, Aoro & Lagun\, Man On Mission\, Muxtar\nVeranstalt
+ er: Uniquely Journeys\nEintritt: 10 €\n\nNach dem Auftakt mit „Maide
+ n Voyage“ schlägt die Wiener Psytrance-Reihe Uniquely Journeys im Cha
+ mber am Hernalser Gürtel das nächste Kapitel auf: Für „Cosmic Allia
+ nce“ bringt sie drei befreundete Crews auf einen Floor – Mutualism a
+ us St. Pölten\, Nightdelica aus Linz und Night of the Dark Tales Events
+  aus Brünn. Es spielen Baltazar (Night of the Dark Tales\, Brünn)\, da
+ s Duo Aoro & Lagun und Man On Mission (beide Mutualism) sowie Muxtar (Ni
+ ghtdelica). 22:30 bis 06:00\, Eintritt 10 €\, ab 18\; es gibt einen ha
+ usgemachten „Cosmic Berry“-Welcome-Shot\, solange der Vorrat reicht.
+  Die Veranstalterin ist zertifizierte Awareness-Beauftragte und während
+  der ganzen Nacht erkennbar ansprechbar.\n\nhttps://rave.wien/e/2027-02-
+ 27-cosmic-alliance
+URL:https://rave.wien/e/2027-02-27-cosmic-alliance
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-27-zuckerwatt-w-laurent-garnier@rave.wien
@@ -2706,6 +2705,22 @@ DESCRIPTION:Veranstalter: Titti Queer Club\nEintritt: 10–15 €\n\nDie
  ie\, Rassismus und Body-Shaming haben keinen Platz. Eintritt 10/15 €\,
   Einlass ab 18.\n\nhttps://rave.wien/e/2027-03-26-titti-titti-bang-bang
 URL:https://rave.wien/e/2027-03-26-titti-titti-bang-bang
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-aos-x-votiv90-w-pau-penglord-many-more@rave.wien
+DTSTAMP:20270326T000000Z
+DTSTART;TZID=Europe/Vienna:20270326T230000
+DTEND;TZID=Europe/Vienna:20270327T040000
+SUMMARY:AOS X votiv90 w/ PAU\, Penglord & many more
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:PAU\, Penglord\, Talia Dorr\, EliaHaze\n\nGemeinschaftsnacht 
+ von AOS und votiv90 im Club Praterstraße. Im Titel stehen PAU und Pengl
+ ord\, dazu kommen laut Techno Airlines Talia Dorr und EliaHaze\; weitere
+  Acts sind angekündigt („many more“). Beginn 23 Uhr\; Tickets über
+  Resident Advisor\, Preis\, Genres und Flyer waren beim Eintragen noch n
+ icht veröffentlicht.\n\nhttps://rave.wien/e/2027-03-26-aos-x-votiv90-w-
+ pau-penglord-many-more
+URL:https://rave.wien/e/2027-03-26-aos-x-votiv90-w-pau-penglord-many-more
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-04-02-alarico-b2b-kenji-hina-all-night-long@rave.wien
@@ -30634,5 +30649,79 @@ DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am
  ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
  12-16-rave-am-mittwoch
 URL:https://rave.wien/e/2026-12-16-rave-am-mittwoch
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-fluffig-punsch-party@rave.wien
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Vienna:20261217T180000
+DTEND;TZID=Europe/Vienna:20261217T230000
+SUMMARY:Fluffig Punsch Party
+LOCATION:Club U\, Karlsplatz\, 1010 Wien
+DESCRIPTION:Anna Ullrich\, DJ Parkverbot\, Dimitrios\, WO.IZZY\nVeranstal
+ ter: Fluffig\n\nVorweihnachtliche Punsch Party der Wiener Trance- und Te
+ chno-Crew Fluffig im Club U am Karlsplatz\, ab 18:00. An den Decks stehe
+ n Anna Ullrich\, die im PRST eine eigene Trance- und Techno-Reihe betrei
+ bt\, DJ Parkverbot\, Dimitrios und WO.IZZY. Eintritt und Flyer waren bei
+  der Prüfung noch nicht veröffentlicht\; Details über Resident Adviso
+ r.\n\nhttps://rave.wien/e/2026-12-17-fluffig-punsch-party
+URL:https://rave.wien/e/2026-12-17-fluffig-punsch-party
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-heavy-listening-5-season-closing@rave.wien
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Vienna:20261217T200000
+DTEND;TZID=Europe/Vienna:20261218T010000
+SUMMARY:HEAVY LISTENING #5 – Season Closing
+LOCATION:Coco Bar\, Lerchenfelder Gürtel Stadtbahnbogen 34–35\, 1080 W
+ ien
+DESCRIPTION:DJ Ebhardy\, A_Phan\nVeranstalter: VLAN\n\nSaisonabschluss de
+ r Listening-Reihe HEAVY LISTENING (VLAN) mit der fünften Ausgabe in der
+  Coco Bar in den Gürtelbögen\, ab 20 Uhr. Es spielen DJ Ebhardy und A_
+ Phan. Die Reihe stellt experimentelle\, dubbige und abstrakte elektronis
+ che Musik in einem Hör-Setting vor\; die letzte Ausgabe am 19.11. koste
+ te 15 €. Preis und Ende für diesen Termin sind noch nicht veröffentl
+ icht.\n\nhttps://rave.wien/e/2026-12-17-heavy-listening-5-season-closing
+URL:https://rave.wien/e/2026-12-17-heavy-listening-5-season-closing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-progressive@rave.wien
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Vienna:20261217T220000
+DTEND;TZID=Europe/Vienna:20261218T030000
+SUMMARY:Progressive
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Edictum\, LAVO\, Fede Frostl\, Noe Bortolussi\n\nDonnerstagab
+ end im Tagada in Ottakring unter dem schlichten Titel „Progressive“ 
+ – der Name lässt auf eine Nacht mit Progressive House schließen\, di
+ e Quellen nennen aber kein Genre. Es spielen Edictum\, ein österreichis
+ cher Produzent und DJ (seit 2002 aktiv\, melodische elektronische Musik\
+ , lange Vinyl-Sets)\, Fede Frostl\, ein in Österreich lebender Progress
+ ive-House-DJ aus Argentinien (u. a. Reihe Pure Progressive)\, sowie LAVO
+  und Noe Bortolussi. Beginn 22:00\; Preis\, Ende und Flyer sind noch nic
+ ht bekannt (RA-Seite für uns nicht lesbar).\n\nhttps://rave.wien/e/2026
+ -12-17-progressive
+URL:https://rave.wien/e/2026-12-17-progressive
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-donnerstag-nacht-apua-friends@rave.wien
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Vienna:20261217T230000
+DTEND;TZID=Europe/Vienna:20261218T060000
+SUMMARY:Donnerstag Nacht – Apua & Friends
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Apua\, Marco Monaco\, Rayya\nEintritt: 10–15 € / Studiere
+ nde 0–5 €\n\nDonnerstag Nacht im SASS mit Apua & Friends – Münche
+ n\, Wien und Graz an einem Pult. Apua\, gebürtiger Grazer in Wien\, ist
+  Mitgründer von VIE.W und des Labels Kopf Bei Fuss\, rund um „Next Ti
+ me Big Time“ auf Radio Superfly aktiv und hat u. a. auf Pager Records 
+ und Kopf Bei Fuss veröffentlicht. Marco Monaco kommt aus der Frankfurte
+ r Clubkultur\, lebt in München und veranstaltet mit dem Kollektiv Oyste
+ r Hour Events in Frankfurt\, Berlin und München\; seine Sets gelten als
+  warm und treibend. Rayya lebt in Wien\, sammelte Erfahrung bei Festklub
+  und Amore AG und bringt viel Liebe zur französischen Musikszene mit. E
+ intritt 10–15 € (Studierende 0–5 €)\, Willkommensgetränk inklus
+ ive\, Awareness-Team vor Ort.\n\nhttps://rave.wien/e/2026-12-17-donnerst
+ ag-nacht-apua-friends
+URL:https://rave.wien/e/2026-12-17-donnerstag-nacht-apua-friends
 END:VEVENT
 END:VCALENDAR

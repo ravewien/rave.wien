@@ -43,6 +43,24 @@ DESCRIPTION:Leo\, WO.IZZY\, Der Parkverbot\, Aleta\, DJ Bissick\, Trancis
 URL:https://rave.wien/e/2026-12-18-disco-pisco-w-leo-live
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-06-step-forward-pres-mcr-t@rave.wien
+DTSTAMP:20270206T000000Z
+DTSTART;TZID=Europe/Vienna:20270206T230000
+DTEND;TZID=Europe/Vienna:20270207T040000
+SUMMARY:Step Forward pres. MCR-T
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:MCR-T\, GEN97\, Who is ela¿\, BRX\, Paul Mile\, Aleta\, COLD
+  ASS ICE\, Mischkonsum\nVeranstalter: Step Forward\n\nStep Forward holt 
+ MCR-T in die Grelle Forelle – der Produzent und DJ war schon 2022 und 
+ 2023 bei Step Forward im PRST zu Gast und steht für schnellen Ghettotec
+ h und Electro. Dazu spielen laut Techno Airlines GEN97\, Who is ela¿\, 
+ BRX\, Paul Mile\, Aleta\, COLD ASS ICE und Mischkonsum. Beginn ist um 23
+  Uhr\; Tickets laufen über Resident Advisor\, Preis und Flyer waren bei
+ m Eintragen noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-06-step-f
+ orward-pres-mcr-t
+URL:https://rave.wien/e/2027-02-06-step-forward-pres-mcr-t
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-30-step-forward-pres-shoki@rave.wien
 DTSTAMP:20261030T000000Z
 DTSTART;TZID=Europe/Vienna:20261030T230000

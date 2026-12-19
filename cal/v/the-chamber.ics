@@ -63,6 +63,28 @@ DESCRIPTION:Baltazar\, Askeladd\, Attrick\, Bahosh\, Gatodelic\nVeranstal
 URL:https://rave.wien/e/2026-12-24-yulemorph-awakening-the-long-night
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-27-cosmic-alliance@rave.wien
+DTSTAMP:20270227T000000Z
+DTSTART;TZID=Europe/Vienna:20270227T223000
+DTEND;TZID=Europe/Vienna:20270228T060000
+SUMMARY:COSMIC ALLIANCE
+LOCATION:The Chamber\, Hernalser Gürtel 18\, 1080 Wien
+DESCRIPTION:Baltazar\, Aoro & Lagun\, Man On Mission\, Muxtar\nVeranstalt
+ er: Uniquely Journeys\nEintritt: 10 €\n\nNach dem Auftakt mit „Maide
+ n Voyage“ schlägt die Wiener Psytrance-Reihe Uniquely Journeys im Cha
+ mber am Hernalser Gürtel das nächste Kapitel auf: Für „Cosmic Allia
+ nce“ bringt sie drei befreundete Crews auf einen Floor – Mutualism a
+ us St. Pölten\, Nightdelica aus Linz und Night of the Dark Tales Events
+  aus Brünn. Es spielen Baltazar (Night of the Dark Tales\, Brünn)\, da
+ s Duo Aoro & Lagun und Man On Mission (beide Mutualism) sowie Muxtar (Ni
+ ghtdelica). 22:30 bis 06:00\, Eintritt 10 €\, ab 18\; es gibt einen ha
+ usgemachten „Cosmic Berry“-Welcome-Shot\, solange der Vorrat reicht.
+  Die Veranstalterin ist zertifizierte Awareness-Beauftragte und während
+  der ganzen Nacht erkennbar ansprechbar.\n\nhttps://rave.wien/e/2027-02-
+ 27-cosmic-alliance
+URL:https://rave.wien/e/2027-02-27-cosmic-alliance
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-07-maiden-voyage-w-tapanov@rave.wien
 DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Vienna:20261207T223000

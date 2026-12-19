@@ -26,10 +26,10 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-06-push-w-gigi-fm@rave.wien
-DTSTAMP:20270206T000000Z
-DTSTART;TZID=Europe/Vienna:20270206T230000
-DTEND;TZID=Europe/Vienna:20270207T060000
+UID:2027-02-05-push-w-gigi-fm@rave.wien
+DTSTAMP:20270205T000000Z
+DTSTART;TZID=Europe/Vienna:20270205T230000
+DTEND;TZID=Europe/Vienna:20270206T060000
 SUMMARY:PUSH w/ GiGi FM
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Mainfloor: GiGi FM\, Mischa Beton\, GYDAH\, Karolina\, Pink O
@@ -44,8 +44,8 @@ DESCRIPTION:Mainfloor: GiGi FM\, Mischa Beton\, GYDAH\, Karolina\, Pink O
  nd WO.IZZY auf. Hausregeln: kein Fotografieren oder Filmen\, Shirts blei
  ben an\, Awareness-Team vor Ort. Achtung Datum: Die Grelle Forelle nennt
   den 06.02.\, der Ticketshop ntry dagegen Freitag\, 05.02.2027\, 23:00
- –06:00.\n\nhttps://rave.wien/e/2027-02-06-push-w-gigi-fm
-URL:https://rave.wien/e/2027-02-06-push-w-gigi-fm
+ –06:00.\n\nhttps://rave.wien/e/2027-02-05-push-w-gigi-fm
+URL:https://rave.wien/e/2027-02-05-push-w-gigi-fm
 END:VEVENT
 BEGIN:VEVENT
 UID:2024-11-08-bass-bussi-1-year-anniversary-with-karolina@rave.wien

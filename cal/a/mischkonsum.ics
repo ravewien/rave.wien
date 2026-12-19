@@ -26,6 +26,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-02-06-step-forward-pres-mcr-t@rave.wien
+DTSTAMP:20270206T000000Z
+DTSTART;TZID=Europe/Vienna:20270206T230000
+DTEND;TZID=Europe/Vienna:20270207T040000
+SUMMARY:Step Forward pres. MCR-T
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:MCR-T\, GEN97\, Who is ela¿\, BRX\, Paul Mile\, Aleta\, COLD
+  ASS ICE\, Mischkonsum\nVeranstalter: Step Forward\n\nStep Forward holt 
+ MCR-T in die Grelle Forelle – der Produzent und DJ war schon 2022 und 
+ 2023 bei Step Forward im PRST zu Gast und steht für schnellen Ghettotec
+ h und Electro. Dazu spielen laut Techno Airlines GEN97\, Who is ela¿\, 
+ BRX\, Paul Mile\, Aleta\, COLD ASS ICE und Mischkonsum. Beginn ist um 23
+  Uhr\; Tickets laufen über Resident Advisor\, Preis und Flyer waren bei
+ m Eintragen noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-06-step-f
+ orward-pres-mcr-t
+URL:https://rave.wien/e/2027-02-06-step-forward-pres-mcr-t
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-14-herzfrequenz-herzi-f2f-edition@rave.wien
 DTSTAMP:20261114T000000Z
 DTSTART;TZID=Europe/Vienna:20261114T230000

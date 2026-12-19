@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Mcr-t · rave.wien
+X-WR-CALNAME:MCR-T · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,27 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2024-12-27-mcr-t-frederic-all-night-long-selected-x-grelle-f@rave.wien
-DTSTAMP:20241227T000000Z
-DTSTART;VALUE=DATE:20241227
-DTEND;VALUE=DATE:20241228
-SUMMARY:MCR-T & Frederic. All Night Long | Selected x Grelle Forelle XXXM
- AS
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mcr-t\, Frederic.\nVeranstalter: Selected\n\nhttps://rave.wie
- n/e/2024-12-27-mcr-t-frederic-all-night-long-selected-x-grelle-f
-URL:https://rave.wien/e/2024-12-27-mcr-t-frederic-all-night-long-selected
- -x-grelle-f
-END:VEVENT
-BEGIN:VEVENT
-UID:2025-04-04-step-forward-pres-mcr-t@rave.wien
-DTSTAMP:20250404T000000Z
-DTSTART;VALUE=DATE:20250404
-DTEND;VALUE=DATE:20250405
+UID:2027-02-06-step-forward-pres-mcr-t@rave.wien
+DTSTAMP:20270206T000000Z
+DTSTART;TZID=Europe/Vienna:20270206T230000
+DTEND;TZID=Europe/Vienna:20270207T040000
 SUMMARY:Step Forward pres. MCR-T
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mcr-t\nVeranstalter: Step Forward\n\nhttps://rave.wien/e/2025
- -04-04-step-forward-pres-mcr-t
-URL:https://rave.wien/e/2025-04-04-step-forward-pres-mcr-t
+DESCRIPTION:MCR-T\, GEN97\, Who is ela¿\, BRX\, Paul Mile\, Aleta\, COLD
+  ASS ICE\, Mischkonsum\nVeranstalter: Step Forward\n\nStep Forward holt 
+ MCR-T in die Grelle Forelle – der Produzent und DJ war schon 2022 und 
+ 2023 bei Step Forward im PRST zu Gast und steht für schnellen Ghettotec
+ h und Electro. Dazu spielen laut Techno Airlines GEN97\, Who is ela¿\, 
+ BRX\, Paul Mile\, Aleta\, COLD ASS ICE und Mischkonsum. Beginn ist um 23
+  Uhr\; Tickets laufen über Resident Advisor\, Preis und Flyer waren bei
+ m Eintragen noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-06-step-f
+ orward-pres-mcr-t
+URL:https://rave.wien/e/2027-02-06-step-forward-pres-mcr-t
 END:VEVENT
 END:VCALENDAR

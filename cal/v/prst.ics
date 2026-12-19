@@ -187,6 +187,40 @@ DESCRIPTION:Benwal\n\n„Klang909“ im Club Praterstraße mit Benwal\, B
 URL:https://rave.wien/e/2027-01-27-klang909-with-benwal
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-13-techno-in-der-strasse-with-dlv-misguided@rave.wien
+DTSTAMP:20270213T000000Z
+DTSTART;TZID=Europe/Vienna:20270213T230000
+DTEND;TZID=Europe/Vienna:20270214T040000
+SUMMARY:TECHNO IN DER STRASSE with DLV [misguided]
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:DLV\, Albin Brezlan\, Dana Melissa\, Huebl\, Telicho\n\n„Te
+ chno in der Straße“ im Club Praterstraße mit DLV als Hauptact – de
+ r in Berlin und Wien lebende DJ und Produzent betreibt das Label Misguid
+ ed und ist für druckvollen\, hypnotischen Techno bekannt. Außerdem spi
+ elen Albin Brezlan\, Dana Melissa\, Huebl und Telicho. Beginn 23 Uhr\; T
+ ickets über Resident Advisor\, Preis und Flyer waren beim Eintragen noc
+ h nicht veröffentlicht.\n\nhttps://rave.wien/e/2027-02-13-techno-in-der
+ -strasse-with-dlv-misguided
+URL:https://rave.wien/e/2027-02-13-techno-in-der-strasse-with-dlv-misguid
+ ed
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-26-aos-x-votiv90-w-pau-penglord-many-more@rave.wien
+DTSTAMP:20270326T000000Z
+DTSTART;TZID=Europe/Vienna:20270326T230000
+DTEND;TZID=Europe/Vienna:20270327T040000
+SUMMARY:AOS X votiv90 w/ PAU\, Penglord & many more
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:PAU\, Penglord\, Talia Dorr\, EliaHaze\n\nGemeinschaftsnacht 
+ von AOS und votiv90 im Club Praterstraße. Im Titel stehen PAU und Pengl
+ ord\, dazu kommen laut Techno Airlines Talia Dorr und EliaHaze\; weitere
+  Acts sind angekündigt („many more“). Beginn 23 Uhr\; Tickets über
+  Resident Advisor\, Preis\, Genres und Flyer waren beim Eintragen noch n
+ icht veröffentlicht.\n\nhttps://rave.wien/e/2027-03-26-aos-x-votiv90-w-
+ pau-penglord-many-more
+URL:https://rave.wien/e/2027-03-26-aos-x-votiv90-w-pau-penglord-many-more
+END:VEVENT
+BEGIN:VEVENT
 UID:2023-10-13-jetlag-disco-3-w-daniel-nitsch-oberst-buchner@rave.wien
 DTSTAMP:20231013T000000Z
 DTSTART;VALUE=DATE:20231013

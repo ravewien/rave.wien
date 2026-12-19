@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:EliaHaze · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-03-26-aos-x-votiv90-w-pau-penglord-many-more@rave.wien
+DTSTAMP:20270326T000000Z
+DTSTART;TZID=Europe/Vienna:20270326T230000
+DTEND;TZID=Europe/Vienna:20270327T040000
+SUMMARY:AOS X votiv90 w/ PAU\, Penglord & many more
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:PAU\, Penglord\, Talia Dorr\, EliaHaze\n\nGemeinschaftsnacht 
+ von AOS und votiv90 im Club Praterstraße. Im Titel stehen PAU und Pengl
+ ord\, dazu kommen laut Techno Airlines Talia Dorr und EliaHaze\; weitere
+  Acts sind angekündigt („many more“). Beginn 23 Uhr\; Tickets über
+  Resident Advisor\, Preis\, Genres und Flyer waren beim Eintragen noch n
+ icht veröffentlicht.\n\nhttps://rave.wien/e/2027-03-26-aos-x-votiv90-w-
+ pau-penglord-many-more
+URL:https://rave.wien/e/2027-03-26-aos-x-votiv90-w-pau-penglord-many-more
+END:VEVENT
+END:VCALENDAR

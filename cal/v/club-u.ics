@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-17-fluffig-punsch-party@rave.wien
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=Europe/Vienna:20261217T180000
-DTEND;TZID=Europe/Vienna:20261217T230000
-SUMMARY:Fluffig Punsch Party
-LOCATION:Club U\, Karlsplatz\, 1010 Wien
-DESCRIPTION:Anna Ullrich\, DJ Parkverbot\, Dimitrios\, WO.IZZY\nVeranstal
- ter: Fluffig\n\nVorweihnachtliche Punsch Party der Wiener Trance- und Te
- chno-Crew Fluffig im Club U am Karlsplatz\, ab 18:00. An den Decks stehe
- n Anna Ullrich\, die im PRST eine eigene Trance- und Techno-Reihe betrei
- bt\, DJ Parkverbot\, Dimitrios und WO.IZZY. Eintritt und Flyer waren bei
-  der Prüfung noch nicht veröffentlicht\; Details über Resident Adviso
- r.\n\nhttps://rave.wien/e/2026-12-17-fluffig-punsch-party
-URL:https://rave.wien/e/2026-12-17-fluffig-punsch-party
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-19-du-tanzt-mich-mal-winter-open-air-punsch-rave@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T160000
@@ -189,5 +173,21 @@ DESCRIPTION:Veranstalter: Du Tanzt Mich Mal\nEintritt: 15 €\n\nDay & Ni
  t-mich-mal-winter-open-air-punsch-rave-day
 URL:https://rave.wien/e/2026-12-05-du-tanzt-mich-mal-winter-open-air-puns
  ch-rave-day
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-fluffig-punsch-party@rave.wien
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Vienna:20261217T180000
+DTEND;TZID=Europe/Vienna:20261217T230000
+SUMMARY:Fluffig Punsch Party
+LOCATION:Club U\, Karlsplatz\, 1010 Wien
+DESCRIPTION:Anna Ullrich\, DJ Parkverbot\, Dimitrios\, WO.IZZY\nVeranstal
+ ter: Fluffig\n\nVorweihnachtliche Punsch Party der Wiener Trance- und Te
+ chno-Crew Fluffig im Club U am Karlsplatz\, ab 18:00. An den Decks stehe
+ n Anna Ullrich\, die im PRST eine eigene Trance- und Techno-Reihe betrei
+ bt\, DJ Parkverbot\, Dimitrios und WO.IZZY. Eintritt und Flyer waren bei
+  der Prüfung noch nicht veröffentlicht\; Details über Resident Adviso
+ r.\n\nhttps://rave.wien/e/2026-12-17-fluffig-punsch-party
+URL:https://rave.wien/e/2026-12-17-fluffig-punsch-party
 END:VEVENT
 END:VCALENDAR

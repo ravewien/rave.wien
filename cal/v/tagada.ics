@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-17-progressive@rave.wien
-DTSTAMP:20261217T000000Z
-DTSTART;TZID=Europe/Vienna:20261217T220000
-DTEND;TZID=Europe/Vienna:20261218T030000
-SUMMARY:Progressive
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:Edictum\, LAVO\, Fede Frostl\, Noe Bortolussi\n\nDonnerstagab
- end im Tagada in Ottakring unter dem schlichten Titel „Progressive“ 
- – der Name lässt auf eine Nacht mit Progressive House schließen\, di
- e Quellen nennen aber kein Genre. Es spielen Edictum\, ein österreichis
- cher Produzent und DJ (seit 2002 aktiv\, melodische elektronische Musik\
- , lange Vinyl-Sets)\, Fede Frostl\, ein in Österreich lebender Progress
- ive-House-DJ aus Argentinien (u. a. Reihe Pure Progressive)\, sowie LAVO
-  und Noe Bortolussi. Beginn 22:00\; Preis\, Ende und Flyer sind noch nic
- ht bekannt (RA-Seite für uns nicht lesbar).\n\nhttps://rave.wien/e/2026
- -12-17-progressive
-URL:https://rave.wien/e/2026-12-17-progressive
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-housetiere-with-posi-flo@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T220000
@@ -84,6 +65,20 @@ DESCRIPTION:D:Enigma\, Yunis\, Azaleh\, Echo Map\, Succubus\nVeranstalter
  igma-yunis-azale
 URL:https://rave.wien/e/2026-12-19-blvze-pres-anti-space-tour-w-d-enigma-
  yunis-azale
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-salvation-disko@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T210000
+DTEND;TZID=Europe/Vienna:20261227T020000
+SUMMARY:Salvation Disko
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:\nClubnacht „Salvation Disko“ am Stefanitag im Tagada\, l
+ aut Techno Airlines ab 21 Uhr. Lineup\, Preis\, Musikrichtung und Flyer 
+ waren beim Eintragen noch nicht veröffentlicht\; Tickets und Details la
+ ufen über Resident Advisor.\n\nhttps://rave.wien/e/2026-12-26-salvation
+ -disko
+URL:https://rave.wien/e/2026-12-26-salvation-disko
 END:VEVENT
 BEGIN:VEVENT
 UID:2024-05-24-private-sessions-w-stefan-obermaier-b2b-theo-meie@rave.wien
@@ -1150,5 +1145,24 @@ DESCRIPTION:\nClubnacht „Sexy Metallwerkstatt“ im Tagada\, Beginn 23
  s und Ende sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
  12-12-sexy-metallwerkstatt
 URL:https://rave.wien/e/2026-12-12-sexy-metallwerkstatt
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-17-progressive@rave.wien
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=Europe/Vienna:20261217T220000
+DTEND;TZID=Europe/Vienna:20261218T030000
+SUMMARY:Progressive
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Edictum\, LAVO\, Fede Frostl\, Noe Bortolussi\n\nDonnerstagab
+ end im Tagada in Ottakring unter dem schlichten Titel „Progressive“ 
+ – der Name lässt auf eine Nacht mit Progressive House schließen\, di
+ e Quellen nennen aber kein Genre. Es spielen Edictum\, ein österreichis
+ cher Produzent und DJ (seit 2002 aktiv\, melodische elektronische Musik\
+ , lange Vinyl-Sets)\, Fede Frostl\, ein in Österreich lebender Progress
+ ive-House-DJ aus Argentinien (u. a. Reihe Pure Progressive)\, sowie LAVO
+  und Noe Bortolussi. Beginn 22:00\; Preis\, Ende und Flyer sind noch nic
+ ht bekannt (RA-Seite für uns nicht lesbar).\n\nhttps://rave.wien/e/2026
+ -12-17-progressive
+URL:https://rave.wien/e/2026-12-17-progressive
 END:VEVENT
 END:VCALENDAR

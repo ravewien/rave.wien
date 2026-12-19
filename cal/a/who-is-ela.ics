@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Who is Ela¿ · rave.wien
+X-WR-CALNAME:Who is ela¿ · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,136 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-cybertribe-pres-club-gspusi@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:CYBERTRIBE pres. CLUB GSPUSI
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:Oben: Who is Ela¿\, MARØ\, Aschenbrenner\, Suitside\, Dizzy
- Dray\nUnten: AVO2X\, ENJA\, Goldi\, WO.IZZY\, Scheibenwischer\, DJ Backs
- tage\nVeranstalter: Cybertribe\nEintritt: 10–15 €\n\nDas Wiener Koll
- ektiv Cybertribe präsentiert „Club Gspusi“ im Loft – angekündigt
-  als „deine neue Lieblingsbekanntschaft mit einer Schwäche für schne
- lle Musik“. Oben läuft Trance und Bounce mit Who is Ela¿ b2b maro\, 
- Aschenbrenner b2b Suitside sowie DizzyDray b2b Who is Ela¿. Unten gibt 
- es House und Speed Garage mit AVO2X b2b ENJA\, Goldi b2b WO.IZZY und Sch
- eibenwischer b2b DJ Backstage. Beginn 23:00\, Eintritt 10–15 €\, ab 
- 18\; der Loft betont einen sicheren\, inklusiven Dancefloor ohne Diskrim
- inierung.\n\nhttps://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
-URL:https://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
-END:VEVENT
-BEGIN:VEVENT
-UID:2025-05-02-push-x-grelle-forelle@rave.wien
-DTSTAMP:20250502T000000Z
-DTSTART;VALUE=DATE:20250502
-DTEND;VALUE=DATE:20250503
-SUMMARY:PUSH x Grelle Forelle
+UID:2027-02-06-step-forward-pres-mcr-t@rave.wien
+DTSTAMP:20270206T000000Z
+DTSTART;TZID=Europe/Vienna:20270206T230000
+DTEND;TZID=Europe/Vienna:20270207T040000
+SUMMARY:Step Forward pres. MCR-T
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:ANNĒ\, Lucinee\, Caniche\, Mischa Beton\, GYDAH\, Bonnie Cal
- lini\, Rosa Rosen\, Vich Mind\, Who is Ela¿\nVeranstalter: PUSH\n\nhttp
- s://rave.wien/e/2025-05-02-push-x-grelle-forelle
-URL:https://rave.wien/e/2025-05-02-push-x-grelle-forelle
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-06-13-fluffig-open-air@rave.wien
-DTSTAMP:20260613T000000Z
-DTSTART;TZID=Europe/Vienna:20260613T170000
-DTEND;TZID=Europe/Vienna:20260613T230000
-SUMMARY:Fluffig OPEN AIR
-LOCATION:Club U\, Karlsplatz\, 1010 Wien
-DESCRIPTION:Anna Ullrich\, COLD ASS ICE\, Liroy\, Who is Ela¿\, Partypau
- li\, wedding dj\, TAUSEND2Ø\, Dimitrios\nVeranstalter: Fluffig\nEintrit
- t: 5 €\n\nTrance- und Techno-Open-Air beim Club U am Karlsplatz\, 18+.
- \n\nhttps://rave.wien/e/2026-06-13-fluffig-open-air
-URL:https://rave.wien/e/2026-06-13-fluffig-open-air
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-06-biosphere-the-techno-spirit-of-1997@rave.wien
-DTSTAMP:20261106T000000Z
-DTSTART;TZID=Europe/Vienna:20261106T220000
-DTEND;TZID=Europe/Vienna:20261107T060000
-SUMMARY:Biosphere – The Techno Spirit of 1997
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Sam Paganini\, The Advent\, Joro & Joabo\, Elex Red\, Tolaris
- \, MC Mars\, MC Spot\, Anna Ullrich\, MARØ\, Who is Ela¿\, DORAH\, DJ 
- SDRICCI\, Marilou\, Raphael Warg\, LIVA\nVeranstalter: Fluffig\nEintritt
- : ab 33 € (Zündung 1 ausverkauft)\n\nBIOSPHERE – The Techno Spirit 
- of 1997 lässt den Geist der Wiener Rave-Szene der 90er wieder aufleben:
-  „90s Acid Techno meets Cosmic Rave“\, 8 Stunden auf 3 Floors im Clu
- b Exil in Vösendorf (22:00–06:00\, ab 20). Auf dem Bridge Floor spiel
- en der Italiener Sam Paganini (Treviso\; bekannt für „Zoe“ und „R
- ave“\, Releases auf Drumcode) und The Advent (London\, Raw Techno/Elec
- tro)\, dazu Joro & Joabo\, Elex Red und Tolaris sowie live die MCs MC Ma
- rs und MC Spot. Den Maschinenraum gestaltet Fluffig mit Anna Ullrich (Te
- chno\, Bounce\, Trance)\, MARØ\, WHO IS ELA¿ und DORAH (Hard Bounce\, 
- Hard Techno). Im Cyberspace Artist Lab (in Kooperation mit Dancemalschut
- z) stehen Mentor DJ SDRICCI und ausgewählte Newcomer wie Marilou (Thess
- aloniki)\, LĪVA und Raphael Warg. Erste Ticketstufe (33 €) ausverkauf
- t\, Tickets über StageDates.\n\nhttps://rave.wien/e/2026-11-06-biospher
- e-the-techno-spirit-of-1997
-URL:https://rave.wien/e/2026-11-06-biosphere-the-techno-spirit-of-1997
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-13-zuckerwatt-w-mija@rave.wien
-DTSTAMP:20261113T000000Z
-DTSTART;TZID=Europe/Vienna:20261113T230000
-DTEND;TZID=Europe/Vienna:20261114T060000
-SUMMARY:Zuckerwatt w/ MIJA
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:MIJA\, PartyPauli\, Who is Ela¿\, DJ Backstage\, ENJA\, Spud
-  Bencer\, Voltmarie\nVeranstalter: Zuckerwatt\, Cybertribe\nEintritt: VV
- K 16 - 20€ + Abendkasse\n\nZuckerwatt holt MIJA in die Grelle Forelle\
- ; die US-Künstlerin („Born to chill\, forced to DJ“) ist eine viels
- eitige Multidisziplin-Artist und betreibt das DIY-Label Never B Alone\, 
- dessen Releases die Artists gemeinsam auswählen. Ihre EPs „Summer Gro
- ove“ und „Soft Groove“ verbinden Hardgroove mit House\, Techno und
-  Funk. Am Mainfloor spielen außerdem PartyPauli und Who is Ela¿. Die K
- itchen wird von Cybertribe gehostet mit DJ Backstage\, ENJA\, Spud Bence
- r und Voltmarie. Einlass und Abendkassa ab 23:00\, Vorverkauf über tick
- et.io.\n\nhttps://rave.wien/e/2026-11-13-zuckerwatt-w-mija
-URL:https://rave.wien/e/2026-11-13-zuckerwatt-w-mija
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-step-forward-pres-eargasm-god@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T230000
-DTEND;TZID=Europe/Vienna:20261205T060000
-SUMMARY:Step Forward pres. Eargasm God
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Eargasm God\, Who is Ela¿\, Distorgina\, Anna Ullrich\nVeran
- stalter: Step Forward\, Mahlwerk\nEintritt: VVK 15\,20–23\,20 €\n\nS
- tep Forward holt Eargasm God erneut in die Grelle Forelle – nach den S
- tep-Forward-Nächten im November 2024 und 2025 die nächste Ausgabe. Die
-  Grelle Forelle kündigt eine Techno-Nacht an\, bei der Eargasm God\, de
- r online eine große Reichweite hat\, besonders mit seinem Live-Set bewo
- rben wird. Am Mainfloor spielen außerdem Who is Ela¿ und Distorgina\, 
- die Kitchen wird vom Kollektiv Mahlwerk gehostet (Lineup laut Grelle For
- elle weiterhin offen). Einlass und Abendkassa ab 23:00\, Vorverkauf übe
- r Tickettailor\; Preise sind auf der Location-Seite nicht angegeben.\n\n
- https://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
-URL:https://rave.wien/e/2026-12-04-step-forward-pres-eargasm-god
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-cybertribe-11-years-w-dbbd@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T230000
-DTEND;TZID=Europe/Vienna:20261208T060000
-SUMMARY:Cybertribe 11 Years w/ DBBD
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:DBBD\, Who is Ela¿\, AVO2X\, ENJA\, Spud Bencer\, DJ Backsta
- ge\nVeranstalter: Cybertribe\nEintritt: 12 €\n\nCybertribe feiert elf 
- Jahre und kommt zum dritten Mal ins PRST – in der Nacht vor dem Feiert
- ag (8. Dezember). Headliner ist der Berliner Produzent DBBD\, ein Pionie
- r des „Slut Bass“ mit dreckigen Basslines\, eingängigen Synth-Melod
- ien und oft frechen weiblichen Vocals\; seine DJ-Sets mischen energiegel
- aden Techno mit eigenen Produktionen. Dazu spielen Who is Ela¿ (Residen
- t bei Soundlabs) sowie die Cybertribe-Residents AVO2X\, ENJA\, Spud Benc
- er und DJ Backstage. RA nennt Trance und Techno\, 23:00–06:00\, Ticket
- s 12 € (limitiert\, über Universe)\, ab 18. Cybertribe versteht den F
- loor als sicheren\, inklusiven Raum gegen Rassismus\, Sexismus\, Homo- u
- nd Transphobie\, Antisemitismus\, Ableismus und jede Diskriminierung.\n\
- nhttps://rave.wien/e/2026-12-07-cybertribe-11-years-w-dbbd
-URL:https://rave.wien/e/2026-12-07-cybertribe-11-years-w-dbbd
+DESCRIPTION:MCR-T\, GEN97\, Who is ela¿\, BRX\, Paul Mile\, Aleta\, COLD
+  ASS ICE\, Mischkonsum\nVeranstalter: Step Forward\n\nStep Forward holt 
+ MCR-T in die Grelle Forelle – der Produzent und DJ war schon 2022 und 
+ 2023 bei Step Forward im PRST zu Gast und steht für schnellen Ghettotec
+ h und Electro. Dazu spielen laut Techno Airlines GEN97\, Who is ela¿\, 
+ BRX\, Paul Mile\, Aleta\, COLD ASS ICE und Mischkonsum. Beginn ist um 23
+  Uhr\; Tickets laufen über Resident Advisor\, Preis und Flyer waren bei
+ m Eintragen noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-06-step-f
+ orward-pres-mcr-t
+URL:https://rave.wien/e/2027-02-06-step-forward-pres-mcr-t
 END:VEVENT
 END:VCALENDAR
