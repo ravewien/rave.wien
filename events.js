@@ -61877,7 +61877,8 @@ const AR={
    "https://praq.bandcamp.com/"
   ],
   "infoChk": "2026-12-20",
-  "spChk": "2026-12-20"
+  "spChk": "2026-12-20",
+  "setsChecked": "2026-12-20"
  },
  "Riddim Youth": {
   "noImg": "2026-12-20",
