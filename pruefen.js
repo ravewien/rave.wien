@@ -2348,5 +2348,42 @@ window.PRUEF=[
    "https://flucc.at/events/4JnrLZ-matsumoto-is-calling/"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-silvester-am-badeschiff-31-12-2026-aufnehmen",
+  "ts": "2026-12-20",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "Silvester am Badeschiff 31.12.2026 – aufnehmen?",
+  "text": "Badeschiff-Silvesterparty ab 18:30 (VVK 37 €, AK 41 €): oben im Pub legen DJ Hyko Dubz & Freunde auf (Line-up tba), unten Swing-Tanz. Gemischtes Programm, daher nicht selbst eingetragen (RA 2607785).",
+  "links": [
+   "https://www.badeschiff.at/silvester-am-badeschiff/",
+   "https://www.technoairlines.com/event/silvester-am-badeschiff-badeschiff-2026-12-31"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-funkhaus-very-last-new-year-s-boogie-datum-unklar-01-12-2027",
+  "ts": "2026-12-20",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "Funkhaus: very last New Year's Boogie – Datum unklar (01.12.2027?)",
+  "text": "Techno Airlines/RA 2609426 führen „Funkhaus' very last New Year's Boogie“ mit Yolo Taxi am Mi 01.12.2027 um 00:00 – vermutlich ein Datumsfehler (eher 01.01.2027 nach Silvester). Nicht eingetragen, bis das Datum belegt ist.",
+  "links": [
+   "https://www.technoairlines.com/event/funkhaus-very-last-new-years-boogie-%e2%9c%b0-%e2%9c%b0-%e2%9c%b0-%e2%9c%b0-%e2%9c%b0-funkhaus-wien-2027-12-01"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-bass-bussi-im-the-loft-seite-zeigt-jetzt-26-11-2027",
+  "ts": "2026-12-20",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "Bass Bussi im The Loft: Seite zeigt jetzt 26.11.2027",
+  "text": "Die frühere Eventseite des am 19.12. entfernten Termins (22.01.) nennt jetzt Fr 26.11.2027, 23:00, Eintritt TBA – wirkt wie ein Platzhalter-Datum. Nicht eingetragen.",
+  "links": [
+   "https://www.theloft.at/bass-bussi-4/"
+  ],
+  "karten": []
  }
 ];
