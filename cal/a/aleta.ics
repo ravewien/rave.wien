@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-disco-pisco-w-leo-live@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T190000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:Disco Pisco w/ Leo (live)
-LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
-DESCRIPTION:Leo\, WO.IZZY\, Der Parkverbot\, Aleta\, DJ Bissick\, Trancis
- \n\nFreitag im Celeste in der Hamburgerstraße: Ab 19:00 spielt Leo ein 
- Live-Set\, ab 22:00 übernimmt die Disco-Pisco-Nacht mit den DJs WO.IZZY
- \, Der Parkverbot\, Aleta\, DJ Bissick und Trancis bis 06:00. WO.IZZY un
- d Der Parkverbot sind sonst vor allem in der Wiener Rave- und Trance-Sze
- ne unterwegs (u. a. Herzfrequenz und Fluffig). Eintritt und Flyer sind a
- uf der Website des Celeste nicht angegeben.\n\nhttps://rave.wien/e/2026-
- 12-18-disco-pisco-w-leo-live
-URL:https://rave.wien/e/2026-12-18-disco-pisco-w-leo-live
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-02-06-step-forward-pres-mcr-t@rave.wien
 DTSTAMP:20270206T000000Z
 DTSTART;TZID=Europe/Vienna:20270206T230000
@@ -149,5 +132,22 @@ DESCRIPTION:Aleta\, DIAS\, Auditore\, Asmo Deus\nEintritt: 10 €\n\n„O
  “) deutet auf eine Tekk-Nacht hin.\n\nhttps://rave.wien/e/2026-12-04-o
  age-tekke
 URL:https://rave.wien/e/2026-12-04-oage-tekke
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-disco-pisco-w-leo-live@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T190000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:Disco Pisco w/ Leo (live)
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Leo\, WO.IZZY\, Der Parkverbot\, Aleta\, DJ Bissick\, Trancis
+ \n\nFreitag im Celeste in der Hamburgerstraße: Ab 19:00 spielt Leo ein 
+ Live-Set\, ab 22:00 übernimmt die Disco-Pisco-Nacht mit den DJs WO.IZZY
+ \, Der Parkverbot\, Aleta\, DJ Bissick und Trancis bis 06:00. WO.IZZY un
+ d Der Parkverbot sind sonst vor allem in der Wiener Rave- und Trance-Sze
+ ne unterwegs (u. a. Herzfrequenz und Fluffig). Eintritt und Flyer sind a
+ uf der Website des Celeste nicht angegeben.\n\nhttps://rave.wien/e/2026-
+ 12-18-disco-pisco-w-leo-live
+URL:https://rave.wien/e/2026-12-18-disco-pisco-w-leo-live
 END:VEVENT
 END:VCALENDAR

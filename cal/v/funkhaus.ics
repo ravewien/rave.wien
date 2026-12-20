@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-lovedancin-vienna@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T220000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:LOVEDANCIN' Vienna
-LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Gerd Janson\, Tom Kutsche\, Mareia\nVeranstalter: LOVEDANCIN'
- \n\nWiener Ausgabe der Partyreihe LOVEDANCIN' im Funkhaus. Headliner ist
-  Gerd Janson\, Running-Back-Labelchef und Resident im Robert Johnson in 
- Offenbach\; dazu spielen Tom Kutsche und Mareia. Läuft bis 06:00\; Prei
- se und Mindestalter sind noch nicht angegeben.\n\nhttps://rave.wien/e/20
- 26-12-18-lovedancin-vienna
-URL:https://rave.wien/e/2026-12-18-lovedancin-vienna
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-19-traveling-without-moving@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T220000
@@ -418,5 +403,20 @@ DESCRIPTION:Candela\, Vaito\, Layla Jawhara\nVeranstalter: Yolo Taxi\n\nN
  2-12-yolo-taxi-with-candela-vaito-layla-jawhara
 URL:https://rave.wien/e/2026-12-12-yolo-taxi-with-candela-vaito-layla-jaw
  hara
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-lovedancin-vienna@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T220000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:LOVEDANCIN' Vienna
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Gerd Janson\, Tom Kutsche\, Mareia\nVeranstalter: LOVEDANCIN'
+ \n\nWiener Ausgabe der Partyreihe LOVEDANCIN' im Funkhaus. Headliner ist
+  Gerd Janson\, Running-Back-Labelchef und Resident im Robert Johnson in 
+ Offenbach\; dazu spielen Tom Kutsche und Mareia. Läuft bis 06:00\; Prei
+ se und Mindestalter sind noch nicht angegeben.\n\nhttps://rave.wien/e/20
+ 26-12-18-lovedancin-vienna
+URL:https://rave.wien/e/2026-12-18-lovedancin-vienna
 END:VEVENT
 END:VCALENDAR

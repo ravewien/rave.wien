@@ -74,6 +74,24 @@ DESCRIPTION:DJ Hogus Pogus\nEintritt: Freie Spende\n\nDienstagabend in de
 URL:https://rave.wien/e/2027-01-05-dj-hogus-pogus
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-danubian-dub-pres-dubwise-37-riddim-youth@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T210000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:Danubian Dub pres. Dubwise #37 – Riddim Youth
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Riddim Youth\, Danubian Dub\nEintritt: Freie Spende\n\nFolge 
+ 37 der Reihe „Dubwise“ des Wiener Danubian Dub Soundsystem im Club L
+ oop am Lerchenfelder Gürtel\, diesmal mit Riddim Youth als Gast. Danubi
+ an Dub verschiebt laut Loop seit 2017 die Grenzen der Soundsystem-Kultur
+ : Das Duo organisiert Festivals\, veröffentlicht regelmäßig Musik und
+  stellt die Anlage für verschiedenste Anlässe weit über die klassisch
+ e Dub-Szene hinaus. Von 21 bis 4 Uhr\, Eintritt gegen freie Spende.\n\nh
+ ttps://rave.wien/e/2027-01-08-danubian-dub-pres-dubwise-37-riddim-youth
+URL:https://rave.wien/e/2027-01-08-danubian-dub-pres-dubwise-37-riddim-yo
+ uth
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-15-forbidden-frequency@rave.wien
 DTSTAMP:20270115T000000Z
 DTSTART;TZID=Europe/Vienna:20270115T233000
@@ -89,6 +107,21 @@ DESCRIPTION:CRASTY\, Acidic Juice\, Incognito\, M4YB3\, M4X0\, FrechDachs
  llektiv sowie M4X0 (FF) und FrechDachs (FF). Eintritt gegen freie Spende
  .\n\nhttps://rave.wien/e/2027-01-15-forbidden-frequency
 URL:https://rave.wien/e/2027-01-15-forbidden-frequency
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-break-the-beat-praq-live@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T200000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:BREAK THE BEAT – PRAQ! (live)
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:PRAQ!\, Tenchu\, Bader\, Hyko\nEintritt: Freie Spende\n\nBrea
+ kbeat-Abend „Break the Beat“ im Club Loop am Lerchenfelder Gürtel: 
+ PRAQ! spielt live\, dazu legen die DJs Tenchu\, Bader und Hyko auf. Laut
+  Loop steht der Abend im Zeichen von Breakbeat. Von 20 bis 4 Uhr\, Eintr
+ itt gegen freie Spende.\n\nhttps://rave.wien/e/2027-01-16-break-the-beat
+ -praq-live
+URL:https://rave.wien/e/2027-01-16-break-the-beat-praq-live
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-shadow-yard-4-0@rave.wien

@@ -26,9 +26,9 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-silvester-im-werk@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T230000
+UID:2027-01-01-silvester-im-werk@rave.wien
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Vienna:20270101T010000
 DTEND;TZID=Europe/Vienna:20270101T103000
 SUMMARY:Silvester im Werk
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
@@ -36,17 +36,16 @@ DESCRIPTION:Laster: Arman Shadow\, Trugbild\, Rantom\, Joey\, DJ Wolle\,
  Discosoda\, DJ WiFi Nikilist\nLuster: WO.IZZY\, Kandy\, Feli Nightingale
  \, Kristus\, Pinklotion\, Qaoz\, LUZZT\nEintritt: VVK 18 € (Final Phas
  e\; Early Bird 12 € und Phase 1 15 € vergriffen)\n\n„New Year's Ra
- ve“ im Werk in den Stadtbahnbögen an der Spittelauer Lände: 9\,5 Stu
- nden Rave zum Start ins Jahr 2027 auf zwei Floors. Im Laster spielen Arm
- an Shadow\, Trugbild\, Rantom\, Joey b2b DJ Wolle\, Discosoda und DJ WiF
- i Nikilist\, im Luster WO.IZZY\, Kandy\, Feli Nightingale\, Kristus\, Pi
- nklotion b2b Qaoz und LUZZT. Das Werk-Programm nennt Beginn 23 Uhr am Si
- lvesterabend\, der Ticketshop (Eventim Light) Einlass 01:00 bis 10:30 am
-  Neujahrstag. Vorverkauf aktuell 18 € (Final Phase)\, Early Bird und P
- hase 1 sind vergriffen. Hausregel laut Veranstalter: keine Toleranz für
-  Sexismus\, Rassismus\, Homophobie und Transphobie.\n\nhttps://rave.wien
- /e/2026-12-31-silvester-im-werk
-URL:https://rave.wien/e/2026-12-31-silvester-im-werk
+ ve“ im Werk in den Stadtbahnbögen an der Spittelauer Lände: rund 9\,
+ 5 Stunden Rave zum Start ins Jahr 2027 auf zwei Floors\, laut Werk-Progr
+ amm und Ticketshop (Eventim Light) von 01:00 bis 10:30 am Neujahrstag. I
+ m Laster spielen Arman Shadow\, Trugbild\, Rantom\, Joey b2b DJ Wolle\, 
+ Discosoda und DJ WiFi Nikilist\, im Luster WO.IZZY\, Kandy\, Feli Nighti
+ ngale\, Kristus\, Pinklotion b2b Qaoz und LUZZT. Vorverkauf aktuell 18 
+ € (Final Phase)\, Early Bird und Phase 1 sind vergriffen. Hausregel la
+ ut Veranstalter: keine Toleranz für Sexismus\, Rassismus\, Homophobie u
+ nd Transphobie.\n\nhttps://rave.wien/e/2027-01-01-silvester-im-werk
+URL:https://rave.wien/e/2027-01-01-silvester-im-werk
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-pink-mayhem-hardtechno-halloween@rave.wien

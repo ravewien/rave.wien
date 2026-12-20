@@ -26,329 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-disco-pisco-w-leo-live@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T190000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:Disco Pisco w/ Leo (live)
-LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
-DESCRIPTION:Leo\, WO.IZZY\, Der Parkverbot\, Aleta\, DJ Bissick\, Trancis
- \n\nFreitag im Celeste in der Hamburgerstraße: Ab 19:00 spielt Leo ein 
- Live-Set\, ab 22:00 übernimmt die Disco-Pisco-Nacht mit den DJs WO.IZZY
- \, Der Parkverbot\, Aleta\, DJ Bissick und Trancis bis 06:00. WO.IZZY un
- d Der Parkverbot sind sonst vor allem in der Wiener Rave- und Trance-Sze
- ne unterwegs (u. a. Herzfrequenz und Fluffig). Eintritt und Flyer sind a
- uf der Website des Celeste nicht angegeben.\n\nhttps://rave.wien/e/2026-
- 12-18-disco-pisco-w-leo-live
-URL:https://rave.wien/e/2026-12-18-disco-pisco-w-leo-live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-acidic-juice-x-notyourordinary-live@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T200000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:Acidic Juice x NOTYOURORDINARY – Live
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:Acidic Juice\, Chakabalara\, NOTYOURORDINARY\nVeranstalter: A
- cidic Juice\, NOTYOURORDINARY\nEintritt: VVK 12 €\, AK 15 €\n\nLive-
- Abend im Kramladen\, angekündigt als Electro-Punk-Rave zwischen elektro
- nischer Musik\, Live-Instrumenten\, gebrochenen Rhythmen und schwerem Ba
- ss (20:00–04:00). Acidic Juice ist ein Live-Elektronik-Projekt aus Ber
- lin mit Bass\, Breakbeats\, Electro und Old-School-Rave-Energie\, beeinf
- lusst von UK-Clubmusik und Soundsystem-Kultur\; für diese Show erweiter
- t AJ (Elektronik) das Projekt mit dem Live-Bass-Duo Chakabalara zum Trio
- . NOTYOURORDINARY aus Wien verbindet elektronische Musik\, Jazz und Rock
-  mit Punk-Attitüde und arbeitet mit Synthesizern\, akustischen Instrume
- nten\, Live-Resampling und Remixing. Nach den Live-Acts legen DJs des Kr
- amladen auf. Vorverkauf 12 €\, Abendkasse 15 €\, ab 21.\n\nhttps://r
- ave.wien/e/2026-12-18-acidic-juice-x-notyourordinary-live
-URL:https://rave.wien/e/2026-12-18-acidic-juice-x-notyourordinary-live
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-x-rave-by-verum-gaudium-w-julia-prunk@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T200000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:X-RAVE by Verum Gaudium w/ Julia Prunk
-DESCRIPTION:Julia Prunk\nVeranstalter: Verum Gaudium\nEintritt frei (Plä
- tze werden verlost)\n\nX-RAVE mit Sound von Verum Gaudium und Julia Prun
- k an einem noch nicht genannten Ort in Wien. Plätze werden unter allen 
- kostenlosen Anmeldungen (über tickethead.io) verlost\; wer ein noch nic
- ht aktives Rätsel löst\, bekommt garantierten VIP-Zugang. 18+\, von 20
-  bis 4 Uhr.\n\nhttps://rave.wien/e/2026-12-18-x-rave-by-verum-gaudium-w-
- julia-prunk
-URL:https://rave.wien/e/2026-12-18-x-rave-by-verum-gaudium-w-julia-prunk
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-lovedancin-vienna@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T220000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:LOVEDANCIN' Vienna
-LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Gerd Janson\, Tom Kutsche\, Mareia\nVeranstalter: LOVEDANCIN'
- \n\nWiener Ausgabe der Partyreihe LOVEDANCIN' im Funkhaus. Headliner ist
-  Gerd Janson\, Running-Back-Labelchef und Resident im Robert Johnson in 
- Offenbach\; dazu spielen Tom Kutsche und Mareia. Läuft bis 06:00\; Prei
- se und Mindestalter sind noch nicht angegeben.\n\nhttps://rave.wien/e/20
- 26-12-18-lovedancin-vienna
-URL:https://rave.wien/e/2026-12-18-lovedancin-vienna
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-housetiere-with-posi-flo@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T220000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:Housetiere with POSI FLO
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:POSI FLO\, PJPJPJ\, Julani\, j.around\nVeranstalter: Housetie
- re\n\nAusgabe der Wiener Reihe Housetiere (HOUSETIERE vienna) im Tagada 
- mit POSI FLO als Gast. POSI FLO ist eine auf Mallorca lebende Vinyl-DJ u
- nd visuelle Künstlerin mit portugiesisch-südafrikanischen Wurzeln\; ih
- re rein analogen Sets verbinden House\, Dub Techno\, Detroit Techno\, De
- ep House und Electro\, aufgetreten ist sie u. a. in Spanien\, Tschechien
-  und Südafrika. Als lokaler Support spielen PJPJPJ\, Julani und j.aroun
- d. Laut RA läuft die Nacht von 22:00 bis 04:00\; Preise\, Ticketverkauf
-  und Mindestalter waren noch nicht angegeben.\n\nhttps://rave.wien/e/202
- 6-12-18-housetiere-with-posi-flo
-URL:https://rave.wien/e/2026-12-18-housetiere-with-posi-flo
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-nachtaktiv-presents-psyjungle@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T220000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:NachtAktiv presents PsyJungle
-LOCATION:The Chamber\, Hernalser Gürtel 18\, 1080 Wien
-DESCRIPTION:Lee U Mash\, Oblix\, Opthix\, Petronik\nVeranstalter: NachtAk
- tiv\nEintritt: freie Spende\n\nPsytrance-Nacht von NachtAktiv in The Cha
- mber am Hernalser Gürtel (laut aktualisiertem goabase-Eintrag)\, Freita
- g 22:00 bis Samstag 06:00. Es spielen Lee U Mash\, Oblix (Psytrance Univ
- erse)\, Opthix (Beat Progression\, Tirol) und Petronik\; Eintritt gegen 
- freie Spende.\n\nhttps://rave.wien/e/2026-12-18-nachtaktiv-presents-psyj
- ungle
-URL:https://rave.wien/e/2026-12-18-nachtaktiv-presents-psyjungle
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-noir-d-orient@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T220000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:Noir D´Orient
-LOCATION:Palais Auersperg\, Auerspergstraße 1\, 1080 Wien
-DESCRIPTION:Gwen de Lien\, Hakan Işık\, Edis Araç\nEintritt: ab 22\,50
-  €\n\n„The Oriental Afrohouse Experience“: Das Palais Auersperg in
-  der Josefstadt wird für eine Nacht zur Kulisse für orientalische Klä
- nge und Afro-House-Beats. Headlinerin ist Gwen de Lien\, dazu spielen Ha
- kan Işık und Edis Araç – angekündigt ist ein Mix aus hypnotischen 
- Rhythmen\, orientalischen Einflüssen und modernen Sounds. Von 22 bis 4 
- Uhr\, Tickets über stagedates ab 22\,50 €.\n\nhttps://rave.wien/e/202
- 6-12-18-noir-d-orient
-URL:https://rave.wien/e/2026-12-18-noir-d-orient
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-silent-night-expedition@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T220000
-DTEND;TZID=Europe/Vienna:20261219T120000
-SUMMARY:SILENT NIGHT EXPEDITION
-DESCRIPTION:Veranstalter: Unstoppable Organizerteam\n\nClubnacht des Unst
- oppable Organizerteams\, auf goabase als Club-Event in Wien eingetragen\
- , von Freitag 22:00 bis Samstag 12:00 (14 Stunden). Location\, Lineup un
- d Eintritt sind noch nicht veröffentlicht. Der goabase-Eintrag ist ders
- elbe\, unter dem zuvor die YULEMORPH-Nacht am 24.12. im Chamber angekün
- digt war – ob beide Termine stattfinden\, ist offen.\n\nhttps://rave.w
- ien/e/2026-12-18-silent-night-expedition
-URL:https://rave.wien/e/2026-12-18-silent-night-expedition
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-herzfrequenz-weekender-day-1@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:HERZFREQUENZ WEEKENDER: DAY 1
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Joey\, Kø:lab\, carlo kalu\, HNAS\, Kat Ze\, Crystal O\, Ben
-  Parker 030\, YØNDER\, Grafus\, JO Trauner\, keha\, Crave\, Dj Wifi\, D
- J Wolle\, Melissah\nVeranstalter: Herzfrequenz\nEintritt: 20 € (Friday
-  Ticket\, Limited Presale)\n\nAuftakt des zweitägigen HERZFREQUENZ Week
- enders im Werk (Tag 1\, ab 23:00). Angekündigt sind Joey\, Kø:lab\, ca
- rlo kalu\, HNAS\, Kat Ze\, Crystal O\, YØNDER\, Grafus\, JO Trauner und
-  keha\; am Folgetag (19.12.) geht der Weekender mit Joey und Amøn weite
- r. Preise sind noch nicht veröffentlicht\, Tickets über Resident Advis
- or. Laut Ticketshop eine „Shirts off“-Nacht mit Hard Bounce\, Hard T
- echno und Drag-Kunst\, gefeiert werden die Geburtstage von Joey und Crys
- tal O\; Dresscode „Come as you are“.\n\nhttps://rave.wien/e/2026-12-
- 18-herzfrequenz-weekender-day-1
-URL:https://rave.wien/e/2026-12-18-herzfrequenz-weekender-day-1
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-cybertribe-pres-club-gspusi@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:CYBERTRIBE pres. CLUB GSPUSI
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:Oben: Who is Ela¿\, MARØ\, Aschenbrenner\, Suitside\, Dizzy
- Dray\nUnten: AVO2X\, ENJA\, Goldi\, WO.IZZY\, Scheibenwischer\, DJ Backs
- tage\nVeranstalter: Cybertribe\nEintritt: 10–15 €\n\nDas Wiener Koll
- ektiv Cybertribe präsentiert „Club Gspusi“ im Loft – angekündigt
-  als „deine neue Lieblingsbekanntschaft mit einer Schwäche für schne
- lle Musik“. Oben läuft Trance und Bounce mit Who is Ela¿ b2b maro\, 
- Aschenbrenner b2b Suitside sowie DizzyDray b2b Who is Ela¿. Unten gibt 
- es House und Speed Garage mit AVO2X b2b ENJA\, Goldi b2b WO.IZZY und Sch
- eibenwischer b2b DJ Backstage. Beginn 23:00\, Eintritt 10–15 €\, ab 
- 18\; der Loft betont einen sicheren\, inklusiven Dancefloor ohne Diskrim
- inierung.\n\nhttps://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
-URL:https://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-ritual-x-yn-w-chris-liebing@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:RITUAL x YN w/ Chris Liebing
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Mainfloor – Big Hall: Chris Liebing\, Sutter Cane\nVeransta
- lter: YN Collective\, Ritual\nEintritt: Early Raver 18 € / Phase II 22
-  €\n\nDie Reihen RITUAL und YN holen Chris Liebing in den Club Exil in
-  Vösendorf – zwei Floors „pure techno“ mit strikter No-Phone-Poli
- cy. Im Mainfloor (Big Hall) spielt Chris Liebing\, der deutsche Techno-P
- ionier und Gründer des Labels CLR\, ein Extended Set\; das Warm-up übe
- rnimmt Sutter Cane. Den Maschinenraum bespielt das Wiener YN Collective.
-  Beginn 23:00\, Vorverkauf über den Ticketshop des Exil (Early Raver 18
-  €\, danach Phase II 22 €).\n\nhttps://rave.wien/e/2026-12-18-ritual
- -x-yn-w-chris-liebing
-URL:https://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-prst-invites-the-trip@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:PRST invites The Trip
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:The Trip\, Bambi-S\, Lim Banda\nEintritt: ab 15 € (Early Bi
- rd 12 € vergriffen)\n\nDie PRST holt im Rahmen ihrer Reihe „PRST inv
- ites“ The Trip in den Club in der Praterstraße\; The Trip war bereits
-  im Februar 2026 Gast einer gleichnamigen Nacht. Beginn ist um 23 Uhr. I
- m PRST-Ticketshop gibt es Tickets inzwischen ab 15 €\, die Early-Bird-
- Tickets zu 12 € sind vergriffen\; weitere Acts\, Ende und Beschreibung
-  sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst
- -invites-the-trip
-URL:https://rave.wien/e/2026-12-18-prst-invites-the-trip
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-december-transmission@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:December-Transmission
-LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:Eintritt: 8–12 € / Stage-Ticket 49 €\n\nMonatliche „T
- ransmission“-Nacht im O – der Klub unter dem Motto „Three floors\,
-  one night“: Core mit Hits & Classics\, Orbit mit Melodic House & Tech
- no und das Konsulat mit Hip-Hop & Urban. DJs sind noch nicht genannt. Be
- ginn 23:00\, Tickets 8–12 €\, Dresscode casual chic.\n\nhttps://rave
- .wien/e/2026-12-18-december-transmission
-URL:https://rave.wien/e/2026-12-18-december-transmission
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-joyce-muniz-im-wohnzimmer@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:Joyce Muniz im Wohnzimmer
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Joyce Muniz\, Joules\nVeranstalter: Wohnzimmer\nEintritt: 10
- –15 €\n\nJoyce Muniz kehrt mit ihrer Reihe „im Wohnzimmer“ in de
- n SASS Music Club zurück (23:00–06:00). Die in Brasilien geborene und
-  in Wien aufgewachsene DJ\, Produzentin\, Sängerin und FM4-Moderatorin 
- lebte zehn Jahre in Berlin und ist heute in Lissabon zu Hause\; begonnen
-  hat sie als DJ und MC im Flex. Sie veröffentlicht u. a. auf Kompakt\, 
- Exploited\, Get Physical und Permanent Vacation\, war fünf Jahre Reside
- nt auf Rinse FM und landete mit „Beats & Lines“ auf Platz 1 der Beat
- port-Charts\; mit dem Album „Zeitkapsel“ gründete sie ihr eigenes L
- abel\, zuletzt erschien die EP „Switch On“ mit VNSSA auf PETS Record
- ings. Außerdem spielt Joules. Eintritt 10–15 € inklusive Willkommen
- sgetränk\, ein Awareness-Team begleitet den Abend.\n\nhttps://rave.wien
- /e/2026-12-18-joyce-muniz-im-wohnzimmer
-URL:https://rave.wien/e/2026-12-18-joyce-muniz-im-wohnzimmer
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-f-cken-plus-temudo@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:F*CKEN PLUS – Temudo
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Temudo\, Violetta\, DJ Deadlift\nVeranstalter: F*cken Plus\n\
- nNeue Ausgabe der Grelle-Forelle-Reihe F*cken Plus mit dem portugiesisch
- en Techno-Produzenten Temudo (João Rodrigues) als Headliner\, der u. a.
-  auf Soma veröffentlicht hat. Dazu spielen Violetta\, Resident bei Meat
-  Market und regelmäßig in Grelle Forelle und Werk zu hören\, sowie DJ
-  Deadlift\, der u. a. bei Fish Market in der Grelle Forelle auflegt. Beg
- inn 23 Uhr\, Tickets über RA\; Preis und Flyer sind noch nicht bekannt.
- \n\nhttps://rave.wien/e/2026-12-18-f-cken-plus-temudo
-URL:https://rave.wien/e/2026-12-18-f-cken-plus-temudo
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-technolog-special-with-techflex@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:technolog SPECIAL with Techflex
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:Roton\, Techflex\, Hetum\nVeranstalter: technolog\nEintritt f
- rei\n\nDas Wiener DJ-Kollektiv technolog lädt zu einem „technolog SPE
- CIAL“ in den Kramladen am Gürtel und hat dafür Techflex als Gast ein
- geladen – der Wiener DJ und Produzent ist mit den Labels Shadow State 
- und Naked Lunch verbunden. Timetable: Roton (AT)\, DJ\, Produzent und Te
- il von technolog mit rohem\, hypnotischem Techno\, eröffnet von 23:45 b
- is 02:00\, danach spielt Techflex von 02:00 bis 04:00\, Hetum schließt 
- von 04:00 bis 06:00. Das Kollektiv steht für Techno von tief-harmonisch
-  bis dunkel-industriell. Einlass ab 23:00\, Ende 06:00\, Eintritt frei.\
- n\nhttps://rave.wien/e/2026-12-18-technolog-special-with-techflex
-URL:https://rave.wien/e/2026-12-18-technolog-special-with-techflex
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-vvax-vinyl-only-techno-1-year-anniversary@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T233000
-DTEND;TZID=Europe/Vienna:20261219T050000
-SUMMARY:VVAX – Vinyl Only Techno – 1 Year Anniversary
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:pezel\, AMOVV\, CPR0\, Dcascallana\nVeranstalter: VVAX\nEintr
- itt gegen freie Spende\n\nDas Kollektiv VVAX feiert seinen ersten Geburt
- stag mit einer Nacht voll rohem\, tiefem und hypnotischem Techno\, aussc
- hließlich auf Vinyl gespielt. Die Nacht ist als Dankeschön an alle ged
- acht\, die das Kollektiv im ersten Jahr unterstützt haben. Es spielen p
- ezel\, AMOVV\, CPR0 und Dcascallana. Eintritt gegen freie Spende.\n\nhtt
- ps://rave.wien/e/2026-12-18-vvax-vinyl-only-techno-1-year-anniversary
-URL:https://rave.wien/e/2026-12-18-vvax-vinyl-only-techno-1-year-annivers
- ary
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-18-hypertrash-loud-queer-annoying@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T235900
-DTEND;TZID=Europe/Vienna:20261219T045900
-SUMMARY:HYPERTRASH – loud\, queer & annoying
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:AZ-USA\, DJ Keshi\, DVD\, Francesca Bambi\, MZTAY\, ri$i\nVer
- anstalter: Hypertrash\nEintritt: Freie Spende\n\nLetzte HYPERTRASH-Ausga
- be des Jahres auf dem FLUCC Deck ab Mitternacht – die Wiener Partyreih
- e nennt sich selbst „loud\, queer & annoying“. Laut Veranstalter gib
- t es ein volles Line-up aus neuen Gesichtern\, Teilnehmenden des Open Ca
- lls und „Legenden“\, die bisher noch nicht im HYPERTRASH-Booth stand
- en: AZ-USA\, DJ Keshi\, DVD\, Francesca Bambi\, MZTAY und ri$i. Eintritt
-  gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-18-hypertrash-loud-q
- ueer-annoying
-URL:https://rave.wien/e/2026-12-18-hypertrash-loud-queer-annoying
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-19-technoage-from-three-o-clock-clubbing-33@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T150000
@@ -969,20 +646,20 @@ DESCRIPTION:Veranstalter: Synergy\, KARTELL.FM\, HEKTISCH\nEintritt: VVK
 URL:https://rave.wien/e/2026-12-26-synergy
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-26-stefanitanz@rave.wien
+UID:2026-12-26-stefanie@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T230000
 DTEND;TZID=Europe/Vienna:20261227T050000
-SUMMARY:Stefanitanz
+SUMMARY:stefanie
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
 DESCRIPTION:CJ Bambi\, Franjazzco\, Harry Knaypp\nVeranstalter: Wohnzimme
- r\nEintritt: 10–15 €\n\n„Stefanitanz“ im SASS Music Club – lau
- t Club „Feiertag ist Feiertag“\, gefeiert wird im Wohnzimmer-Format 
- von 23 bis 5 Uhr. Es spielen CJ Bambi\, Franjazzco und Harry Knaypp. Ein
- tritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltung
- en werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps:/
- /rave.wien/e/2026-12-26-stefanitanz
-URL:https://rave.wien/e/2026-12-26-stefanitanz
+ r\nEintritt: 10–15 €\n\n„stefanie“ im SASS Music Club – laut C
+ lub „Feiertag ist Feiertag“\, gefeiert wird im Wohnzimmer-Format von
+  23 bis 5 Uhr. Es spielen CJ Bambi\, Franjazzco und Harry Knaypp. Eintri
+ tt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltungen 
+ werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://ra
+ ve.wien/e/2026-12-26-stefanie
+URL:https://rave.wien/e/2026-12-26-stefanie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-morgengymnastik@rave.wien
@@ -1180,29 +857,6 @@ DESCRIPTION:Eintritt: 22–34 € (Second Release\, je nach Einlasszeit\;
 URL:https://rave.wien/e/2026-12-31-new-year-s-eve
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-silvester-im-werk@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T230000
-DTEND;TZID=Europe/Vienna:20270101T103000
-SUMMARY:Silvester im Werk
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Laster: Arman Shadow\, Trugbild\, Rantom\, Joey\, DJ Wolle\, 
- Discosoda\, DJ WiFi Nikilist\nLuster: WO.IZZY\, Kandy\, Feli Nightingale
- \, Kristus\, Pinklotion\, Qaoz\, LUZZT\nEintritt: VVK 18 € (Final Phas
- e\; Early Bird 12 € und Phase 1 15 € vergriffen)\n\n„New Year's Ra
- ve“ im Werk in den Stadtbahnbögen an der Spittelauer Lände: 9\,5 Stu
- nden Rave zum Start ins Jahr 2027 auf zwei Floors. Im Laster spielen Arm
- an Shadow\, Trugbild\, Rantom\, Joey b2b DJ Wolle\, Discosoda und DJ WiF
- i Nikilist\, im Luster WO.IZZY\, Kandy\, Feli Nightingale\, Kristus\, Pi
- nklotion b2b Qaoz und LUZZT. Das Werk-Programm nennt Beginn 23 Uhr am Si
- lvesterabend\, der Ticketshop (Eventim Light) Einlass 01:00 bis 10:30 am
-  Neujahrstag. Vorverkauf aktuell 18 € (Final Phase)\, Early Bird und P
- hase 1 sind vergriffen. Hausregel laut Veranstalter: keine Toleranz für
-  Sexismus\, Rassismus\, Homophobie und Transphobie.\n\nhttps://rave.wien
- /e/2026-12-31-silvester-im-werk
-URL:https://rave.wien/e/2026-12-31-silvester-im-werk
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-nye-gala@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T230000
@@ -1308,6 +962,28 @@ DESCRIPTION:Wanne: Nya Nyx\, David Phoenix\, Esmaeili\, Eren Duman\nVeran
  it-fortuna-im-freudentaumel-new-years-eve-day-14
 URL:https://rave.wien/e/2026-12-31-mit-fortuna-im-freudentaumel-new-years
  -eve-day-14
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-silvester-im-werk@rave.wien
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Vienna:20270101T010000
+DTEND;TZID=Europe/Vienna:20270101T103000
+SUMMARY:Silvester im Werk
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Laster: Arman Shadow\, Trugbild\, Rantom\, Joey\, DJ Wolle\, 
+ Discosoda\, DJ WiFi Nikilist\nLuster: WO.IZZY\, Kandy\, Feli Nightingale
+ \, Kristus\, Pinklotion\, Qaoz\, LUZZT\nEintritt: VVK 18 € (Final Phas
+ e\; Early Bird 12 € und Phase 1 15 € vergriffen)\n\n„New Year's Ra
+ ve“ im Werk in den Stadtbahnbögen an der Spittelauer Lände: rund 9\,
+ 5 Stunden Rave zum Start ins Jahr 2027 auf zwei Floors\, laut Werk-Progr
+ amm und Ticketshop (Eventim Light) von 01:00 bis 10:30 am Neujahrstag. I
+ m Laster spielen Arman Shadow\, Trugbild\, Rantom\, Joey b2b DJ Wolle\, 
+ Discosoda und DJ WiFi Nikilist\, im Luster WO.IZZY\, Kandy\, Feli Nighti
+ ngale\, Kristus\, Pinklotion b2b Qaoz und LUZZT. Vorverkauf aktuell 18 
+ € (Final Phase)\, Early Bird und Phase 1 sind vergriffen. Hausregel la
+ ut Veranstalter: keine Toleranz für Sexismus\, Rassismus\, Homophobie u
+ nd Transphobie.\n\nhttps://rave.wien/e/2027-01-01-silvester-im-werk
+URL:https://rave.wien/e/2027-01-01-silvester-im-werk
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester@rave.wien
@@ -1446,6 +1122,24 @@ DESCRIPTION:Aquagen\, DJ Atomik\, DJ Selecta\, DJ Sorbas\, DJ Odizz\, DJ
  -Outfits der 2000er erwünscht.\n\nhttps://rave.wien/e/2027-01-08-nachts
  chicht-revival-deluxe-edition
 URL:https://rave.wien/e/2027-01-08-nachtschicht-revival-deluxe-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-danubian-dub-pres-dubwise-37-riddim-youth@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T210000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:Danubian Dub pres. Dubwise #37 – Riddim Youth
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Riddim Youth\, Danubian Dub\nEintritt: Freie Spende\n\nFolge 
+ 37 der Reihe „Dubwise“ des Wiener Danubian Dub Soundsystem im Club L
+ oop am Lerchenfelder Gürtel\, diesmal mit Riddim Youth als Gast. Danubi
+ an Dub verschiebt laut Loop seit 2017 die Grenzen der Soundsystem-Kultur
+ : Das Duo organisiert Festivals\, veröffentlicht regelmäßig Musik und
+  stellt die Anlage für verschiedenste Anlässe weit über die klassisch
+ e Dub-Szene hinaus. Von 21 bis 4 Uhr\, Eintritt gegen freie Spende.\n\nh
+ ttps://rave.wien/e/2027-01-08-danubian-dub-pres-dubwise-37-riddim-youth
+URL:https://rave.wien/e/2027-01-08-danubian-dub-pres-dubwise-37-riddim-yo
+ uth
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-loose-rhythms@rave.wien
@@ -1721,6 +1415,21 @@ DESCRIPTION:CRASTY\, Acidic Juice\, Incognito\, M4YB3\, M4X0\, FrechDachs
  llektiv sowie M4X0 (FF) und FrechDachs (FF). Eintritt gegen freie Spende
  .\n\nhttps://rave.wien/e/2027-01-15-forbidden-frequency
 URL:https://rave.wien/e/2027-01-15-forbidden-frequency
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-break-the-beat-praq-live@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T200000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:BREAK THE BEAT – PRAQ! (live)
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:PRAQ!\, Tenchu\, Bader\, Hyko\nEintritt: Freie Spende\n\nBrea
+ kbeat-Abend „Break the Beat“ im Club Loop am Lerchenfelder Gürtel: 
+ PRAQ! spielt live\, dazu legen die DJs Tenchu\, Bader und Hyko auf. Laut
+  Loop steht der Abend im Zeichen von Breakbeat. Von 20 bis 4 Uhr\, Eintr
+ itt gegen freie Spende.\n\nhttps://rave.wien/e/2027-01-16-break-the-beat
+ -praq-live
+URL:https://rave.wien/e/2027-01-16-break-the-beat-praq-live
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-traveling-without-moving@rave.wien
@@ -30725,5 +30434,327 @@ DESCRIPTION:Apua\, Marco Monaco\, Rayya\nEintritt: 10–15 € / Studiere
  ive\, Awareness-Team vor Ort.\n\nhttps://rave.wien/e/2026-12-17-donnerst
  ag-nacht-apua-friends
 URL:https://rave.wien/e/2026-12-17-donnerstag-nacht-apua-friends
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-disco-pisco-w-leo-live@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T190000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:Disco Pisco w/ Leo (live)
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Leo\, WO.IZZY\, Der Parkverbot\, Aleta\, DJ Bissick\, Trancis
+ \n\nFreitag im Celeste in der Hamburgerstraße: Ab 19:00 spielt Leo ein 
+ Live-Set\, ab 22:00 übernimmt die Disco-Pisco-Nacht mit den DJs WO.IZZY
+ \, Der Parkverbot\, Aleta\, DJ Bissick und Trancis bis 06:00. WO.IZZY un
+ d Der Parkverbot sind sonst vor allem in der Wiener Rave- und Trance-Sze
+ ne unterwegs (u. a. Herzfrequenz und Fluffig). Eintritt und Flyer sind a
+ uf der Website des Celeste nicht angegeben.\n\nhttps://rave.wien/e/2026-
+ 12-18-disco-pisco-w-leo-live
+URL:https://rave.wien/e/2026-12-18-disco-pisco-w-leo-live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-acidic-juice-x-notyourordinary-live@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T200000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:Acidic Juice x NOTYOURORDINARY – Live
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Acidic Juice\, Chakabalara\, NOTYOURORDINARY\nVeranstalter: A
+ cidic Juice\, NOTYOURORDINARY\nEintritt: VVK 12 €\, AK 15 €\n\nLive-
+ Abend im Kramladen\, angekündigt als Electro-Punk-Rave zwischen elektro
+ nischer Musik\, Live-Instrumenten\, gebrochenen Rhythmen und schwerem Ba
+ ss (20:00–04:00). Acidic Juice ist ein Live-Elektronik-Projekt aus Ber
+ lin mit Bass\, Breakbeats\, Electro und Old-School-Rave-Energie\, beeinf
+ lusst von UK-Clubmusik und Soundsystem-Kultur\; für diese Show erweiter
+ t AJ (Elektronik) das Projekt mit dem Live-Bass-Duo Chakabalara zum Trio
+ . NOTYOURORDINARY aus Wien verbindet elektronische Musik\, Jazz und Rock
+  mit Punk-Attitüde und arbeitet mit Synthesizern\, akustischen Instrume
+ nten\, Live-Resampling und Remixing. Nach den Live-Acts legen DJs des Kr
+ amladen auf. Vorverkauf 12 €\, Abendkasse 15 €\, ab 21.\n\nhttps://r
+ ave.wien/e/2026-12-18-acidic-juice-x-notyourordinary-live
+URL:https://rave.wien/e/2026-12-18-acidic-juice-x-notyourordinary-live
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-x-rave-by-verum-gaudium-w-julia-prunk@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T200000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:X-RAVE by Verum Gaudium w/ Julia Prunk
+DESCRIPTION:Julia Prunk\nVeranstalter: Verum Gaudium\nEintritt frei (Plä
+ tze werden verlost)\n\nX-RAVE mit Sound von Verum Gaudium und Julia Prun
+ k an einem noch nicht genannten Ort in Wien. Plätze werden unter allen 
+ kostenlosen Anmeldungen (über tickethead.io) verlost\; wer ein noch nic
+ ht aktives Rätsel löst\, bekommt garantierten VIP-Zugang. 18+\, von 20
+  bis 4 Uhr.\n\nhttps://rave.wien/e/2026-12-18-x-rave-by-verum-gaudium-w-
+ julia-prunk
+URL:https://rave.wien/e/2026-12-18-x-rave-by-verum-gaudium-w-julia-prunk
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-lovedancin-vienna@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T220000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:LOVEDANCIN' Vienna
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Gerd Janson\, Tom Kutsche\, Mareia\nVeranstalter: LOVEDANCIN'
+ \n\nWiener Ausgabe der Partyreihe LOVEDANCIN' im Funkhaus. Headliner ist
+  Gerd Janson\, Running-Back-Labelchef und Resident im Robert Johnson in 
+ Offenbach\; dazu spielen Tom Kutsche und Mareia. Läuft bis 06:00\; Prei
+ se und Mindestalter sind noch nicht angegeben.\n\nhttps://rave.wien/e/20
+ 26-12-18-lovedancin-vienna
+URL:https://rave.wien/e/2026-12-18-lovedancin-vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-housetiere-with-posi-flo@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T220000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:Housetiere with POSI FLO
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:POSI FLO\, PJPJPJ\, Julani\, j.around\nVeranstalter: Housetie
+ re\n\nAusgabe der Wiener Reihe Housetiere (HOUSETIERE vienna) im Tagada 
+ mit POSI FLO als Gast. POSI FLO ist eine auf Mallorca lebende Vinyl-DJ u
+ nd visuelle Künstlerin mit portugiesisch-südafrikanischen Wurzeln\; ih
+ re rein analogen Sets verbinden House\, Dub Techno\, Detroit Techno\, De
+ ep House und Electro\, aufgetreten ist sie u. a. in Spanien\, Tschechien
+  und Südafrika. Als lokaler Support spielen PJPJPJ\, Julani und j.aroun
+ d. Laut RA läuft die Nacht von 22:00 bis 04:00\; Preise\, Ticketverkauf
+  und Mindestalter waren noch nicht angegeben.\n\nhttps://rave.wien/e/202
+ 6-12-18-housetiere-with-posi-flo
+URL:https://rave.wien/e/2026-12-18-housetiere-with-posi-flo
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-nachtaktiv-presents-psyjungle@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T220000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:NachtAktiv presents PsyJungle
+LOCATION:The Chamber\, Hernalser Gürtel 18\, 1080 Wien
+DESCRIPTION:Lee U Mash\, Oblix\, Opthix\, Petronik\nVeranstalter: NachtAk
+ tiv\nEintritt: freie Spende\n\nPsytrance-Nacht von NachtAktiv in The Cha
+ mber am Hernalser Gürtel (laut aktualisiertem goabase-Eintrag)\, Freita
+ g 22:00 bis Samstag 06:00. Es spielen Lee U Mash\, Oblix (Psytrance Univ
+ erse)\, Opthix (Beat Progression\, Tirol) und Petronik\; Eintritt gegen 
+ freie Spende.\n\nhttps://rave.wien/e/2026-12-18-nachtaktiv-presents-psyj
+ ungle
+URL:https://rave.wien/e/2026-12-18-nachtaktiv-presents-psyjungle
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-noir-d-orient@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T220000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:Noir D´Orient
+LOCATION:Palais Auersperg\, Auerspergstraße 1\, 1080 Wien
+DESCRIPTION:Gwen de Lien\, Hakan Işık\, Edis Araç\nEintritt: ab 22\,50
+  €\n\n„The Oriental Afrohouse Experience“: Das Palais Auersperg in
+  der Josefstadt wird für eine Nacht zur Kulisse für orientalische Klä
+ nge und Afro-House-Beats. Headlinerin ist Gwen de Lien\, dazu spielen Ha
+ kan Işık und Edis Araç – angekündigt ist ein Mix aus hypnotischen 
+ Rhythmen\, orientalischen Einflüssen und modernen Sounds. Von 22 bis 4 
+ Uhr\, Tickets über stagedates ab 22\,50 €.\n\nhttps://rave.wien/e/202
+ 6-12-18-noir-d-orient
+URL:https://rave.wien/e/2026-12-18-noir-d-orient
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-silent-night-expedition@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T220000
+DTEND;TZID=Europe/Vienna:20261219T120000
+SUMMARY:SILENT NIGHT EXPEDITION
+DESCRIPTION:Veranstalter: Unstoppable Organizerteam\n\nClubnacht des Unst
+ oppable Organizerteams\, auf goabase als Club-Event in Wien eingetragen\
+ , von Freitag 22:00 bis Samstag 12:00 (14 Stunden). Location\, Lineup un
+ d Eintritt sind noch nicht veröffentlicht. Der goabase-Eintrag ist ders
+ elbe\, unter dem zuvor die YULEMORPH-Nacht am 24.12. im Chamber angekün
+ digt war – ob beide Termine stattfinden\, ist offen.\n\nhttps://rave.w
+ ien/e/2026-12-18-silent-night-expedition
+URL:https://rave.wien/e/2026-12-18-silent-night-expedition
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-herzfrequenz-weekender-day-1@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:HERZFREQUENZ WEEKENDER: DAY 1
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, Kø:lab\, carlo kalu\, HNAS\, Kat Ze\, Crystal O\, Ben
+  Parker 030\, YØNDER\, Grafus\, JO Trauner\, keha\, Crave\, Dj Wifi\, D
+ J Wolle\, Melissah\nVeranstalter: Herzfrequenz\nEintritt: 20 € (Friday
+  Ticket\, Limited Presale)\n\nAuftakt des zweitägigen HERZFREQUENZ Week
+ enders im Werk (Tag 1\, ab 23:00). Angekündigt sind Joey\, Kø:lab\, ca
+ rlo kalu\, HNAS\, Kat Ze\, Crystal O\, YØNDER\, Grafus\, JO Trauner und
+  keha\; am Folgetag (19.12.) geht der Weekender mit Joey und Amøn weite
+ r. Preise sind noch nicht veröffentlicht\, Tickets über Resident Advis
+ or. Laut Ticketshop eine „Shirts off“-Nacht mit Hard Bounce\, Hard T
+ echno und Drag-Kunst\, gefeiert werden die Geburtstage von Joey und Crys
+ tal O\; Dresscode „Come as you are“.\n\nhttps://rave.wien/e/2026-12-
+ 18-herzfrequenz-weekender-day-1
+URL:https://rave.wien/e/2026-12-18-herzfrequenz-weekender-day-1
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-cybertribe-pres-club-gspusi@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:CYBERTRIBE pres. CLUB GSPUSI
+LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
+DESCRIPTION:Who is Ela¿\, MARØ\, Aschenbrenner\, Suitside\, DizzyDray\,
+  AVO2X\, ENJA\, Goldi\, WO.IZZY\, Scheibenwischer\, DJ Backstage\nVerans
+ talter: Cybertribe\nEintritt: 10–15 €\n\nDas Wiener Kollektiv Cybert
+ ribe präsentiert „Club Gspusi“ im Loft – angekündigt als „dein
+ e neue Lieblingsbekanntschaft mit einer Schwäche für schnelle Musik“
+ . Oben läuft Trance und Bounce mit Who is Ela¿ b2b maro\, Aschenbrenne
+ r b2b Suitside sowie DizzyDray b2b Who is Ela¿. Unten gibt es House und
+  Speed Garage mit AVO2X b2b ENJA\, Goldi b2b WO.IZZY und Scheibenwischer
+  b2b DJ Backstage. Beginn 23:00\, Eintritt 10–15 €\, ab 18\; der Lof
+ t betont einen sicheren\, inklusiven Dancefloor ohne Diskriminierung.\n\
+ nhttps://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
+URL:https://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-ritual-x-yn-w-chris-liebing@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:RITUAL x YN w/ Chris Liebing
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Chris Liebing\, Sutter Cane\nVeranstalter: YN Collective\, Ri
+ tual\nEintritt: Early Raver 18 € / Phase II 22 €\n\nDie Reihen RITUA
+ L und YN holen Chris Liebing in den Club Exil in Vösendorf – zwei Flo
+ ors „pure techno“ mit strikter No-Phone-Policy. Im Mainfloor (Big Ha
+ ll) spielt Chris Liebing\, der deutsche Techno-Pionier und Gründer des 
+ Labels CLR\, ein Extended Set\; das Warm-up übernimmt Sutter Cane. Den 
+ Maschinenraum bespielt das Wiener YN Collective. Beginn 23:00\, Vorverka
+ uf über den Ticketshop des Exil (Early Raver 18 €\, danach Phase II 2
+ 2 €).\n\nhttps://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
+URL:https://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-prst-invites-the-trip@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:PRST invites The Trip
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:The Trip\, Bambi-S\, Lim Banda\nEintritt: ab 15 € (Early Bi
+ rd 12 € vergriffen)\n\nDie PRST holt im Rahmen ihrer Reihe „PRST inv
+ ites“ The Trip in den Club in der Praterstraße\; The Trip war bereits
+  im Februar 2026 Gast einer gleichnamigen Nacht. Beginn ist um 23 Uhr. I
+ m PRST-Ticketshop gibt es Tickets inzwischen ab 15 €\, die Early-Bird-
+ Tickets zu 12 € sind vergriffen\; weitere Acts\, Ende und Beschreibung
+  sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst
+ -invites-the-trip
+URL:https://rave.wien/e/2026-12-18-prst-invites-the-trip
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-december-transmission@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:December-Transmission
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Eintritt: 8–12 € / Stage-Ticket 49 €\n\nMonatliche „T
+ ransmission“-Nacht im O – der Klub unter dem Motto „Three floors\,
+  one night“: Core mit Hits & Classics\, Orbit mit Melodic House & Tech
+ no und das Konsulat mit Hip-Hop & Urban. DJs sind noch nicht genannt. Be
+ ginn 23:00\, Tickets 8–12 €\, Dresscode casual chic.\n\nhttps://rave
+ .wien/e/2026-12-18-december-transmission
+URL:https://rave.wien/e/2026-12-18-december-transmission
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-joyce-muniz-im-wohnzimmer@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:Joyce Muniz im Wohnzimmer
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Joyce Muniz\, Joules\nVeranstalter: Wohnzimmer\nEintritt: 10
+ –15 €\n\nJoyce Muniz kehrt mit ihrer Reihe „im Wohnzimmer“ in de
+ n SASS Music Club zurück (23:00–06:00). Die in Brasilien geborene und
+  in Wien aufgewachsene DJ\, Produzentin\, Sängerin und FM4-Moderatorin 
+ lebte zehn Jahre in Berlin und ist heute in Lissabon zu Hause\; begonnen
+  hat sie als DJ und MC im Flex. Sie veröffentlicht u. a. auf Kompakt\, 
+ Exploited\, Get Physical und Permanent Vacation\, war fünf Jahre Reside
+ nt auf Rinse FM und landete mit „Beats & Lines“ auf Platz 1 der Beat
+ port-Charts\; mit dem Album „Zeitkapsel“ gründete sie ihr eigenes L
+ abel\, zuletzt erschien die EP „Switch On“ mit VNSSA auf PETS Record
+ ings. Außerdem spielt Joules. Eintritt 10–15 € inklusive Willkommen
+ sgetränk\, ein Awareness-Team begleitet den Abend.\n\nhttps://rave.wien
+ /e/2026-12-18-joyce-muniz-im-wohnzimmer
+URL:https://rave.wien/e/2026-12-18-joyce-muniz-im-wohnzimmer
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-f-cken-plus-temudo@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:F*CKEN PLUS – Temudo
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Temudo\, Violetta\, DJ Deadlift\nVeranstalter: F*cken Plus\n\
+ nNeue Ausgabe der Grelle-Forelle-Reihe F*cken Plus mit dem portugiesisch
+ en Techno-Produzenten Temudo (João Rodrigues) als Headliner\, der u. a.
+  auf Soma veröffentlicht hat. Dazu spielen Violetta\, Resident bei Meat
+  Market und regelmäßig in Grelle Forelle und Werk zu hören\, sowie DJ
+  Deadlift\, der u. a. bei Fish Market in der Grelle Forelle auflegt. Beg
+ inn 23 Uhr\, Tickets über RA\; Preis und Flyer sind noch nicht bekannt.
+ \n\nhttps://rave.wien/e/2026-12-18-f-cken-plus-temudo
+URL:https://rave.wien/e/2026-12-18-f-cken-plus-temudo
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-technolog-special-with-techflex@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:technolog SPECIAL with Techflex
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Roton\, Techflex\, Hetum\nVeranstalter: technolog\nEintritt f
+ rei\n\nDas Wiener DJ-Kollektiv technolog lädt zu einem „technolog SPE
+ CIAL“ in den Kramladen am Gürtel und hat dafür Techflex als Gast ein
+ geladen – der Wiener DJ und Produzent ist mit den Labels Shadow State 
+ und Naked Lunch verbunden. Timetable: Roton (AT)\, DJ\, Produzent und Te
+ il von technolog mit rohem\, hypnotischem Techno\, eröffnet von 23:45 b
+ is 02:00\, danach spielt Techflex von 02:00 bis 04:00\, Hetum schließt 
+ von 04:00 bis 06:00. Das Kollektiv steht für Techno von tief-harmonisch
+  bis dunkel-industriell. Einlass ab 23:00\, Ende 06:00\, Eintritt frei.\
+ n\nhttps://rave.wien/e/2026-12-18-technolog-special-with-techflex
+URL:https://rave.wien/e/2026-12-18-technolog-special-with-techflex
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-vvax-vinyl-only-techno-1-year-anniversary@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T233000
+DTEND;TZID=Europe/Vienna:20261219T050000
+SUMMARY:VVAX – Vinyl Only Techno – 1 Year Anniversary
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:pezel\, AMOVV\, CPR0\, Dcascallana\nVeranstalter: VVAX\nEintr
+ itt gegen freie Spende\n\nDas Kollektiv VVAX feiert seinen ersten Geburt
+ stag mit einer Nacht voll rohem\, tiefem und hypnotischem Techno\, aussc
+ hließlich auf Vinyl gespielt. Die Nacht ist als Dankeschön an alle ged
+ acht\, die das Kollektiv im ersten Jahr unterstützt haben. Es spielen p
+ ezel\, AMOVV\, CPR0 und Dcascallana. Eintritt gegen freie Spende.\n\nhtt
+ ps://rave.wien/e/2026-12-18-vvax-vinyl-only-techno-1-year-anniversary
+URL:https://rave.wien/e/2026-12-18-vvax-vinyl-only-techno-1-year-annivers
+ ary
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-hypertrash-loud-queer-annoying@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T235900
+DTEND;TZID=Europe/Vienna:20261219T045900
+SUMMARY:HYPERTRASH – loud\, queer & annoying
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:AZ-USA\, DJ Keshi\, DVD\, Francesca Bambi\, MZTAY\, ri$i\nVer
+ anstalter: Hypertrash\nEintritt: Freie Spende\n\nLetzte HYPERTRASH-Ausga
+ be des Jahres auf dem FLUCC Deck ab Mitternacht – die Wiener Partyreih
+ e nennt sich selbst „loud\, queer & annoying“. Laut Veranstalter gib
+ t es ein volles Line-up aus neuen Gesichtern\, Teilnehmenden des Open Ca
+ lls und „Legenden“\, die bisher noch nicht im HYPERTRASH-Booth stand
+ en: AZ-USA\, DJ Keshi\, DVD\, Francesca Bambi\, MZTAY und ri$i. Eintritt
+  gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-18-hypertrash-loud-q
+ ueer-annoying
+URL:https://rave.wien/e/2026-12-18-hypertrash-loud-queer-annoying
 END:VEVENT
 END:VCALENDAR

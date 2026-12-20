@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-silent-night-expedition@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T220000
-DTEND;TZID=Europe/Vienna:20261219T120000
-SUMMARY:SILENT NIGHT EXPEDITION
-DESCRIPTION:Veranstalter: Unstoppable Organizerteam\n\nClubnacht des Unst
- oppable Organizerteams\, auf goabase als Club-Event in Wien eingetragen\
- , von Freitag 22:00 bis Samstag 12:00 (14 Stunden). Location\, Lineup un
- d Eintritt sind noch nicht veröffentlicht. Der goabase-Eintrag ist ders
- elbe\, unter dem zuvor die YULEMORPH-Nacht am 24.12. im Chamber angekün
- digt war – ob beide Termine stattfinden\, ist offen.\n\nhttps://rave.w
- ien/e/2026-12-18-silent-night-expedition
-URL:https://rave.wien/e/2026-12-18-silent-night-expedition
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-24-yulemorph-awakening-the-long-night@rave.wien
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Vienna:20261224T230000
@@ -60,5 +45,20 @@ DESCRIPTION:Baltazar\, Askeladd\, Attrick\, Bahosh\, Gatodelic\nVeranstal
  ht bestätigt.\n\nhttps://rave.wien/e/2026-12-24-yulemorph-awakening-the
  -long-night
 URL:https://rave.wien/e/2026-12-24-yulemorph-awakening-the-long-night
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-silent-night-expedition@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T220000
+DTEND;TZID=Europe/Vienna:20261219T120000
+SUMMARY:SILENT NIGHT EXPEDITION
+DESCRIPTION:Veranstalter: Unstoppable Organizerteam\n\nClubnacht des Unst
+ oppable Organizerteams\, auf goabase als Club-Event in Wien eingetragen\
+ , von Freitag 22:00 bis Samstag 12:00 (14 Stunden). Location\, Lineup un
+ d Eintritt sind noch nicht veröffentlicht. Der goabase-Eintrag ist ders
+ elbe\, unter dem zuvor die YULEMORPH-Nacht am 24.12. im Chamber angekün
+ digt war – ob beide Termine stattfinden\, ist offen.\n\nhttps://rave.w
+ ien/e/2026-12-18-silent-night-expedition
+URL:https://rave.wien/e/2026-12-18-silent-night-expedition
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-02-20-prst-invites-the-trip@rave.wien
+DTSTAMP:20260220T000000Z
+DTSTART;VALUE=DATE:20260220
+DTEND;VALUE=DATE:20260221
+SUMMARY:PRST INVITES THE TRIP
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:The Trip\n\nhttps://rave.wien/e/2026-02-20-prst-invites-the-t
+ rip
+URL:https://rave.wien/e/2026-02-20-prst-invites-the-trip
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-prst-invites-the-trip@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T230000
@@ -41,16 +52,5 @@ DESCRIPTION:The Trip\, Bambi-S\, Lim Banda\nEintritt: ab 15 € (Early Bi
   sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst
  -invites-the-trip
 URL:https://rave.wien/e/2026-12-18-prst-invites-the-trip
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-02-20-prst-invites-the-trip@rave.wien
-DTSTAMP:20260220T000000Z
-DTSTART;VALUE=DATE:20260220
-DTEND;VALUE=DATE:20260221
-SUMMARY:PRST INVITES THE TRIP
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:The Trip\n\nhttps://rave.wien/e/2026-02-20-prst-invites-the-t
- rip
-URL:https://rave.wien/e/2026-02-20-prst-invites-the-trip
 END:VEVENT
 END:VCALENDAR

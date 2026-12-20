@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-december-transmission@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:December-Transmission
-LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:Eintritt: 8–12 € / Stage-Ticket 49 €\n\nMonatliche „T
- ransmission“-Nacht im O – der Klub unter dem Motto „Three floors\,
-  one night“: Core mit Hits & Classics\, Orbit mit Melodic House & Tech
- no und das Konsulat mit Hip-Hop & Urban. DJs sind noch nicht genannt. Be
- ginn 23:00\, Tickets 8–12 €\, Dresscode casual chic.\n\nhttps://rave
- .wien/e/2026-12-18-december-transmission
-URL:https://rave.wien/e/2026-12-18-december-transmission
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T230000
@@ -331,5 +316,20 @@ DESCRIPTION:Eintritt: 8–12 € (je nach Einlasszeit) / Stage-Ticket 49
   in der Meta-Beschreibung noch eine frühere Ausgabe („2. Jänner“).
  \n\nhttps://rave.wien/e/2026-12-07-monday-transmission
 URL:https://rave.wien/e/2026-12-07-monday-transmission
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-december-transmission@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:December-Transmission
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Eintritt: 8–12 € / Stage-Ticket 49 €\n\nMonatliche „T
+ ransmission“-Nacht im O – der Klub unter dem Motto „Three floors\,
+  one night“: Core mit Hits & Classics\, Orbit mit Melodic House & Tech
+ no und das Konsulat mit Hip-Hop & Urban. DJs sind noch nicht genannt. Be
+ ginn 23:00\, Tickets 8–12 €\, Dresscode casual chic.\n\nhttps://rave
+ .wien/e/2026-12-18-december-transmission
+URL:https://rave.wien/e/2026-12-18-december-transmission
 END:VEVENT
 END:VCALENDAR

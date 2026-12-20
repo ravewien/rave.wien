@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-ritual-x-yn-w-chris-liebing@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T060000
-SUMMARY:RITUAL x YN w/ Chris Liebing
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Mainfloor – Big Hall: Chris Liebing\, Sutter Cane\nVeransta
- lter: YN Collective\, Ritual\nEintritt: Early Raver 18 € / Phase II 22
-  €\n\nDie Reihen RITUAL und YN holen Chris Liebing in den Club Exil in
-  Vösendorf – zwei Floors „pure techno“ mit strikter No-Phone-Poli
- cy. Im Mainfloor (Big Hall) spielt Chris Liebing\, der deutsche Techno-P
- ionier und Gründer des Labels CLR\, ein Extended Set\; das Warm-up übe
- rnimmt Sutter Cane. Den Maschinenraum bespielt das Wiener YN Collective.
-  Beginn 23:00\, Vorverkauf über den Ticketshop des Exil (Early Raver 18
-  €\, danach Phase II 22 €).\n\nhttps://rave.wien/e/2026-12-18-ritual
- -x-yn-w-chris-liebing
-URL:https://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-06-12-ritual-opening-ceremony-with-yanamaste@rave.wien
 DTSTAMP:20260612T000000Z
 DTSTART;VALUE=DATE:20260612
@@ -67,5 +48,23 @@ DESCRIPTION:Felicie\, Phara\, Truncate\, Uncertain\nVeranstalter: Ritual\
  uncertain
 URL:https://rave.wien/e/2026-10-02-ritual-ii-with-felicie-phara-truncate-
  uncertain
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-ritual-x-yn-w-chris-liebing@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T060000
+SUMMARY:RITUAL x YN w/ Chris Liebing
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Chris Liebing\, Sutter Cane\nVeranstalter: YN Collective\, Ri
+ tual\nEintritt: Early Raver 18 € / Phase II 22 €\n\nDie Reihen RITUA
+ L und YN holen Chris Liebing in den Club Exil in Vösendorf – zwei Flo
+ ors „pure techno“ mit strikter No-Phone-Policy. Im Mainfloor (Big Ha
+ ll) spielt Chris Liebing\, der deutsche Techno-Pionier und Gründer des 
+ Labels CLR\, ein Extended Set\; das Warm-up übernimmt Sutter Cane. Den 
+ Maschinenraum bespielt das Wiener YN Collective. Beginn 23:00\, Vorverka
+ uf über den Ticketshop des Exil (Early Raver 18 €\, danach Phase II 2
+ 2 €).\n\nhttps://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
+URL:https://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
 END:VEVENT
 END:VCALENDAR

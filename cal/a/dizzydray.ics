@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-18-cybertribe-pres-club-gspusi@rave.wien
-DTSTAMP:20261218T000000Z
-DTSTART;TZID=Europe/Vienna:20261218T230000
-DTEND;TZID=Europe/Vienna:20261219T040000
-SUMMARY:CYBERTRIBE pres. CLUB GSPUSI
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:Oben: Who is Ela¿\, MARØ\, Aschenbrenner\, Suitside\, Dizzy
- Dray\nUnten: AVO2X\, ENJA\, Goldi\, WO.IZZY\, Scheibenwischer\, DJ Backs
- tage\nVeranstalter: Cybertribe\nEintritt: 10–15 €\n\nDas Wiener Koll
- ektiv Cybertribe präsentiert „Club Gspusi“ im Loft – angekündigt
-  als „deine neue Lieblingsbekanntschaft mit einer Schwäche für schne
- lle Musik“. Oben läuft Trance und Bounce mit Who is Ela¿ b2b maro\, 
- Aschenbrenner b2b Suitside sowie DizzyDray b2b Who is Ela¿. Unten gibt 
- es House und Speed Garage mit AVO2X b2b ENJA\, Goldi b2b WO.IZZY und Sch
- eibenwischer b2b DJ Backstage. Beginn 23:00\, Eintritt 10–15 €\, ab 
- 18\; der Loft betont einen sicheren\, inklusiven Dancefloor ohne Diskrim
- inierung.\n\nhttps://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
-URL:https://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-10-30-step-forward-pres-shoki@rave.wien
 DTSTAMP:20261030T000000Z
 DTSTART;TZID=Europe/Vienna:20261030T230000
@@ -81,5 +61,25 @@ DESCRIPTION:DizzyDray\, Anna Ullrich\, Rosa Rosen\, TAUSEND2Ø\nVeranstal
  PRST weiter. Eintritt und Mindestalter sind weder auf RA noch auf Freyta
  g angegeben.\n\nhttps://rave.wien/e/2026-11-20-fluffig-punschabend
 URL:https://rave.wien/e/2026-11-20-fluffig-punschabend
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-18-cybertribe-pres-club-gspusi@rave.wien
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Vienna:20261218T230000
+DTEND;TZID=Europe/Vienna:20261219T040000
+SUMMARY:CYBERTRIBE pres. CLUB GSPUSI
+LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
+DESCRIPTION:Who is Ela¿\, MARØ\, Aschenbrenner\, Suitside\, DizzyDray\,
+  AVO2X\, ENJA\, Goldi\, WO.IZZY\, Scheibenwischer\, DJ Backstage\nVerans
+ talter: Cybertribe\nEintritt: 10–15 €\n\nDas Wiener Kollektiv Cybert
+ ribe präsentiert „Club Gspusi“ im Loft – angekündigt als „dein
+ e neue Lieblingsbekanntschaft mit einer Schwäche für schnelle Musik“
+ . Oben läuft Trance und Bounce mit Who is Ela¿ b2b maro\, Aschenbrenne
+ r b2b Suitside sowie DizzyDray b2b Who is Ela¿. Unten gibt es House und
+  Speed Garage mit AVO2X b2b ENJA\, Goldi b2b WO.IZZY und Scheibenwischer
+  b2b DJ Backstage. Beginn 23:00\, Eintritt 10–15 €\, ab 18\; der Lof
+ t betont einen sicheren\, inklusiven Dancefloor ohne Diskriminierung.\n\
+ nhttps://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
+URL:https://rave.wien/e/2026-12-18-cybertribe-pres-club-gspusi
 END:VEVENT
 END:VCALENDAR

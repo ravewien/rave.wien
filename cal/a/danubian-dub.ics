@@ -26,6 +26,24 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-08-danubian-dub-pres-dubwise-37-riddim-youth@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T210000
+DTEND;TZID=Europe/Vienna:20270109T040000
+SUMMARY:Danubian Dub pres. Dubwise #37 – Riddim Youth
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Riddim Youth\, Danubian Dub\nEintritt: Freie Spende\n\nFolge 
+ 37 der Reihe „Dubwise“ des Wiener Danubian Dub Soundsystem im Club L
+ oop am Lerchenfelder Gürtel\, diesmal mit Riddim Youth als Gast. Danubi
+ an Dub verschiebt laut Loop seit 2017 die Grenzen der Soundsystem-Kultur
+ : Das Duo organisiert Festivals\, veröffentlicht regelmäßig Musik und
+  stellt die Anlage für verschiedenste Anlässe weit über die klassisch
+ e Dub-Szene hinaus. Von 21 bis 4 Uhr\, Eintritt gegen freie Spende.\n\nh
+ ttps://rave.wien/e/2027-01-08-danubian-dub-pres-dubwise-37-riddim-youth
+URL:https://rave.wien/e/2027-01-08-danubian-dub-pres-dubwise-37-riddim-yo
+ uth
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-20-grund-fur-exil-soliparty@rave.wien
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Vienna:20261120T180000
