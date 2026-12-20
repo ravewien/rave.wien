@@ -1,792 +1,159 @@
-{
- "2026-11-26-mara-never-ep-release-show": {
-  "fp": "fd725188d3eab15a",
-  "d": "2026-11-26",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-11-26-donnerstrada": {
-  "fp": "c00b1acc89bb93c8",
-  "d": "2026-11-26",
-  "fehlt": "flyer"
- },
- "2026-11-26-donnerstag-nacht": {
-  "fp": "0e7a3e9647e815b8",
-  "d": "2026-11-26",
-  "fehlt": "tickets"
- },
- "2026-11-26-konzept-x-dark-pressure": {
-  "fp": "39d0d921e163072b",
-  "d": "2026-11-26",
-  "fehlt": "price,tickets"
- },
- "2026-11-27-dj-wifi-presents-hotspot": {
-  "fp": "b2a1bde6311782a3",
-  "d": "2026-11-26",
-  "fehlt": "genres,price,flyer,tickets"
- },
- "2026-11-27-semmelweisklinik-open-decks": {
-  "fp": "2324e143bb411dee",
-  "d": "2026-11-26",
-  "fehlt": "genres,price,flyer,tickets"
- },
- "2026-11-27-luv-affair": {
-  "fp": "846623037bb49335",
-  "d": "2026-11-26",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-11-27-like-minded": {
-  "fp": "4cdd9b5666bcbd9e",
-  "d": "2026-11-26",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-11-27-cafe-disko-x-firlefunk": {
-  "fp": "fe828f6152f9dd4b",
-  "d": "2026-11-26",
-  "fehlt": "flyer,tickets"
- },
- "2026-11-27-cyclic-existence": {
-  "fp": "12f890966d033031",
-  "d": "2026-11-26",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-11-27-bassbussi-allstars-3-years-anniversary": {
-  "fp": "d31841d3547917a3",
-  "d": "2026-11-26",
-  "fehlt": "tickets"
- },
- "2026-11-27-vivid-frieden-liebe": {
-  "fp": "ff704ee46e5aa20b",
-  "d": "2026-11-26",
-  "fehlt": "tickets"
- },
- "2026-11-27-november-transmission": {
-  "fp": "72bf1d86ff95d4f6",
-  "d": "2026-11-26",
-  "fehlt": "lineup"
- },
- "2026-11-27-fuelized-friends": {
-  "fp": "31fc2b3843687d02",
-  "d": "2026-11-26",
-  "fehlt": "lineup"
- },
- "2026-11-27-qualia": {
-  "fp": "5a8675ca386eb4d6",
-  "d": "2026-11-26",
-  "fehlt": "tickets"
- },
- "2026-11-28-hart-lab-resonance": {
-  "fp": "ff7c1ba073e6c6b4",
-  "d": "2026-11-26",
-  "fehlt": "price,tickets"
- },
- "2026-11-28-kalte-das-celeste-wird-12-1-25": {
-  "fp": "80008e8a0275b227",
-  "d": "2026-11-26",
-  "fehlt": "price,tickets"
- },
- "2026-11-28-patches": {
-  "fp": "76fc87edb7420e1c",
-  "d": "2026-11-26",
-  "fehlt": "tickets"
- },
- "2026-11-28-apartment-acht-birthday-rave": {
-  "fp": "7033c891256dfa1b",
-  "d": "2026-11-26",
-  "fehlt": "lineup"
- },
- "2026-11-28-cardio-cult": {
-  "fp": "d7aa01f2fa03ec48",
-  "d": "2026-11-26",
-  "fehlt": "tickets"
- },
- "2026-11-28-dead-end-showcase-with-paralich-pres-by-gdn": {
-  "fp": "9a84013d77d6c7ae",
-  "d": "2026-11-26",
-  "fehlt": "price"
- },
- "2026-11-28-xperiment-nights": {
-  "fp": "d10833090d285e6a",
-  "d": "2026-11-26",
-  "fehlt": "price,tickets"
- },
- "2026-11-29-morgengymnastik-donaurave": {
-  "fp": "209abad8d0c2ff35",
-  "d": "2026-11-26",
-  "fehlt": "tickets"
- },
- "2026-11-29-hot-wet-x-citrus-cue-christmas-party": {
-  "fp": "564cd5f981002f45",
-  "d": "2026-11-26",
-  "fehlt": "lineup"
- },
- "2026-12-03-15-years-restless-album-release-party": {
-  "fp": "671a7642b5f0e43a",
-  "d": "2026-11-26",
-  "fehlt": "tickets"
- },
- "2026-12-03-donnerstag-nacht": {
-  "fp": "166dca595b767b1e",
-  "d": "2026-11-27",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-04-coffee-rave-krampus-special": {
-  "fp": "9a9f780358e09726",
-  "d": "2026-11-27",
-  "fehlt": "lineup"
- },
- "2026-12-04-krach-am-kanal": {
-  "fp": "984d4238a9cc8478",
-  "d": "2026-11-27",
-  "fehlt": "genres,price,lineup,flyer,tickets"
- },
- "2026-12-04-soundlab-pirates": {
-  "fp": "ec6ea1bffce8c76b",
-  "d": "2026-11-27",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-04-off-the-grid-x-acid-lambada": {
-  "fp": "2ceb886c456896bf",
-  "d": "2026-11-27",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-12-04-bravo-invites": {
-  "fp": "bcadcaf11082681c",
-  "d": "2026-11-27",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-12-04-ninecircles": {
-  "fp": "b41a7e06266f7766",
-  "d": "2026-11-27",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-12-04-december-transmission": {
-  "fp": "cceaa2c76a31673b",
-  "d": "2026-11-27",
-  "fehlt": "lineup"
- },
- "2026-12-04-blur-with-doudou-md": {
-  "fp": "9f5ba6eedae84734",
-  "d": "2026-11-27",
-  "fehlt": "price,flyer"
- },
- "2026-12-04-basstrace": {
-  "fp": "36416c6a6775bbb6",
-  "d": "2026-11-27",
-  "fehlt": "price"
- },
- "2026-12-04-groovers": {
-  "fp": "f372ab7b4db8e550",
-  "d": "2026-11-27",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-04-oage-tekke": {
-  "fp": "35631df97ea01c2f",
-  "d": "2026-11-27",
-  "fehlt": "price,lineup,tickets"
- },
- "2026-12-04-discordia": {
-  "fp": "8149a5bdbc4a8076",
-  "d": "2026-11-27",
-  "fehlt": "lineup"
- },
- "2026-12-05-du-tanzt-mich-mal-winter-open-air-punsch-rave-day": {
-  "fp": "da39a3ee5e6b4b0d",
-  "d": "2026-11-27",
-  "fehlt": "lineup,tickets"
- },
- "2026-12-05-housetiere-vg-weekender": {
-  "fp": "50d2c895d3cd6659",
-  "d": "2026-11-27",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-12-05-sonic-grounds-ed-5": {
-  "fp": "929efbd4186c93a0",
-  "d": "2026-11-28",
-  "fehlt": "price,lineup,flyer"
- },
- "2026-12-05-panzerschokolade": {
-  "fp": "8634808fa01f6092",
-  "d": "2026-11-28",
-  "fehlt": "price,tickets"
- },
- "2026-12-05-purrr-x-technolot": {
-  "fp": "d7f499a49b6de911",
-  "d": "2026-11-28",
-  "fehlt": "price"
- },
- "2026-12-05-karotte-im-wohnzimmer": {
-  "fp": "d082d669c228095a",
-  "d": "2026-11-27",
-  "fehlt": "tickets"
- },
- "2026-12-05-fsk-atzig-bassbehorde-x-sachsentrance-showcase": {
-  "fp": "ab5fe5f090556c51",
-  "d": "2026-11-28",
-  "fehlt": "tickets"
- },
- "2026-12-06-morgengymnastik": {
-  "fp": "79c11d561c21604c",
-  "d": "2026-11-28",
-  "fehlt": "tickets"
- },
- "2026-12-07-melodic-monday-x-mas-dayparty-afro-tech-melodic-h": {
-  "fp": "113019f0819e586f",
-  "d": "2026-11-28",
-  "fehlt": "price"
- },
- "2026-12-07-feuchte-traume-roses-thorns": {
-  "fp": "218575fe216d0669",
-  "d": "2026-11-29",
-  "fehlt": "lineup"
- },
- "2026-12-07-maiden-voyage-w-tapanov": {
-  "fp": "75364041b181f72d",
-  "d": "2026-11-29",
-  "fehlt": "price,tickets"
- },
- "2026-12-07-monday-transmission": {
-  "fp": "55045845e41ee213",
-  "d": "2026-12-01",
-  "fehlt": "lineup"
- },
- "2026-12-07-basst-scho-presents-dru": {
-  "fp": "03eab3bbe63e9577",
-  "d": "2026-12-02",
-  "fehlt": "tickets"
- },
- "2026-12-07-step-to-tek-9-years-anniversary": {
-  "fp": "e4221f7b2bbb9bab",
-  "d": "2026-12-02",
-  "fehlt": "price,lineup,flyer"
- },
- "2026-12-07-landle-takeover-extended": {
-  "fp": "3388a7423205b385",
-  "d": "2026-12-02",
-  "fehlt": "tickets"
- },
- "2026-12-10-donnerstag-nacht-herzzz-weihnachtspunsch": {
-  "fp": "1539bf407b90c8d1",
-  "d": "2026-12-02",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-11-sniffin-glue": {
-  "fp": "714b296e2ab3be22",
-  "d": "2026-12-11",
-  "fehlt": "tickets"
- },
- "2026-12-11-amore-ag-x-vnv-with-fafi-abdel-nour": {
-  "fp": "7623bcc92ee97357",
-  "d": "2026-12-11",
-  "fehlt": "price"
- },
- "2026-12-11-teknoteka-vol-4": {
-  "fp": "772c650679e891e1",
-  "d": "2026-12-11",
-  "fehlt": "tickets"
- },
- "2026-12-11-votiv-session-with-mathilda-malounadou-rehorn": {
-  "fp": "1ed0296262c5e021",
-  "d": "2026-12-02",
-  "fehlt": "flyer"
- },
- "2026-12-12-psytrance-universe-werk": {
-  "fp": "3ddd823d70a4d396",
-  "d": "2026-12-12",
-  "fehlt": "flyer"
- },
- "2026-12-12-redivider-pres-audrey-danza": {
-  "fp": "8c4140a3745b79ab",
-  "d": "2026-12-12",
-  "fehlt": "price"
- },
- "2026-12-12-civic-pressure": {
-  "fp": "f56568a321444594",
-  "d": "2026-12-02",
-  "fehlt": "price"
- },
- "2026-12-12-samso-night": {
-  "fp": "fc9ecb539b16c9f6",
-  "d": "2026-12-02",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-12-bird-house": {
-  "fp": "4b35d2ca02bde4a1",
-  "d": "2026-11-27",
-  "fehlt": "lineup,flyer"
- },
- "2026-12-13-morgengymnastik-entrance": {
-  "fp": "d7255dffa2385229",
-  "d": "2026-12-11",
-  "fehlt": "tickets"
- },
- "2026-12-13-flut-x-callshop-radio-week-50": {
-  "fp": "49174e5a44fb9302",
-  "d": "2026-12-12",
-  "fehlt": "lineup"
- },
- "2026-12-17-heavy-listening-5-season-closing": {
-  "fp": "43d196d92d406366",
-  "d": "2026-12-14",
-  "fehlt": "price,flyer"
- },
- "2026-12-17-progressive": {
-  "fp": "f10df58ab78b4c0f",
-  "d": "2026-12-14",
-  "fehlt": "price,flyer"
- },
- "2026-12-18-lovedancin-vienna": {
-  "fp": "97744e393a6cf486",
-  "d": "2026-12-18",
-  "fehlt": "price"
- },
- "2026-12-18-housetiere-with-posi-flo": {
-  "fp": "794207f53f5f2e36",
-  "d": "2026-12-18",
-  "fehlt": "price"
- },
- "2026-12-18-herzfrequenz-weekender-day-1": {
-  "fp": "9a856581f91268ce",
-  "d": "2026-11-27",
-  "fehlt": "price"
- },
- "2026-12-18-cybertribe-pres-club-gspusi": {
-  "fp": "212b40ad909c5c5c",
-  "d": "2026-12-12",
-  "fehlt": "flyer"
- },
- "2026-12-18-december-transmission": {
-  "fp": "7388643d777036a8",
-  "d": "2026-12-18",
-  "fehlt": "lineup"
- },
- "2026-12-04-soundlabs-am-wurstelstand": {
-  "fp": "da39a3ee5e6b4b0d",
-  "d": "2026-11-27",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-12-05-allowed-to-drift": {
-  "fp": "3a73317bfee817ad",
-  "d": "2026-11-28",
-  "fehlt": "price,flyer"
- },
- "2026-12-11-forbidden-frequency-am-wurstelstand": {
-  "fp": "cdaf3dcb7405e204",
-  "d": "2026-12-11",
-  "fehlt": "price,tickets"
- },
- "2026-12-18-hypertrash-loud-queer-annoying": {
-  "fp": "30020acca24a1f79",
-  "d": "2026-11-27",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-12-18-technolog": {
-  "fp": "5457243a6292e1e7",
-  "d": "2026-11-30",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-12-19-du-tanzt-mich-mal-winter-open-air-punsch-rave": {
-  "fp": "da39a3ee5e6b4b0d",
-  "d": "2026-12-18",
-  "fehlt": "lineup"
- },
- "2026-12-19-zusammenkommen-16": {
-  "fp": "008d8745bce1bb06",
-  "d": "2026-12-18",
-  "fehlt": "price"
- },
- "2026-12-19-traveling-without-moving": {
-  "fp": "3f97885d934ba309",
-  "d": "2026-12-18",
-  "fehlt": "price"
- },
- "2026-12-19-herzfrequenz-weekender-day-2": {
-  "fp": "f80ba4d690d86517",
-  "d": "2026-11-27",
-  "fehlt": "price"
- },
- "2026-12-21-ventil-records-pres-eardrum-residency-w-mariam-re": {
-  "fp": "48d86e60abfa4981",
-  "d": "2026-11-30",
-  "fehlt": "price"
- },
- "2026-12-24-out-of-space-xmas-eve": {
-  "fp": "238991d72ffc022d",
-  "d": "2026-11-30",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-24-yulemorph-awakening-the-long-night": {
-  "fp": "a88754374c2af4a4",
-  "d": "2026-12-18",
-  "fehlt": "price,tickets"
- },
- "2026-12-07-hit-it-hard-hosted-by-gdn": {
-  "fp": "01d74c7d695bda91",
-  "d": "2026-12-02",
-  "fehlt": "flyer"
- },
- "2026-12-09-rave-am-mittwoch": {
-  "fp": "f80fbbf2d181d115",
-  "d": "2026-12-02",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-10-klang-with-909-racing-team": {
-  "fp": "3c1343b043650877",
-  "d": "2026-12-02",
-  "fehlt": "price,flyer"
- },
- "2026-12-11-dyst-pia-rave": {
-  "fp": "95348b93d42e2261",
-  "d": "2026-12-11",
-  "fehlt": "lineup"
- },
- "2026-12-12-im-freudentaumel": {
-  "fp": "f18283d78460fe2f",
-  "d": "2026-12-01",
-  "fehlt": "lineup,tickets"
- },
- "2026-12-16-rave-am-mittwoch": {
-  "fp": "7da9da5ad4b95a85",
-  "d": "2026-12-14",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-17-donnerstag-nacht-apua-friends": {
-  "fp": "7d4100038e7fb40c",
-  "d": "2026-12-11",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-19-23xi-berlin": {
-  "fp": "98010e6e8df1f8a5",
-  "d": "2026-12-14",
-  "fehlt": "tickets"
- },
- "2026-12-19-sometimes-we-need-help": {
-  "fp": "b0732033be795922",
-  "d": "2026-12-18",
-  "fehlt": "genres,price,flyer"
- },
- "2026-12-20-morgengymnastik-wos-soundsystem": {
-  "fp": "c1f50866ebf56a0d",
-  "d": "2026-12-14",
-  "fehlt": "tickets"
- },
- "2026-12-24-donnerstag-nacht-ho-ho-housetiere": {
-  "fp": "47782e800a97cc9d",
-  "d": "2026-11-30",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-25-rave-am-mittwoch-special": {
-  "fp": "e1e52a3df4e4756b",
-  "d": "2026-11-30",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-25-lampenfieber": {
-  "fp": "d2799bd34b1a4b75",
-  "d": "2026-12-18",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-26-synergy": {
-  "fp": "23f95ea5e29726a0",
-  "d": "2026-12-18",
-  "fehlt": "lineup,flyer"
- },
- "2026-12-26-stefanitanz": {
-  "fp": "d31f56e7749a5ec5",
-  "d": "2026-12-18",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-27-morgengymnastik": {
-  "fp": "2e4fed0c860ccc8c",
-  "d": "2026-12-18",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-27-flut-x-callshop-radio-week-52": {
-  "fp": "9a84895bc333092c",
-  "d": "2026-12-14",
-  "fehlt": "lineup"
- },
- "2026-12-11-shuttle-service-by-non-funxion": {
-  "fp": "23476cfba1d63b5e",
-  "d": "2026-12-11",
-  "fehlt": "genres,price,flyer"
- },
- "2026-12-12-4girls1deck-x-lucia-fest": {
-  "fp": "ccefe25730059536",
-  "d": "2026-12-12",
-  "fehlt": "price,lineup"
- },
- "2026-12-11-oya-x-krachklub": {
-  "fp": "f263bd97822ea7b1",
-  "d": "2026-12-11",
-  "fehlt": "price"
- },
- "2026-12-11-klang-with-909-racing-team": {
-  "fp": "ca41fa5708983ede",
-  "d": "2026-12-11",
-  "fehlt": "price,flyer"
- },
- "2026-12-11-the-house-of-funk-between-us-davide-d-amico": {
-  "fp": "fd6d4df1d32196ff",
-  "d": "2026-12-11",
-  "fehlt": "price,flyer"
- },
- "2026-12-11-sagezahn-festival-2026": {
-  "fp": "1c5a47a63581e301",
-  "d": "2026-12-11",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-12-12-soundbuglerei-w-nicht-die-orchideen": {
-  "fp": "6fb89285997a4834",
-  "d": "2026-12-12",
-  "fehlt": "price"
- },
- "2026-12-12-yolo-taxi-with-candela-vaito-layla-jawhara": {
-  "fp": "36df4befa8887002",
-  "d": "2026-12-12",
-  "fehlt": "genres,price,flyer"
- },
- "2026-12-12-nachtflug": {
-  "fp": "6cbd2eef42a20f53",
-  "d": "2026-12-11",
-  "fehlt": "tickets"
- },
- "2026-12-12-sexy-metallwerkstatt": {
-  "fp": "e878d340b5e5c820",
-  "d": "2026-12-12",
-  "fehlt": "price,lineup,flyer"
- },
- "2026-12-13-dayrave-christmas-birthday-celebration": {
-  "fp": "7bb7c362e350b20d",
-  "d": "2026-12-12",
-  "fehlt": "flyer"
- },
- "2026-12-12-bass-bunt-secret-location": {
-  "fp": "da39a3ee5e6b4b0d",
-  "d": "2026-12-12",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-18-disco-pisco-w-leo-live": {
-  "fp": "da39a3ee5e6b4b0d",
-  "d": "2026-12-18",
-  "fehlt": "genres,price,flyer,tickets"
- },
- "2026-12-18-silent-night-expedition": {
-  "fp": "edc3b4c40078e59d",
-  "d": "2026-12-18",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-18-f-cken-plus-temudo": {
-  "fp": "beda5ca69a9cc596",
-  "d": "2026-12-18",
-  "fehlt": "price"
- },
- "2026-12-19-technoage-from-three-o-clock-clubbing-33": {
-  "fp": "02d448b588e9034f",
-  "d": "2026-12-18",
-  "fehlt": "price"
- },
- "2026-12-19-punsch-rave-im-weltraum": {
-  "fp": "da39a3ee5e6b4b0d",
-  "d": "2026-12-18",
-  "fehlt": "tickets"
- },
- "2026-12-19-switch": {
-  "fp": "cc231bdf8a614030",
-  "d": "2026-12-18",
-  "fehlt": "price"
- },
- "2026-12-19-gesindel-der-nacht": {
-  "fp": "f6ea8ab7c27cc1cd",
-  "d": "2026-12-14",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-19-drumworks-presents-geostatic": {
-  "fp": "017aea03e0947971",
-  "d": "2026-12-18",
-  "fehlt": "price"
- },
- "2026-12-19-xperiment-nights": {
-  "fp": "c1dc0e1f0986224c",
-  "d": "2026-12-18",
-  "fehlt": "price,flyer"
- },
- "2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi": {
-  "fp": "37706497cfcc8b1a",
-  "d": "2026-12-18",
-  "fehlt": "tickets"
- },
- "2026-12-25-bassproduction-christmas-psytrance-hi-tech-experi": {
-  "fp": "37706497cfcc8b1a",
-  "d": "2026-12-18",
-  "fehlt": "tickets"
- },
- "2026-12-19-donermeister-shpilki-mit-scharf": {
-  "fp": "cb4bae6e8f154738",
-  "d": "2026-12-18",
-  "fehlt": "lineup"
- },
- "2026-12-25-forbidden-frequency-kramladen": {
-  "fp": "6a1af0cdf119544f",
-  "d": "2026-12-18",
-  "fehlt": "price,flyer,tickets"
- },
- "2026-12-30-rave-am-mittwoch": {
-  "fp": "7da9da5ad4b95a85",
-  "d": "2026-12-14",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-31-saturnalia-2027-magika-nye": {
-  "fp": "cafbf3efe3e3fb37",
-  "d": "2026-12-14",
-  "fehlt": "price,lineup,flyer"
- },
- "2026-12-31-the-grand-nye": {
-  "fp": "268d979b4b7b973f",
-  "d": "2026-12-14",
-  "fehlt": "lineup"
- },
- "2026-12-31-psyjungle-new-year-s-eve": {
-  "fp": "354ad637e9658ea9",
-  "d": "2026-12-14",
-  "fehlt": "tickets"
- },
- "2026-12-31-addicted-to-pressure-30h-nye-rave": {
-  "fp": "226e6e9678858ce4",
-  "d": "2026-12-19",
-  "fehlt": "lineup"
- },
- "2026-12-31-infract": {
-  "fp": "cf14596cba920998",
-  "d": "2026-12-19",
-  "fehlt": "price"
- },
- "2026-12-31-auslander-haus-new-year-s-party": {
-  "fp": "009f86ddfee5c786",
-  "d": "2026-12-19",
-  "fehlt": "lineup"
- },
- "2026-12-31-new-year-s-eve": {
-  "fp": "bb55e7d43fe8f88c",
-  "d": "2026-12-19",
-  "fehlt": "lineup"
- },
- "2026-12-31-silvester-im-werk": {
-  "fp": "0939cecf73ec75a6",
-  "d": "2026-12-19",
-  "fehlt": "flyer"
- },
- "2026-12-31-nye-gala": {
-  "fp": "b64ee6b8b0395a00",
-  "d": "2026-12-19",
-  "fehlt": "flyer,tickets"
- },
- "2026-12-31-ashida-park-x-underworld-nye-2027": {
-  "fp": "ba2791ea188a215a",
-  "d": "2026-12-19",
-  "fehlt": "price,flyer"
- },
- "2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester": {
-  "fp": "278898e3b72342ef",
-  "d": "2026-12-19",
-  "fehlt": "price,lineup,flyer"
- },
- "2027-01-01-2027-transmission": {
-  "fp": "3e246cb299505384",
-  "d": "2026-12-19",
-  "fehlt": "lineup"
- },
- "2027-01-02-fuelized-friends-first-strike-2027": {
-  "fp": "22072ca36d55e266",
-  "d": "2026-12-19",
-  "fehlt": "tickets"
- },
- "2027-01-02-techno-obscene-37-nine-o-nine-x-lsh": {
-  "fp": "5b8c56f1bd8a2ad2",
-  "d": "2026-12-14",
-  "fehlt": "price"
- },
- "2027-01-08-nachtschicht-revival-deluxe-edition": {
-  "fp": "6f49f0b826894d66",
-  "d": "2026-12-19",
-  "fehlt": "tickets"
- },
- "2027-01-08-loose-rhythms": {
-  "fp": "e89d41ff08295780",
-  "d": "2026-12-19",
-  "fehlt": "genres,price,lineup,flyer"
- },
- "2027-01-08-high-voltage-fairies-in-the-pit": {
-  "fp": "e9eba320782a6304",
-  "d": "2026-12-19",
-  "fehlt": "price"
- },
- "2027-01-09-303-presents-let-it-roll-winter-warm-up-2027": {
-  "fp": "5f08ac819d4211c6",
-  "d": "2026-12-19",
-  "fehlt": "price,lineup,tickets"
- },
- "2027-01-09-psytrance-werk": {
-  "fp": "e35ec32f7ac05d3b",
-  "d": "2026-12-19",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2026-12-23-tocame-release-party": {
-  "fp": "da39a3ee5e6b4b0d",
-  "d": "2026-12-18",
-  "fehlt": "genres,price,flyer"
- },
- "2026-12-26-salvation-disko": {
-  "fp": "da39a3ee5e6b4b0d",
-  "d": "2026-12-19",
-  "fehlt": "genres,price,lineup,flyer"
- },
- "2027-01-02-selektion-001": {
-  "fp": "bc392f08103162eb",
-  "d": "2026-12-19",
-  "fehlt": "flyer,tickets"
- },
- "2027-01-08-herzfrequenz-resident-flinta-showcase": {
-  "fp": "cd9f06312b214c42",
-  "d": "2026-12-19",
-  "fehlt": "price,flyer"
- },
- "2027-01-08-park-it-here-w-skalah-uk": {
-  "fp": "0990540bc742b9ab",
-  "d": "2026-12-19",
-  "fehlt": "price,flyer"
- },
- "2027-01-08-demolition-de-la-blithe": {
-  "fp": "780b8595526f20f8",
-  "d": "2026-12-19",
-  "fehlt": "price,lineup,flyer"
- },
- "2027-01-08-s-o-u-l-utopia-lviii-supersexynova": {
-  "fp": "ce86ab1732409018",
-  "d": "2026-12-19",
-  "fehlt": "genres,price,lineup"
- },
- "2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze": {
-  "fp": "d79cebaffd495df3",
-  "d": "2026-12-19",
-  "fehlt": "genres,price,flyer"
- },
- "2027-01-15-panzerschokolade": {
-  "fp": "70855ae4121db436",
-  "d": "2026-12-19",
-  "fehlt": "price,lineup,flyer,tickets"
- },
- "2027-01-15-paradies-garten-with-james-creed-the-ghost": {
-  "fp": "b99197f79b2f5797",
-  "d": "2026-12-19",
-  "fehlt": "price,flyer"
- },
- "2027-01-15-forbidden-frequency": {
-  "fp": "900459ce0127d985",
-  "d": "2026-12-19",
-  "fehlt": "flyer"
- },
- "2027-01-16-traveling-without-moving": {
-  "fp": "b8fe71a2ef9b1298",
-  "d": "2026-12-19",
-  "fehlt": "price,lineup"
- }
-}
+{"2026-11-26-mara-never-ep-release-show":{"fp":"fd725188d3eab15a","d":"2026-11-26","fehlt":"price,flyer,tickets"},
+"2026-11-26-donnerstrada":{"fp":"c00b1acc89bb93c8","d":"2026-11-26","fehlt":"flyer"},
+"2026-11-26-donnerstag-nacht":{"fp":"0e7a3e9647e815b8","d":"2026-11-26","fehlt":"tickets"},
+"2026-11-26-konzept-x-dark-pressure":{"fp":"39d0d921e163072b","d":"2026-11-26","fehlt":"price,tickets"},
+"2026-11-27-dj-wifi-presents-hotspot":{"fp":"b2a1bde6311782a3","d":"2026-11-26","fehlt":"genres,price,flyer,tickets"},
+"2026-11-27-semmelweisklinik-open-decks":{"fp":"2324e143bb411dee","d":"2026-11-26","fehlt":"genres,price,flyer,tickets"},
+"2026-11-27-luv-affair":{"fp":"846623037bb49335","d":"2026-11-26","fehlt":"price,lineup,flyer,tickets"},
+"2026-11-27-like-minded":{"fp":"4cdd9b5666bcbd9e","d":"2026-11-26","fehlt":"price,flyer,tickets"},
+"2026-11-27-cafe-disko-x-firlefunk":{"fp":"fe828f6152f9dd4b","d":"2026-11-26","fehlt":"flyer,tickets"},
+"2026-11-27-cyclic-existence":{"fp":"12f890966d033031","d":"2026-11-26","fehlt":"price,flyer,tickets"},
+"2026-11-27-bassbussi-allstars-3-years-anniversary":{"fp":"d31841d3547917a3","d":"2026-11-26","fehlt":"tickets"},
+"2026-11-27-vivid-frieden-liebe":{"fp":"ff704ee46e5aa20b","d":"2026-11-26","fehlt":"tickets"},
+"2026-11-27-november-transmission":{"fp":"72bf1d86ff95d4f6","d":"2026-11-26","fehlt":"lineup"},
+"2026-11-27-fuelized-friends":{"fp":"31fc2b3843687d02","d":"2026-11-26","fehlt":"lineup"},
+"2026-11-27-qualia":{"fp":"5a8675ca386eb4d6","d":"2026-11-26","fehlt":"tickets"},
+"2026-11-28-hart-lab-resonance":{"fp":"ff7c1ba073e6c6b4","d":"2026-11-26","fehlt":"price,tickets"},
+"2026-11-28-kalte-das-celeste-wird-12-1-25":{"fp":"80008e8a0275b227","d":"2026-11-26","fehlt":"price,tickets"},
+"2026-11-28-patches":{"fp":"76fc87edb7420e1c","d":"2026-11-26","fehlt":"tickets"},
+"2026-11-28-apartment-acht-birthday-rave":{"fp":"7033c891256dfa1b","d":"2026-11-26","fehlt":"lineup"},
+"2026-11-28-cardio-cult":{"fp":"d7aa01f2fa03ec48","d":"2026-11-26","fehlt":"tickets"},
+"2026-11-28-dead-end-showcase-with-paralich-pres-by-gdn":{"fp":"9a84013d77d6c7ae","d":"2026-11-26","fehlt":"price"},
+"2026-11-28-xperiment-nights":{"fp":"d10833090d285e6a","d":"2026-11-26","fehlt":"price,tickets"},
+"2026-11-29-morgengymnastik-donaurave":{"fp":"209abad8d0c2ff35","d":"2026-11-26","fehlt":"tickets"},
+"2026-11-29-hot-wet-x-citrus-cue-christmas-party":{"fp":"564cd5f981002f45","d":"2026-11-26","fehlt":"lineup"},
+"2026-12-03-15-years-restless-album-release-party":{"fp":"671a7642b5f0e43a","d":"2026-11-26","fehlt":"tickets"},
+"2026-12-03-donnerstag-nacht":{"fp":"166dca595b767b1e","d":"2026-11-27","fehlt":"flyer,tickets"},
+"2026-12-04-coffee-rave-krampus-special":{"fp":"9a9f780358e09726","d":"2026-11-27","fehlt":"lineup"},
+"2026-12-04-krach-am-kanal":{"fp":"984d4238a9cc8478","d":"2026-11-27","fehlt":"genres,price,lineup,flyer,tickets"},
+"2026-12-04-soundlab-pirates":{"fp":"ec6ea1bffce8c76b","d":"2026-11-27","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-04-off-the-grid-x-acid-lambada":{"fp":"2ceb886c456896bf","d":"2026-11-27","fehlt":"price,flyer,tickets"},
+"2026-12-04-bravo-invites":{"fp":"bcadcaf11082681c","d":"2026-11-27","fehlt":"price,flyer,tickets"},
+"2026-12-04-ninecircles":{"fp":"b41a7e06266f7766","d":"2026-11-27","fehlt":"price,flyer,tickets"},
+"2026-12-04-december-transmission":{"fp":"cceaa2c76a31673b","d":"2026-11-27","fehlt":"lineup"},
+"2026-12-04-blur-with-doudou-md":{"fp":"9f5ba6eedae84734","d":"2026-11-27","fehlt":"price,flyer"},
+"2026-12-04-basstrace":{"fp":"36416c6a6775bbb6","d":"2026-11-27","fehlt":"price"},
+"2026-12-04-groovers":{"fp":"f372ab7b4db8e550","d":"2026-11-27","fehlt":"flyer,tickets"},
+"2026-12-04-oage-tekke":{"fp":"35631df97ea01c2f","d":"2026-11-27","fehlt":"price,lineup,tickets"},
+"2026-12-04-discordia":{"fp":"8149a5bdbc4a8076","d":"2026-11-27","fehlt":"lineup"},
+"2026-12-05-du-tanzt-mich-mal-winter-open-air-punsch-rave-day":{"fp":"da39a3ee5e6b4b0d","d":"2026-11-27","fehlt":"lineup,tickets"},
+"2026-12-05-housetiere-vg-weekender":{"fp":"50d2c895d3cd6659","d":"2026-11-27","fehlt":"price,flyer,tickets"},
+"2026-12-05-sonic-grounds-ed-5":{"fp":"929efbd4186c93a0","d":"2026-11-28","fehlt":"price,lineup,flyer"},
+"2026-12-05-panzerschokolade":{"fp":"8634808fa01f6092","d":"2026-11-28","fehlt":"price,tickets"},
+"2026-12-05-purrr-x-technolot":{"fp":"d7f499a49b6de911","d":"2026-11-28","fehlt":"price"},
+"2026-12-05-karotte-im-wohnzimmer":{"fp":"d082d669c228095a","d":"2026-11-27","fehlt":"tickets"},
+"2026-12-05-fsk-atzig-bassbehorde-x-sachsentrance-showcase":{"fp":"ab5fe5f090556c51","d":"2026-11-28","fehlt":"tickets"},
+"2026-12-06-morgengymnastik":{"fp":"79c11d561c21604c","d":"2026-11-28","fehlt":"tickets"},
+"2026-12-07-melodic-monday-x-mas-dayparty-afro-tech-melodic-h":{"fp":"113019f0819e586f","d":"2026-11-28","fehlt":"price"},
+"2026-12-07-feuchte-traume-roses-thorns":{"fp":"218575fe216d0669","d":"2026-11-29","fehlt":"lineup"},
+"2026-12-07-maiden-voyage-w-tapanov":{"fp":"75364041b181f72d","d":"2026-11-29","fehlt":"price,tickets"},
+"2026-12-07-monday-transmission":{"fp":"55045845e41ee213","d":"2026-12-01","fehlt":"lineup"},
+"2026-12-07-basst-scho-presents-dru":{"fp":"03eab3bbe63e9577","d":"2026-12-02","fehlt":"tickets"},
+"2026-12-07-step-to-tek-9-years-anniversary":{"fp":"e4221f7b2bbb9bab","d":"2026-12-02","fehlt":"price,lineup,flyer"},
+"2026-12-07-landle-takeover-extended":{"fp":"3388a7423205b385","d":"2026-12-02","fehlt":"tickets"},
+"2026-12-10-donnerstag-nacht-herzzz-weihnachtspunsch":{"fp":"1539bf407b90c8d1","d":"2026-12-02","fehlt":"flyer,tickets"},
+"2026-12-11-sniffin-glue":{"fp":"714b296e2ab3be22","d":"2026-12-11","fehlt":"tickets"},
+"2026-12-11-amore-ag-x-vnv-with-fafi-abdel-nour":{"fp":"7623bcc92ee97357","d":"2026-12-11","fehlt":"price"},
+"2026-12-11-teknoteka-vol-4":{"fp":"772c650679e891e1","d":"2026-12-11","fehlt":"tickets"},
+"2026-12-11-votiv-session-with-mathilda-malounadou-rehorn":{"fp":"1ed0296262c5e021","d":"2026-12-02","fehlt":"flyer"},
+"2026-12-12-psytrance-universe-werk":{"fp":"3ddd823d70a4d396","d":"2026-12-12","fehlt":"flyer"},
+"2026-12-12-redivider-pres-audrey-danza":{"fp":"8c4140a3745b79ab","d":"2026-12-12","fehlt":"price"},
+"2026-12-12-civic-pressure":{"fp":"f56568a321444594","d":"2026-12-02","fehlt":"price"},
+"2026-12-12-samso-night":{"fp":"fc9ecb539b16c9f6","d":"2026-12-02","fehlt":"flyer,tickets"},
+"2026-12-12-bird-house":{"fp":"4b35d2ca02bde4a1","d":"2026-11-27","fehlt":"lineup,flyer"},
+"2026-12-13-morgengymnastik-entrance":{"fp":"d7255dffa2385229","d":"2026-12-11","fehlt":"tickets"},
+"2026-12-13-flut-x-callshop-radio-week-50":{"fp":"49174e5a44fb9302","d":"2026-12-12","fehlt":"lineup"},
+"2026-12-17-heavy-listening-5-season-closing":{"fp":"43d196d92d406366","d":"2026-12-14","fehlt":"price,flyer"},
+"2026-12-17-progressive":{"fp":"f10df58ab78b4c0f","d":"2026-12-14","fehlt":"price,flyer"},
+"2026-12-18-lovedancin-vienna":{"fp":"97744e393a6cf486","d":"2026-12-18","fehlt":"price"},
+"2026-12-18-housetiere-with-posi-flo":{"fp":"794207f53f5f2e36","d":"2026-12-18","fehlt":"price"},
+"2026-12-18-herzfrequenz-weekender-day-1":{"fp":"9a856581f91268ce","d":"2026-11-27","fehlt":"price"},
+"2026-12-18-cybertribe-pres-club-gspusi":{"fp":"212b40ad909c5c5c","d":"2026-12-12","fehlt":"flyer"},
+"2026-12-18-december-transmission":{"fp":"7388643d777036a8","d":"2026-12-18","fehlt":"lineup"},
+"2026-12-04-soundlabs-am-wurstelstand":{"fp":"da39a3ee5e6b4b0d","d":"2026-11-27","fehlt":"price,flyer,tickets"},
+"2026-12-05-allowed-to-drift":{"fp":"3a73317bfee817ad","d":"2026-11-28","fehlt":"price,flyer"},
+"2026-12-11-forbidden-frequency-am-wurstelstand":{"fp":"cdaf3dcb7405e204","d":"2026-12-11","fehlt":"price,tickets"},
+"2026-12-18-hypertrash-loud-queer-annoying":{"fp":"30020acca24a1f79","d":"2026-11-27","fehlt":"price,flyer,tickets"},
+"2026-12-18-technolog":{"fp":"5457243a6292e1e7","d":"2026-11-30","fehlt":"price,flyer,tickets"},
+"2026-12-19-du-tanzt-mich-mal-winter-open-air-punsch-rave":{"fp":"da39a3ee5e6b4b0d","d":"2026-12-18","fehlt":"lineup"},
+"2026-12-19-zusammenkommen-16":{"fp":"008d8745bce1bb06","d":"2026-12-18","fehlt":"price"},
+"2026-12-19-traveling-without-moving":{"fp":"3f97885d934ba309","d":"2026-12-18","fehlt":"price"},
+"2026-12-19-herzfrequenz-weekender-day-2":{"fp":"f80ba4d690d86517","d":"2026-11-27","fehlt":"price"},
+"2026-12-21-ventil-records-pres-eardrum-residency-w-mariam-re":{"fp":"48d86e60abfa4981","d":"2026-11-30","fehlt":"price"},
+"2026-12-24-out-of-space-xmas-eve":{"fp":"238991d72ffc022d","d":"2026-11-30","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-24-yulemorph-awakening-the-long-night":{"fp":"da00cc0a09f95ae1","d":"2026-12-20","fehlt":"price,tickets"},
+"2026-12-07-hit-it-hard-hosted-by-gdn":{"fp":"01d74c7d695bda91","d":"2026-12-02","fehlt":"flyer"},
+"2026-12-09-rave-am-mittwoch":{"fp":"f80fbbf2d181d115","d":"2026-12-02","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-10-klang-with-909-racing-team":{"fp":"3c1343b043650877","d":"2026-12-02","fehlt":"price,flyer"},
+"2026-12-11-dyst-pia-rave":{"fp":"95348b93d42e2261","d":"2026-12-11","fehlt":"lineup"},
+"2026-12-12-im-freudentaumel":{"fp":"f18283d78460fe2f","d":"2026-12-01","fehlt":"lineup,tickets"},
+"2026-12-16-rave-am-mittwoch":{"fp":"7da9da5ad4b95a85","d":"2026-12-14","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-17-donnerstag-nacht-apua-friends":{"fp":"7d4100038e7fb40c","d":"2026-12-11","fehlt":"flyer,tickets"},
+"2026-12-19-23xi-berlin":{"fp":"98010e6e8df1f8a5","d":"2026-12-14","fehlt":"tickets"},
+"2026-12-19-sometimes-we-need-help":{"fp":"b0732033be795922","d":"2026-12-18","fehlt":"genres,price,flyer"},
+"2026-12-20-morgengymnastik-wos-soundsystem":{"fp":"c1f50866ebf56a0d","d":"2026-12-14","fehlt":"tickets"},
+"2026-12-24-donnerstag-nacht-ho-ho-housetiere":{"fp":"47782e800a97cc9d","d":"2026-11-30","fehlt":"flyer,tickets"},
+"2026-12-25-rave-am-mittwoch-special":{"fp":"e1e52a3df4e4756b","d":"2026-11-30","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-25-lampenfieber":{"fp":"98d9be4851d14877","d":"2026-12-20","fehlt":"flyer,tickets"},
+"2026-12-26-synergy":{"fp":"03e2b43402108c30","d":"2026-12-20","fehlt":"lineup,flyer"},
+"2026-12-26-stefanitanz":{"fp":"d31f56e7749a5ec5","d":"2026-12-18","fehlt":"flyer,tickets"},
+"2026-12-27-morgengymnastik":{"fp":"457d046c63ba102c","d":"2026-12-20","fehlt":"flyer,tickets"},
+"2026-12-27-flut-x-callshop-radio-week-52":{"fp":"56086b5e34c4574a","d":"2026-12-20","fehlt":"lineup"},
+"2026-12-11-shuttle-service-by-non-funxion":{"fp":"23476cfba1d63b5e","d":"2026-12-11","fehlt":"genres,price,flyer"},
+"2026-12-12-4girls1deck-x-lucia-fest":{"fp":"ccefe25730059536","d":"2026-12-12","fehlt":"price,lineup"},
+"2026-12-11-oya-x-krachklub":{"fp":"f263bd97822ea7b1","d":"2026-12-11","fehlt":"price"},
+"2026-12-11-klang-with-909-racing-team":{"fp":"ca41fa5708983ede","d":"2026-12-11","fehlt":"price,flyer"},
+"2026-12-11-the-house-of-funk-between-us-davide-d-amico":{"fp":"fd6d4df1d32196ff","d":"2026-12-11","fehlt":"price,flyer"},
+"2026-12-11-sagezahn-festival-2026":{"fp":"1c5a47a63581e301","d":"2026-12-11","fehlt":"price,flyer,tickets"},
+"2026-12-12-soundbuglerei-w-nicht-die-orchideen":{"fp":"6fb89285997a4834","d":"2026-12-12","fehlt":"price"},
+"2026-12-12-yolo-taxi-with-candela-vaito-layla-jawhara":{"fp":"36df4befa8887002","d":"2026-12-12","fehlt":"genres,price,flyer"},
+"2026-12-12-nachtflug":{"fp":"6cbd2eef42a20f53","d":"2026-12-11","fehlt":"tickets"},
+"2026-12-12-sexy-metallwerkstatt":{"fp":"e878d340b5e5c820","d":"2026-12-12","fehlt":"price,lineup,flyer"},
+"2026-12-13-dayrave-christmas-birthday-celebration":{"fp":"7bb7c362e350b20d","d":"2026-12-12","fehlt":"flyer"},
+"2026-12-12-bass-bunt-secret-location":{"fp":"da39a3ee5e6b4b0d","d":"2026-12-12","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-18-disco-pisco-w-leo-live":{"fp":"da39a3ee5e6b4b0d","d":"2026-12-18","fehlt":"genres,price,flyer,tickets"},
+"2026-12-18-silent-night-expedition":{"fp":"edc3b4c40078e59d","d":"2026-12-18","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-18-f-cken-plus-temudo":{"fp":"beda5ca69a9cc596","d":"2026-12-18","fehlt":"price"},
+"2026-12-19-technoage-from-three-o-clock-clubbing-33":{"fp":"02d448b588e9034f","d":"2026-12-18","fehlt":"price"},
+"2026-12-19-punsch-rave-im-weltraum":{"fp":"da39a3ee5e6b4b0d","d":"2026-12-18","fehlt":"tickets"},
+"2026-12-19-switch":{"fp":"cc231bdf8a614030","d":"2026-12-18","fehlt":"price"},
+"2026-12-19-gesindel-der-nacht":{"fp":"f6ea8ab7c27cc1cd","d":"2026-12-14","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-19-drumworks-presents-geostatic":{"fp":"017aea03e0947971","d":"2026-12-18","fehlt":"price"},
+"2026-12-19-xperiment-nights":{"fp":"c1dc0e1f0986224c","d":"2026-12-18","fehlt":"price,flyer"},
+"2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi":{"fp":"c1161bcff52db42d","d":"2026-12-20","fehlt":"tickets"},
+"2026-12-25-bassproduction-christmas-psytrance-hi-tech-experi":{"fp":"c1161bcff52db42d","d":"2026-12-20","fehlt":"tickets"},
+"2026-12-19-donermeister-shpilki-mit-scharf":{"fp":"cb4bae6e8f154738","d":"2026-12-18","fehlt":"lineup"},
+"2026-12-25-forbidden-frequency-kramladen":{"fp":"f87602bf47de4189","d":"2026-12-20","fehlt":"price,tickets"},
+"2026-12-30-rave-am-mittwoch":{"fp":"6d280af9f56ea9aa","d":"2026-12-20","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-31-saturnalia-2027-magika-nye":{"fp":"7f8bbf28d0abe612","d":"2026-12-20","fehlt":"price,lineup,flyer"},
+"2026-12-31-the-grand-nye":{"fp":"66d6144d9a714984","d":"2026-12-20","fehlt":"lineup"},
+"2026-12-31-psyjungle-new-year-s-eve":{"fp":"e9f224c9652bf13f","d":"2026-12-20","fehlt":"tickets"},
+"2026-12-31-addicted-to-pressure-30h-nye-rave":{"fp":"226e6e9678858ce4","d":"2026-12-20","fehlt":"lineup"},
+"2026-12-31-infract":{"fp":"f86829f5dbdce862","d":"2026-12-20","fehlt":"price"},
+"2026-12-31-auslander-haus-new-year-s-party":{"fp":"4aeb7f3bfdf6fd3b","d":"2026-12-20","fehlt":"lineup"},
+"2026-12-31-new-year-s-eve":{"fp":"f271b5d0eba17038","d":"2026-12-20","fehlt":"lineup"},
+"2026-12-31-silvester-im-werk":{"fp":"0939cecf73ec75a6","d":"2026-12-19","fehlt":"flyer"},
+"2026-12-31-nye-gala":{"fp":"f393dca932a38408","d":"2026-12-20","fehlt":"flyer,tickets"},
+"2026-12-31-ashida-park-x-underworld-nye-2027":{"fp":"cc72c0cca0e8f209","d":"2026-12-20","fehlt":"price,flyer"},
+"2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester":{"fp":"e28e6726d375d6f5","d":"2026-12-20","fehlt":"price,flyer"},
+"2027-01-01-2027-transmission":{"fp":"8c448016f7dc7bb3","d":"2026-12-20","fehlt":"lineup"},
+"2027-01-02-fuelized-friends-first-strike-2027":{"fp":"8035f15922e7590f","d":"2026-12-20","fehlt":"tickets"},
+"2027-01-02-techno-obscene-37-nine-o-nine-x-lsh":{"fp":"5b8c56f1bd8a2ad2","d":"2026-12-14","fehlt":"price"},
+"2027-01-08-nachtschicht-revival-deluxe-edition":{"fp":"6f49f0b826894d66","d":"2026-12-19","fehlt":"tickets"},
+"2027-01-08-loose-rhythms":{"fp":"e89d41ff08295780","d":"2026-12-19","fehlt":"genres,price,lineup,flyer"},
+"2027-01-08-high-voltage-fairies-in-the-pit":{"fp":"e9eba320782a6304","d":"2026-12-19","fehlt":"price"},
+"2027-01-09-303-presents-let-it-roll-winter-warm-up-2027":{"fp":"5f08ac819d4211c6","d":"2026-12-19","fehlt":"price,lineup,tickets"},
+"2027-01-09-psytrance-werk":{"fp":"e35ec32f7ac05d3b","d":"2026-12-19","fehlt":"price,lineup,flyer,tickets"},
+"2026-12-23-tocame-release-party":{"fp":"520c3212bbc8915a","d":"2026-12-20","fehlt":"price,flyer"},
+"2026-12-26-salvation-disko":{"fp":"4da62558f4b2b8c8","d":"2026-12-20","fehlt":"genres,price,lineup,flyer"},
+"2027-01-02-selektion-001":{"fp":"cfb08a08fdfa713e","d":"2026-12-20","fehlt":"flyer,tickets"},
+"2027-01-08-herzfrequenz-resident-flinta-showcase":{"fp":"cd9f06312b214c42","d":"2026-12-19","fehlt":"price,flyer"},
+"2027-01-08-park-it-here-w-skalah-uk":{"fp":"0990540bc742b9ab","d":"2026-12-19","fehlt":"price,flyer"},
+"2027-01-08-demolition-de-la-blithe":{"fp":"780b8595526f20f8","d":"2026-12-19","fehlt":"price,lineup,flyer"},
+"2027-01-08-s-o-u-l-utopia-lviii-supersexynova":{"fp":"ce86ab1732409018","d":"2026-12-19","fehlt":"genres,price,lineup"},
+"2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze":{"fp":"d79cebaffd495df3","d":"2026-12-19","fehlt":"genres,price,flyer"},
+"2027-01-15-panzerschokolade":{"fp":"70855ae4121db436","d":"2026-12-19","fehlt":"price,lineup,flyer,tickets"},
+"2027-01-15-paradies-garten-with-james-creed-the-ghost":{"fp":"b99197f79b2f5797","d":"2026-12-19","fehlt":"price,flyer"},
+"2027-01-15-forbidden-frequency":{"fp":"900459ce0127d985","d":"2026-12-19","fehlt":"flyer"},
+"2027-01-16-traveling-without-moving":{"fp":"b8fe71a2ef9b1298","d":"2026-12-19","fehlt":"price,lineup"},
+"2026-12-26-stefanie":{"fp":"3e057270ea203d18","d":"2026-12-20","fehlt":"flyer,tickets"}}
