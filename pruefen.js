@@ -2419,26 +2419,5 @@ window.PRUEF=[
    "https://open.spotify.com/track/3L2cLAzFNTG4V9HoBHHsGN"
   ],
   "karten": []
- },
- {
-  "id": "link-art-pau-links-ra",
-  "ts": "2026-12-20",
-  "lauf": "profil-lauf",
-  "typ": "link",
-  "titel": "PAU (AOS x votiv90, 26.03.2027) – RA-Profil?",
-  "text": "RA kennt „PAU (6)“; ob das der Act der AOS-x-votiv90-Nacht im PRST ist, ist nicht belegt.",
-  "links": [
-   "https://ra.co/dj/pau-6"
-  ],
-  "karten": [],
-  "vorschlag": {
-   "kind": "art",
-   "op": "edit",
-   "key": "PAU",
-   "title": "PAU",
-   "data": {
-    "links.ra": "https://ra.co/dj/pau-6"
-   }
-  }
  }
 ];
