@@ -2385,5 +2385,60 @@ window.PRUEF=[
    "https://www.theloft.at/bass-bussi-4/"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-florian-scheibein-links-sp",
+  "ts": "2026-12-20",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Florian Scheibein – Spotify-Profil?",
+  "text": "Spotify hat ein Artist-Profil mit genau diesem (seltenen) Namen; Releases konnten nicht geprüft werden.",
+  "links": [
+   "https://open.spotify.com/artist/4folnwvIdDIvanluUQQLMe",
+   "https://ra.co/dj/florianscheibein"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Florian Scheibein",
+   "title": "Florian Scheibein",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/4folnwvIdDIvanluUQQLMe"
+   }
+  }
+ },
+ {
+  "id": "spotify-scheibosan-spotify-artist-id-fehlt",
+  "ts": "2026-12-20",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Scheibosan – Spotify-Artist-ID fehlt",
+  "text": "Auf Spotify gibt es Tracks von Scheibosan (mit Shanti Roots, z. B. „Vaccine High“), die Artist-Seite selbst ließ sich ohne Seitenabruf nicht ermitteln.",
+  "links": [
+   "https://open.spotify.com/track/3L2cLAzFNTG4V9HoBHHsGN"
+  ],
+  "karten": []
+ },
+ {
+  "id": "link-art-pau-links-ra",
+  "ts": "2026-12-20",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "PAU (AOS x votiv90, 26.03.2027) – RA-Profil?",
+  "text": "RA kennt „PAU (6)“; ob das der Act der AOS-x-votiv90-Nacht im PRST ist, ist nicht belegt.",
+  "links": [
+   "https://ra.co/dj/pau-6"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "PAU",
+   "title": "PAU",
+   "data": {
+    "links.ra": "https://ra.co/dj/pau-6"
+   }
+  }
  }
 ];
