@@ -2432,5 +2432,30 @@ window.PRUEF=[
    "https://www.goabase.net/api/party/json/118724"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-2026-12-31-silvester-am-badeschiff-aufnehmen",
+  "ts": "2026-12-21",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2026-12-31 Silvester am Badeschiff – aufnehmen?",
+  "text": "Techno Airlines listet eine Clubnacht „SILVESTER AM BADESCHIFF“ am 31.12. ab 18:30 (RA 2607785), ohne Lineup und Genres. Badeschiff ist keine bekannte Location in V – daher nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/silvester-am-badeschiff-badeschiff-2026-12-31",
+   "https://ra.co/events/2607785"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-2027-01-16-matsumoto-is-calling-flucc-deck-genre-unklar",
+  "ts": "2026-12-21",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2027-01-16 Matsumoto is calling (FLUCC Deck) – Genre unklar",
+  "text": "FLUCC listet am 16.01. ab 21:00 eine Party auf dem Deck mit DJ Sandy, DJ Querbeet, DJ leiji_matsumoto und DJ Kruzio, Eintritt frei. Keine Genre-Angabe, daher nicht eingetragen.",
+  "links": [
+   "https://flucc.at/events/4JnrLZ-matsumoto-is-calling/"
+  ],
+  "karten": []
  }
 ];
