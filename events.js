@@ -10123,7 +10123,8 @@ const AR={
   "labels": [
    "Freeride Millenium"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-21"
  },
  "Trugbild": {
   "links": {
@@ -16222,7 +16223,9 @@ const AR={
   "src": [
    "https://enoltralive.bandcamp.com/music"
   ],
-  "infoChk": "2026-11-01"
+  "infoChk": "2026-11-01",
+  "setsChecked": "2026-12-21",
+  "spChk": "2026-12-21"
  },
  "The Bear": {
   "noImg": "2026-11-03",
@@ -16242,7 +16245,8 @@ const AR={
  "Luminoise": {
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-21"
  },
  "Nikø Nøx": {
   "img": "https://static.ra.co/images/profiles/square/nikonox.jpg?dateUpdated=1793026945000",
@@ -49094,7 +49098,8 @@ const AR={
    "https://ra.co/dj/aras",
    "https://ra.co/events/2099735"
   ],
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "spChk": "2026-12-21"
  },
  "Jalen Mess": {
   "links": {
@@ -61915,6 +61920,278 @@ const AR={
   "genres": [
    "Breakbeat"
   ]
+ },
+ "Adam Vandal": {
+  "from": {
+   "de": "Prag, Tschechien",
+   "en": "Prague, Czechia"
+  },
+  "genres": [
+   "Tekno",
+   "Acid"
+  ],
+  "img": "https://f4.bcbits.com/img/0011690033_23.jpg",
+  "bio": {
+   "de": "Adam Vandal ist ein Tekno- und Acid-Produzent und DJ aus Prag, der seit Anfang der 2000er analoge Live-Sets spielt. Er veröffentlicht u. a. die TOOL-Reihe und auf DCT Records, oft gemeinsam mit TMH aka Tim Haze.",
+   "en": "Adam Vandal is a tekno and acid producer and DJ from Prague who has been playing analogue live sets since the early 2000s. He releases the TOOL series and on DCT Records, often together with TMH aka Tim Haze."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/adam-vandal",
+   "bc": "https://adamvandal.bandcamp.com"
+  },
+  "sets": [
+   {
+    "t": "Adam Vandal DJ set @ FNSE Acid Waves, Prag (05.10.2018)",
+    "u": "https://soundcloud.com/adam-vandal/adam-vandal-dj-set-fnse-acid-waves-5102018-boat-altenburg-1964-prague"
+   },
+   {
+    "t": "Adam Vandal LIVE @ Dabl Trabl, Brünn (31.10.2014)",
+    "u": "https://soundcloud.com/adam-vandal/adam-vandal-live-dabl-trabl-brno-czech-rep-31102014"
+   }
+  ],
+  "setsChecked": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21",
+  "src": [
+   "https://adamvandal.bandcamp.com/",
+   "https://soundcloud.com/adam-vandal"
+  ]
+ },
+ "Sevenum Six": {
+  "from": {
+   "de": "Belgien",
+   "en": "Belgium"
+  },
+  "genres": [
+   "Acid",
+   "Gabber"
+  ],
+  "img": "https://mokumrecords.nl/wp-content/uploads/2026/01/Sevenum-Six-scaled.jpg",
+  "bio": {
+   "de": "Sevenum Six aus Belgien verbindet seit 2008 Acidcore und Gabber in intensiven Live-Sets mit analogem und digitalem Equipment. Er hat über 60 Vinyl-Releases, u. a. auf Obs.cur, Cult Collective, Narcosis und Mokum.",
+   "en": "Belgium's Sevenum Six has been fusing acidcore and gabber into intense live sets with analogue and digital gear since 2008. He has over 60 vinyl releases on labels such as Obs.cur, Cult Collective, Narcosis and Mokum."
+  },
+  "labels": [
+   "Obs.cur",
+   "Cult Collective",
+   "Narcosis",
+   "Mokum Records"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/sevenumsix_live",
+   "ra": "https://ra.co/dj/sevenumsix"
+  },
+  "sets": [
+   {
+    "t": "Sevenum Six Live @ Dour Festival 2019",
+    "u": "https://soundcloud.com/sevenumsix_live/sevenum-six-live-dour-festival-2019"
+   },
+   {
+    "t": "Sevenum Six – 90's Rave DJ-Set",
+    "u": "https://soundcloud.com/sevenumsix_live/sevenum-six-90s-rave-djset"
+   }
+  ],
+  "setsChecked": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21",
+  "src": [
+   "https://mokumrecords.nl/?p=5149",
+   "https://ra.co/dj/sevenumsix"
+  ]
+ },
+ "Enko": {
+  "alias": [
+   "ENKO"
+  ],
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Acid",
+   "Tekno"
+  ],
+  "img": "https://f4.bcbits.com/img/0038508600_23.jpg",
+  "bio": {
+   "de": "ENKO ist ein Wiener Acid- und Tekno-Produzent aus dem Umfeld von Multiplan Kollektiv und Cult Collective. Vinyl-Releases u. a. auf Violent Cases, FTSK, Cult Collective, Obs.cur und VIES.",
+   "en": "ENKO is a Viennese acid and tekno producer connected to Multiplan Kollektiv and Cult Collective, with vinyl releases on Violent Cases, FTSK, Cult Collective, Obs.cur and VIES."
+  },
+  "labels": [
+   "Violent Cases",
+   "FTSK",
+   "Cult Collective",
+   "Obs.cur"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/enkosound",
+   "bc": "https://enkosound.bandcamp.com",
+   "sp": "https://open.spotify.com/artist/2osertIOhrVHeuRnWIANBt"
+  },
+  "sets": [
+   {
+    "t": "Cyberjam Part 1 – IND & ENKO live @ Studio Stabil, Berlin (02/2019)",
+    "u": "https://soundcloud.com/enkosound/cyberjam-part-1-ind-enko"
+   }
+  ],
+  "setsChecked": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21",
+  "src": [
+   "https://enkosound.bandcamp.com/music"
+  ]
+ },
+ "Ling Ling": {
+  "alias": [
+   "Ling303Ling"
+  ],
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Acid",
+   "Tekno"
+  ],
+  "img": "https://f4.bcbits.com/img/0022737740_23.jpg",
+  "bio": {
+   "de": "Ling Ling (Ling303Ling) ist ein Acid-Produzent aus Wien aus dem Umfeld von FTSK, Makava, Multiplan Kollektiv und Cult Collective. Tracks erschienen u. a. auf Acid Crush, Demontage, FTSK und Obscur.",
+   "en": "Ling Ling (Ling303Ling) is a Viennese acid producer connected to FTSK, Makava, Multiplan Kollektiv and Cult Collective, with tracks on Acid Crush, Demontage, FTSK and Obscur."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/freetaxler",
+   "bc": "https://ling303ling.bandcamp.com",
+   "sp": "https://open.spotify.com/artist/1MSRMPwsALJ7mY9AwIr49t"
+  },
+  "setsChecked": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21",
+  "src": [
+   "https://ling303ling.bandcamp.com/music"
+  ]
+ },
+ "TMH aka Tim Haze": {
+  "alias": [
+   "TMH",
+   "Tim Haze",
+   "TMH Tranzit"
+  ],
+  "genres": [
+   "Tekno",
+   "Acid"
+  ],
+  "bio": {
+   "de": "TMH aka Tim Haze (früher TMH Tranzit) ist ein Tekno-Live-Act, der u. a. mit Adam Vandal auf DCT Records veröffentlicht (Mental Warehouse Jam) und bei RomaniaTek und LocalHeroes in Prag spielte.",
+   "en": "TMH aka Tim Haze (formerly TMH Tranzit) is a tekno live act who releases with Adam Vandal on DCT Records (Mental Warehouse Jam) and has played RomaniaTek and LocalHeroes in Prague."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/tmh-tranzit",
+   "ra": "https://ra.co/dj/tmhtranzit"
+  },
+  "sets": [
+   {
+    "t": "Tribal Engineers Live @ LocalHeroes Prague 2018",
+    "u": "https://soundcloud.com/tmh-tranzit/tribal-engineers-live-localheroes-prague-2018"
+   },
+   {
+    "t": "tmh_Tranzit live @ RomaniaTek 2013",
+    "u": "https://soundcloud.com/tmh-tranzit/tmh_tranzit-live-romaniatek"
+   }
+  ],
+  "noImg": "2026-12-21",
+  "setsChecked": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21",
+  "src": [
+   "https://soundcloud.com/tmh-tranzit"
+  ]
+ },
+ "Fabiano José": {
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "img": "https://f4.bcbits.com/img/0019605595_23.jpg",
+  "bio": {
+   "de": "Fabiano José ist DJ und Produzent aus Wien, seit 2010 in der elektronischen Musik zu Hause; zum Auflegen und Produzieren kam er über seinen älteren Bruder John Weltreise. Seine „Universe EP“ erschien auf Pirka.",
+   "en": "Fabiano José is a Vienna-based DJ and producer who has been into electronic music since 2010 and got into DJing and producing through his older brother John Weltreise. His 'Universe EP' was released on Pirka."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/fabianojose",
+   "sc": "https://soundcloud.com/fabiano_jose",
+   "bc": "https://fabianojose.bandcamp.com",
+   "ig": "https://www.instagram.com/fabiano__jose/"
+  },
+  "setsChecked": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21",
+  "src": [
+   "https://fabianojose.bandcamp.com/",
+   "https://ra.co/dj/fabianojose",
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Femcat": {
+  "from": {
+   "de": "Stuttgart",
+   "en": "Stuttgart"
+  },
+  "bio": {
+   "de": "Femcat ist Besitzerin, Resident und „gute Seele“ des Stuttgarter Clubs Romantica; mit dem Auflegen begann sie in Heilbronn.",
+   "en": "Femcat is the owner, resident and 'good soul' of Stuttgart club Romantica; she started DJing in Heilbronn."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/femcat",
+   "sc": "https://soundcloud.com/femke-b-rkle"
+  },
+  "sets": [
+   {
+    "t": "TUNESDAY Nr.71 live from Planetarium – Femcat",
+    "u": "https://soundcloud.com/femke-b-rkle/tunesday-nr71-femcat"
+   }
+  ],
+  "noImg": "2026-12-21",
+  "setsChecked": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21",
+  "src": [
+   "https://ra.co/dj/femcat",
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Weise": {
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "bio": {
+   "de": "Wiener DJ, bekannt aus den Reihen Destroy, WRCKD, puff zack! und dem Bubble Club, mit einer Vorliebe für den gepflegten 4/4-Takt.",
+   "en": "Viennese DJ known from the Destroy, WRCKD and puff zack! nights and Bubble Club, with a love for a well-kept 4/4 beat."
+  },
+  "noImg": "2026-12-21",
+  "noLinks": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21",
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Florian": {
+  "noImg": "2026-12-21",
+  "noLinks": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21"
+ },
+ "Malek": {
+  "noImg": "2026-12-21",
+  "noLinks": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21"
+ },
+ "Elias Vo": {
+  "noImg": "2026-12-21",
+  "noLinks": "2026-12-21",
+  "spChk": "2026-12-21",
+  "infoChk": "2026-12-21"
  }
 };
 

@@ -2457,5 +2457,75 @@ window.PRUEF=[
    "https://flucc.at/events/4JnrLZ-matsumoto-is-calling/"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-sevenum-six-links-sp",
+  "ts": "2026-12-21",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Sevenum Six – Spotify-Profil?",
+  "text": "Spotify-Suche liefert ein Artist-Profil „sevenum six“ mit genau passendem Namen; Inhalt (Acidcore/Gabber) ließ sich nicht abrufen und daher nicht belegen.",
+  "links": [
+   "https://open.spotify.com/artist/56SW3eVuOUs62pvYKJyqMs",
+   "https://mokumrecords.nl/?p=5149"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Sevenum Six",
+   "title": "Spotify-Link",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/56SW3eVuOUs62pvYKJyqMs"
+   }
+  }
+ },
+ {
+  "id": "spotify-art-fabiano-jose-links-sp",
+  "ts": "2026-12-21",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Fabiano José – Spotify-Profil?",
+  "text": "Spotify-Suche liefert ein Artist-Profil „Fabiano José“ mit genau passendem Namen; ob es der Wiener DJ (Universe EP auf Pirka) ist, ließ sich nicht belegen.",
+  "links": [
+   "https://open.spotify.com/artist/5lN0vh4zV85FIaxzjf8pXD",
+   "https://soundcloud.com/fabiano_jose"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Fabiano José",
+   "title": "Spotify-Link",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/5lN0vh4zV85FIaxzjf8pXD"
+   }
+  }
+ },
+ {
+  "id": "doppelt-aras-selektion-002-08-01-2027-anderer-artist",
+  "ts": "2026-12-21",
+  "lauf": "profil-lauf",
+  "typ": "doppelt",
+  "titel": "Aras (selektion 002, 08.01.2027) – anderer Artist?",
+  "text": "Laut SASS ist der Aras bei selektion 002 aus Oberösterreich, FM4-Resident und spielt House; der AR-Eintrag „Aras“ beschreibt einen Drum-&-Bass-DJ aus Tschechien (RA). Vermutlich zwei verschiedene Personen – Eintrag/Lineup prüfen.",
+  "links": [
+   "https://sassvienna.com/de/programm",
+   "https://ra.co/dj/aras"
+  ],
+  "karten": []
+ },
+ {
+  "id": "lineup-morgengymnastik-03-01-2027-malek-oder-malex",
+  "ts": "2026-12-21",
+  "lauf": "profil-lauf",
+  "typ": "lineup",
+  "titel": "Morgengymnastik 03.01.2027 – Malek oder Malex?",
+  "text": "SASS nennt „Malek“, Techno Airlines schreibt „Malex & Elias Vo“. Schreibweise prüfen.",
+  "links": [
+   "https://www.technoairlines.com/event/morgengymnastik-with-malex-elias-vo-sass-music-club-2027-01-03",
+   "https://sassvienna.com/de/programm/event/morgengymnastik-178"
+  ],
+  "karten": []
  }
 ];
