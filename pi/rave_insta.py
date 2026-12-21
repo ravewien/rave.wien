@@ -48,7 +48,7 @@ import json, os, sys, time, random, logging, urllib.request, urllib.error, hashl
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-VERSION = "2026-12-21.1"
+VERSION = "2026-12-21.2"
 BASE = os.environ.get("RW_BASE", "https://rave.wien/")
 SELF = Path(__file__).resolve()
 UPDATE_ALLE = timedelta(hours=1)
@@ -396,6 +396,30 @@ def reddit_pruefen(state, now, von_hand=False):
         "\n\nDer Pi schaut zweimal am Tag nach (ab 9 und ab 19 Uhr). Abschalten: REDDIT=nein in ~/.rave-insta/config"
     mail(f"🔊 r/wien: {len(neu)} neue{'r' if len(neu) == 1 else ''} Post{'s' if len(neu) > 1 else ''} über Raves", text)
     say(f"Reddit: {len(neu)} neue Rave-Posts → Mail")
+
+def reddit_testmail(state):
+    """Einmalig nach dem Update: die 5 neuesten r/wien-Posts mailen, damit man sieht, dass der Zugriff auf Reddit klappt."""
+    import xml.etree.ElementTree as ET, html as _html
+    req = urllib.request.Request(REDDIT_FEED, headers={"User-Agent": REDDIT_UA, "Accept": "application/atom+xml,application/xml;q=0.9,*/*;q=0.5"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            roh = r.read(3_000_000); status = r.status
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        es = ET.fromstring(roh).findall("a:entry", ns)
+        zeilen = []
+        for e in es[:5]:
+            l = e.find("a:link", ns)
+            zeilen.append(f"• {_html.unescape(e.findtext('a:title', '', ns) or '').strip()}\n  {l.get('href') if l is not None else ''}")
+        ok = mail("✅ rave.wien Pi: Reddit-Zugriff funktioniert",
+                  f"Test (einmalig): Der Pi hat r/wien erreicht (HTTP {status}, {len(es)} Posts im Feed).\nDie 5 neuesten Posts:\n\n" + "\n\n".join(zeilen) +
+                  "\n\nAb jetzt kommt nur noch eine Mail, wenn es um Raves geht (ab 9 und ab 19 Uhr).")
+        say(f"Reddit-Test: OK (HTTP {status}, {len(es)} Posts) – Mail {'verschickt' if ok else 'NICHT verschickt'}")
+    except Exception as e:
+        mail("⚠️ rave.wien Pi: Reddit-Zugriff klappt nicht",
+             f"Test (einmalig): Der Pi konnte r/wien nicht abrufen.\nFehler: {e}\n\nAdresse: {REDDIT_FEED}\n"
+             "Der Pi umgeht keine Sperre. Claude kann sich das anschauen, wenn du ihm diese Mail schickst.")
+        say(f"Reddit-Test: FEHLER {e}")
+    state["reddit_test"] = VERSION
 
 def story_an():
     return load_config().get("STORY", "ja").lower() not in ("nein", "no", "0", "aus")
@@ -1061,8 +1085,12 @@ def main():
         print("Testmail verschickt an " + cfg["MAIL_TO"] if ok else f"Testmail fehlgeschlagen – Details in {HOME / 'log.txt'}"); return
     if cmd == "reddit":
         reddit_pruefen(state, now, von_hand=True); save_state(state); return
+    if cmd == "reddit-test":
+        reddit_testmail(state); save_state(state); return
     # normaler Lauf
     try:
+        if not state.get("reddit_test"):
+            reddit_testmail(state); save_state(state)
         reddit_pruefen(state, now); save_state(state)
     except Exception as e:
         log.error(f"Reddit-Prüfung fehlgeschlagen: {e}")
