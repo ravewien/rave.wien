@@ -1,3 +1,19 @@
 {
- "posts": []
+ "posts": [
+  {
+   "datum": "2026-12-24",
+   "posten_ab": "2026-12-23T08:00:00+01:00",
+   "story_ab": "2026-12-23T16:00:00+01:00",
+   "bilder": [
+    "ig/2026-12-24/1.jpg",
+    "ig/extra/space/1.mp4"
+   ],
+   "text": "DONNERSTAG 24.12. – 3 Events in Wien 🖤\n\n22:00 Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psytrance Night\n📍 Weberknecht · Bassproduction · Nasty Connexion\n\n23:00 YULEMORPH – Awakening the Long Night\n📍 The Chamber · Unstoppable Organizerteam\n\n23:00 Donnerstag Nacht – Ho Ho Housetiere\n📍 @sassmusicclub · @housetiere_vienna\n\nAlle Lineups, Preise & Tickets auf rave.wien 🔗 Link in Bio\n\n#ravewien #techno #wien #vienna #rave #viennanightlife #clubbing",
+   "erwaehnt": [
+    "@sassmusicclub",
+    "@housetiere_vienna"
+   ],
+   "events": 3
+  }
+ ]
 }
