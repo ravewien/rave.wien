@@ -33,7 +33,7 @@ Warteschlange, siehe ig/plan.json; ohne "story_ab": kurz nach Mitternacht am Ver
 Event-Bildern (höchstens 4, im Abstand von einigen Minuten), bei Zwischenposts mit dem ersten Bild; angehängte Extra-Bilder
 kommen nicht in die Story. Jede Story hat einen antippbaren Verweis auf den Post. Abschalten: STORY=nein in ~/.rave-insta/config.
 
-Reddit: Zweimal am Tag (ab 9 und ab 19 Uhr) schaut der Pi in die neuesten Posts auf r/wien (öffentlicher RSS-Feed, ohne Anmeldung)
+Reddit (STANDARDMÄSSIG AUS – Reddit hat die RSS-Feeds am 13.11.2026 abgeschaltet): Zweimal am Tag (ab 9 und ab 19 Uhr) schaute der Pi in die neuesten Posts auf r/wien (öffentlicher RSS-Feed, ohne Anmeldung)
 und schickt eine Mail mit den Links, wenn es neue Posts über Raves/Techno/Fortgehen gibt. Abschalten: REDDIT=nein in ~/.rave-insta/config.
 Von Hand: ~/rave-insta/rave reddit
 
@@ -48,7 +48,7 @@ import json, os, sys, time, random, logging, urllib.request, urllib.error, hashl
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-VERSION = "2026-12-21.2"
+VERSION = "2026-12-21.3"
 BASE = os.environ.get("RW_BASE", "https://rave.wien/")
 SELF = Path(__file__).resolve()
 UPDATE_ALLE = timedelta(hours=1)
@@ -350,7 +350,9 @@ REDDIT_WORT = re.compile(r"\b(raves?|raver\w*|techno\w*|tekk?no|hardtekk?|afterh
                          r"party|partys|parties|drum ?(?:and|&|n|'n') ?bass|dnb|psy-?trance|free ?party|open ?airs?|festival\w*|dj-?sets?)\b", re.I)
 
 def reddit_an():
-    return load_config().get("REDDIT", "ja").lower() not in ("nein", "no", "0", "aus")
+    # Aus: Reddit hat seine RSS-Feeds am 13.11.2026 abgeschaltet (Antwort 404 „Not Found“), .json braucht eine Anmeldung.
+    # Einschalten nur, wenn es wieder einen offiziellen Weg ohne Anmeldung gibt: REDDIT=ja in ~/.rave-insta/config
+    return load_config().get("REDDIT", "nein").lower() in ("ja", "yes", "1", "an")
 
 def reddit_pruefen(state, now, von_hand=False):
     """Neue r/wien-Posts über Raves → eine Mail mit Links. Läuft je einmal ab 9 und ab 19 Uhr (Wiener Zeit)."""
@@ -1089,7 +1091,7 @@ def main():
         reddit_testmail(state); save_state(state); return
     # normaler Lauf
     try:
-        if not state.get("reddit_test"):
+        if reddit_an() and not state.get("reddit_test"):
             reddit_testmail(state); save_state(state)
         reddit_pruefen(state, now); save_state(state)
     except Exception as e:
