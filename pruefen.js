@@ -2527,5 +2527,18 @@ window.PRUEF=[
    "https://sassvienna.com/de/programm/event/morgengymnastik-178"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-2026-12-24-yulemorph-goabase-eintrag-118724-zeigt-jetzt-anderes-event",
+  "ts": "2026-12-21",
+  "lauf": "luecken-e73",
+  "typ": "hinweis",
+  "titel": "2026-12-24 YULEMORPH – goabase-Eintrag 118724 zeigt jetzt anderes Event",
+  "text": "Die goabase-Seite und API zu ID 118724 (bisherige Quelle von YULEMORPH, The Chamber) zeigen jetzt 'SILENT NIGHT EXPEDITION' am 18.12. desselben Veranstalters. Bitte prüfen, ob YULEMORPH am 24.12. noch stattfindet.",
+  "links": [
+   "https://www.goabase.net/party/yulemorph/118724",
+   "https://www.goabase.net/api/party/json/118724"
+  ],
+  "karten": []
  }
 ];
