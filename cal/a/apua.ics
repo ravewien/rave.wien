@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-10-morgengymnastik@rave.wien
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Vienna:20270110T060000
+DTEND;TZID=Europe/Vienna:20270110T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Apua\, Felix Rupprecht\nVeranstalter: Morgengymnastik\nEintri
+ tt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Clu
+ b: Diesmal übernehmen Felix Rupprecht und Apua und sorgen dafür\, dass
+  die Tanzfläche von 6 bis 11 Uhr voll bleibt. Eintritt 15 €. Alle SAS
+ S-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab
+  18.\n\nhttps://rave.wien/e/2027-01-10-morgengymnastik
+URL:https://rave.wien/e/2027-01-10-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
 UID:2025-07-25-grelle-forelle-sommerfest@rave.wien
 DTSTAMP:20250725T000000Z
 DTSTART;VALUE=DATE:20250725

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-s3xi-berlin@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T230000
-DTEND;TZID=Europe/Vienna:20261220T060000
-SUMMARY:S3XI Berlin
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Kirsch\, Siggatunez\, Marie Phi\, Chris Ku\nEintritt: 10–15
-  €\n\n„23XI Berlin“ im SASS Music Club unter dem Motto „Berlin m
- eets Wien“\, von 23 bis 6 Uhr. Es spielen Kirsch\, Siggatunez\, Marie 
- Phi und Chris Ku. Eintritt 10–15 € inklusive Willkommensgetränk. Al
- le SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einl
- ass ab 18.\n\nhttps://rave.wien/e/2026-12-19-s3xi-berlin
-URL:https://rave.wien/e/2026-12-19-s3xi-berlin
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-morgengymnastik-wos-soundsystem@rave.wien
 DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Vienna:20261220T060000
@@ -156,6 +141,102 @@ DESCRIPTION:Tsodor\, Frau Hofmann\, Manu Script\nEintritt: 10–15 €\n\
  areness-Team vor Ort\, Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-02-
  selektion-001
 URL:https://rave.wien/e/2027-01-02-selektion-001
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-morgengymnastik@rave.wien
+DTSTAMP:20270103T000000Z
+DTSTART;TZID=Europe/Vienna:20270103T060000
+DTEND;TZID=Europe/Vienna:20270103T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Malek\, Elias Vo\nVeranstalter: Morgengymnastik\nEintritt: 15
+  €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\, zu
+ m Abschluss des langen Feiertagswochenendes: „Drei Tage Feiertage\, dr
+ ei Nächte im SASS\, und zum Schluss noch eine Runde Morgengymnastik.“
+  Von 6 bis 11 Uhr legen Malek und Elias Vo auf. Eintritt 15 €. Alle SA
+ SS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass a
+ b 18.\n\nhttps://rave.wien/e/2027-01-03-morgengymnastik
+URL:https://rave.wien/e/2027-01-03-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-donnerstag-nacht-fabiano-s-birthday-bash@rave.wien
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=Europe/Vienna:20270107T230000
+DTEND;TZID=Europe/Vienna:20270108T060000
+SUMMARY:Donnerstag Nacht – Fabiano's Birthday Bash
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Fabiano José\, Florian\, Artemuse\nEintritt: 10–15 €\n\n
+ Donnerstag Nacht im SASS Music Club als Geburtstagsparty von Fabiano Jos
+ é. Er ist seit 2010 in der elektronischen Musik zu Hause und kam über 
+ seinen älteren Bruder John Weltreise zum Auflegen und Produzieren. Flor
+ ian\, ein guter Freund und vielen noch aus dem Club Fatale bekannt\, bri
+ ngt frische Sounds mit. Artemuse legt seit 2015 in Wien auf\, springt m
+ ühelos zwischen Genres und veranstaltet seit 2025 die Reihe JEEZ LOUISE
+ \; ihr Vater betrieb in Griechenland einen Club. Von 23 bis 6 Uhr\, Eint
+ ritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltunge
+ n werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://
+ rave.wien/e/2027-01-07-donnerstag-nacht-fabiano-s-birthday-bash
+URL:https://rave.wien/e/2027-01-07-donnerstag-nacht-fabiano-s-birthday-ba
+ sh
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-selektion-002@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T060000
+SUMMARY:selektion 002
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mareia\, Weise\, Aras\nEintritt: 10–15 €\n\nZweite Ausgab
+ e der Reihe „selektion“ im SASS Music Club am ersten Wochenende des 
+ Jahres – laut Club teilen sich drei Generationen Wiener Clubkultur die
+  Nacht. Mareia ist seit zehn Jahren in der Clubkultur unterwegs\, produz
+ iert selbst und gehört zum Heimlich-Kollektiv\; Hip-Hop reist in ihren 
+ Sets immer mit. Weise kommt für diese Nacht aus der DJ-Pension zurück 
+ – bekannt aus Destroy\, WRCKD\, puff zack! und dem Bubble Club\, mit e
+ iner Liebe zum gepflegten 4/4-Takt. Aras aus Oberösterreich legt seit f
+ ast acht Jahren auf\, ist seit 2025 FM4-Resident\, spielte auf Frequency
+ \, Nova Rock und Donauinselfest und zeigt zum Abschluss ihre House-Seite
+ . Von 23 bis 6 Uhr\, Eintritt 10–15 € inklusive Willkommensgetränk.
+  Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; E
+ inlass ab 18.\n\nhttps://rave.wien/e/2027-01-08-selektion-002
+URL:https://rave.wien/e/2027-01-08-selektion-002
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-romantica-x-sass@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T050000
+SUMMARY:Romantica x Sass
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Femcat\, Jorkes\, Nick Hanzo\nEintritt: 10–15 €\n\nDer St
+ uttgarter Club Romantica zu Gast im SASS Music Club. Femcat\, Besitzerin
+ \, Resident und „gute Seele“ des Romantica\, begann in Heilbronn mit
+  dem Auflegen und spielt verspielt und frech. Jorkes gründete 2016 mit 
+ Paris Böhm Freeride Millenium (Label\, Kollektiv und Partyreihe im Roma
+ ntica)\, ist Resident im Münchner Blitz\, spielte im Berghain\, der Pan
+ orama Bar und im Bassiani und veröffentlichte auf Permanent Vacation un
+ d Live at Robert Johnson. Nick Hanzo legt seit über 20 Jahren auf (ange
+ fangen in Madrid)\, hat über 50 Releases und 2026 sein erstes Album „
+ Planet 126“ veröffentlicht\, das konsequent 126 BPM hält. Von 23 bis
+  5 Uhr\, Eintritt 10–15 € inklusive Willkommensgetränk. Alle SASS-V
+ eranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab 18
+ .\n\nhttps://rave.wien/e/2027-01-09-romantica-x-sass
+URL:https://rave.wien/e/2027-01-09-romantica-x-sass
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-morgengymnastik@rave.wien
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Vienna:20270110T060000
+DTEND;TZID=Europe/Vienna:20270110T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Apua\, Felix Rupprecht\nVeranstalter: Morgengymnastik\nEintri
+ tt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Clu
+ b: Diesmal übernehmen Felix Rupprecht und Apua und sorgen dafür\, dass
+  die Tanzfläche von 6 bis 11 Uhr voll bleibt. Eintritt 15 €. Alle SAS
+ S-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab
+  18.\n\nhttps://rave.wien/e/2027-01-10-morgengymnastik
+URL:https://rave.wien/e/2027-01-10-morgengymnastik
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-zyklop-first-spin-with-gibs-jesus-genius-and-korm@rave.wien
@@ -3876,5 +3957,20 @@ DESCRIPTION:Joyce Muniz\, Joules\nVeranstalter: Wohnzimmer\nEintritt: 10
  sgetränk\, ein Awareness-Team begleitet den Abend.\n\nhttps://rave.wien
  /e/2026-12-18-joyce-muniz-im-wohnzimmer
 URL:https://rave.wien/e/2026-12-18-joyce-muniz-im-wohnzimmer
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-s3xi-berlin@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T060000
+SUMMARY:S3XI Berlin
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Kirsch\, Siggatunez\, Marie Phi\, Chris Ku\nEintritt: 10–15
+  €\n\n„23XI Berlin“ im SASS Music Club unter dem Motto „Berlin m
+ eets Wien“\, von 23 bis 6 Uhr. Es spielen Kirsch\, Siggatunez\, Marie 
+ Phi und Chris Ku. Eintritt 10–15 € inklusive Willkommensgetränk. Al
+ le SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einl
+ ass ab 18.\n\nhttps://rave.wien/e/2026-12-19-s3xi-berlin
+URL:https://rave.wien/e/2026-12-19-s3xi-berlin
 END:VEVENT
 END:VCALENDAR

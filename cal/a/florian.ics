@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Florian · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-07-donnerstag-nacht-fabiano-s-birthday-bash@rave.wien
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=Europe/Vienna:20270107T230000
+DTEND;TZID=Europe/Vienna:20270108T060000
+SUMMARY:Donnerstag Nacht – Fabiano's Birthday Bash
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Fabiano José\, Florian\, Artemuse\nEintritt: 10–15 €\n\n
+ Donnerstag Nacht im SASS Music Club als Geburtstagsparty von Fabiano Jos
+ é. Er ist seit 2010 in der elektronischen Musik zu Hause und kam über 
+ seinen älteren Bruder John Weltreise zum Auflegen und Produzieren. Flor
+ ian\, ein guter Freund und vielen noch aus dem Club Fatale bekannt\, bri
+ ngt frische Sounds mit. Artemuse legt seit 2015 in Wien auf\, springt m
+ ühelos zwischen Genres und veranstaltet seit 2025 die Reihe JEEZ LOUISE
+ \; ihr Vater betrieb in Griechenland einen Club. Von 23 bis 6 Uhr\, Eint
+ ritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltunge
+ n werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://
+ rave.wien/e/2027-01-07-donnerstag-nacht-fabiano-s-birthday-bash
+URL:https://rave.wien/e/2027-01-07-donnerstag-nacht-fabiano-s-birthday-ba
+ sh
+END:VEVENT
+END:VCALENDAR

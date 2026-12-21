@@ -26,17 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-traveling-without-moving@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T220000
-DTEND;TZID=Europe/Vienna:20261220T060000
-SUMMARY:traveling without moving
+UID:2026-12-31-funkhaus-very-last-new-year-s-boogie@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T045900
+SUMMARY:Funkhaus' very last New Year's Boogie
 LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Muallem\, PARAMIDA\, vince\n\nWeitere Ausgabe von „travelin
- g without moving“ von created-on-earth im Funkhaus\, kurz vor Weihnach
- ten. 22:00–06:00\, ab 18. Lineup und Preis sind noch nicht angekündig
- t.\n\nhttps://rave.wien/e/2026-12-19-traveling-without-moving
-URL:https://rave.wien/e/2026-12-19-traveling-without-moving
+DESCRIPTION:Felix Wolfs\, Malounadou\nVeranstalter: Yolo Taxi\n\nSilveste
+ rparty im Funkhaus Wien in der Argentinierstraße\, angekündigt als „
+ very last New Year's Boogie“ – also die letzte Silvesternacht im Fun
+ khaus. Beginn um Mitternacht\, es spielen Felix Wolfs und Malounadou\, m
+ it dabei ist Yolo Taxi. Preis und Flyer waren bei der Prüfung noch nich
+ t bekannt\; Tickets und Details über RA.\n\nhttps://rave.wien/e/2026-12
+ -31-funkhaus-very-last-new-year-s-boogie
+URL:https://rave.wien/e/2026-12-31-funkhaus-very-last-new-year-s-boogie
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-loose-rhythms@rave.wien
@@ -418,5 +421,18 @@ DESCRIPTION:Gerd Janson\, Tom Kutsche\, Mareia\nVeranstalter: LOVEDANCIN'
  se und Mindestalter sind noch nicht angegeben.\n\nhttps://rave.wien/e/20
  26-12-18-lovedancin-vienna
 URL:https://rave.wien/e/2026-12-18-lovedancin-vienna
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-traveling-without-moving@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T060000
+SUMMARY:traveling without moving
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Muallem\, PARAMIDA\, vince\n\nWeitere Ausgabe von „travelin
+ g without moving“ von created-on-earth im Funkhaus\, kurz vor Weihnach
+ ten. 22:00–06:00\, ab 18. Lineup und Preis sind noch nicht angekündig
+ t.\n\nhttps://rave.wien/e/2026-12-19-traveling-without-moving
+URL:https://rave.wien/e/2026-12-19-traveling-without-moving
 END:VEVENT
 END:VCALENDAR

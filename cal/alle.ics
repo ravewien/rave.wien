@@ -26,334 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-technoage-from-three-o-clock-clubbing-33@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T150000
-DTEND;TZID=Europe/Vienna:20261219T200000
-SUMMARY:techNOage\, from three o'clock clubbing #33
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Kay Barton\, KRETA\, SNDR_Xone\nVeranstalter: techNOage\n\nDi
- e Nachmittags-Clubreihe techNOage startet um 15 Uhr in die 33. Ausgabe 
- – Techno am Samstagnachmittag im FLUCC mit Kay Barton\, KRETA und SNDR
- _Xone.\n\nhttps://rave.wien/e/2026-12-19-technoage-from-three-o-clock-cl
- ubbing-33
-URL:https://rave.wien/e/2026-12-19-technoage-from-three-o-clock-clubbing-
- 33
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-du-tanzt-mich-mal-winter-open-air-punsch-rave@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T160000
-DTEND;TZID=Europe/Vienna:20261219T220000
-SUMMARY:Du Tanzt Mich Mal – Winter Open Air: Punsch Rave
-LOCATION:Club U\, Karlsplatz\, 1010 Wien
-DESCRIPTION:Veranstalter: Du Tanzt Mich Mal\nEintritt: 10 €\n\nLetzte A
- usgabe der Winter-Open-Air-Reihe „Punsch Rave“ von Du Tanzt Mich Mal
-  vor Weihnachten: Open-Air-Rave am Karlsplatz beim Club U von 16 bis 22 
- Uhr mit Minimal\, House und Techno auf dem Lambda-Labs-Soundsystem\, daz
- u Punsch\, Glühwein und Tacos von Tacos Hermanos. Lineup noch nicht ver
- öffentlicht.\n\nhttps://rave.wien/e/2026-12-19-du-tanzt-mich-mal-winter
- -open-air-punsch-rave
-URL:https://rave.wien/e/2026-12-19-du-tanzt-mich-mal-winter-open-air-puns
- ch-rave
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-punsch-rave-im-weltraum@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T163000
-DTEND;TZID=Europe/Vienna:20261219T213000
-SUMMARY:Punsch Rave im Weltraum
-LOCATION:Weltraum\, Heumühlgasse 14\, 1040 Wien
-DESCRIPTION:Tanzfuchs\, Feni\, Megamietzi\nVeranstalter: Ponyhof\nEintrit
- t: Gratis Eintritt\n\nWir laden euch zu einem kleinen weihnachtlichen Au
- sritt im WELTRAUM ein – natürlich mit einer ordentlichen Portion Puns
- ch und vorweihnachtlicher guter Laune Als Gast eröffnet Tanzfuchs\, dan
- ach spielen Feni und Megamietzi.\n\nhttps://rave.wien/e/2026-12-19-punsc
- h-rave-im-weltraum
-URL:https://rave.wien/e/2026-12-19-punsch-rave-im-weltraum
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-zusammenkommen-16@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T180000
-DTEND;TZID=Europe/Vienna:20261220T030000
-SUMMARY:ZusammenKommen 16
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Main Floor: Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\n
- Maschinenraum: Saint A\, Frühwerk\, MA!A\, Traumata\nTunnel: lexyz0\, G
- auTrance\, The Red Fox\nVeranstalter: hausgemacht\n\nSexpositive Techno-
- Party von hausgemacht im Club Exil zum Jahresausklang\, gedacht als Safe
- R Space\, in dem Konsens und gegenseitiger Respekt an erster Stelle steh
- en. Auf drei Floors (Main Floor\, Maschinenraum\, Tunnel) spielen u. a. 
- Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\, Saint A\, Frühwerk\, 
- MA!A\, Traumata\, The Red Fox\, GauTrance und lexyz0. Dazu gibt es Works
- hops und Specials wie Embodied Desires\, Sensual Body und eine Foto-Ecke
-  sowie ganztägig vegetarisches und veganes Essen. Tickets nur im Vorver
- kauf nach Bewerbung\, mit verbindlichem Zeitslot\; letzter Einlass 21:00
- \, kein Wiedereinlass\, strenge Türpolitik\, Dresscode verpflichtend\, 
- Fotoverbot (Handykameras werden abgeklebt)\, Awareness-Team vor Ort. Ab 
- 18 mit Lichtbildausweis\; ein begrenztes Kontingent an Sozialtickets ist
-  per Mail anfragbar.\n\nhttps://rave.wien/e/2026-12-19-zusammenkommen-16
-URL:https://rave.wien/e/2026-12-19-zusammenkommen-16
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-donermeister-shpilki-mit-scharf@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T190000
-DTEND;TZID=Europe/Vienna:20261219T220000
-SUMMARY:Dönermeister × SHPILKI: Mit Scharf
-LOCATION:Dönermeister\, Neubaugürtel 38\, 1070 Wien
-DESCRIPTION:Veranstalter: SHPILKI\nEintritt frei\n\nVorweihnachtlicher Ab
- end der Wiener Partyreihe SHPILKI im Dönerlokal Dönermeister am Neubau
- gürtel: Punsch\, Döner und House-Musik von 19 bis 22 Uhr\, den Sound l
- iefert SHPILKI selbst. Einzelne DJs sind nicht genannt\; laut Website oh
- ne Eintritt.\n\nhttps://rave.wien/e/2026-12-19-donermeister-shpilki-mit-
- scharf
-URL:https://rave.wien/e/2026-12-19-donermeister-shpilki-mit-scharf
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-sometimes-we-need-help@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T200000
-DTEND;TZID=Europe/Vienna:20261220T020000
-SUMMARY:Sometimes We Need Help
-LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
-DESCRIPTION:Ybsole\n\nClubabend „Sometimes We Need Help“ in der Rhiz-
- Bar unter den Gürtelbögen\, laut Techno Airlines von 20 bis 2 Uhr. Als
-  DJ angekündigt ist Ybsole. Weitere Details (Preis\, Konzept\, Flyer) w
- aren noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-19-somet
- imes-we-need-help
-URL:https://rave.wien/e/2026-12-19-sometimes-we-need-help
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-sama-recordings-pres-schweben@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T210000
-DTEND;TZID=Europe/Vienna:20261220T060000
-SUMMARY:sama recordings pres. schweben
-LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
-DESCRIPTION:Grelka\, Georg Stögermayer\, Captain of None\, Ssnurssla\, A
- mbient Animal\, Meka Drina\, Tanja Turner\nVeranstalter: sama recordings
- \nEintritt: 10–15 € / Social 7 €\n\nWeitere Ausgabe der Reihe s c 
- h w e b e n des Wiener Labels sama recordings\, diesmal im Celeste (21:0
- 0–06:00). Live spielen Grelka mit der Live-Premiere und Release-Präse
- ntation seines Tapes „2 Grelka“ (analoger Sound zwischen Vaporwave\,
-  New Wave und Downtempo) und der Wiener Gitarrist Georg Stögermayer mit
-  seinem Solodebüt „Valley of Mirrors“ (zwischen Jazz\, Blues\, Ambi
- ent und Pop). DJ-Sets kommen von Captain of None (DE\, Wien-Premiere\, L
- eftfield und Ambient)\, Ssnurssla (CZ\, Gründer des AVA kolektiv in Brn
- o)\, Labelchef Ambient Animal\, Meka Drina (Bassmusik\, Show „Balkan R
- evelry“) und Tanja Turner. Tickets bei KUPFticket: regulär 10 €\, S
- upporter 15 €\, Social 7 €\; die Reihe hat einen Code of Conduct geg
- en diskriminierendes Verhalten.\n\nhttps://rave.wien/e/2026-12-19-sama-r
- ecordings-pres-schweben
-URL:https://rave.wien/e/2026-12-19-sama-recordings-pres-schweben
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-traveling-without-moving@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T220000
-DTEND;TZID=Europe/Vienna:20261220T060000
-SUMMARY:traveling without moving
-LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Muallem\, PARAMIDA\, vince\n\nWeitere Ausgabe von „travelin
- g without moving“ von created-on-earth im Funkhaus\, kurz vor Weihnach
- ten. 22:00–06:00\, ab 18. Lineup und Preis sind noch nicht angekündig
- t.\n\nhttps://rave.wien/e/2026-12-19-traveling-without-moving
-URL:https://rave.wien/e/2026-12-19-traveling-without-moving
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-blvze-pres-anti-space-tour-w-d-enigma-yunis-azale@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T220000
-DTEND;TZID=Europe/Vienna:20261220T030000
-SUMMARY:BLVZE pres. ANTI SPACE Tour w/ D:Enigma\, Yunis\, Azaleh & Echo M
- ap
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:D:Enigma\, Yunis\, Azaleh\, Echo Map\, Succubus\nVeranstalter
- : BLVZE\nEintritt: VVK 10 € / AK 14 €\n\nBLVZE präsentiert die ANTI
-  SPACE Tour im Tagada: ein audiovisueller Abend aus Musik und Film\, der
-  vom audiovisuellen Opening über die Live-Performance von D:Enigma zu d
- en clubtauglichen Sounds von Yunis führt\, begleitet von Visuals von AR
- CHIVE 42. Als letzter Live-Act spielen Azaleh & Echo Map eine Mischung a
- us treibenden Grooves\, cineastischen Klangwelten\, Live-Keyboard\, Brea
- kbeats und druckvollen Basslines. Support und musikalisches Opening komm
- en vom BLVZE-DJ und Kurator Succubus. Vorverkauf 10 €\, Abendkasse 14 
- €.\n\nhttps://rave.wien/e/2026-12-19-blvze-pres-anti-space-tour-w-d-en
- igma-yunis-azale
-URL:https://rave.wien/e/2026-12-19-blvze-pres-anti-space-tour-w-d-enigma-
- yunis-azale
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-auslander-haus@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T220000
-DTEND;TZID=Europe/Vienna:20261220T050000
-SUMMARY:Ausländer Haus
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
- nder Haus\nEintritt: VVK 13\,65 € (Online discounted\; Early Bird 10\,
- 50 € vergriffen) / laut FLUCC 15 €\n\nDie Wiener Partyreihe Ausländ
- er HAUS! übernimmt mit der „Big Night“ das FLUCC Deck – laut Ank
- ündigung „bigger\, louder & a little out of control“\, mit Sounds v
- on Kairo bis Kolumbien und von Ruanda bis zu den Philippinen. Es legen v
- ier DJs auf: Osive (Philippinen)\, Phaedra (laut FLUCC Kolumbien\, laut 
- Ticketshop Ägypten)\, Felix Wolfs (Ruanda) und DJ ZIDI (Ägypten)\, daz
- u sind Überraschungs-Acts angekündigt. Die Reihe mit multikulturellem 
- Fokus (Afro House\, Latin\, orientalische Beats) wird von Southgemacht p
- räsentiert. Laut Text geht es von 22 bis 5 Uhr\, die FLUCC-Seite nennt 
- 22:30 als Beginn\; laut FLUCC Eintritt 15 €\, im Ticketshop 13\,65 €
-  (Early Bird 10\,50 € vergriffen)\; Einlass laut Ticketshop ab 21 Uhr.
- \n\nhttps://rave.wien/e/2026-12-19-auslander-haus
-URL:https://rave.wien/e/2026-12-19-auslander-haus
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-herzfrequenz-weekender-day-2@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T230000
-DTEND;TZID=Europe/Vienna:20261220T060000
-SUMMARY:HERZFREQUENZ WEEKENDER: DAY 2
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Joey\, AMØN\, Fronsi\, Nikki030\, Sektor69\, adrialin\, Arma
- n Shadow\, CI_RED\, DJ Parkverbot\, Feli Nightingale\, Rantom\, VIERZUDR
- EI\, WO.IZZY\, Yohan.aif\nVeranstalter: Herzfrequenz\nEintritt: 20 € (
- Saturday Ticket\, Limited Presale)\n\nDas Herzfrequenz Weekender geht im
-  Werk über zwei Nächte\, Day 2 startet am Samstag um 23:00 Uhr. Im Mit
- telpunkt steht Joey\, der österreichische DJ Johannes Turpel\, der auf 
- den Labels The Finest Techno und HERZFREQUENZ vertreten ist und unter de
- m Motto „Loud & Louder. Hard & Harder.“ für harten\, lauten Techno 
- steht. Laut Programm des Werks spielen außerdem AMØN feat. Fronsi\, Ni
- kki030\, Sektor69\, adrialin\, Arman Shadow\, CI_RED\, DJ Parkverbot\, F
- eli Nightingale\, Rantom\, VIERZUDREI\, WO.IZZY und Yohan.aif. Bereits a
- m Vorabend (18.12.) läuft Day 1 mit Joey\, Kø:lab\, carlo kalu\, HNAS 
- und weiteren Acts.\n\nhttps://rave.wien/e/2026-12-19-herzfrequenz-weeken
- der-day-2
-URL:https://rave.wien/e/2026-12-19-herzfrequenz-weekender-day-2
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-15yrs-grelle-forelle-malugi@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T230000
-DTEND;TZID=Europe/Vienna:20261220T060000
-SUMMARY:15YRS Grelle Forelle | MALUGI
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Malugi\, Vivienna\, Aschenbrenner\nKitchen: Chiara
-  Allnutt\, MARØ\, Tonks\nEintritt: VVK 30 € (Phase Three)\n\nDie Grel
- le Forelle feiert ihr 15-jähriges Bestehen mit einer Clubnacht auf beid
- en Floors\, Headliner am Mainfloor ist MALUGI. Der in Deutschland ansäs
- sige DJ spielt schnellen\, UK-beeinflussten House\, wurde von BBC Radio 
- 1 zum Future Star 2025 gekürt und veröffentlichte u. a. auf Club Heart
-  Broken und SNC Recs. Dazu spielen die Wiener DJ Vivienna (hypnotischer\
- , groovy Techno) und Forelle-Resident Aschenbrenner. In der Kitchen lege
- n Chiara Allnutt (groovy Uptempo-Techno)\, MARØ (Techno\, Trance\, Hard
- groove und Breakbeats) und Tonks auf. Von 23:00 bis 06:00 (letzter Einla
- ss 04:00)\; Vorverkauf über Eventim Light\, aktuell Phase Three um 30 
- € (Early Bird\, Phase One und Two nicht mehr verfügbar).\n\nhttps://r
- ave.wien/e/2026-12-19-15yrs-grelle-forelle-malugi
-URL:https://rave.wien/e/2026-12-19-15yrs-grelle-forelle-malugi
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-s3xi-berlin@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T230000
-DTEND;TZID=Europe/Vienna:20261220T060000
-SUMMARY:S3XI Berlin
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Kirsch\, Siggatunez\, Marie Phi\, Chris Ku\nEintritt: 10–15
-  €\n\n„23XI Berlin“ im SASS Music Club unter dem Motto „Berlin m
- eets Wien“\, von 23 bis 6 Uhr. Es spielen Kirsch\, Siggatunez\, Marie 
- Phi und Chris Ku. Eintritt 10–15 € inklusive Willkommensgetränk. Al
- le SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einl
- ass ab 18.\n\nhttps://rave.wien/e/2026-12-19-s3xi-berlin
-URL:https://rave.wien/e/2026-12-19-s3xi-berlin
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-switch@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T230000
-DTEND;TZID=Europe/Vienna:20261220T040000
-SUMMARY:SWITCH!
-LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
-DESCRIPTION:AC13\, Pythius\, Demased\, Splinta\, Concept One\, Mina\, Sch
- at_Lag\, MC Word\nVeranstalter: Switch!\n\nDie Wiener Drum-&-Bass-Reihe 
- Switch! ist wieder im Flex. Angekündigt sind AC13\, Pythius (britischer
-  Neurofunk-Produzent)\, Demased\, Splinta (Wien)\, Concept One\, Mina un
- d Schat_Lag\, gehostet von MC Word\; für die Live-Visuals sorgt Moving 
- Eyes. Einlass ab 23 Uhr\, Eintritt ab 16 Jahren. Tickets gibt es an der 
- Abendkassa und im Vorverkauf über ticket.io\; einen Preis nennt das Fle
- x noch nicht.\n\nhttps://rave.wien/e/2026-12-19-switch
-URL:https://rave.wien/e/2026-12-19-switch
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-red-groove-social-club-presents-christmas-homecom@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T230000
-DTEND;TZID=Europe/Vienna:20261220T040000
-SUMMARY:Red Groove Social Club presents: Christmas Homecoming
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:RED GROOVE SYSTEM\, It’s George\, Techno Ganoven\nVeranstal
- ter: Red Groove Social Club\nEintritt: 15 €\n\nWeihnachtsausgabe der R
- eihe Red Groove Social Club im PRST (Club Praterstraße) als „Christma
- s Homecoming“: Zurück hinter den Decks sind die Red-Groove-Residents 
- – das Red Groove System\, It’s George und Techno Ganoven –\, die f
- ür House und Disco stehen. Beginn 23:00\, Tickets um 15 € im Ticketsh
- op des PRST\; das Ende ist noch nicht veröffentlicht.\n\nhttps://rave.w
- ien/e/2026-12-19-red-groove-social-club-presents-christmas-homecom
-URL:https://rave.wien/e/2026-12-19-red-groove-social-club-presents-christ
- mas-homecom
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-gesindel-der-nacht@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T230000
-DTEND;TZID=Europe/Vienna:20261220T040000
-SUMMARY:Gesindel der Nacht
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:dorothyyy\, COMRADE MARTIN\, DJ WIFI\, NONI DANOTA\, Pinkloti
- on\nVeranstalter: GDN\, AUDIO303\nEintritt: 10 € bis 00:00\, danach 15
-  € / VVK ab 8 €\n\nLetztes Event 2026 von Gesindel der Nacht: Unter 
- dem Titel „Nachtschub – Last Dance of the Year“ kehrt die Reihe Na
- chtschub in die FLUCC Wanne zurück. Laut FLUCC gibt es Techno und Bounc
- e von Residents und Freund*innen der Crew – AUDIO303\, COMRADE MARTIN\
- , DJ WIFI\, NONI DANOTA und pinklotion –\, Special Guest ist dorothyyy
-  (SK)\, Resident bei NEUZGANG in Bratislava. Eintritt 10 € bis Mittern
- acht\, danach 15 €\, Vorverkauf ab 8 € über die Website von Gesinde
- l der Nacht.\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
-URL:https://rave.wien/e/2026-12-19-gesindel-der-nacht
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-drumworks-presents-geostatic@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T233000
-DTEND;TZID=Europe/Vienna:20261220T043000
-SUMMARY:Drumworks presents Geostatic
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Geostatic\nVeranstalter: Drumworks\n\nDie Wiener Drum-&-Bass-
- Reihe Drumworks holt Geostatic in den Club Lucia am Lerchenfelder Gürte
- l\, Beginn 23:30. Geostatic ist ein österreichischer Drum-&-Bass-Produz
- ent\, der u. a. auf dem britischen Label Transparent Audio veröffentlic
- ht (etwa die „Bad Prophecy“-EP) und für dunklen\, rollenden Sound s
- teht. Support\, Preis und Flyer waren beim Eintragen noch nicht veröffe
- ntlicht\; Tickets über Resident Advisor.\n\nhttps://rave.wien/e/2026-12
- -19-drumworks-presents-geostatic
-URL:https://rave.wien/e/2026-12-19-drumworks-presents-geostatic
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-19-xperiment-nights@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T235900
-DTEND;TZID=Europe/Vienna:20261220T045900
-SUMMARY:Xperiment Nights
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:Leen Tilt\, Relinquo\, MORASS\n\nNeue Ausgabe der Clubnacht X
- periment Nights im Kramladen am Lerchenfelder Gürtel\, Beginn kurz vor 
- Mitternacht. Im Lineup stehen Leen Tilt\, Relinquo und MORASS. Preis und
-  Flyer waren bei der Prüfung noch nicht angegeben\; Tickets bzw. Detail
- s laufen über RA.\n\nhttps://rave.wien/e/2026-12-19-xperiment-nights
-URL:https://rave.wien/e/2026-12-19-xperiment-nights
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-20-morgengymnastik-wos-soundsystem@rave.wien
 DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Vienna:20261220T060000
@@ -725,15 +397,16 @@ DTSTART;TZID=Europe/Vienna:20261231T200000
 DTEND;TZID=Europe/Vienna:20270101T040000
 SUMMARY:AWSM. NYE Skyline Edition
 LOCATION:Oktogon am Himmel\, Himmelstraße 125\, 1190 Wien
-DESCRIPTION:MAWU\nVeranstalter: AWSM\nEintritt: 25–35 € zzgl. Gebühr
- \n\nSilvesterausgabe der Wiener House-Reihe AWSM. im verglasten Oktogon 
- am Himmel oberhalb von Grinzing\, mit Rundumblick über Wien und das Mit
- ternachtsfeuerwerk. Von 20:00 bis 04:00 laufen Afro House und Melodic Ho
- use auf zwei Floors. Bestätigt ist bisher MAWU\, weitere Acts folgen. T
- ickets gibt es nur über Tickethead in mehreren Preisstufen (die ersten 
- beiden Stufen sind ausverkauft). Einlass ab 19 Jahren mit Ausweispflicht
- \, Dresscode classy/schick\; der Bus 38A fährt in der Nacht nicht.\n\nh
- ttps://rave.wien/e/2026-12-31-awsm-nye-skyline-edition
+DESCRIPTION:MAWU\nVeranstalter: AWSM\nEintritt: ab 40 € zzgl. Gebühr\n
+ \nSilvesterausgabe der Wiener House-Reihe AWSM. im verglasten Oktogon am
+  Himmel oberhalb von Grinzing\, mit Rundumblick über Wien und das Mitte
+ rnachtsfeuerwerk. Von 20:00 bis 04:00 laufen Afro House und Melodic Hous
+ e auf zwei Floors. Bestätigt ist bisher MAWU\, weitere Acts folgen. Tic
+ kets gibt es nur über Tickethead in mehreren Preisstufen (die Stufen vo
+ n 15 bis 35 € sind ausverkauft\, verfügbar sind Tickets ab 40 €). E
+ inlass ab 19 Jahren mit Ausweispflicht\, Dresscode classy/schick\; der B
+ us 38A fährt in der Nacht nicht.\n\nhttps://rave.wien/e/2026-12-31-awsm
+ -nye-skyline-edition
 URL:https://rave.wien/e/2026-12-31-awsm-nye-skyline-edition
 END:VEVENT
 BEGIN:VEVENT
@@ -775,13 +448,15 @@ DTSTART;TZID=Europe/Vienna:20261231T220000
 DTEND;TZID=Europe/Vienna:20270101T040000
 SUMMARY:Addicted to Pressure 30h NYE Rave
 LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Veranstalter: Addicted to Pressure\nEintritt: VVK ab 23 €\n
- \nSilvester-Rave von Addicted to Pressure im Club Exil in Vösendorf\, a
- ngekündigt als 30-Stunden-New-Year-Rave. Los geht es am 31. Dezember um
-  22:00\, Schluss ist laut Ticketshop am 2. Jänner um 04:00. Das Lineup 
- ist noch nicht veröffentlicht. Tickets gibt es im Exil-Ticketshop ab 23
-  €.\n\nhttps://rave.wien/e/2026-12-31-addicted-to-pressure-30h-nye-rav
- e
+DESCRIPTION:Adam Vandal\, Sevenum Six\, Enko\, Ling Ling\, TMH aka Tim Ha
+ ze\nVeranstalter: Addicted to Pressure\nEintritt: 23 €\n\nSilvester-Ra
+ ve von Addicted to Pressure im Club Exil\, angekündigt als 30-Stunden-R
+ ave („2027 starts with a bang!“) mit Acid\, Tekno\, Techno\, Rave\, 
+ Mental und Trash. Los geht es am 31. Dezember um 22:00\, Schluss ist lau
+ t Ticketshop am 2. Jänner um 04:00. Im Lineup stehen Adam Vandal\, Seve
+ num Six\, Enko\, Ling Ling und TMH aka Tim Haze. Tickets gibt es im Exil
+ -Ticketshop um 23 €.\n\nhttps://rave.wien/e/2026-12-31-addicted-to-pre
+ ssure-30h-nye-rave
 URL:https://rave.wien/e/2026-12-31-addicted-to-pressure-30h-nye-rave
 END:VEVENT
 BEGIN:VEVENT
@@ -910,6 +585,19 @@ DESCRIPTION:Document One\, Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H\,
 URL:https://rave.wien/e/2026-12-31-the-hive-new-year-s-special-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-cosmic-new-year-secret-rave-marathon@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:Cosmic New Year – Secret Rave Marathon
+DESCRIPTION:Enoltra\, Luminoise\n\nSilvester-Rave als „Secret Rave Mara
+ thon“ an einer geheimen Location in Wien\, Beginn um 23 Uhr. Im Lineup
+  stehen Enoltra und Luminoise. Ort\, Preis und Flyer werden über RA bek
+ anntgegeben bzw. waren bei der Prüfung noch nicht veröffentlicht.\n\nh
+ ttps://rave.wien/e/2026-12-31-cosmic-new-year-secret-rave-marathon
+URL:https://rave.wien/e/2026-12-31-cosmic-new-year-secret-rave-marathon
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900
@@ -965,6 +653,22 @@ URL:https://rave.wien/e/2026-12-31-mit-fortuna-im-freudentaumel-new-years
  -eve-day-14
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-funkhaus-very-last-new-year-s-boogie@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T045900
+SUMMARY:Funkhaus' very last New Year's Boogie
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Felix Wolfs\, Malounadou\nVeranstalter: Yolo Taxi\n\nSilveste
+ rparty im Funkhaus Wien in der Argentinierstraße\, angekündigt als „
+ very last New Year's Boogie“ – also die letzte Silvesternacht im Fun
+ khaus. Beginn um Mitternacht\, es spielen Felix Wolfs und Malounadou\, m
+ it dabei ist Yolo Taxi. Preis und Flyer waren bei der Prüfung noch nich
+ t bekannt\; Tickets und Details über RA.\n\nhttps://rave.wien/e/2026-12
+ -31-funkhaus-very-last-new-year-s-boogie
+URL:https://rave.wien/e/2026-12-31-funkhaus-very-last-new-year-s-boogie
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-01-silvester-im-werk@rave.wien
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Vienna:20270101T010000
@@ -992,14 +696,16 @@ DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Vienna:20270101T010000
 DTEND;TZID=Europe/Vienna:20270101T070000
 SUMMARY:Auf der Lauer – The Greatest of All Time Silvester
-DESCRIPTION:Florian Scheibein\, Scheibosan\, Thomas Grün\, Seba Kayan\nV
- eranstalter: Auf der Lauer\n\nSilvester-Ausgabe der Wiener Partyreihe Au
- f der Lauer (treibender House\, Tech House und dunkle Grooves) unter dem
-  Motto „The Greatest of All Time“ – Beginn in der Neujahrsnacht um
-  1 Uhr\, Ende um 7 Uhr. Die Location ist noch nicht angekündigt\; im Vo
- rjahr feierte die Reihe ihre Silvestersause im Funkhaus. Line-up und Pre
- ise folgen\, Tickets laufen über RA.\n\nhttps://rave.wien/e/2027-01-01-
- auf-der-lauer-the-greatest-of-all-time-silvester
+DESCRIPTION:Anni Herzer\, Florian Scheibein\, Scheibosan\, Thomas Grün\,
+  Seba Kayan\nVeranstalter: Auf der Lauer\n\nSilvester-Ausgabe der Wiener
+  Partyreihe Auf der Lauer (treibender House\, Tech House und dunkle Groo
+ ves) unter dem Motto „The Greatest of All Time“ – Beginn in der Ne
+ ujahrsnacht um 1 Uhr\, Ende um 7 Uhr. Die Location ist noch nicht angek
+ ündigt\; im Vorjahr feierte die Reihe ihre Silvestersause im Funkhaus. 
+ Im Line-up stehen Anni Herzer\, Florian Scheibein\, Scheibosan\, Thomas 
+ Grün und Seba Kayan\; Preise folgen\, Tickets laufen über RA.\n\nhttps
+ ://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvest
+ er
 URL:https://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-time
  -silvester
 END:VEVENT
@@ -1096,6 +802,22 @@ DESCRIPTION:Tsodor\, Frau Hofmann\, Manu Script\nEintritt: 10–15 €\n\
 URL:https://rave.wien/e/2027-01-02-selektion-001
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-03-morgengymnastik@rave.wien
+DTSTAMP:20270103T000000Z
+DTSTART;TZID=Europe/Vienna:20270103T060000
+DTEND;TZID=Europe/Vienna:20270103T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Malek\, Elias Vo\nVeranstalter: Morgengymnastik\nEintritt: 15
+  €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\, zu
+ m Abschluss des langen Feiertagswochenendes: „Drei Tage Feiertage\, dr
+ ei Nächte im SASS\, und zum Schluss noch eine Runde Morgengymnastik.“
+  Von 6 bis 11 Uhr legen Malek und Elias Vo auf. Eintritt 15 €. Alle SA
+ SS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass a
+ b 18.\n\nhttps://rave.wien/e/2027-01-03-morgengymnastik
+URL:https://rave.wien/e/2027-01-03-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-05-dj-hogus-pogus@rave.wien
 DTSTAMP:20270105T000000Z
 DTSTART;TZID=Europe/Vienna:20270105T220000
@@ -1107,6 +829,27 @@ DESCRIPTION:DJ Hogus Pogus\nEintritt: Freie Spende\n\nDienstagabend in de
   und Techno auf\, von 22:00 bis 04:00. Der Eintritt ist eine freie Spend
  e.\n\nhttps://rave.wien/e/2027-01-05-dj-hogus-pogus
 URL:https://rave.wien/e/2027-01-05-dj-hogus-pogus
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-donnerstag-nacht-fabiano-s-birthday-bash@rave.wien
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=Europe/Vienna:20270107T230000
+DTEND;TZID=Europe/Vienna:20270108T060000
+SUMMARY:Donnerstag Nacht – Fabiano's Birthday Bash
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Fabiano José\, Florian\, Artemuse\nEintritt: 10–15 €\n\n
+ Donnerstag Nacht im SASS Music Club als Geburtstagsparty von Fabiano Jos
+ é. Er ist seit 2010 in der elektronischen Musik zu Hause und kam über 
+ seinen älteren Bruder John Weltreise zum Auflegen und Produzieren. Flor
+ ian\, ein guter Freund und vielen noch aus dem Club Fatale bekannt\, bri
+ ngt frische Sounds mit. Artemuse legt seit 2015 in Wien auf\, springt m
+ ühelos zwischen Genres und veranstaltet seit 2025 die Reihe JEEZ LOUISE
+ \; ihr Vater betrieb in Griechenland einen Club. Von 23 bis 6 Uhr\, Eint
+ ritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltunge
+ n werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://
+ rave.wien/e/2027-01-07-donnerstag-nacht-fabiano-s-birthday-bash
+URL:https://rave.wien/e/2027-01-07-donnerstag-nacht-fabiano-s-birthday-ba
+ sh
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-nachtschicht-revival-deluxe-edition@rave.wien
@@ -1224,6 +967,28 @@ URL:https://rave.wien/e/2027-01-08-george-radsport-grelle-forelle-club-ni
  ght
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-08-selektion-002@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T060000
+SUMMARY:selektion 002
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mareia\, Weise\, Aras\nEintritt: 10–15 €\n\nZweite Ausgab
+ e der Reihe „selektion“ im SASS Music Club am ersten Wochenende des 
+ Jahres – laut Club teilen sich drei Generationen Wiener Clubkultur die
+  Nacht. Mareia ist seit zehn Jahren in der Clubkultur unterwegs\, produz
+ iert selbst und gehört zum Heimlich-Kollektiv\; Hip-Hop reist in ihren 
+ Sets immer mit. Weise kommt für diese Nacht aus der DJ-Pension zurück 
+ – bekannt aus Destroy\, WRCKD\, puff zack! und dem Bubble Club\, mit e
+ iner Liebe zum gepflegten 4/4-Takt. Aras aus Oberösterreich legt seit f
+ ast acht Jahren auf\, ist seit 2025 FM4-Resident\, spielte auf Frequency
+ \, Nova Rock und Donauinselfest und zeigt zum Abschluss ihre House-Seite
+ . Von 23 bis 6 Uhr\, Eintritt 10–15 € inklusive Willkommensgetränk.
+  Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; E
+ inlass ab 18.\n\nhttps://rave.wien/e/2027-01-08-selektion-002
+URL:https://rave.wien/e/2027-01-08-selektion-002
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-demolition-de-la-blithe@rave.wien
 DTSTAMP:20270108T000000Z
 DTSTART;TZID=Europe/Vienna:20270108T235900
@@ -1308,6 +1073,43 @@ DESCRIPTION:Morgan Seatree\nEintritt: 22\,20 € (VVK inkl. Gebühr)\n\nD
  erkauf über oeticket.\n\nhttps://rave.wien/e/2027-01-09-klang909-w-morg
  an-seatree
 URL:https://rave.wien/e/2027-01-09-klang909-w-morgan-seatree
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-09-romantica-x-sass@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T050000
+SUMMARY:Romantica x Sass
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Femcat\, Jorkes\, Nick Hanzo\nEintritt: 10–15 €\n\nDer St
+ uttgarter Club Romantica zu Gast im SASS Music Club. Femcat\, Besitzerin
+ \, Resident und „gute Seele“ des Romantica\, begann in Heilbronn mit
+  dem Auflegen und spielt verspielt und frech. Jorkes gründete 2016 mit 
+ Paris Böhm Freeride Millenium (Label\, Kollektiv und Partyreihe im Roma
+ ntica)\, ist Resident im Münchner Blitz\, spielte im Berghain\, der Pan
+ orama Bar und im Bassiani und veröffentlichte auf Permanent Vacation un
+ d Live at Robert Johnson. Nick Hanzo legt seit über 20 Jahren auf (ange
+ fangen in Madrid)\, hat über 50 Releases und 2026 sein erstes Album „
+ Planet 126“ veröffentlicht\, das konsequent 126 BPM hält. Von 23 bis
+  5 Uhr\, Eintritt 10–15 € inklusive Willkommensgetränk. Alle SASS-V
+ eranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab 18
+ .\n\nhttps://rave.wien/e/2027-01-09-romantica-x-sass
+URL:https://rave.wien/e/2027-01-09-romantica-x-sass
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-morgengymnastik@rave.wien
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Vienna:20270110T060000
+DTEND;TZID=Europe/Vienna:20270110T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Apua\, Felix Rupprecht\nVeranstalter: Morgengymnastik\nEintri
+ tt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Clu
+ b: Diesmal übernehmen Felix Rupprecht und Apua und sorgen dafür\, dass
+  die Tanzfläche von 6 bis 11 Uhr voll bleibt. Eintritt 15 €. Alle SAS
+ S-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab
+  18.\n\nhttps://rave.wien/e/2027-01-10-morgengymnastik
+URL:https://rave.wien/e/2027-01-10-morgengymnastik
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-panzerschokolade@rave.wien
@@ -1818,6 +1620,21 @@ DESCRIPTION:N.D.\, Mücke\n\nErste Ausgabe der Clubnacht PHASE in der Loo
  t und Flyer waren bei der Prüfung noch nicht veröffentlicht\; Details 
  über Resident Advisor.\n\nhttps://rave.wien/e/2027-01-29-phase-01
 URL:https://rave.wien/e/2027-01-29-phase-01
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-30-soundhouse-with-telicho-fabian-hofer-mize-hetner@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T200000
+DTEND;TZID=Europe/Vienna:20270131T010000
+SUMMARY:SOUNDHOUSE with Telicho\, Fabian Hofer & Mize Hetner
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Telicho\, Fabian Hofer\, Mize Hetner\n\nClubnacht SOUNDHOUSE 
+ im Tagada\, ab 20 Uhr\, mit Telicho\, Fabian Hofer und Mize Hetner. Prei
+ s und Flyer waren bei der Prüfung noch nicht veröffentlicht\; Tickets 
+ und Details über RA.\n\nhttps://rave.wien/e/2027-01-30-soundhouse-with-
+ telicho-fabian-hofer-mize-hetner
+URL:https://rave.wien/e/2027-01-30-soundhouse-with-telicho-fabian-hofer-m
+ ize-hetner
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-30-paradise-winter-festival-2027-nacht-2@rave.wien
@@ -30757,5 +30574,333 @@ DESCRIPTION:AZ-USA\, DJ Keshi\, DVD\, Francesca Bambi\, MZTAY\, ri$i\nVer
   gegen freie Spende.\n\nhttps://rave.wien/e/2026-12-18-hypertrash-loud-q
  ueer-annoying
 URL:https://rave.wien/e/2026-12-18-hypertrash-loud-queer-annoying
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-technoage-from-three-o-clock-clubbing-33@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T150000
+DTEND;TZID=Europe/Vienna:20261219T200000
+SUMMARY:techNOage\, from three o'clock clubbing #33
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Kay Barton\, KRETA\, SNDR_Xone\nVeranstalter: techNOage\n\nDi
+ e Nachmittags-Clubreihe techNOage startet um 15 Uhr in die 33. Ausgabe 
+ – Techno am Samstagnachmittag im FLUCC mit Kay Barton\, KRETA und SNDR
+ _Xone.\n\nhttps://rave.wien/e/2026-12-19-technoage-from-three-o-clock-cl
+ ubbing-33
+URL:https://rave.wien/e/2026-12-19-technoage-from-three-o-clock-clubbing-
+ 33
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-du-tanzt-mich-mal-winter-open-air-punsch-rave@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T160000
+DTEND;TZID=Europe/Vienna:20261219T220000
+SUMMARY:Du Tanzt Mich Mal – Winter Open Air: Punsch Rave
+LOCATION:Club U\, Karlsplatz\, 1010 Wien
+DESCRIPTION:Veranstalter: Du Tanzt Mich Mal\nEintritt: 10 €\n\nLetzte A
+ usgabe der Winter-Open-Air-Reihe „Punsch Rave“ von Du Tanzt Mich Mal
+  vor Weihnachten: Open-Air-Rave am Karlsplatz beim Club U von 16 bis 22 
+ Uhr mit Minimal\, House und Techno auf dem Lambda-Labs-Soundsystem\, daz
+ u Punsch\, Glühwein und Tacos von Tacos Hermanos. Lineup noch nicht ver
+ öffentlicht.\n\nhttps://rave.wien/e/2026-12-19-du-tanzt-mich-mal-winter
+ -open-air-punsch-rave
+URL:https://rave.wien/e/2026-12-19-du-tanzt-mich-mal-winter-open-air-puns
+ ch-rave
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-punsch-rave-im-weltraum@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T163000
+DTEND;TZID=Europe/Vienna:20261219T213000
+SUMMARY:Punsch Rave im Weltraum
+LOCATION:Weltraum\, Heumühlgasse 14\, 1040 Wien
+DESCRIPTION:Tanzfuchs\, Feni\, Megamietzi\nVeranstalter: Ponyhof\nEintrit
+ t: Gratis Eintritt\n\nWir laden euch zu einem kleinen weihnachtlichen Au
+ sritt im WELTRAUM ein – natürlich mit einer ordentlichen Portion Puns
+ ch und vorweihnachtlicher guter Laune Als Gast eröffnet Tanzfuchs\, dan
+ ach spielen Feni und Megamietzi.\n\nhttps://rave.wien/e/2026-12-19-punsc
+ h-rave-im-weltraum
+URL:https://rave.wien/e/2026-12-19-punsch-rave-im-weltraum
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-zusammenkommen-16@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T180000
+DTEND;TZID=Europe/Vienna:20261220T030000
+SUMMARY:ZusammenKommen 16
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\, Saint A\, F
+ rühwerk\, MA!A\, Traumata\, lexyz0\, GauTrance\, The Red Fox\nVeranstal
+ ter: hausgemacht\n\nSexpositive Techno-Party von hausgemacht im Club Exi
+ l zum Jahresausklang\, gedacht als SafeR Space\, in dem Konsens und gege
+ nseitiger Respekt an erster Stelle stehen. Auf drei Floors (Main Floor\,
+  Maschinenraum\, Tunnel) spielen u. a. Sabina\, Max Kernmayer\, Tinutus\
+ , Frau Hofmann\, Saint A\, Frühwerk\, MA!A\, Traumata\, The Red Fox\, G
+ auTrance und lexyz0. Dazu gibt es Workshops und Specials wie Embodied De
+ sires\, Sensual Body und eine Foto-Ecke sowie ganztägig vegetarisches u
+ nd veganes Essen. Tickets nur im Vorverkauf nach Bewerbung\, mit verbind
+ lichem Zeitslot\; letzter Einlass 21:00\, kein Wiedereinlass\, strenge T
+ ürpolitik\, Dresscode verpflichtend\, Fotoverbot (Handykameras werden a
+ bgeklebt)\, Awareness-Team vor Ort. Ab 18 mit Lichtbildausweis\; ein beg
+ renztes Kontingent an Sozialtickets ist per Mail anfragbar.\n\nhttps://r
+ ave.wien/e/2026-12-19-zusammenkommen-16
+URL:https://rave.wien/e/2026-12-19-zusammenkommen-16
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-donermeister-shpilki-mit-scharf@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T190000
+DTEND;TZID=Europe/Vienna:20261219T220000
+SUMMARY:Dönermeister × SHPILKI: Mit Scharf
+LOCATION:Dönermeister\, Neubaugürtel 38\, 1070 Wien
+DESCRIPTION:Veranstalter: SHPILKI\nEintritt frei\n\nVorweihnachtlicher Ab
+ end der Wiener Partyreihe SHPILKI im Dönerlokal Dönermeister am Neubau
+ gürtel: Punsch\, Döner und House-Musik von 19 bis 22 Uhr\, den Sound l
+ iefert SHPILKI selbst. Einzelne DJs sind nicht genannt\; laut Website oh
+ ne Eintritt.\n\nhttps://rave.wien/e/2026-12-19-donermeister-shpilki-mit-
+ scharf
+URL:https://rave.wien/e/2026-12-19-donermeister-shpilki-mit-scharf
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-sometimes-we-need-help@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T200000
+DTEND;TZID=Europe/Vienna:20261220T020000
+SUMMARY:Sometimes We Need Help
+LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
+DESCRIPTION:Ybsole\n\nClubabend „Sometimes We Need Help“ in der Rhiz-
+ Bar unter den Gürtelbögen\, laut Techno Airlines von 20 bis 2 Uhr. Als
+  DJ angekündigt ist Ybsole. Weitere Details (Preis\, Konzept\, Flyer) w
+ aren noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-19-somet
+ imes-we-need-help
+URL:https://rave.wien/e/2026-12-19-sometimes-we-need-help
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-sama-recordings-pres-schweben@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T210000
+DTEND;TZID=Europe/Vienna:20261220T060000
+SUMMARY:sama recordings pres. schweben
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:Grelka\, Georg Stögermayer\, Captain of None\, Ssnurssla\, A
+ mbient Animal\, Meka Drina\, Tanja Turner\nVeranstalter: sama recordings
+ \nEintritt: 10–15 € / Social 7 €\n\nWeitere Ausgabe der Reihe s c 
+ h w e b e n des Wiener Labels sama recordings\, diesmal im Celeste (21:0
+ 0–06:00). Live spielen Grelka mit der Live-Premiere und Release-Präse
+ ntation seines Tapes „2 Grelka“ (analoger Sound zwischen Vaporwave\,
+  New Wave und Downtempo) und der Wiener Gitarrist Georg Stögermayer mit
+  seinem Solodebüt „Valley of Mirrors“ (zwischen Jazz\, Blues\, Ambi
+ ent und Pop). DJ-Sets kommen von Captain of None (DE\, Wien-Premiere\, L
+ eftfield und Ambient)\, Ssnurssla (CZ\, Gründer des AVA kolektiv in Brn
+ o)\, Labelchef Ambient Animal\, Meka Drina (Bassmusik\, Show „Balkan R
+ evelry“) und Tanja Turner. Tickets bei KUPFticket: regulär 10 €\, S
+ upporter 15 €\, Social 7 €\; die Reihe hat einen Code of Conduct geg
+ en diskriminierendes Verhalten.\n\nhttps://rave.wien/e/2026-12-19-sama-r
+ ecordings-pres-schweben
+URL:https://rave.wien/e/2026-12-19-sama-recordings-pres-schweben
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-traveling-without-moving@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T060000
+SUMMARY:traveling without moving
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Muallem\, PARAMIDA\, vince\n\nWeitere Ausgabe von „travelin
+ g without moving“ von created-on-earth im Funkhaus\, kurz vor Weihnach
+ ten. 22:00–06:00\, ab 18. Lineup und Preis sind noch nicht angekündig
+ t.\n\nhttps://rave.wien/e/2026-12-19-traveling-without-moving
+URL:https://rave.wien/e/2026-12-19-traveling-without-moving
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-blvze-pres-anti-space-tour-w-d-enigma-yunis-azale@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T030000
+SUMMARY:BLVZE pres. ANTI SPACE Tour w/ D:Enigma\, Yunis\, Azaleh & Echo M
+ ap
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:D:Enigma\, Yunis\, Azaleh\, Echo Map\, Succubus\nVeranstalter
+ : BLVZE\nEintritt: VVK 10 € / AK 14 €\n\nBLVZE präsentiert die ANTI
+  SPACE Tour im Tagada: ein audiovisueller Abend aus Musik und Film\, der
+  vom audiovisuellen Opening über die Live-Performance von D:Enigma zu d
+ en clubtauglichen Sounds von Yunis führt\, begleitet von Visuals von AR
+ CHIVE 42. Als letzter Live-Act spielen Azaleh & Echo Map eine Mischung a
+ us treibenden Grooves\, cineastischen Klangwelten\, Live-Keyboard\, Brea
+ kbeats und druckvollen Basslines. Support und musikalisches Opening komm
+ en vom BLVZE-DJ und Kurator Succubus. Vorverkauf 10 €\, Abendkasse 14 
+ €.\n\nhttps://rave.wien/e/2026-12-19-blvze-pres-anti-space-tour-w-d-en
+ igma-yunis-azale
+URL:https://rave.wien/e/2026-12-19-blvze-pres-anti-space-tour-w-d-enigma-
+ yunis-azale
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-auslander-haus@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T050000
+SUMMARY:Ausländer Haus
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
+ nder Haus\nEintritt: VVK 13\,65 € (Online discounted\; Early Bird 10\,
+ 50 € vergriffen) / laut FLUCC 15 €\n\nDie Wiener Partyreihe Ausländ
+ er HAUS! übernimmt mit der „Big Night“ das FLUCC Deck – laut Ank
+ ündigung „bigger\, louder & a little out of control“\, mit Sounds v
+ on Kairo bis Kolumbien und von Ruanda bis zu den Philippinen. Es legen v
+ ier DJs auf: Osive (Philippinen)\, Phaedra (laut FLUCC Kolumbien\, laut 
+ Ticketshop Ägypten)\, Felix Wolfs (Ruanda) und DJ ZIDI (Ägypten)\, daz
+ u sind Überraschungs-Acts angekündigt. Die Reihe mit multikulturellem 
+ Fokus (Afro House\, Latin\, orientalische Beats) wird von Southgemacht p
+ räsentiert. Laut Text geht es von 22 bis 5 Uhr\, die FLUCC-Seite nennt 
+ 22:30 als Beginn\; laut FLUCC Eintritt 15 €\, im Ticketshop 13\,65 €
+  (Early Bird 10\,50 € vergriffen)\; Einlass laut Ticketshop ab 21 Uhr.
+ \n\nhttps://rave.wien/e/2026-12-19-auslander-haus
+URL:https://rave.wien/e/2026-12-19-auslander-haus
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-herzfrequenz-weekender-day-2@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T060000
+SUMMARY:HERZFREQUENZ WEEKENDER: DAY 2
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, AMØN\, Fronsi\, Nikki030\, Sektor69\, adrialin\, Arma
+ n Shadow\, CI_RED\, DJ Parkverbot\, Feli Nightingale\, Rantom\, VIERZUDR
+ EI\, WO.IZZY\, Yohan.aif\nVeranstalter: Herzfrequenz\nEintritt: 20 € (
+ Saturday Ticket\, Limited Presale)\n\nDas Herzfrequenz Weekender geht im
+  Werk über zwei Nächte\, Day 2 startet am Samstag um 23:00 Uhr. Im Mit
+ telpunkt steht Joey\, der österreichische DJ Johannes Turpel\, der auf 
+ den Labels The Finest Techno und HERZFREQUENZ vertreten ist und unter de
+ m Motto „Loud & Louder. Hard & Harder.“ für harten\, lauten Techno 
+ steht. Laut Programm des Werks spielen außerdem AMØN feat. Fronsi\, Ni
+ kki030\, Sektor69\, adrialin\, Arman Shadow\, CI_RED\, DJ Parkverbot\, F
+ eli Nightingale\, Rantom\, VIERZUDREI\, WO.IZZY und Yohan.aif. Bereits a
+ m Vorabend (18.12.) läuft Day 1 mit Joey\, Kø:lab\, carlo kalu\, HNAS 
+ und weiteren Acts.\n\nhttps://rave.wien/e/2026-12-19-herzfrequenz-weeken
+ der-day-2
+URL:https://rave.wien/e/2026-12-19-herzfrequenz-weekender-day-2
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-15yrs-grelle-forelle-malugi@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T060000
+SUMMARY:15YRS Grelle Forelle | MALUGI
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Malugi\, Vivienna\, Aschenbrenner\, Chiara Allnutt\, MARØ\, 
+ Tonks\nEintritt: VVK 30 € (Phase Three)\n\nDie Grelle Forelle feiert i
+ hr 15-jähriges Bestehen mit einer Clubnacht auf beiden Floors\, Headlin
+ er am Mainfloor ist MALUGI. Der in Deutschland ansässige DJ spielt schn
+ ellen\, UK-beeinflussten House\, wurde von BBC Radio 1 zum Future Star 2
+ 025 gekürt und veröffentlichte u. a. auf Club Heart Broken und SNC Rec
+ s. Dazu spielen die Wiener DJ Vivienna (hypnotischer\, groovy Techno) un
+ d Forelle-Resident Aschenbrenner. In der Kitchen legen Chiara Allnutt (g
+ roovy Uptempo-Techno)\, MARØ (Techno\, Trance\, Hardgroove und Breakbea
+ ts) und Tonks auf. Von 23:00 bis 06:00 (letzter Einlass 04:00)\; Vorverk
+ auf über Eventim Light\, aktuell Phase Three um 30 € (Early Bird\, Ph
+ ase One und Two nicht mehr verfügbar).\n\nhttps://rave.wien/e/2026-12-1
+ 9-15yrs-grelle-forelle-malugi
+URL:https://rave.wien/e/2026-12-19-15yrs-grelle-forelle-malugi
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-s3xi-berlin@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T060000
+SUMMARY:S3XI Berlin
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Kirsch\, Siggatunez\, Marie Phi\, Chris Ku\nEintritt: 10–15
+  €\n\n„23XI Berlin“ im SASS Music Club unter dem Motto „Berlin m
+ eets Wien“\, von 23 bis 6 Uhr. Es spielen Kirsch\, Siggatunez\, Marie 
+ Phi und Chris Ku. Eintritt 10–15 € inklusive Willkommensgetränk. Al
+ le SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einl
+ ass ab 18.\n\nhttps://rave.wien/e/2026-12-19-s3xi-berlin
+URL:https://rave.wien/e/2026-12-19-s3xi-berlin
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-switch@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:SWITCH!
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:AC13\, Pythius\, Demased\, Splinta\, Concept One\, Mina\, Sch
+ at_Lag\, MC Word\nVeranstalter: Switch!\n\nDie Wiener Drum-&-Bass-Reihe 
+ Switch! ist wieder im Flex. Angekündigt sind AC13\, Pythius (britischer
+  Neurofunk-Produzent)\, Demased\, Splinta (Wien)\, Concept One\, Mina un
+ d Schat_Lag\, gehostet von MC Word\; für die Live-Visuals sorgt Moving 
+ Eyes. Einlass ab 23 Uhr\, Eintritt ab 16 Jahren. Tickets gibt es an der 
+ Abendkassa und im Vorverkauf über ticket.io\; einen Preis nennt das Fle
+ x noch nicht.\n\nhttps://rave.wien/e/2026-12-19-switch
+URL:https://rave.wien/e/2026-12-19-switch
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-red-groove-social-club-presents-christmas-homecom@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:Red Groove Social Club presents: Christmas Homecoming
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:RED GROOVE SYSTEM\, It’s George\, Techno Ganoven\nVeranstal
+ ter: Red Groove Social Club\nEintritt: 15 €\n\nWeihnachtsausgabe der R
+ eihe Red Groove Social Club im PRST (Club Praterstraße) als „Christma
+ s Homecoming“: Zurück hinter den Decks sind die Red-Groove-Residents 
+ – das Red Groove System\, It’s George und Techno Ganoven –\, die f
+ ür House und Disco stehen. Beginn 23:00\, Tickets um 15 € im Ticketsh
+ op des PRST\; das Ende ist noch nicht veröffentlicht.\n\nhttps://rave.w
+ ien/e/2026-12-19-red-groove-social-club-presents-christmas-homecom
+URL:https://rave.wien/e/2026-12-19-red-groove-social-club-presents-christ
+ mas-homecom
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-gesindel-der-nacht@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:Gesindel der Nacht
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:dorothyyy\, COMRADE MARTIN\, DJ WIFI\, NONI DANOTA\, Pinkloti
+ on\nVeranstalter: GDN\, AUDIO303\nEintritt: 10 € bis 00:00\, danach 15
+  € / VVK ab 8 €\n\nLetztes Event 2026 von Gesindel der Nacht: Unter 
+ dem Titel „Nachtschub – Last Dance of the Year“ kehrt die Reihe Na
+ chtschub in die FLUCC Wanne zurück. Laut FLUCC gibt es Techno und Bounc
+ e von Residents und Freund*innen der Crew – AUDIO303\, COMRADE MARTIN\
+ , DJ WIFI\, NONI DANOTA und pinklotion –\, Special Guest ist dorothyyy
+  (SK)\, Resident bei NEUZGANG in Bratislava. Eintritt 10 € bis Mittern
+ acht\, danach 15 €\, Vorverkauf ab 8 € über die Website von Gesinde
+ l der Nacht.\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
+URL:https://rave.wien/e/2026-12-19-gesindel-der-nacht
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-drumworks-presents-geostatic@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T233000
+DTEND;TZID=Europe/Vienna:20261220T043000
+SUMMARY:Drumworks presents Geostatic
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Geostatic\nVeranstalter: Drumworks\n\nDie Wiener Drum-&-Bass-
+ Reihe Drumworks holt Geostatic in den Club Lucia am Lerchenfelder Gürte
+ l\, Beginn 23:30. Geostatic ist ein österreichischer Drum-&-Bass-Produz
+ ent\, der u. a. auf dem britischen Label Transparent Audio veröffentlic
+ ht (etwa die „Bad Prophecy“-EP) und für dunklen\, rollenden Sound s
+ teht. Support\, Preis und Flyer waren beim Eintragen noch nicht veröffe
+ ntlicht\; Tickets über Resident Advisor.\n\nhttps://rave.wien/e/2026-12
+ -19-drumworks-presents-geostatic
+URL:https://rave.wien/e/2026-12-19-drumworks-presents-geostatic
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-xperiment-nights@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T235900
+DTEND;TZID=Europe/Vienna:20261220T045900
+SUMMARY:Xperiment Nights
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Leen Tilt\, Relinquo\, MORASS\n\nNeue Ausgabe der Clubnacht X
+ periment Nights im Kramladen am Lerchenfelder Gürtel\, Beginn kurz vor 
+ Mitternacht. Im Lineup stehen Leen Tilt\, Relinquo und MORASS. Preis und
+  Flyer waren bei der Prüfung noch nicht angegeben\; Tickets bzw. Detail
+ s laufen über RA.\n\nhttps://rave.wien/e/2026-12-19-xperiment-nights
+URL:https://rave.wien/e/2026-12-19-xperiment-nights
 END:VEVENT
 END:VCALENDAR

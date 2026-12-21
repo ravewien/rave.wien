@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-donermeister-shpilki-mit-scharf@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T190000
-DTEND;TZID=Europe/Vienna:20261219T220000
-SUMMARY:Dönermeister × SHPILKI: Mit Scharf
-LOCATION:Dönermeister\, Neubaugürtel 38\, 1070 Wien
-DESCRIPTION:Veranstalter: SHPILKI\nEintritt frei\n\nVorweihnachtlicher Ab
- end der Wiener Partyreihe SHPILKI im Dönerlokal Dönermeister am Neubau
- gürtel: Punsch\, Döner und House-Musik von 19 bis 22 Uhr\, den Sound l
- iefert SHPILKI selbst. Einzelne DJs sind nicht genannt\; laut Website oh
- ne Eintritt.\n\nhttps://rave.wien/e/2026-12-19-donermeister-shpilki-mit-
- scharf
-URL:https://rave.wien/e/2026-12-19-donermeister-shpilki-mit-scharf
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-04-barvy-shpilki-good-girl-gone-bad@rave.wien
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Vienna:20261204T210000
@@ -54,5 +39,20 @@ DESCRIPTION:Marco Manaco\, DJ Glebaty\nVeranstalter: SHPILKI\, BARVY\nEin
  ectro. Motto laut Ankündigung: „Come as you are.“ Ab 18.\n\nhttps:/
  /rave.wien/e/2026-12-04-barvy-shpilki-good-girl-gone-bad
 URL:https://rave.wien/e/2026-12-04-barvy-shpilki-good-girl-gone-bad
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-donermeister-shpilki-mit-scharf@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T190000
+DTEND;TZID=Europe/Vienna:20261219T220000
+SUMMARY:Dönermeister × SHPILKI: Mit Scharf
+LOCATION:Dönermeister\, Neubaugürtel 38\, 1070 Wien
+DESCRIPTION:Veranstalter: SHPILKI\nEintritt frei\n\nVorweihnachtlicher Ab
+ end der Wiener Partyreihe SHPILKI im Dönerlokal Dönermeister am Neubau
+ gürtel: Punsch\, Döner und House-Musik von 19 bis 22 Uhr\, den Sound l
+ iefert SHPILKI selbst. Einzelne DJs sind nicht genannt\; laut Website oh
+ ne Eintritt.\n\nhttps://rave.wien/e/2026-12-19-donermeister-shpilki-mit-
+ scharf
+URL:https://rave.wien/e/2026-12-19-donermeister-shpilki-mit-scharf
 END:VEVENT
 END:VCALENDAR

@@ -26,43 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-zusammenkommen-16@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T180000
-DTEND;TZID=Europe/Vienna:20261220T030000
-SUMMARY:ZusammenKommen 16
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Main Floor: Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\n
- Maschinenraum: Saint A\, Frühwerk\, MA!A\, Traumata\nTunnel: lexyz0\, G
- auTrance\, The Red Fox\nVeranstalter: hausgemacht\n\nSexpositive Techno-
- Party von hausgemacht im Club Exil zum Jahresausklang\, gedacht als Safe
- R Space\, in dem Konsens und gegenseitiger Respekt an erster Stelle steh
- en. Auf drei Floors (Main Floor\, Maschinenraum\, Tunnel) spielen u. a. 
- Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\, Saint A\, Frühwerk\, 
- MA!A\, Traumata\, The Red Fox\, GauTrance und lexyz0. Dazu gibt es Works
- hops und Specials wie Embodied Desires\, Sensual Body und eine Foto-Ecke
-  sowie ganztägig vegetarisches und veganes Essen. Tickets nur im Vorver
- kauf nach Bewerbung\, mit verbindlichem Zeitslot\; letzter Einlass 21:00
- \, kein Wiedereinlass\, strenge Türpolitik\, Dresscode verpflichtend\, 
- Fotoverbot (Handykameras werden abgeklebt)\, Awareness-Team vor Ort. Ab 
- 18 mit Lichtbildausweis\; ein begrenztes Kontingent an Sozialtickets ist
-  per Mail anfragbar.\n\nhttps://rave.wien/e/2026-12-19-zusammenkommen-16
-URL:https://rave.wien/e/2026-12-19-zusammenkommen-16
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-addicted-to-pressure-30h-nye-rave@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T220000
 DTEND;TZID=Europe/Vienna:20270101T040000
 SUMMARY:Addicted to Pressure 30h NYE Rave
 LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Veranstalter: Addicted to Pressure\nEintritt: VVK ab 23 €\n
- \nSilvester-Rave von Addicted to Pressure im Club Exil in Vösendorf\, a
- ngekündigt als 30-Stunden-New-Year-Rave. Los geht es am 31. Dezember um
-  22:00\, Schluss ist laut Ticketshop am 2. Jänner um 04:00. Das Lineup 
- ist noch nicht veröffentlicht. Tickets gibt es im Exil-Ticketshop ab 23
-  €.\n\nhttps://rave.wien/e/2026-12-31-addicted-to-pressure-30h-nye-rav
- e
+DESCRIPTION:Adam Vandal\, Sevenum Six\, Enko\, Ling Ling\, TMH aka Tim Ha
+ ze\nVeranstalter: Addicted to Pressure\nEintritt: 23 €\n\nSilvester-Ra
+ ve von Addicted to Pressure im Club Exil\, angekündigt als 30-Stunden-R
+ ave („2027 starts with a bang!“) mit Acid\, Tekno\, Techno\, Rave\, 
+ Mental und Trash. Los geht es am 31. Dezember um 22:00\, Schluss ist lau
+ t Ticketshop am 2. Jänner um 04:00. Im Lineup stehen Adam Vandal\, Seve
+ num Six\, Enko\, Ling Ling und TMH aka Tim Haze. Tickets gibt es im Exil
+ -Ticketshop um 23 €.\n\nhttps://rave.wien/e/2026-12-31-addicted-to-pre
+ ssure-30h-nye-rave
 URL:https://rave.wien/e/2026-12-31-addicted-to-pressure-30h-nye-rave
 END:VEVENT
 BEGIN:VEVENT
@@ -643,5 +621,29 @@ DESCRIPTION:Chris Liebing\, Sutter Cane\nVeranstalter: YN Collective\, Ri
  uf über den Ticketshop des Exil (Early Raver 18 €\, danach Phase II 2
  2 €).\n\nhttps://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
 URL:https://rave.wien/e/2026-12-18-ritual-x-yn-w-chris-liebing
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-zusammenkommen-16@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T180000
+DTEND;TZID=Europe/Vienna:20261220T030000
+SUMMARY:ZusammenKommen 16
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\, Saint A\, F
+ rühwerk\, MA!A\, Traumata\, lexyz0\, GauTrance\, The Red Fox\nVeranstal
+ ter: hausgemacht\n\nSexpositive Techno-Party von hausgemacht im Club Exi
+ l zum Jahresausklang\, gedacht als SafeR Space\, in dem Konsens und gege
+ nseitiger Respekt an erster Stelle stehen. Auf drei Floors (Main Floor\,
+  Maschinenraum\, Tunnel) spielen u. a. Sabina\, Max Kernmayer\, Tinutus\
+ , Frau Hofmann\, Saint A\, Frühwerk\, MA!A\, Traumata\, The Red Fox\, G
+ auTrance und lexyz0. Dazu gibt es Workshops und Specials wie Embodied De
+ sires\, Sensual Body und eine Foto-Ecke sowie ganztägig vegetarisches u
+ nd veganes Essen. Tickets nur im Vorverkauf nach Bewerbung\, mit verbind
+ lichem Zeitslot\; letzter Einlass 21:00\, kein Wiedereinlass\, strenge T
+ ürpolitik\, Dresscode verpflichtend\, Fotoverbot (Handykameras werden a
+ bgeklebt)\, Awareness-Team vor Ort. Ab 18 mit Lichtbildausweis\; ein beg
+ renztes Kontingent an Sozialtickets ist per Mail anfragbar.\n\nhttps://r
+ ave.wien/e/2026-12-19-zusammenkommen-16
+URL:https://rave.wien/e/2026-12-19-zusammenkommen-16
 END:VEVENT
 END:VCALENDAR

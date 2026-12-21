@@ -26,30 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-zusammenkommen-16@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T180000
-DTEND;TZID=Europe/Vienna:20261220T030000
-SUMMARY:ZusammenKommen 16
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Main Floor: Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\n
- Maschinenraum: Saint A\, Frühwerk\, MA!A\, Traumata\nTunnel: lexyz0\, G
- auTrance\, The Red Fox\nVeranstalter: hausgemacht\n\nSexpositive Techno-
- Party von hausgemacht im Club Exil zum Jahresausklang\, gedacht als Safe
- R Space\, in dem Konsens und gegenseitiger Respekt an erster Stelle steh
- en. Auf drei Floors (Main Floor\, Maschinenraum\, Tunnel) spielen u. a. 
- Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\, Saint A\, Frühwerk\, 
- MA!A\, Traumata\, The Red Fox\, GauTrance und lexyz0. Dazu gibt es Works
- hops und Specials wie Embodied Desires\, Sensual Body und eine Foto-Ecke
-  sowie ganztägig vegetarisches und veganes Essen. Tickets nur im Vorver
- kauf nach Bewerbung\, mit verbindlichem Zeitslot\; letzter Einlass 21:00
- \, kein Wiedereinlass\, strenge Türpolitik\, Dresscode verpflichtend\, 
- Fotoverbot (Handykameras werden abgeklebt)\, Awareness-Team vor Ort. Ab 
- 18 mit Lichtbildausweis\; ein begrenztes Kontingent an Sozialtickets ist
-  per Mail anfragbar.\n\nhttps://rave.wien/e/2026-12-19-zusammenkommen-16
-URL:https://rave.wien/e/2026-12-19-zusammenkommen-16
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-fish-market-w-altinbas-annika-stein-gerald-vdh@rave.wien
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Vienna:20261120T230000
@@ -72,5 +48,29 @@ DESCRIPTION:Altinbas\, Annika Stein\, Gerald VDH\, Lim Banda\, Sabina\, E
  -gerald-vdh
 URL:https://rave.wien/e/2026-11-20-fish-market-w-altinbas-annika-stein-ge
  rald-vdh
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-zusammenkommen-16@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T180000
+DTEND;TZID=Europe/Vienna:20261220T030000
+SUMMARY:ZusammenKommen 16
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\, Saint A\, F
+ rühwerk\, MA!A\, Traumata\, lexyz0\, GauTrance\, The Red Fox\nVeranstal
+ ter: hausgemacht\n\nSexpositive Techno-Party von hausgemacht im Club Exi
+ l zum Jahresausklang\, gedacht als SafeR Space\, in dem Konsens und gege
+ nseitiger Respekt an erster Stelle stehen. Auf drei Floors (Main Floor\,
+  Maschinenraum\, Tunnel) spielen u. a. Sabina\, Max Kernmayer\, Tinutus\
+ , Frau Hofmann\, Saint A\, Frühwerk\, MA!A\, Traumata\, The Red Fox\, G
+ auTrance und lexyz0. Dazu gibt es Workshops und Specials wie Embodied De
+ sires\, Sensual Body und eine Foto-Ecke sowie ganztägig vegetarisches u
+ nd veganes Essen. Tickets nur im Vorverkauf nach Bewerbung\, mit verbind
+ lichem Zeitslot\; letzter Einlass 21:00\, kein Wiedereinlass\, strenge T
+ ürpolitik\, Dresscode verpflichtend\, Fotoverbot (Handykameras werden a
+ bgeklebt)\, Awareness-Team vor Ort. Ab 18 mit Lichtbildausweis\; ein beg
+ renztes Kontingent an Sozialtickets ist per Mail anfragbar.\n\nhttps://r
+ ave.wien/e/2026-12-19-zusammenkommen-16
+URL:https://rave.wien/e/2026-12-19-zusammenkommen-16
 END:VEVENT
 END:VCALENDAR

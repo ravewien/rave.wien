@@ -26,6 +26,28 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-08-selektion-002@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T060000
+SUMMARY:selektion 002
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mareia\, Weise\, Aras\nEintritt: 10–15 €\n\nZweite Ausgab
+ e der Reihe „selektion“ im SASS Music Club am ersten Wochenende des 
+ Jahres – laut Club teilen sich drei Generationen Wiener Clubkultur die
+  Nacht. Mareia ist seit zehn Jahren in der Clubkultur unterwegs\, produz
+ iert selbst und gehört zum Heimlich-Kollektiv\; Hip-Hop reist in ihren 
+ Sets immer mit. Weise kommt für diese Nacht aus der DJ-Pension zurück 
+ – bekannt aus Destroy\, WRCKD\, puff zack! und dem Bubble Club\, mit e
+ iner Liebe zum gepflegten 4/4-Takt. Aras aus Oberösterreich legt seit f
+ ast acht Jahren auf\, ist seit 2025 FM4-Resident\, spielte auf Frequency
+ \, Nova Rock und Donauinselfest und zeigt zum Abschluss ihre House-Seite
+ . Von 23 bis 6 Uhr\, Eintritt 10–15 € inklusive Willkommensgetränk.
+  Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; E
+ inlass ab 18.\n\nhttps://rave.wien/e/2027-01-08-selektion-002
+URL:https://rave.wien/e/2027-01-08-selektion-002
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-30-drahthaus-album-release-show-x-toga@rave.wien
 DTSTAMP:20261030T000000Z
 DTSTART;TZID=Europe/Vienna:20261030T210000

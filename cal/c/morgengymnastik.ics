@@ -55,6 +55,37 @@ DESCRIPTION:Migu\nVeranstalter: Morgengymnastik\nEintritt: 15 €\n\nMorg
 URL:https://rave.wien/e/2026-12-27-morgengymnastik
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-03-morgengymnastik@rave.wien
+DTSTAMP:20270103T000000Z
+DTSTART;TZID=Europe/Vienna:20270103T060000
+DTEND;TZID=Europe/Vienna:20270103T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Malek\, Elias Vo\nVeranstalter: Morgengymnastik\nEintritt: 15
+  €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club\, zu
+ m Abschluss des langen Feiertagswochenendes: „Drei Tage Feiertage\, dr
+ ei Nächte im SASS\, und zum Schluss noch eine Runde Morgengymnastik.“
+  Von 6 bis 11 Uhr legen Malek und Elias Vo auf. Eintritt 15 €. Alle SA
+ SS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass a
+ b 18.\n\nhttps://rave.wien/e/2027-01-03-morgengymnastik
+URL:https://rave.wien/e/2027-01-03-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-10-morgengymnastik@rave.wien
+DTSTAMP:20270110T000000Z
+DTSTART;TZID=Europe/Vienna:20270110T060000
+DTEND;TZID=Europe/Vienna:20270110T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Apua\, Felix Rupprecht\nVeranstalter: Morgengymnastik\nEintri
+ tt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Clu
+ b: Diesmal übernehmen Felix Rupprecht und Apua und sorgen dafür\, dass
+  die Tanzfläche von 6 bis 11 Uhr voll bleibt. Eintritt 15 €. Alle SAS
+ S-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab
+  18.\n\nhttps://rave.wien/e/2027-01-10-morgengymnastik
+URL:https://rave.wien/e/2027-01-10-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
 UID:2025-04-20-morgengymnastik@rave.wien
 DTSTAMP:20250420T000000Z
 DTSTART;VALUE=DATE:20250420

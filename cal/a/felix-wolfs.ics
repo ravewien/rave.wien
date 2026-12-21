@@ -26,27 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-auslander-haus@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T220000
-DTEND;TZID=Europe/Vienna:20261220T050000
-SUMMARY:Ausländer Haus
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
- nder Haus\nEintritt: VVK 13\,65 € (Online discounted\; Early Bird 10\,
- 50 € vergriffen) / laut FLUCC 15 €\n\nDie Wiener Partyreihe Ausländ
- er HAUS! übernimmt mit der „Big Night“ das FLUCC Deck – laut Ank
- ündigung „bigger\, louder & a little out of control“\, mit Sounds v
- on Kairo bis Kolumbien und von Ruanda bis zu den Philippinen. Es legen v
- ier DJs auf: Osive (Philippinen)\, Phaedra (laut FLUCC Kolumbien\, laut 
- Ticketshop Ägypten)\, Felix Wolfs (Ruanda) und DJ ZIDI (Ägypten)\, daz
- u sind Überraschungs-Acts angekündigt. Die Reihe mit multikulturellem 
- Fokus (Afro House\, Latin\, orientalische Beats) wird von Southgemacht p
- räsentiert. Laut Text geht es von 22 bis 5 Uhr\, die FLUCC-Seite nennt 
- 22:30 als Beginn\; laut FLUCC Eintritt 15 €\, im Ticketshop 13\,65 €
-  (Early Bird 10\,50 € vergriffen)\; Einlass laut Ticketshop ab 21 Uhr.
- \n\nhttps://rave.wien/e/2026-12-19-auslander-haus
-URL:https://rave.wien/e/2026-12-19-auslander-haus
+UID:2026-12-31-funkhaus-very-last-new-year-s-boogie@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T045900
+SUMMARY:Funkhaus' very last New Year's Boogie
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:Felix Wolfs\, Malounadou\nVeranstalter: Yolo Taxi\n\nSilveste
+ rparty im Funkhaus Wien in der Argentinierstraße\, angekündigt als „
+ very last New Year's Boogie“ – also die letzte Silvesternacht im Fun
+ khaus. Beginn um Mitternacht\, es spielen Felix Wolfs und Malounadou\, m
+ it dabei ist Yolo Taxi. Preis und Flyer waren bei der Prüfung noch nich
+ t bekannt\; Tickets und Details über RA.\n\nhttps://rave.wien/e/2026-12
+ -31-funkhaus-very-last-new-year-s-boogie
+URL:https://rave.wien/e/2026-12-31-funkhaus-very-last-new-year-s-boogie
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-cafe-disko-x-firlefunk@rave.wien
@@ -81,5 +74,28 @@ DESCRIPTION:André Dancekowski\, Tanja Turner\, Felix Wolfs\n\n„Bravo i
  sten die Nacht\; Preis\, Ende und weitere Details sind bisher nicht ver
  öffentlicht.\n\nhttps://rave.wien/e/2026-12-04-bravo-invites
 URL:https://rave.wien/e/2026-12-04-bravo-invites
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-auslander-haus@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T050000
+SUMMARY:Ausländer Haus
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
+ nder Haus\nEintritt: VVK 13\,65 € (Online discounted\; Early Bird 10\,
+ 50 € vergriffen) / laut FLUCC 15 €\n\nDie Wiener Partyreihe Ausländ
+ er HAUS! übernimmt mit der „Big Night“ das FLUCC Deck – laut Ank
+ ündigung „bigger\, louder & a little out of control“\, mit Sounds v
+ on Kairo bis Kolumbien und von Ruanda bis zu den Philippinen. Es legen v
+ ier DJs auf: Osive (Philippinen)\, Phaedra (laut FLUCC Kolumbien\, laut 
+ Ticketshop Ägypten)\, Felix Wolfs (Ruanda) und DJ ZIDI (Ägypten)\, daz
+ u sind Überraschungs-Acts angekündigt. Die Reihe mit multikulturellem 
+ Fokus (Afro House\, Latin\, orientalische Beats) wird von Southgemacht p
+ räsentiert. Laut Text geht es von 22 bis 5 Uhr\, die FLUCC-Seite nennt 
+ 22:30 als Beginn\; laut FLUCC Eintritt 15 €\, im Ticketshop 13\,65 €
+  (Early Bird 10\,50 € vergriffen)\; Einlass laut Ticketshop ab 21 Uhr.
+ \n\nhttps://rave.wien/e/2026-12-19-auslander-haus
+URL:https://rave.wien/e/2026-12-19-auslander-haus
 END:VEVENT
 END:VCALENDAR

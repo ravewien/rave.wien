@@ -26,29 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-auslander-haus@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T220000
-DTEND;TZID=Europe/Vienna:20261220T050000
-SUMMARY:Ausländer Haus
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
- nder Haus\nEintritt: VVK 13\,65 € (Online discounted\; Early Bird 10\,
- 50 € vergriffen) / laut FLUCC 15 €\n\nDie Wiener Partyreihe Ausländ
- er HAUS! übernimmt mit der „Big Night“ das FLUCC Deck – laut Ank
- ündigung „bigger\, louder & a little out of control“\, mit Sounds v
- on Kairo bis Kolumbien und von Ruanda bis zu den Philippinen. Es legen v
- ier DJs auf: Osive (Philippinen)\, Phaedra (laut FLUCC Kolumbien\, laut 
- Ticketshop Ägypten)\, Felix Wolfs (Ruanda) und DJ ZIDI (Ägypten)\, daz
- u sind Überraschungs-Acts angekündigt. Die Reihe mit multikulturellem 
- Fokus (Afro House\, Latin\, orientalische Beats) wird von Southgemacht p
- räsentiert. Laut Text geht es von 22 bis 5 Uhr\, die FLUCC-Seite nennt 
- 22:30 als Beginn\; laut FLUCC Eintritt 15 €\, im Ticketshop 13\,65 €
-  (Early Bird 10\,50 € vergriffen)\; Einlass laut Ticketshop ab 21 Uhr.
- \n\nhttps://rave.wien/e/2026-12-19-auslander-haus
-URL:https://rave.wien/e/2026-12-19-auslander-haus
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-auslander-haus-new-year-s-party@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T220000
@@ -125,5 +102,28 @@ DESCRIPTION:Djane Stone\, DJ Zidi\, Lucy Bakanal\, DJ Off Duty\nVeranstal
  t das Celeste nicht.\n\nhttps://rave.wien/e/2026-11-14-auslander-haus-vo
  l-22
 URL:https://rave.wien/e/2026-11-14-auslander-haus-vol-22
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-auslander-haus@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T220000
+DTEND;TZID=Europe/Vienna:20261220T050000
+SUMMARY:Ausländer Haus
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Osive\, Phaedra\, Felix Wolfs\, DJ ZIDI\nVeranstalter: Auslä
+ nder Haus\nEintritt: VVK 13\,65 € (Online discounted\; Early Bird 10\,
+ 50 € vergriffen) / laut FLUCC 15 €\n\nDie Wiener Partyreihe Ausländ
+ er HAUS! übernimmt mit der „Big Night“ das FLUCC Deck – laut Ank
+ ündigung „bigger\, louder & a little out of control“\, mit Sounds v
+ on Kairo bis Kolumbien und von Ruanda bis zu den Philippinen. Es legen v
+ ier DJs auf: Osive (Philippinen)\, Phaedra (laut FLUCC Kolumbien\, laut 
+ Ticketshop Ägypten)\, Felix Wolfs (Ruanda) und DJ ZIDI (Ägypten)\, daz
+ u sind Überraschungs-Acts angekündigt. Die Reihe mit multikulturellem 
+ Fokus (Afro House\, Latin\, orientalische Beats) wird von Southgemacht p
+ räsentiert. Laut Text geht es von 22 bis 5 Uhr\, die FLUCC-Seite nennt 
+ 22:30 als Beginn\; laut FLUCC Eintritt 15 €\, im Ticketshop 13\,65 €
+  (Early Bird 10\,50 € vergriffen)\; Einlass laut Ticketshop ab 21 Uhr.
+ \n\nhttps://rave.wien/e/2026-12-19-auslander-haus
+URL:https://rave.wien/e/2026-12-19-auslander-haus
 END:VEVENT
 END:VCALENDAR

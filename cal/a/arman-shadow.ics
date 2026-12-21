@@ -26,29 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-herzfrequenz-weekender-day-2@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T230000
-DTEND;TZID=Europe/Vienna:20261220T060000
-SUMMARY:HERZFREQUENZ WEEKENDER: DAY 2
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Joey\, AMØN\, Fronsi\, Nikki030\, Sektor69\, adrialin\, Arma
- n Shadow\, CI_RED\, DJ Parkverbot\, Feli Nightingale\, Rantom\, VIERZUDR
- EI\, WO.IZZY\, Yohan.aif\nVeranstalter: Herzfrequenz\nEintritt: 20 € (
- Saturday Ticket\, Limited Presale)\n\nDas Herzfrequenz Weekender geht im
-  Werk über zwei Nächte\, Day 2 startet am Samstag um 23:00 Uhr. Im Mit
- telpunkt steht Joey\, der österreichische DJ Johannes Turpel\, der auf 
- den Labels The Finest Techno und HERZFREQUENZ vertreten ist und unter de
- m Motto „Loud & Louder. Hard & Harder.“ für harten\, lauten Techno 
- steht. Laut Programm des Werks spielen außerdem AMØN feat. Fronsi\, Ni
- kki030\, Sektor69\, adrialin\, Arman Shadow\, CI_RED\, DJ Parkverbot\, F
- eli Nightingale\, Rantom\, VIERZUDREI\, WO.IZZY und Yohan.aif. Bereits a
- m Vorabend (18.12.) läuft Day 1 mit Joey\, Kø:lab\, carlo kalu\, HNAS 
- und weiteren Acts.\n\nhttps://rave.wien/e/2026-12-19-herzfrequenz-weeken
- der-day-2
-URL:https://rave.wien/e/2026-12-19-herzfrequenz-weekender-day-2
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-01-silvester-im-werk@rave.wien
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Vienna:20270101T010000
@@ -146,5 +123,28 @@ DESCRIPTION:Andrew Ahmed\, Sluzy\, PartyPauli\, maro\, Arman Shadow\, Lea
  und Mindestalter nennt die Location nicht.\n\nhttps://rave.wien/e/2026-1
  1-27-bassbussi-allstars-3-years-anniversary
 URL:https://rave.wien/e/2026-11-27-bassbussi-allstars-3-years-anniversary
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-herzfrequenz-weekender-day-2@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T060000
+SUMMARY:HERZFREQUENZ WEEKENDER: DAY 2
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, AMØN\, Fronsi\, Nikki030\, Sektor69\, adrialin\, Arma
+ n Shadow\, CI_RED\, DJ Parkverbot\, Feli Nightingale\, Rantom\, VIERZUDR
+ EI\, WO.IZZY\, Yohan.aif\nVeranstalter: Herzfrequenz\nEintritt: 20 € (
+ Saturday Ticket\, Limited Presale)\n\nDas Herzfrequenz Weekender geht im
+  Werk über zwei Nächte\, Day 2 startet am Samstag um 23:00 Uhr. Im Mit
+ telpunkt steht Joey\, der österreichische DJ Johannes Turpel\, der auf 
+ den Labels The Finest Techno und HERZFREQUENZ vertreten ist und unter de
+ m Motto „Loud & Louder. Hard & Harder.“ für harten\, lauten Techno 
+ steht. Laut Programm des Werks spielen außerdem AMØN feat. Fronsi\, Ni
+ kki030\, Sektor69\, adrialin\, Arman Shadow\, CI_RED\, DJ Parkverbot\, F
+ eli Nightingale\, Rantom\, VIERZUDREI\, WO.IZZY und Yohan.aif. Bereits a
+ m Vorabend (18.12.) läuft Day 1 mit Joey\, Kø:lab\, carlo kalu\, HNAS 
+ und weiteren Acts.\n\nhttps://rave.wien/e/2026-12-19-herzfrequenz-weeken
+ der-day-2
+URL:https://rave.wien/e/2026-12-19-herzfrequenz-weekender-day-2
 END:VEVENT
 END:VCALENDAR

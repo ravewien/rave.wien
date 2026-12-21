@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Femcat · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-09-romantica-x-sass@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T050000
+SUMMARY:Romantica x Sass
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Femcat\, Jorkes\, Nick Hanzo\nEintritt: 10–15 €\n\nDer St
+ uttgarter Club Romantica zu Gast im SASS Music Club. Femcat\, Besitzerin
+ \, Resident und „gute Seele“ des Romantica\, begann in Heilbronn mit
+  dem Auflegen und spielt verspielt und frech. Jorkes gründete 2016 mit 
+ Paris Böhm Freeride Millenium (Label\, Kollektiv und Partyreihe im Roma
+ ntica)\, ist Resident im Münchner Blitz\, spielte im Berghain\, der Pan
+ orama Bar und im Bassiani und veröffentlichte auf Permanent Vacation un
+ d Live at Robert Johnson. Nick Hanzo legt seit über 20 Jahren auf (ange
+ fangen in Madrid)\, hat über 50 Releases und 2026 sein erstes Album „
+ Planet 126“ veröffentlicht\, das konsequent 126 BPM hält. Von 23 bis
+  5 Uhr\, Eintritt 10–15 € inklusive Willkommensgetränk. Alle SASS-V
+ eranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab 18
+ .\n\nhttps://rave.wien/e/2027-01-09-romantica-x-sass
+URL:https://rave.wien/e/2027-01-09-romantica-x-sass
+END:VEVENT
+END:VCALENDAR

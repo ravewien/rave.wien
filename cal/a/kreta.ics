@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:KRETA · rave.wien
+X-WR-CALNAME:Kreta · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,18 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-technoage-from-three-o-clock-clubbing-33@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T150000
-DTEND;TZID=Europe/Vienna:20261219T200000
-SUMMARY:techNOage\, from three o'clock clubbing #33
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Kay Barton\, KRETA\, SNDR_Xone\nVeranstalter: techNOage\n\nDi
- e Nachmittags-Clubreihe techNOage startet um 15 Uhr in die 33. Ausgabe 
- – Techno am Samstagnachmittag im FLUCC mit Kay Barton\, KRETA und SNDR
- _Xone.\n\nhttps://rave.wien/e/2026-12-19-technoage-from-three-o-clock-cl
- ubbing-33
-URL:https://rave.wien/e/2026-12-19-technoage-from-three-o-clock-clubbing-
- 33
+UID:2026-12-12-psytrance-universe-werk@rave.wien
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Vienna:20261212T230000
+DTEND;TZID=Europe/Vienna:20261213T060000
+SUMMARY:Psytrance Universe @ Werk
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:MAWO\, Surina\, Anatol\, Toge\, Glitzer & Bass\, Norg3n\, Tri
+ xidal\, Van Atius\, Askeladd\, Kreta\, Illicit\nVeranstalter: FromDuskTi
+ llDawn\, Psytrance Universe\nEintritt: VVK 12–18 €\n\nPsytrance-Nach
+ t der Reihe Psytrance Universe von FromDuskTillDawn im Werk. Laut aktual
+ isiertem goabase-Eintrag läuft sie von Samstag 23:00 bis Sonntag 06:00\
+ ; electronicdancemusic.at führt sie ebenfalls mit 23:00–06:00 und ver
+ linkt den Vorverkauf bei sunmoon.ticket.io. Dort kosten die Tickets je n
+ ach Phase 12 € (Early Bird) bis 18 € (Final Phase). Das Lineup ist n
+ och nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-12-psytrance-u
+ niverse-werk
+URL:https://rave.wien/e/2026-12-12-psytrance-universe-werk
 END:VEVENT
 END:VCALENDAR

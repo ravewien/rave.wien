@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-09-05-mixed-vienna-w-alba-franch-am-n@rave.wien
+DTSTAMP:20260905T000000Z
+DTSTART;VALUE=DATE:20260905
+DTEND;VALUE=DATE:20260906
+SUMMARY:MIXED VIENNA w/ ALBA FRANCH & AMØN
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Alba Franch\, AMØN\nVeranstalter: Mixed\n\nhttps://rave.wien
+ /e/2026-09-05-mixed-vienna-w-alba-franch-am-n
+URL:https://rave.wien/e/2026-09-05-mixed-vienna-w-alba-franch-am-n
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-herzfrequenz-weekender-day-2@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T230000
@@ -47,16 +58,5 @@ DESCRIPTION:Joey\, AMØN\, Fronsi\, Nikki030\, Sektor69\, adrialin\, Arma
  und weiteren Acts.\n\nhttps://rave.wien/e/2026-12-19-herzfrequenz-weeken
  der-day-2
 URL:https://rave.wien/e/2026-12-19-herzfrequenz-weekender-day-2
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-09-05-mixed-vienna-w-alba-franch-am-n@rave.wien
-DTSTAMP:20260905T000000Z
-DTSTART;VALUE=DATE:20260905
-DTEND;VALUE=DATE:20260906
-SUMMARY:MIXED VIENNA w/ ALBA FRANCH & AMØN
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Alba Franch\, AMØN\nVeranstalter: Mixed\n\nhttps://rave.wien
- /e/2026-09-05-mixed-vienna-w-alba-franch-am-n
-URL:https://rave.wien/e/2026-09-05-mixed-vienna-w-alba-franch-am-n
 END:VEVENT
 END:VCALENDAR

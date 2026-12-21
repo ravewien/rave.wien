@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-sometimes-we-need-help@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T200000
-DTEND;TZID=Europe/Vienna:20261220T020000
-SUMMARY:Sometimes We Need Help
-LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
-DESCRIPTION:Ybsole\n\nClubabend „Sometimes We Need Help“ in der Rhiz-
- Bar unter den Gürtelbögen\, laut Techno Airlines von 20 bis 2 Uhr. Als
-  DJ angekündigt ist Ybsole. Weitere Details (Preis\, Konzept\, Flyer) w
- aren noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-19-somet
- imes-we-need-help
-URL:https://rave.wien/e/2026-12-19-sometimes-we-need-help
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-10-31-alles-allen-no-halloween-birthday-bash@rave.wien
 DTSTAMP:20261031T000000Z
 DTSTART;TZID=Europe/Vienna:20261031T200000
@@ -194,5 +180,19 @@ DESCRIPTION:\n„Krach am Kanal“ im Rhiz unter den Gürtelbögen\, Begi
  rlines bekannt\; Lineup\, Preis und Ende sind noch nicht veröffentlicht
  .\n\nhttps://rave.wien/e/2026-12-04-krach-am-kanal
 URL:https://rave.wien/e/2026-12-04-krach-am-kanal
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-sometimes-we-need-help@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T200000
+DTEND;TZID=Europe/Vienna:20261220T020000
+SUMMARY:Sometimes We Need Help
+LOCATION:Rhiz\, Lerchenfelder Gürtel\, U-Bahnbogen 37-38\, 1080 Wien
+DESCRIPTION:Ybsole\n\nClubabend „Sometimes We Need Help“ in der Rhiz-
+ Bar unter den Gürtelbögen\, laut Techno Airlines von 20 bis 2 Uhr. Als
+  DJ angekündigt ist Ybsole. Weitere Details (Preis\, Konzept\, Flyer) w
+ aren noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-19-somet
+ imes-we-need-help
+URL:https://rave.wien/e/2026-12-19-sometimes-we-need-help
 END:VEVENT
 END:VCALENDAR

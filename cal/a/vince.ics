@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2024-12-28-gaze-with-bashkka-holy-lolly-vince@rave.wien
+DTSTAMP:20241228T000000Z
+DTSTART;VALUE=DATE:20241228
+DTEND;VALUE=DATE:20241229
+SUMMARY:GAZE with BASHKKA\, HOLY LOLLY & vince
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Bashkka\, Holy Lolly\, vince\nVeranstalter: Gaze\n\nhttps://r
+ ave.wien/e/2024-12-28-gaze-with-bashkka-holy-lolly-vince
+URL:https://rave.wien/e/2024-12-28-gaze-with-bashkka-holy-lolly-vince
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-19-traveling-without-moving@rave.wien
 DTSTAMP:20261219T000000Z
 DTSTART;TZID=Europe/Vienna:20261219T220000
@@ -37,16 +48,5 @@ DESCRIPTION:Muallem\, PARAMIDA\, vince\n\nWeitere Ausgabe von „travelin
  ten. 22:00–06:00\, ab 18. Lineup und Preis sind noch nicht angekündig
  t.\n\nhttps://rave.wien/e/2026-12-19-traveling-without-moving
 URL:https://rave.wien/e/2026-12-19-traveling-without-moving
-END:VEVENT
-BEGIN:VEVENT
-UID:2024-12-28-gaze-with-bashkka-holy-lolly-vince@rave.wien
-DTSTAMP:20241228T000000Z
-DTSTART;VALUE=DATE:20241228
-DTEND;VALUE=DATE:20241229
-SUMMARY:GAZE with BASHKKA\, HOLY LOLLY & vince
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Bashkka\, Holy Lolly\, vince\nVeranstalter: Gaze\n\nhttps://r
- ave.wien/e/2024-12-28-gaze-with-bashkka-holy-lolly-vince
-URL:https://rave.wien/e/2024-12-28-gaze-with-bashkka-holy-lolly-vince
 END:VEVENT
 END:VCALENDAR

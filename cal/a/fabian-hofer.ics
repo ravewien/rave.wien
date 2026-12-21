@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-30-soundhouse-with-telicho-fabian-hofer-mize-hetner@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T200000
+DTEND;TZID=Europe/Vienna:20270131T010000
+SUMMARY:SOUNDHOUSE with Telicho\, Fabian Hofer & Mize Hetner
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Telicho\, Fabian Hofer\, Mize Hetner\n\nClubnacht SOUNDHOUSE 
+ im Tagada\, ab 20 Uhr\, mit Telicho\, Fabian Hofer und Mize Hetner. Prei
+ s und Flyer waren bei der Prüfung noch nicht veröffentlicht\; Tickets 
+ und Details über RA.\n\nhttps://rave.wien/e/2027-01-30-soundhouse-with-
+ telicho-fabian-hofer-mize-hetner
+URL:https://rave.wien/e/2027-01-30-soundhouse-with-telicho-fabian-hofer-m
+ ize-hetner
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-08-03-soundhouse-w-masha-dabelka-fabian-hofer-michael-z@rave.wien
 DTSTAMP:20240803T000000Z
 DTSTART;VALUE=DATE:20240803

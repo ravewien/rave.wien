@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-19-red-groove-social-club-presents-christmas-homecom@rave.wien
-DTSTAMP:20261219T000000Z
-DTSTART;TZID=Europe/Vienna:20261219T230000
-DTEND;TZID=Europe/Vienna:20261220T040000
-SUMMARY:Red Groove Social Club presents: Christmas Homecoming
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:RED GROOVE SYSTEM\, It’s George\, Techno Ganoven\nVeranstal
- ter: Red Groove Social Club\nEintritt: 15 €\n\nWeihnachtsausgabe der R
- eihe Red Groove Social Club im PRST (Club Praterstraße) als „Christma
- s Homecoming“: Zurück hinter den Decks sind die Red-Groove-Residents 
- – das Red Groove System\, It’s George und Techno Ganoven –\, die f
- ür House und Disco stehen. Beginn 23:00\, Tickets um 15 € im Ticketsh
- op des PRST\; das Ende ist noch nicht veröffentlicht.\n\nhttps://rave.w
- ien/e/2026-12-19-red-groove-social-club-presents-christmas-homecom
-URL:https://rave.wien/e/2026-12-19-red-groove-social-club-presents-christ
- mas-homecom
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-23-tocame-release-party@rave.wien
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Vienna:20261223T210000
@@ -3662,5 +3644,23 @@ DESCRIPTION:The Trip\, Bambi-S\, Lim Banda\nEintritt: ab 15 € (Early Bi
   sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst
  -invites-the-trip
 URL:https://rave.wien/e/2026-12-18-prst-invites-the-trip
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-red-groove-social-club-presents-christmas-homecom@rave.wien
+DTSTAMP:20261219T000000Z
+DTSTART;TZID=Europe/Vienna:20261219T230000
+DTEND;TZID=Europe/Vienna:20261220T040000
+SUMMARY:Red Groove Social Club presents: Christmas Homecoming
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:RED GROOVE SYSTEM\, It’s George\, Techno Ganoven\nVeranstal
+ ter: Red Groove Social Club\nEintritt: 15 €\n\nWeihnachtsausgabe der R
+ eihe Red Groove Social Club im PRST (Club Praterstraße) als „Christma
+ s Homecoming“: Zurück hinter den Decks sind die Red-Groove-Residents 
+ – das Red Groove System\, It’s George und Techno Ganoven –\, die f
+ ür House und Disco stehen. Beginn 23:00\, Tickets um 15 € im Ticketsh
+ op des PRST\; das Ende ist noch nicht veröffentlicht.\n\nhttps://rave.w
+ ien/e/2026-12-19-red-groove-social-club-presents-christmas-homecom
+URL:https://rave.wien/e/2026-12-19-red-groove-social-club-presents-christ
+ mas-homecom
 END:VEVENT
 END:VCALENDAR
