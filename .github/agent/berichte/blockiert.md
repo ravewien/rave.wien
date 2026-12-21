@@ -4,51 +4,52 @@ Geführt von der täglichen Lauf-Kontrolle. Art „Freigabe“ = Abruf hing an e
 
 | Website (Host) | Art (Freigabe / Website blockt) | zuerst gesehen | zuletzt gesehen | an wie vielen Tagen | Beispiel-Adresse | Fehlermeldung |
 |---|---|---|---|---|---|---|
-| euphonic.de | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://www.euphonic.de/ | fetch failed |
-| eventim-light.com | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6ae4eacab6a71e455d880ae3 | HTTP 403 |
-| grelleforelle.com | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://www.grelleforelle.com/ | Schutzseite (Cloudflare/Captcha) |
-| hallmann-dome.at | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://www.hallmann-dome.at/ | fetch failed |
-| mahlwerkmoves.com | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://mahlwerkmoves.com/events/2027-01-29-mahlwerk-grelle-forelle/ | Schutzseite (Cloudflare/Captcha) |
-| oeticket.com | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://www.oeticket.com/en/city/wien-600/venue/grelle-forelle-wien-20470/ | Zeitüberschreitung |
-| ra.co | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://de.ra.co/clubs/16057 | Schutzseite (Cloudflare/Captcha) |
-| regioactive.de | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://www.regioactive.de/ | Schutzseite (Cloudflare/Captcha) |
-| shop.o-klub.at | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://shop.o-klub.at/shop/registrations?event_id=127ad224-dabb-45d6-80d0-b15827889fa0 | fetch failed |
-| songkick.com | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://www.songkick.com/concerts/43043051-trinix-at-werkstatten-and-kulturhaus | HTTP 406 |
-| theinnercircle.at | Website blockt | 2026-11-20 | 2026-12-20 | 21 | https://theinnercircle.at/ | Schutzseite (Cloudflare/Captcha) |
-| himmel.at | Website blockt | 2026-11-23 | 2026-12-20 | 18 |  | HTTP 404 |
-| libelle.at | Website blockt | 2026-11-23 | 2026-12-20 | 18 |  | HTTP 404 |
-| linktr.ee | Website blockt | 2026-11-20 | 2026-12-20 | 18 | https://linktr.ee/mahlwerk | HTTP 406 |
-| zorro-azul.com | Website blockt | 2026-11-23 | 2026-12-20 | 18 |  | HTTP 404 |
-| melia.com | Website blockt | 2026-11-20 | 2026-12-20 | 15 | https://www.melia.com/de/hotels/osterreich/wien/melia-vienna/restaurants/altia-skybar | HTTP 403 |
+| euphonic.de | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://www.euphonic.de/ | fetch failed |
+| eventim-light.com | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://www.eventim-light.com/at/a/623a01d54f99ba1c8b632d22/e/6ae4eacab6a71e455d880ae3 | HTTP 403 |
+| grelleforelle.com | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://www.grelleforelle.com/ | Schutzseite (Cloudflare/Captcha) |
+| hallmann-dome.at | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://www.hallmann-dome.at/ | fetch failed |
+| mahlwerkmoves.com | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://mahlwerkmoves.com/events/2027-01-29-mahlwerk-grelle-forelle/ | Schutzseite (Cloudflare/Captcha) |
+| oeticket.com | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://www.oeticket.com/en/city/wien-600/venue/grelle-forelle-wien-20470/ | Zeitüberschreitung |
+| ra.co | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://de.ra.co/clubs/16057 | Schutzseite (Cloudflare/Captcha) |
+| regioactive.de | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://www.regioactive.de/ | Schutzseite (Cloudflare/Captcha) |
+| shop.o-klub.at | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://shop.o-klub.at/shop/registrations?event_id=127ad224-dabb-45d6-80d0-b15827889fa0 | fetch failed |
+| songkick.com | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://www.songkick.com/concerts/43043051-trinix-at-werkstatten-and-kulturhaus | HTTP 406 |
+| theinnercircle.at | Website blockt | 2026-11-20 | 2026-12-21 | 22 | https://theinnercircle.at/ | fetch failed |
+| himmel.at | Website blockt | 2026-11-23 | 2026-12-21 | 19 |  | HTTP 403 |
+| libelle.at | Website blockt | 2026-11-23 | 2026-12-21 | 19 |  | HTTP 404 |
+| linktr.ee | Website blockt | 2026-11-20 | 2026-12-21 | 19 | https://linktr.ee/mahlwerk | HTTP 406 |
+| zorro-azul.com | Website blockt | 2026-11-23 | 2026-12-21 | 19 |  | Schutzseite (Cloudflare/Captcha) |
+| melia.com | Website blockt | 2026-11-20 | 2026-12-21 | 16 | https://www.melia.com/de/hotels/osterreich/wien/melia-vienna/restaurants/altia-skybar | HTTP 403 |
 | hausgemacht.org | Website blockt | 2026-11-20 | 2026-12-11 | 14 | https://www.hausgemacht.org/en/events | Schutzseite (Cloudflare/Captcha) |
-| szenewien.com | Website blockt | 2026-12-11 | 2026-12-20 | 8 |  | fetch failed |
-| theloft.at | Website blockt | 2026-12-11 | 2026-12-20 | 8 |  | HTTP 404 |
-| technoairlines.com | Website blockt | 2026-12-12 | 2026-12-20 | 6 |  | HTTP 404 |
+| szenewien.com | Website blockt | 2026-12-11 | 2026-12-21 | 9 |  | fetch failed |
+| theloft.at | Website blockt | 2026-12-11 | 2026-12-21 | 9 |  | HTTP 404 |
+| technoairlines.com | Website blockt | 2026-12-12 | 2026-12-21 | 7 |  | fetch failed |
 | ttbb.at | Website blockt | 2026-11-23 | 2026-12-11 | 6 |  | fetch failed |
+| ventil-records.com | Website blockt | 2026-11-27 | 2026-12-21 | 6 |  | HTTP 403 |
 | visionserpentrecords.com | Website blockt | 2026-11-20 | 2026-12-20 | 6 | https://visionserpentrecords.com/ | HTTP 406 |
 | herzfrequenz-techno.com | Website blockt | 2026-11-20 | 2026-12-11 | 5 | https://herzfrequenz-techno.com/tickets | fetch failed |
-| ventil-records.com | Website blockt | 2026-11-27 | 2026-12-19 | 5 |  | HTTP 403 |
+| motorenwerk.at | Website blockt | 2026-12-18 | 2026-12-21 | 4 |  | fetch failed |
+| quicket.wien-ticket.at | Website blockt | 2026-12-13 | 2026-12-21 | 4 |  | fetch failed |
 | eventbrite.at | Website blockt | 2026-11-20 | 2026-12-13 | 3 | https://www.eventbrite.at/d/austria--wien/techno/ | Schutzseite (Cloudflare/Captcha) |
-| motorenwerk.at | Website blockt | 2026-12-18 | 2026-12-20 | 3 |  | Schutzseite (Cloudflare/Captcha) |
-| quicket.wien-ticket.at | Website blockt | 2026-12-13 | 2026-12-20 | 3 |  | HTTP 404 |
+| funkhaus.wien | Website blockt | 2026-12-12 | 2026-12-21 | 3 |  | fetch failed |
+| kinkygalore.net | Website blockt | 2026-12-12 | 2026-12-21 | 3 |  | fetch failed |
+| shamanz.online | Website blockt | 2026-12-12 | 2026-12-21 | 3 |  | fetch failed |
 | wienerwue.at | Website blockt | 2026-11-26 | 2026-12-11 | 3 |  | HTTP 406 |
-| funkhaus.wien | Website blockt | 2026-12-12 | 2026-12-19 | 2 |  | fetch failed |
-| kinkygalore.net | Website blockt | 2026-12-12 | 2026-12-19 | 2 |  | fetch failed |
+| eventfrog.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | HTTP 403 |
+| gesindeldernacht.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | fetch failed |
+| himmelundwasser.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | fetch failed |
+| isleofsummer.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | fetch failed |
 | loop.co.at | Website blockt | 2026-12-11 | 2026-12-12 | 2 |  | HTTP 404 |
-| shamanz.online | Website blockt | 2026-12-12 | 2026-12-19 | 2 |  | fetch failed |
+| magika.fm | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | fetch failed |
+| mindentertainment.org | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | fetch failed |
+| o-klub.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | HTTP 403 |
+| ponyhof-official.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | HTTP 403 |
+| queertactics.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | HTTP 403 |
+| u4.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | HTTP 403 |
+| verumgaudium.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | fetch failed |
+| weberknecht.at | Website blockt | 2026-12-19 | 2026-12-21 | 2 |  | HTTP 403 |
 | arena.wien | Website blockt | 2026-12-18 | 2026-12-18 | 1 |  | Zeitüberschreitung |
 | celeste.co.at | Website blockt | 2026-12-11 | 2026-12-11 | 1 |  | fetch failed |
-| eventfrog.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | HTTP 403 |
-| gesindeldernacht.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | fetch failed |
+| donaurave.wien | Website blockt | 2026-12-21 | 2026-12-21 | 1 |  | HTTP 403 |
 | goabase.net | Website blockt | 2026-12-14 | 2026-12-14 | 1 |  | fetch failed |
-| himmelundwasser.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | fetch failed |
-| isleofsummer.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | fetch failed |
-| magika.fm | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | fetch failed |
-| mindentertainment.org | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | fetch failed |
-| o-klub.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | HTTP 403 |
 | polyamorberlin.com | Website blockt | 2026-12-13 | 2026-12-13 | 1 |  | fetch failed |
-| ponyhof-official.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | HTTP 403 |
-| queertactics.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | HTTP 403 |
-| u4.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | HTTP 403 |
-| verumgaudium.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | fetch failed |
-| weberknecht.at | Website blockt | 2026-12-19 | 2026-12-19 | 1 |  | HTTP 403 |
