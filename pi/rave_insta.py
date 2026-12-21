@@ -33,6 +33,10 @@ Warteschlange, siehe ig/plan.json; ohne "story_ab": kurz nach Mitternacht am Ver
 Event-Bildern (höchstens 4, im Abstand von einigen Minuten), bei Zwischenposts mit dem ersten Bild; angehängte Extra-Bilder
 kommen nicht in die Story. Jede Story hat einen antippbaren Verweis auf den Post. Abschalten: STORY=nein in ~/.rave-insta/config.
 
+Reddit: Zweimal am Tag (ab 9 und ab 19 Uhr) schaut der Pi in die neuesten Posts auf r/wien (öffentlicher RSS-Feed, ohne Anmeldung)
+und schickt eine Mail mit den Links, wenn es neue Posts über Raves/Techno/Fortgehen gibt. Abschalten: REDDIT=nein in ~/.rave-insta/config.
+Von Hand: ~/rave-insta/rave reddit
+
 Aktualisierung: Der normale Lauf prüft höchstens einmal pro Stunde, ob es auf rave.wien eine neue Version dieses
 Programms gibt. Eine neue Version wird erst getestet (Selbsttest in eigenem Prozess) und nur dann übernommen;
 die vorige Version bleibt als rave_insta.bak.py daneben liegen.
@@ -44,7 +48,7 @@ import json, os, sys, time, random, logging, urllib.request, urllib.error, hashl
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-VERSION = "2026-12-18.1"
+VERSION = "2026-12-21.1"
 BASE = os.environ.get("RW_BASE", "https://rave.wien/")
 SELF = Path(__file__).resolve()
 UPDATE_ALLE = timedelta(hours=1)
@@ -339,6 +343,59 @@ def story_bild(src, ziel):
     bg.paste(fg, (x, y), maske)
     bg.save(ziel, quality=92)
     return (x + fw / 2) / W, (y + fh / 2) / H, fw / W, fh / H
+
+REDDIT_FEED = "https://www.reddit.com/r/wien/new/.rss?limit=100"
+REDDIT_UA = "linux:rave.wien-pi:1.0 (r/wien Rave-Hinweise fuer rave.wien, 2x taeglich)"
+REDDIT_WORT = re.compile(r"\b(raves?|raver\w*|techno\w*|tekk?no|hardtekk?|afterhour\w*|after-hour|clubbing|clubs?|fortgeh\w*|"
+                         r"party|partys|parties|drum ?(?:and|&|n|'n') ?bass|dnb|psy-?trance|free ?party|open ?airs?|festival\w*|dj-?sets?)\b", re.I)
+
+def reddit_an():
+    return load_config().get("REDDIT", "ja").lower() not in ("nein", "no", "0", "aus")
+
+def reddit_pruefen(state, now, von_hand=False):
+    """Neue r/wien-Posts über Raves → eine Mail mit Links. Läuft je einmal ab 9 und ab 19 Uhr (Wiener Zeit)."""
+    if not reddit_an() and not von_hand:
+        return
+    w = now.astimezone(); h = w.hour
+    slot = w.strftime("%Y-%m-%d") + ("-abend" if h >= 19 else "-frueh" if h >= 9 else "")
+    if not von_hand and (h < 9 or state.get("reddit_slot") == slot):
+        return
+    import xml.etree.ElementTree as ET, html as _html
+    req = urllib.request.Request(REDDIT_FEED, headers={"User-Agent": REDDIT_UA, "Accept": "application/atom+xml,application/xml;q=0.9,*/*;q=0.5"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            roh = r.read(3_000_000)
+    except Exception as e:   # gesperrt (403/429) oder offline: nicht umgehen, nur vermerken und beim nächsten Termin wieder probieren
+        log.error(f"Reddit nicht erreichbar: {e}"); say(f"Reddit: nicht erreichbar ({e})")
+        state["reddit_slot"] = slot; return
+    state["reddit_slot"] = slot
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    gesehen = state.setdefault("reddit_gesehen", [])
+    neu = []
+    for e in ET.fromstring(roh).findall("a:entry", ns):
+        pid = (e.findtext("a:id", "", ns) or "").strip()
+        titel = _html.unescape(e.findtext("a:title", "", ns) or "").strip()
+        link = (e.find("a:link", ns).get("href") if e.find("a:link", ns) is not None else "")
+        inhalt = re.sub(r"<[^>]+>", " ", _html.unescape(e.findtext("a:content", "", ns) or ""))
+        zeit = e.findtext("a:published", "", ns) or e.findtext("a:updated", "", ns) or ""
+        try:
+            alt = now - datetime.fromisoformat(zeit.replace("Z", "+00:00")) > timedelta(days=3)
+        except Exception:
+            alt = False
+        if not pid or pid in gesehen or alt:
+            continue
+        m = REDDIT_WORT.search(titel) or REDDIT_WORT.search(inhalt)
+        if m:
+            neu.append((titel, link, zeit[:16].replace("T", " "), m.group(0)))
+            gesehen.append(pid)
+    del gesehen[:-500]
+    if not neu:
+        say("Reddit: keine neuen Rave-Posts auf r/wien"); return
+    text = "Neue Posts auf r/wien, in denen es um Raves/Techno/Fortgehen gehen könnte:\n\n" + "\n\n".join(
+        f"• {t}\n  {l}\n  ({z} UTC, Stichwort „{k}“)" for t, l, z, k in neu) + \
+        "\n\nDer Pi schaut zweimal am Tag nach (ab 9 und ab 19 Uhr). Abschalten: REDDIT=nein in ~/.rave-insta/config"
+    mail(f"🔊 r/wien: {len(neu)} neue{'r' if len(neu) == 1 else ''} Post{'s' if len(neu) > 1 else ''} über Raves", text)
+    say(f"Reddit: {len(neu)} neue Rave-Posts → Mail")
 
 def story_an():
     return load_config().get("STORY", "ja").lower() not in ("nein", "no", "0", "aus")
@@ -1002,7 +1059,13 @@ def main():
             sys.exit(f"Keine Infomails eingerichtet (MAIL_TO und SMTP_TOKEN in {CONFIG}).")
         ok = mail("✅ rave.wien Pi: Testmail", "Die Infomails vom Raspberry Pi funktionieren.\n\nDu bekommst ab jetzt eine Mail, wenn ein Post auf Instagram veröffentlicht wurde – und wenn etwas schiefgeht.")
         print("Testmail verschickt an " + cfg["MAIL_TO"] if ok else f"Testmail fehlgeschlagen – Details in {HOME / 'log.txt'}"); return
+    if cmd == "reddit":
+        reddit_pruefen(state, now, von_hand=True); save_state(state); return
     # normaler Lauf
+    try:
+        reddit_pruefen(state, now); save_state(state)
+    except Exception as e:
+        log.error(f"Reddit-Prüfung fehlgeschlagen: {e}")
     if PAUSE.exists():
         return
     todo = due_posts(queue, state, now); stories_planen(queue, state, now); stories_nachholen(state, now); save_state(state)
