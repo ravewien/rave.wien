@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-20-sonntag-sdisco-vol-30@rave.wien
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Vienna:20261220T200000
-DTEND;TZID=Europe/Vienna:20261220T235900
-SUMMARY:Sonntag'sdisco Vol. 30
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:popsch\, Drehli Robnik\nEintritt: Freie Spende\n\nLetzte Ausg
- abe der Sonntag'sdisco am FLUCC Deck – nach 30 Ausgaben in drei Jahren
-  ist Schluss („Nuff is Nuff!“). Live spielt popsch\, angekündigt al
- s „Synthiepop wie er muss: grell\, schnell\, sexuell\, soziologisch“
-  (mit NDW-Einschlag). Drehli Robnik legt wie gewohnt viel Vinyl auf\, da
- zu gibt es Merch. Von 20 Uhr bis Mitternacht\, Eintritt gegen freie (zwe
- istellige) Spende.\n\nhttps://rave.wien/e/2026-12-20-sonntag-sdisco-vol-
- 30
-URL:https://rave.wien/e/2026-12-20-sonntag-sdisco-vol-30
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-patches@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T220000
@@ -97,6 +80,23 @@ URL:https://rave.wien/e/2026-12-31-mit-fortuna-im-freudentaumel-new-years
  -eve-day-14
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-09-dissonance@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T050000
+SUMMARY:DISSONANCE
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Gerald VDH\, Violetta\, Farbod\, Albin Brezlan\, ADAM19\n\nCl
+ ubnacht „DISSONANCE“ im FLUCC am Praterstern. Laut Techno Airlines u
+ nd RA spielen Gerald VDH\, Violetta\, Farbod\, Albin Brezlan und ADAM19 
+ – Namen aus der Wiener Techno-Szene\, die u. a. in Reihen wie Fish Mar
+ ket (Gerald VDH) und Techno Obscene (Albin Brezlan) auflegen. Beginn 23:
+ 00\, Ende gegen 05:00. Floor (Wanne oder Deck)\, Preis und Musikrichtung
+  standen beim Eintrag noch nicht auf der FLUCC-Website.\n\nhttps://rave.
+ wien/e/2027-01-09-dissonance
+URL:https://rave.wien/e/2027-01-09-dissonance
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-15-panzerschokolade@rave.wien
 DTSTAMP:20270115T000000Z
 DTSTART;TZID=Europe/Vienna:20270115T220000
@@ -110,6 +110,23 @@ DESCRIPTION:Veranstalter: Panzerschokolade\n\nNeue Ausgabe der Wiener Par
  bsite\; bei der letzten Ausgabe im Dezember war der Eintritt eine freie 
  Spende.\n\nhttps://rave.wien/e/2027-01-15-panzerschokolade
 URL:https://rave.wien/e/2027-01-15-panzerschokolade
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-schlachthaus-with-kuss@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T050000
+SUMMARY:SCHLACHTHAUS with KUSS
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:KUSS\, Alhena_\, Melimeko\, PSMT\nVeranstalter: Schlachthaus\
+ n\nDas Wiener Techno-Kollektiv SCHLACHTHAUS ist wieder im FLUCC zu Gast\
+ , diesmal mit KUSS als Gast. Dazu spielen Alhena_\, Melimeko und PSMT (P
+ SMT stand schon im Oktober beim SCHLACHTHAUS im FLUCC hinter den Decks).
+  Beginn 23:00\, Ende gegen 05:00 laut Techno Airlines. Preis und Floor s
+ tanden beim Eintrag noch nicht auf der FLUCC-Website\; die letzten SCHLA
+ CHTHAUS-Nächte fanden in der Wanne statt.\n\nhttps://rave.wien/e/2027-0
+ 1-16-schlachthaus-with-kuss
+URL:https://rave.wien/e/2027-01-16-schlachthaus-with-kuss
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-alert-a@rave.wien
@@ -4165,5 +4182,22 @@ DESCRIPTION:dorothyyy\, COMRADE MARTIN\, DJ WIFI\, NONI DANOTA\, Pinkloti
  acht\, danach 15 €\, Vorverkauf ab 8 € über die Website von Gesinde
  l der Nacht.\n\nhttps://rave.wien/e/2026-12-19-gesindel-der-nacht
 URL:https://rave.wien/e/2026-12-19-gesindel-der-nacht
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-sonntag-sdisco-vol-30@rave.wien
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Vienna:20261220T200000
+DTEND;TZID=Europe/Vienna:20261220T235900
+SUMMARY:Sonntag'sdisco Vol. 30
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:popsch\, Drehli Robnik\nEintritt: Freie Spende\n\nLetzte Ausg
+ abe der Sonntag'sdisco am FLUCC Deck – nach 30 Ausgaben in drei Jahren
+  ist Schluss („Nuff is Nuff!“). Live spielt popsch\, angekündigt al
+ s „Synthiepop wie er muss: grell\, schnell\, sexuell\, soziologisch“
+  (mit NDW-Einschlag). Drehli Robnik legt wie gewohnt viel Vinyl auf\, da
+ zu gibt es Merch. Von 20 Uhr bis Mitternacht\, Eintritt gegen freie (zwe
+ istellige) Spende.\n\nhttps://rave.wien/e/2026-12-20-sonntag-sdisco-vol-
+ 30
+URL:https://rave.wien/e/2026-12-20-sonntag-sdisco-vol-30
 END:VEVENT
 END:VCALENDAR

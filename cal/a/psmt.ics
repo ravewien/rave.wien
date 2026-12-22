@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-16-schlachthaus-with-kuss@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T050000
+SUMMARY:SCHLACHTHAUS with KUSS
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:KUSS\, Alhena_\, Melimeko\, PSMT\nVeranstalter: Schlachthaus\
+ n\nDas Wiener Techno-Kollektiv SCHLACHTHAUS ist wieder im FLUCC zu Gast\
+ , diesmal mit KUSS als Gast. Dazu spielen Alhena_\, Melimeko und PSMT (P
+ SMT stand schon im Oktober beim SCHLACHTHAUS im FLUCC hinter den Decks).
+  Beginn 23:00\, Ende gegen 05:00 laut Techno Airlines. Preis und Floor s
+ tanden beim Eintrag noch nicht auf der FLUCC-Website\; die letzten SCHLA
+ CHTHAUS-Nächte fanden in der Wanne statt.\n\nhttps://rave.wien/e/2027-0
+ 1-16-schlachthaus-with-kuss
+URL:https://rave.wien/e/2027-01-16-schlachthaus-with-kuss
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-06-07-free-friday@rave.wien
 DTSTAMP:20240607T000000Z
 DTSTART;TZID=Europe/Vienna:20240607T230000

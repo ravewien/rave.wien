@@ -26,6 +26,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-03-12-signal-presents-kobosil@rave.wien
+DTSTAMP:20270312T000000Z
+DTSTART;TZID=Europe/Vienna:20270312T230000
+DTEND;TZID=Europe/Vienna:20270313T050000
+SUMMARY:SIGNAL presents Kobosil
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Kobosil\nVeranstalter: SIGNAL\nEintritt: ab 19 € (Vorverkau
+ f\, je nach Einlasszeit)\n\nDie Freitagsreihe SIGNAL holt den Berliner T
+ echno-Produzenten Kobosil in den Club unter der Staatsoper. Kobosil stam
+ mt aus Berlin-Neukölln\, veröffentlichte früh auf Ostgut Ton\, war Re
+ sident im Berghain und spielt heute auf den großen internationalen Fest
+ ivals\; sein Sound verbindet schwere Industrial-Rhythmen\, düstere Atmo
+ sphäre und emotionale Melodien. Er gründete die 44 LABEL GROUP\, eine 
+ Plattform zwischen Techno\, Mode und Underground-Kultur. Beginn 23:00\, 
+ Vorverkauf ab 19 € (Tickets mit Einlass-Zeitfenster)\, ab 18.\n\nhttps
+ ://rave.wien/e/2027-03-12-signal-presents-kobosil
+URL:https://rave.wien/e/2027-03-12-signal-presents-kobosil
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-05-04-impulse-w-kobosil@rave.wien
 DTSTAMP:20240504T000000Z
 DTSTART;VALUE=DATE:20240504

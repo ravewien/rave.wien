@@ -26,38 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-20-morgengymnastik-wos-soundsystem@rave.wien
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Vienna:20261220T060000
-DTEND;TZID=Europe/Vienna:20261220T110000
-SUMMARY:Morgengymnastik × WOS Soundsystem
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Bryan Kessler\, Oliviero\nVeranstalter: Morgengymnastik\nEint
- ritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music C
- lub\, von 6 bis 11 Uhr mit dem WOS Soundsystem: Es spielen Bryan Kessler
-  und Oliviero. Eintritt 15 €. Alle SASS-Veranstaltungen werden von ein
- em Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026
- -12-20-morgengymnastik-wos-soundsystem
-URL:https://rave.wien/e/2026-12-20-morgengymnastik-wos-soundsystem
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-sonntag-sdisco-vol-30@rave.wien
-DTSTAMP:20261220T000000Z
-DTSTART;TZID=Europe/Vienna:20261220T200000
-DTEND;TZID=Europe/Vienna:20261220T235900
-SUMMARY:Sonntag'sdisco Vol. 30
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:popsch\, Drehli Robnik\nEintritt: Freie Spende\n\nLetzte Ausg
- abe der Sonntag'sdisco am FLUCC Deck – nach 30 Ausgaben in drei Jahren
-  ist Schluss („Nuff is Nuff!“). Live spielt popsch\, angekündigt al
- s „Synthiepop wie er muss: grell\, schnell\, sexuell\, soziologisch“
-  (mit NDW-Einschlag). Drehli Robnik legt wie gewohnt viel Vinyl auf\, da
- zu gibt es Merch. Von 20 Uhr bis Mitternacht\, Eintritt gegen freie (zwe
- istellige) Spende.\n\nhttps://rave.wien/e/2026-12-20-sonntag-sdisco-vol-
- 30
-URL:https://rave.wien/e/2026-12-20-sonntag-sdisco-vol-30
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-21-ventil-records-pres-eardrum-residency-w-mariam-re@rave.wien
 DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Vienna:20261221T200000
@@ -1097,6 +1065,23 @@ DESCRIPTION:Femcat\, Jorkes\, Nick Hanzo\nEintritt: 10–15 €\n\nDer St
 URL:https://rave.wien/e/2027-01-09-romantica-x-sass
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-09-dissonance@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T050000
+SUMMARY:DISSONANCE
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Gerald VDH\, Violetta\, Farbod\, Albin Brezlan\, ADAM19\n\nCl
+ ubnacht „DISSONANCE“ im FLUCC am Praterstern. Laut Techno Airlines u
+ nd RA spielen Gerald VDH\, Violetta\, Farbod\, Albin Brezlan und ADAM19 
+ – Namen aus der Wiener Techno-Szene\, die u. a. in Reihen wie Fish Mar
+ ket (Gerald VDH) und Techno Obscene (Albin Brezlan) auflegen. Beginn 23:
+ 00\, Ende gegen 05:00. Floor (Wanne oder Deck)\, Preis und Musikrichtung
+  standen beim Eintrag noch nicht auf der FLUCC-Website.\n\nhttps://rave.
+ wien/e/2027-01-09-dissonance
+URL:https://rave.wien/e/2027-01-09-dissonance
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-10-morgengymnastik@rave.wien
 DTSTAMP:20270110T000000Z
 DTSTART;TZID=Europe/Vienna:20270110T060000
@@ -1289,6 +1274,23 @@ DESCRIPTION:Vitess\, SUE (AT)\nVeranstalter: BACKROOM\n\nDie Reihe BACKRO
  ch nicht veröffentlicht\, Details über Resident Advisor.\n\nhttps://ra
  ve.wien/e/2027-01-16-backroom-invites-vitess-paris
 URL:https://rave.wien/e/2027-01-16-backroom-invites-vitess-paris
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-schlachthaus-with-kuss@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T050000
+SUMMARY:SCHLACHTHAUS with KUSS
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:KUSS\, Alhena_\, Melimeko\, PSMT\nVeranstalter: Schlachthaus\
+ n\nDas Wiener Techno-Kollektiv SCHLACHTHAUS ist wieder im FLUCC zu Gast\
+ , diesmal mit KUSS als Gast. Dazu spielen Alhena_\, Melimeko und PSMT (P
+ SMT stand schon im Oktober beim SCHLACHTHAUS im FLUCC hinter den Decks).
+  Beginn 23:00\, Ende gegen 05:00 laut Techno Airlines. Preis und Floor s
+ tanden beim Eintrag noch nicht auf der FLUCC-Website\; die letzten SCHLA
+ CHTHAUS-Nächte fanden in der Wanne statt.\n\nhttps://rave.wien/e/2027-0
+ 1-16-schlachthaus-with-kuss
+URL:https://rave.wien/e/2027-01-16-schlachthaus-with-kuss
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-shadow-yard-4-0@rave.wien
@@ -2093,6 +2095,25 @@ DESCRIPTION:\nBASS BUSSI im The Loft auf den Floors Oben und Unten\, Begi
  nn 23:00. Die Location taggt den Abend mit Trance\; Lineup und Eintritt 
  sind noch „tba“.\n\nhttps://rave.wien/e/2027-03-12-bass-bussi
 URL:https://rave.wien/e/2027-03-12-bass-bussi
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-12-signal-presents-kobosil@rave.wien
+DTSTAMP:20270312T000000Z
+DTSTART;TZID=Europe/Vienna:20270312T230000
+DTEND;TZID=Europe/Vienna:20270313T050000
+SUMMARY:SIGNAL presents Kobosil
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Kobosil\nVeranstalter: SIGNAL\nEintritt: ab 19 € (Vorverkau
+ f\, je nach Einlasszeit)\n\nDie Freitagsreihe SIGNAL holt den Berliner T
+ echno-Produzenten Kobosil in den Club unter der Staatsoper. Kobosil stam
+ mt aus Berlin-Neukölln\, veröffentlichte früh auf Ostgut Ton\, war Re
+ sident im Berghain und spielt heute auf den großen internationalen Fest
+ ivals\; sein Sound verbindet schwere Industrial-Rhythmen\, düstere Atmo
+ sphäre und emotionale Melodien. Er gründete die 44 LABEL GROUP\, eine 
+ Plattform zwischen Techno\, Mode und Underground-Kultur. Beginn 23:00\, 
+ Vorverkauf ab 19 € (Tickets mit Einlass-Zeitfenster)\, ab 18.\n\nhttps
+ ://rave.wien/e/2027-03-12-signal-presents-kobosil
+URL:https://rave.wien/e/2027-03-12-signal-presents-kobosil
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-03-13-twocolors-under-my-skin-live-2027@rave.wien
@@ -30902,5 +30923,37 @@ DESCRIPTION:Leen Tilt\, Relinquo\, MORASS\n\nNeue Ausgabe der Clubnacht X
   Flyer waren bei der Prüfung noch nicht angegeben\; Tickets bzw. Detail
  s laufen über RA.\n\nhttps://rave.wien/e/2026-12-19-xperiment-nights
 URL:https://rave.wien/e/2026-12-19-xperiment-nights
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-morgengymnastik-wos-soundsystem@rave.wien
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Vienna:20261220T060000
+DTEND;TZID=Europe/Vienna:20261220T110000
+SUMMARY:Morgengymnastik × WOS Soundsystem
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Bryan Kessler\, Oliviero\nVeranstalter: Morgengymnastik\nEint
+ ritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music C
+ lub\, von 6 bis 11 Uhr mit dem WOS Soundsystem: Es spielen Bryan Kessler
+  und Oliviero. Eintritt 15 €. Alle SASS-Veranstaltungen werden von ein
+ em Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026
+ -12-20-morgengymnastik-wos-soundsystem
+URL:https://rave.wien/e/2026-12-20-morgengymnastik-wos-soundsystem
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-sonntag-sdisco-vol-30@rave.wien
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Vienna:20261220T200000
+DTEND;TZID=Europe/Vienna:20261220T235900
+SUMMARY:Sonntag'sdisco Vol. 30
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:popsch\, Drehli Robnik\nEintritt: Freie Spende\n\nLetzte Ausg
+ abe der Sonntag'sdisco am FLUCC Deck – nach 30 Ausgaben in drei Jahren
+  ist Schluss („Nuff is Nuff!“). Live spielt popsch\, angekündigt al
+ s „Synthiepop wie er muss: grell\, schnell\, sexuell\, soziologisch“
+  (mit NDW-Einschlag). Drehli Robnik legt wie gewohnt viel Vinyl auf\, da
+ zu gibt es Merch. Von 20 Uhr bis Mitternacht\, Eintritt gegen freie (zwe
+ istellige) Spende.\n\nhttps://rave.wien/e/2026-12-20-sonntag-sdisco-vol-
+ 30
+URL:https://rave.wien/e/2026-12-20-sonntag-sdisco-vol-30
 END:VEVENT
 END:VCALENDAR

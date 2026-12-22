@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-09-dissonance@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T050000
+SUMMARY:DISSONANCE
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Gerald VDH\, Violetta\, Farbod\, Albin Brezlan\, ADAM19\n\nCl
+ ubnacht „DISSONANCE“ im FLUCC am Praterstern. Laut Techno Airlines u
+ nd RA spielen Gerald VDH\, Violetta\, Farbod\, Albin Brezlan und ADAM19 
+ – Namen aus der Wiener Techno-Szene\, die u. a. in Reihen wie Fish Mar
+ ket (Gerald VDH) und Techno Obscene (Albin Brezlan) auflegen. Beginn 23:
+ 00\, Ende gegen 05:00. Floor (Wanne oder Deck)\, Preis und Musikrichtung
+  standen beim Eintrag noch nicht auf der FLUCC-Website.\n\nhttps://rave.
+ wien/e/2027-01-09-dissonance
+URL:https://rave.wien/e/2027-01-09-dissonance
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-05-17-fish-market-w-alarico-mutual-rytm-gerald-vdh-schl@rave.wien
 DTSTAMP:20240517T000000Z
 DTSTART;VALUE=DATE:20240517

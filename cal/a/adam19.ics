@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Adam19 · rave.wien
+X-WR-CALNAME:ADAM19 · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,145 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-25-rave-am-mittwoch-special@rave.wien
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Vienna:20261225T230000
-DTEND;TZID=Europe/Vienna:20261226T060000
-SUMMARY:Rave am Mittwoch Special
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Adam19\, Huebl\, Meril Fox\nVeranstalter: Rave am Mittwoch\, 
- Fifi\nEintritt: VVK 8–12 € (Limited Presale 8 €\, danach 12 €) /
-  AK 15 €\n\nWeihnachtsausgabe („RAM X-MAS Edition“) des wöchentli
- chen Rave am Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesda
- ys“ – diese Ausgabe findet ausnahmsweise am Christtag (Freitag\, 25.
- 12.) statt und wird von Fifi gehostet. Es spielen Adam19\, Huebl und Mer
- il Fox sowie die Gewinnerin bzw. der Gewinner eines DJ-Contests. Beginn 
- 23 Uhr\, Limited Presale 8 €\, Vorverkauf 12 €\, Abendkassa 15 €\;
-  kein Dresscode („come as you are“)\, Awareness-Team vor Ort. Frühe
- re Ausgaben liefen mit Hardgroove und Techno.\n\nhttps://rave.wien/e/202
- 6-12-25-rave-am-mittwoch-special
-URL:https://rave.wien/e/2026-12-25-rave-am-mittwoch-special
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-10-30-schwerkraft-w-alex-tb-prakas-osmos@rave.wien
-DTSTAMP:20261030T000000Z
-DTSTART;TZID=Europe/Vienna:20261030T230000
-DTEND;TZID=Europe/Vienna:20261031T060000
-SUMMARY:Schwerkraft w/ Alex TB\, Prakas\, Osmos
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Alex TB\, Osmos\, Prakas\, Farbod\, Patrick M4SS\, Lenzi\, Ru
- i de Janeiro\, Adam19\, Meril Fox\, Noel\nVeranstalter: Schroedinger's G
- roove\, Fifi\nEintritt: 12–20 €\n\nSchrödingers Groove lädt zu ein
- er Schranz-Nacht ins Werk. Auf dem Main Floor spielen Alex TB\, Hardtech
- no-Veteran und seit 1996 im Underground aktiv\, Prakas als Vertreter der
-  neuen Schranz-Generation mit Releases wie der „Kick Some Ass“-EP (A
- udiocode Records) und „HTHK“ (44) sowie der belgische DJ und Produze
- nt Osmos\, bekannt für markante Percussion und verzerrte Drums (Release
- s auf Audiocode\, Agony\, KKULA\, Merciless)\; dazu Farbod und Patrick M
- 4SS. Den Luster Floor gestaltet FIFI Rave mit einer Groove-Auswahl aus r
- ollenden Rhythmen und Basslines (Lenzi\, Rui de Janeiro\, Adam19\, Meril
-  Fox\, Noel). Null Toleranz gegenüber Sexismus\, Rassismus und Homophob
- ie. Einlass ab 18 (laut FAQ von Das Werk).\n\nhttps://rave.wien/e/2026-1
- 0-30-schwerkraft-w-alex-tb-prakas-osmos
-URL:https://rave.wien/e/2026-10-30-schwerkraft-w-alex-tb-prakas-osmos
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-05-fifi-rave@rave.wien
-DTSTAMP:20261105T000000Z
-DTSTART;TZID=Europe/Vienna:20261105T235500
-DTEND;TZID=Europe/Vienna:20261106T060000
-SUMMARY:FIFI Rave
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:LUXUS\, Adam19\, Silentsevir\, BISHØP\, SLUTBASS\nVeranstalt
- er: Fifi\nEintritt frei\n\nDie Reihe FIFI Rave geht im Kramladen in die 
- nächste Runde – eine Donnerstagnacht mit Techno bei freiem Eintritt. 
- Es spielen LUXUS\, Adam19\, Silentsevir\, BISHØP und SLUTBASS\; Adam19 
- stammt aus dem Umfeld von FIFI Rave\, Silentsevir ist ein Wiener Techno-
- DJ und Produzent\, der vor allem im Werk und im FLUCC auflegt. Beginn 23
- :55\, Ende laut Freytag-Übersicht 06:00. Weitere Details zu den Acts\, 
- Mindestalter oder Awareness nennt die Ankündigung nicht.\n\nhttps://rav
- e.wien/e/2026-11-05-fifi-rave
-URL:https://rave.wien/e/2026-11-05-fifi-rave
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-11-kostlich-x-gurtelgroove@rave.wien
-DTSTAMP:20261111T000000Z
-DTSTART;TZID=Europe/Vienna:20261111T210000
-DTEND;TZID=Europe/Vienna:20261112T040000
-SUMMARY:Köstlich x Gürtelgroove
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:POSTSCRIPTUM\, FESH\, Adam19\, Antone\, Dudas\, Chris Eru\, M
- ahofsky\nVeranstalter: Köstlich\, Gürtelgroove\nEintritt: free (Spende
- n willkommen)\n\nDie Kollektive Köstlich und Gürtelgroove teilen sich 
- einen Mittwochabend im Club Lucia\, angekündigt als Nacht voller Groove
-  und Rhythmus mit UKG\, Hardgroove und Techno. Von Köstlich spielen POS
- TSCRIPTUM\, FESH sowie Chris Eru b2b Mahofsky\, von Gürtelgroove Antone
-  b2b Dudas. Dazu kommt Adam19 vom Kollektiv FIFI. Der Eintritt ist frei\
- , Spenden sind willkommen. Die Veranstalter halten fest: kein Platz für
-  Rassismus\, Sexismus\, Faschismus oder andere Formen von Hass und Gewal
- t.\n\nhttps://rave.wien/e/2026-11-11-kostlich-x-gurtelgroove
-URL:https://rave.wien/e/2026-11-11-kostlich-x-gurtelgroove
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-14-fifi-x-schrodinger-s-groove@rave.wien
-DTSTAMP:20261114T000000Z
-DTSTART;TZID=Europe/Vienna:20261114T230000
-DTEND;TZID=Europe/Vienna:20261115T060000
-SUMMARY:Fifi x Schrödinger's Groove
+UID:2027-01-09-dissonance@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T050000
+SUMMARY:DISSONANCE
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Scheibenwischer\, GØVI\, Adam19\, Farbod\, Rui de Janeiro\, 
- Merilfox\nVeranstalter: Fifi\, Schroedinger's Groove\nEintritt: 10–15 
- € (VVK 13 €)\n\n„Groove Night“: gemeinsame Clubnacht der Kollekt
- ive Fifi Rave (bekannt u. a. als Gastgeber des Rave am Mittwoch im Werk)
-  und Schrödinger's Groove in der FLUCC Wanne\, 23:00–06:00. Die ganze
-  Nacht läuft Hardgroove\; als Hauptact angekündigt ist Scheibenwischer
-  (auf dem Flyer SCHEIBENWISCH3R)\, beworben mit ansteckenden Grooves\, e
- igenem Sound und energiegeladenen Sets. Dazu spielen GØVI\, Adam19\, Fa
- rbod\, Rui de Janeiro und Merilfox\; Set-Zeiten sind nicht veröffentlic
- ht. Tickets im VVK 13 € über Eventfrog (laut FLUCC)\, RA nennt 10–1
- 5 €\; ab 18. In der Wanne ist eine Awareness-Person vor Ort.\n\nhttps:
- //rave.wien/e/2026-11-14-fifi-x-schrodinger-s-groove
-URL:https://rave.wien/e/2026-11-14-fifi-x-schrodinger-s-groove
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-03-fifi-rave@rave.wien
-DTSTAMP:20261203T000000Z
-DTSTART;TZID=Europe/Vienna:20261203T233000
-DTEND;TZID=Europe/Vienna:20261204T050000
-SUMMARY:FIFI RAVE
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:ARX\, Adam19\, Dunik\, Michkx\nVeranstalter: Fifi\nEintritt f
- rei\n\nFIFI RAVE kehrt für eine weitere Hardgroove-Nacht in den Kramlad
- en zurück („Hardgroove All Night“). Laut Timetable eröffnet ARX um
-  00:00\, ab 01:30 spielt Adam19\, ab 03:00 folgen Dunik und Michkx back 
- to back. Einlass ab 23:30\, Ende 05:00\, Eintritt frei\, ab 18\; RA tagg
- t Techno und Minimal Techno.\n\nhttps://rave.wien/e/2026-12-03-fifi-rave
-URL:https://rave.wien/e/2026-12-03-fifi-rave
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-07-ravecon-mind-x-mas-feat-mario-ranieri@rave.wien
-DTSTAMP:20261207T000000Z
-DTSTART;TZID=Europe/Vienna:20261207T210000
-DTEND;TZID=Europe/Vienna:20261208T060000
-SUMMARY:RAVECON × MIND X-MAS feat. Mario Ranieri
-LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
-DESCRIPTION:Mario Ranieri\, Kjaer\, Wanuel\, INZIDIOUZ\, JP eXbert\, Norg
- 3n\, Hokes Pokes\, Klangschlacht\, Richard Steinschlag\, Adam19\, Rinco 
- Baxx\, Tektakel\nVeranstalter: Mind Entertainment\, RaveCon\nEintritt: V
- VK 12–14 € / AK 15 €\n\nRAVECON × MIND X-MAS verbindet die RaveCo
- n-Community mit der Weihnachtsfeier von Mind Entertainment Records im We
- berknecht (21:00–06:00\, am Tag darauf ist Feiertag). Headliner ist Ma
- rio Ranieri (SCHUBfaktor Music)\, eine prägende Figur der österreichis
- chen Hardtechno- und Schranz-Szene. Auf der Main Stage (Hardtechno & Dri
- ving Techno) spielen außerdem KJAER\, Wanuel (live)\, INZIDIOUZ\, JP eX
- bert und norg3n\; der zweite Floor gehört Mind Records & Friends mit Ho
- kes Pokes\, Klangschlacht\, Richard Steinschlag\, Adam 19\, Rinco Baxx u
- nd Tektakel. Dazu gibt es eine RaveCon-Fotowand und unter allen Vorverka
- ufstickets eine Verlosung von fünf signierten Mario-Ranieri-Plakaten. T
- ickets: Phase 1 12 €\, Phase 2 14 €\, Abendkasse 15 €.\n\nhttps://
- rave.wien/e/2026-12-07-ravecon-mind-x-mas-feat-mario-ranieri
-URL:https://rave.wien/e/2026-12-07-ravecon-mind-x-mas-feat-mario-ranieri
+DESCRIPTION:Gerald VDH\, Violetta\, Farbod\, Albin Brezlan\, ADAM19\n\nCl
+ ubnacht „DISSONANCE“ im FLUCC am Praterstern. Laut Techno Airlines u
+ nd RA spielen Gerald VDH\, Violetta\, Farbod\, Albin Brezlan und ADAM19 
+ – Namen aus der Wiener Techno-Szene\, die u. a. in Reihen wie Fish Mar
+ ket (Gerald VDH) und Techno Obscene (Albin Brezlan) auflegen. Beginn 23:
+ 00\, Ende gegen 05:00. Floor (Wanne oder Deck)\, Preis und Musikrichtung
+  standen beim Eintrag noch nicht auf der FLUCC-Website.\n\nhttps://rave.
+ wien/e/2027-01-09-dissonance
+URL:https://rave.wien/e/2027-01-09-dissonance
 END:VEVENT
 END:VCALENDAR
