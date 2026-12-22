@@ -2575,5 +2575,17 @@ window.PRUEF=[
     "links.ra": "https://ra.co/dj/kuss"
    }
   }
+ },
+ {
+  "id": "hinweis-yulemorph-24-12-2026-the-chamber-quelle-zeigt-anderes-event",
+  "ts": "2026-12-22",
+  "lauf": "luecken-e75",
+  "typ": "hinweis",
+  "titel": "YULEMORPH (24.12.2026, The Chamber): Quelle zeigt anderes Event",
+  "text": "Die bisherige goabase-Quelle (Party 118724) zeigt inzwischen „Silent Night Expedition“ am 18.12.2026 statt YULEMORPH am 24.12. Eine neue Bestätigung für YULEMORPH wurde nicht gefunden – bitte prüfen, ob das Event noch stattfindet.",
+  "links": [
+   "https://www.goabase.net/party/yulemorph/118724"
+  ],
+  "karten": []
  }
 ];
