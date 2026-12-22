@@ -2540,5 +2540,18 @@ window.PRUEF=[
    "https://www.goabase.net/api/party/json/118724"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-ohne-genre-loose-rhythms-08-01-s-o-u-l-utopia-08-01-lesben-wrestlen-arm-09-01-semmelweisklinik-open-decks-22-01-aos-x-votiv90-26-03",
+  "ts": "2026-12-22",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Ohne Genre: LOOSE RHYTHMS (08.01.), S.O.U.L. Utopia (08.01.), Lesben wrestlen Arm (09.01.), Semmelweisklinik Open Decks (22.01.), AOS X votiv90 (26.03.)",
+  "text": "Für diese Events nennt keine Quelle eine Musikrichtung, und aus den Lineups ließ sich nichts ableiten. Bitte bei Gelegenheit Genres setzen.",
+  "links": [
+   "https://www.technoairlines.com/event/loose-rhythms-funkhaus-wien-2027-01-08",
+   "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
+  ],
+  "karten": []
  }
 ];
