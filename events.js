@@ -9046,7 +9046,9 @@ const AR={
    "sp": "https://open.spotify.com/intl-de/artist/1NpKmfDYMhw1KJIIUCsX4O?si=fm7KHrvLSdScD-Zw2SiiHA"
   },
   "src": [
-   "https://en.wikipedia.org/wiki/Mija_(DJ)"
+   "https://en.wikipedia.org/wiki/Mija_(DJ)",
+   "https://tmnl.live/event/opening-festival/",
+   "https://ra.co/events/1546683"
   ],
   "img": "https://i1.sndcdn.com/avatars-QL7aVE7zOoo3pxkF-zY0tYQ-t500x500.jpg",
   "man": 1,
@@ -10782,8 +10784,14 @@ const AR={
    "de": "WO.IZZY ist eine Newcomerin der Wiener Elektronikszene. Ihr RA-Profil beschreibt sie als abenteuerlustig, neugierig, verspielt und furchtlos. Sie spielt u. a. im SASS Music Club, Celeste und Das Werk.",
    "en": "WO.IZZY is a rising newcomer in Vienna's electronic scene. Her RA profile describes her as adventurous, curious, playful and fearless. She plays at venues including SASS Music Club, Celeste and Das Werk."
   },
-  "infoChk": "2026-10-31",
-  "spChk": "2026-11-15"
+  "infoChk": "2026-12-22",
+  "spChk": "2026-12-22",
+  "genres": [
+   "Trance",
+   "Techno"
+  ],
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22"
  },
  "Vivienna": {
   "links": {
@@ -11556,7 +11564,8 @@ const AR={
    "de": "Techno-DJ aus Wien.",
    "en": "Vienna-based techno DJ."
   },
-  "infoChk": "2026-11-01"
+  "infoChk": "2026-11-01",
+  "spChk": "2026-12-22"
  },
  "Elah": {
   "links": {
@@ -11809,7 +11818,8 @@ const AR={
    "de": "Wiener Techno-DJ, der über harte, industrielle Sounds zum Techno kam und heute hypnotischen, fließenden Techno spielt. Mit seiner Eventreihe SCHLACHTHAUS schafft er Raum für Subkultur und einen respektvollen Dancefloor; Auftritte u. a. in Grelle Forelle, ÆDEN und Bahnwärter Thiel.",
    "en": "Vienna-based techno DJ who came to techno through hard, industrial sounds and now plays hypnotic, flowing techno. With his event series SCHLACHTHAUS he creates space for subculture and a respectful dancefloor; he has played Grelle Forelle, ÆDEN and Bahnwärter Thiel."
   },
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-22"
  },
  "Crystal O": {
   "links": {
@@ -12112,7 +12122,8 @@ const AR={
  "Farbod": {
   "noLinks": "2026-11-03",
   "noImg": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-22"
  },
  "Patrick M4SS": {
   "links": {
@@ -12156,9 +12167,9 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Adam19": {
-  "noLinks": "2026-11-15",
-  "noImg": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLinks": "2026-12-22",
+  "noImg": "2026-12-22",
+  "infoChk": "2026-12-22",
   "bio": {
    "de": "Adam19 ist ein DJ-Act aus dem Wiener Umfeld von FIFI Rave, der u. a. bei FIFI RAVE im Werk spielte. Im Club Lucia steht Adam19 bei „Köstlich x Gürtelgroove“ auf dem Lineup, einer Nacht mit UK Garage, Hardgroove und Techno.",
    "en": "Adam19 is a DJ act from the Vienna FIFI Rave circle who has played FIFI RAVE at Das Werk, among others. At Club Lucia, Adam19 is on the line-up of 'Köstlich x Gürtelgroove', a night of UK garage, hardgroove and techno."
@@ -12166,7 +12177,11 @@ const AR={
   "src": [
    "https://de.ra.co/events/2553173"
   ],
-  "spChk": "2026-11-15"
+  "spChk": "2026-12-22",
+  "genres": [
+   "Techno",
+   "House"
+  ]
  },
  "Meril Fox": {
   "noLinks": "2026-11-03",
@@ -13028,31 +13043,28 @@ const AR={
   "setsChecked": "2026-11-03"
  },
  "DNBREAK": {
-  "noImg": "2026-12-10",
+  "noImg": "2026-12-22",
   "links": {
    "sc": "https://soundcloud.com/fabiiam"
   },
   "genres": [
-   "Drum & Bass"
+   "Drum & Bass",
+   "Jump-Up"
   ],
   "src": [
    "https://soundcloud.com/fabiiam",
    "https://soundcloud.com/gorilla-cave/dnbreak-b2b-scarnox-mastered?in=luke-anmacht/sets/dnb"
   ],
-  "infoChk": "2026-12-10",
+  "infoChk": "2026-12-22",
   "noLinks": "2026-12-10",
-  "spChk": "2026-12-10",
+  "spChk": "2026-12-22",
   "sets": [
    {
-    "t": "Hightronix b2b DnBreak – OVERDOSE Contest Winning Set",
+    "t": "Hightronix b2b DnBreak – :OVERDOSE Contest Winning Set",
     "u": "https://soundcloud.com/werner-vesely/hightronix-b2b-dnbreak-overdose-contest-mix"
-   },
-   {
-    "t": "DNBREAK b2b Scarnox",
-    "u": "https://soundcloud.com/gorilla-cave/dnbreak-b2b-scarnox-mastered"
    }
   ],
-  "setsChecked": "2026-12-11"
+  "setsChecked": "2026-12-22"
  },
  "Scapula": {
   "noImg": "2026-11-03",
@@ -13458,15 +13470,19 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "Luca": {
-  "noImg": "2026-12-13",
-  "noLinks": "2026-11-03",
-  "infoChk": "2026-12-13",
-  "spChk": "2026-12-13",
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22",
+  "infoChk": "2026-12-22",
+  "spChk": "2026-12-22",
   "links": {
    "ra": "https://ra.co/dj/luca."
   },
   "src": [
    "https://ra.co/dj/luca."
+  ],
+  "genres": [
+   "Bounce",
+   "Trance"
   ]
  },
  "Hanno": {
@@ -14638,7 +14654,7 @@ const AR={
   "src": [
    "https://ra.co/dj/mikemystik"
   ],
-  "infoChk": "2026-12-10",
+  "infoChk": "2026-12-22",
   "sets": [
    {
     "t": "MIKE MYSTIK – Raw Techno X-mas Special 2024",
@@ -14650,8 +14666,9 @@ const AR={
    }
   ],
   "setsChecked": "2026-12-10",
-  "spChk": "2026-11-15",
-  "noImg": "2026-12-10"
+  "spChk": "2026-12-22",
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22"
  },
  "Zuckerfrei": {
   "infoChk": "2026-11-03",
@@ -14987,7 +15004,8 @@ const AR={
   },
   "real": "Elena Eichhorn",
   "genres": [
-   "Techno"
+   "Ghettotech",
+   "Electro"
   ],
   "bio": {
    "de": "DJ aus Österreich, bekannt für treibende Basslines, eingängige Sounds und energiegeladene Sets. Ihr Sound verbindet experimentellen Techno, hüpfende Melodien und harte Underground-Stile, mit Fokus auf Energie und unerwartete Momente.",
@@ -14997,7 +15015,7 @@ const AR={
    "https://ra.co/dj/whoisela%C2%BF",
    "https://ra.co/events/2523457"
   ],
-  "infoChk": "2026-10-31",
+  "infoChk": "2026-12-22",
   "sets": [
    {
     "t": "who is ela - ID Mix",
@@ -15013,7 +15031,9 @@ const AR={
    }
   ],
   "setsChecked": "2026-11-15",
-  "spChk": "2026-11-15"
+  "spChk": "2026-12-22",
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22"
  },
  "DJ SDRICCI": {
   "links": {
@@ -17236,7 +17256,7 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Voltmarie": {
-  "infoChk": "2026-11-02",
+  "infoChk": "2026-12-22",
   "img": "https://static.ra.co/images/profiles/square/voltmarie.jpg?dateUpdated=1768946676507",
   "links": {
    "ra": "https://ra.co/dj/voltmarie",
@@ -17262,12 +17282,13 @@ const AR={
   ],
   "sets": [
    {
-    "t": "PUSH invites VOLTMARIE – 35",
+    "t": "PUSH invites VOLTMARIE #35",
     "u": "https://soundcloud.com/push_femaledjnetwork/push-invites-voltmarie-35"
    }
   ],
-  "setsChecked": "2026-12-13",
-  "spChk": "2026-12-13"
+  "setsChecked": "2026-12-22",
+  "spChk": "2026-12-22",
+  "noImg": "2026-12-22"
  },
  "DJ Backstage": {
   "from": {
@@ -24434,8 +24455,10 @@ const AR={
    "https://ra.co/dj/pau-6",
    "https://ra.co/events/2153024"
   ],
-  "infoChk": "2026-11-03",
-  "spChk": "2026-12-19"
+  "infoChk": "2026-12-22",
+  "spChk": "2026-12-22",
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22"
  },
  "Nugi": {
   "img": "https://static.ra.co/images/profiles/square/nugi.jpg?dateUpdated=1744249723000",
@@ -24486,7 +24509,7 @@ const AR={
   "links": {
    "ra": "https://ra.co/dj/aend",
    "sc": "https://soundcloud.com/aneldelic",
-   "ig": "https://www.instagram.com/aneldeli",
+   "ig": "https://www.instagram.com/aneldeli/",
    "web": "https://www.radiorudina.com"
   },
   "bio": {
@@ -24498,8 +24521,6 @@ const AR={
    "en": "Vienna"
   },
   "genres": [
-   "House",
-   "Hard House",
    "Techno"
   ],
   "sets": [
@@ -24516,11 +24537,13 @@ const AR={
    "https://es.ra.co/dj/aend",
    "https://soundcloud.com/aneldelic",
    "https://ra.co/dj/aend",
-   "https://set79.com/dj/AEND"
+   "https://set79.com/dj/AEND",
+   "https://tmnl.live/event/opening-festival/"
   ],
   "setsChecked": "2026-11-03",
-  "infoChk": "2026-11-03",
-  "spChk": "2026-12-13"
+  "infoChk": "2026-12-22",
+  "spChk": "2026-12-22",
+  "noImg": "2026-12-22"
  },
  "Ivan": {
   "img": "https://static.ra.co/images/profiles/square/ivan-au.jpg?dateUpdated=1723128828000",
@@ -26306,15 +26329,15 @@ const AR={
    "sp": "https://open.spotify.com/artist/4m7q9onIm2bqhwHy9utqmw"
   },
   "from": {
-   "de": "Deutschland",
-   "en": "Germany"
+   "de": "Berlin",
+   "en": "Berlin"
   },
   "labels": [
    "Live From Earth"
   ],
   "bio": {
-   "de": "MCR-T ist ein in Deutschland ansässiger DJ und Produzent aus dem Umfeld des Berliner Labels und Kollektivs Live From Earth. Er spielt international, etwa bei Live From Earth Klub im Berghain oder Tunnel in Los Angeles.",
-   "en": "MCR-T is a Germany-based DJ and producer from the circle of Berlin label and collective Live From Earth. He plays internationally, e.g. at Live From Earth Klub at Berghain or Tunnel in Los Angeles."
+   "de": "MCR-T ist ein DJ und Produzent aus Berlin, bekannt für schnelle Ghettotech- und Electro-Sets und eigene Releases wie „My Voice My Weapon Of Choice“.",
+   "en": "MCR-T is a Berlin-based DJ and producer known for fast ghettotech and electro sets and releases such as “My Voice My Weapon Of Choice”."
   },
   "src": [
    "https://ra.co/dj/mcr-t",
@@ -26322,9 +26345,10 @@ const AR={
    "https://ra.co/events/1684659",
    "https://www.technoairlines.com/artist/mcr-t",
    "https://www.last.fm/music/MCR-T/+wiki",
-   "https://clubbasis.nl/article-mcr-t-king-of-ghetto-tech/"
+   "https://clubbasis.nl/article-mcr-t-king-of-ghetto-tech/",
+   "https://crackmagazine.net/article/profiles/mcr-t-interview-not-the-same/2"
   ],
-  "infoChk": "2026-11-03",
+  "infoChk": "2026-12-22",
   "genres": [
    "Ghettotech",
    "Electro"
@@ -26335,20 +26359,13 @@ const AR={
   ],
   "sets": [
    {
-    "t": "BCCO Mix Series 100: DJ Mell G b2b MCR-T",
-    "u": "https://soundcloud.com/bcco/djmellgb2bmcrt"
-   },
-   {
-    "t": "LIVE FROM EARTH Mix w/ MCR-T (35)",
-    "u": "https://soundcloud.com/livefromearth/lfe-klub-mix-w-mcr-t-35"
-   },
-   {
     "t": "BCCO Mix Series 027: MCR-T",
     "u": "https://soundcloud.com/bcco/bcco-podcast-027-mcr-t"
    }
   ],
-  "setsChecked": "2026-12-19",
-  "spChk": "2026-12-19"
+  "setsChecked": "2026-12-22",
+  "spChk": "2026-12-22",
+  "noImg": "2026-12-22"
  },
  "Lea Occhi": {
   "img": "https://static.ra.co/images/profiles/square/leaocchi.jpg?dateUpdated=1775485969317",
@@ -27903,7 +27920,8 @@ const AR={
    "ra": "https://ra.co/dj/kobosil",
    "sc": "https://soundcloud.com/kobosil",
    "ig": "https://www.instagram.com/kobosil",
-   "bc": "https://kobosil.bandcamp.com"
+   "bc": "https://kobosil.bandcamp.com",
+   "sp": "https://open.spotify.com/artist/2ZvIFwl0BuQgHqWvDE80hC"
   },
   "bio": {
    "de": "Kobosil (Max Kobosil) ist ein deutscher Techno-DJ und Produzent mit einem tiefen, schnellen und aggressiven Sound. Er veröffentlichte auf Ostgut Ton, Marcel Dettmann Records und Unterton und betreibt die R Label Group; RA beschrieb ihn als Resident im Berghain.",
@@ -27921,19 +27939,20 @@ const AR={
   ],
   "sets": [
    {
-    "t": "KOBOSIL @ Sweaty German Techno Rave (Full Set)",
-    "u": "https://soundcloud.com/kobosil/kobosil-sweaty-german-techno-rave-full-set"
+    "t": "KOBOSIL – Emotional Schranz Set (live @ HIVE Festival 2026)",
+    "u": "https://soundcloud.com/kobosil/kobosil-emotional-schranz-set"
    },
    {
-    "t": "[Exclusive Mix] Kobosil – Mix for Time Warp",
-    "u": "https://soundcloud.com/timewarp_official/kobosil-mix-for-time-warp"
+    "t": "KOBOSIL @ Sweaty German Techno Rave (Full Set)",
+    "u": "https://soundcloud.com/kobosil/kobosil-sweaty-german-techno-rave-full-set"
    }
   ],
-  "setsChecked": "2026-11-03",
+  "setsChecked": "2026-12-22",
   "src": [
    "https://ra.co/dj/kobosil"
   ],
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-22"
  },
  "DOBE": {
   "alias": [
@@ -32957,10 +32976,17 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "FIVESIXSEVENKATE": {
-  "infoChk": "2026-12-10",
-  "noImg": "2026-12-10",
-  "noLinks": "2026-12-10",
-  "spChk": "2026-12-10"
+  "infoChk": "2026-12-22",
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22",
+  "spChk": "2026-12-22",
+  "genres": [
+   "Techno",
+   "Electronica"
+  ],
+  "src": [
+   "https://www.wuk.at/programm/zirkus-neujahr/"
+  ]
  },
  "bk.west": {
   "infoChk": "2026-11-03",
@@ -34312,14 +34338,15 @@ const AR={
    "de": "Reika ist eine Techno-DJ aus Österreich mit rohem, tiefem und hypnotischem Sound – dunkle Atmosphären und unerbittlicher Puls. In Wien spielte sie u. a. bei KONZEPT im FLUCC und bei „5 Years Exil“ mit Rødhåd im Club Exil.",
    "en": "Reika is an Austrian techno DJ with a raw, deep and hypnotic sound – dark atmospheres and a relentless pulse. In Vienna she has played KONZEPT at FLUCC and \"5 Years Exil\" with Rødhåd at Club Exil."
   },
-  "infoChk": "2026-12-17",
+  "infoChk": "2026-12-22",
   "src": [
    "https://ra.co/dj/reika_dj",
    "https://www.technoairlines.com/event/konzept-x-dark-pressure-kramladen-2026-11-26"
   ],
-  "spChk": "2026-12-17",
+  "spChk": "2026-12-22",
   "setsChecked": "2026-11-20",
-  "noImg": "2026-12-17"
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22"
  },
  "Stoik": {
   "links": {
@@ -42613,15 +42640,21 @@ const AR={
   },
   "genres": [
    "Trance",
-   "Ambient",
    "Experimental"
   ],
-  "setsChecked": "2026-11-04",
+  "setsChecked": "2026-12-22",
   "src": [
    "https://ra.co/dj/chaya-at"
   ],
-  "infoChk": "2026-11-04",
-  "spChk": "2026-12-13"
+  "infoChk": "2026-12-22",
+  "spChk": "2026-12-22",
+  "sets": [
+   {
+    "t": "CHAYA @ Radio Rudina",
+    "u": "https://soundcloud.com/radiorudina/chaya-radio-rudina"
+   }
+  ],
+  "noImg": "2026-12-22"
  },
  "Saytek": {
   "img": "https://static.ra.co/images/profiles/square/saytek.jpg?dateUpdated=1789147174903",
@@ -44845,8 +44878,14 @@ const AR={
   "src": [
    "https://ra.co/dj/isi-2"
   ],
-  "infoChk": "2026-11-26",
-  "spChk": "2026-11-23"
+  "infoChk": "2026-12-22",
+  "spChk": "2026-12-22",
+  "genres": [
+   "Bounce",
+   "Trance"
+  ],
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22"
  },
  "Lars Huismann": {
   "img": "https://static.ra.co/images/profiles/square/larshuismann.jpg?dateUpdated=1789218884027",
@@ -48788,7 +48827,8 @@ const AR={
   "links": {
    "ra": "https://ra.co/dj/ani",
    "sc": "https://soundcloud.com/a_n_i_dj",
-   "ig": "https://www.instagram.com/a.n.i._official_/"
+   "ig": "https://www.instagram.com/a.n.i._official_/",
+   "sp": "https://open.spotify.com/artist/18F3j10NWRggq0MTOcXKkx"
   },
   "from": {
    "de": "Berlin",
@@ -48796,35 +48836,37 @@ const AR={
   },
   "genres": [
    "Hard Techno",
-   "Hard Trance"
+   "Hard Dance"
   ],
   "bio": {
-   "de": "A.N.I. ist eine in Berlin geborene und lebende DJ und Produzentin, deren Sound Hard Techno, Hard Trance und Genre-Mischungen verbindet. Sie spielte u. a. bei Teletech, World Club Dome, Verknipt und PollerWiesen und ist durch ihre „Transition Tuesday“-Mixing-Clips bekannt.",
-   "en": "A.N.I. is a Berlin-born and based DJ and producer whose sound blends hard techno, hard trance and genre-crossing. She has played Teletech, World Club Dome, Verknipt and PollerWiesen and is known for her “Transition Tuesday” mixing clips."
+   "de": "A.N.I. ist eine DJ aus Berlin im Bereich Hard Techno und Hard Dance, mit Auftritten u. a. bei Symbiotikka im KitKat Club, im HÖR Berlin, bei Electrisize und Boomtown.",
+   "en": "A.N.I. is a Berlin-based hard techno and hard dance DJ who has played Symbiotikka at KitKat Club, HÖR Berlin, Electrisize and Boomtown."
   },
   "src": [
    "https://ra.co/dj/ani",
    "https://magneticmag.com/2026/08/a-n-i-interview/",
    "https://www.beatportal.com/playlists/1733651-a-n-i-hard-dance-rave-weapons",
    "https://www.set79.com/dj/A.N.I.",
-   "https://www.technoairlines.com/artist/a-n-i/"
+   "https://www.technoairlines.com/artist/a-n-i/",
+   "https://boomtownfair.co.uk/artist/a-n-i"
   ],
-  "infoChk": "2026-12-13",
+  "infoChk": "2026-12-22",
   "sets": [
    {
-    "t": "A.N.I. @HÖR BERLIN / SPECIAL SET / XONE 92 MK2 MIXER RELEASE / 09.10.2024",
-    "u": "https://soundcloud.com/a_n_i_dj/ani-hor-berlin-special-set-xone-92-mk2-mixer-release-09102024"
+    "t": "A.N.I. @ HÖR Berlin – Hardcore Entertainment (13.09.2024)",
+    "u": "https://soundcloud.com/a_n_i_dj/ani-hor-berlin-i-hardcore-entertainment-i-13092024"
    },
    {
-    "t": "A.N.I. @ANOMALIE ART CLUB / ANDACCHT / 22.03.2024",
-    "u": "https://soundcloud.com/a_n_i_dj/ani-anomalie-art-club-andaccht-22032024"
+    "t": "A.N.I. @ Symbiotikka / KitKat Club (20.09.2023)",
+    "u": "https://soundcloud.com/a_n_i_dj/ani-symbiotikka-kitkat-club-20092023"
    }
   ],
-  "setsChecked": "2026-11-15",
-  "spChk": "2026-12-13",
+  "setsChecked": "2026-12-22",
+  "spChk": "2026-12-22",
   "alias": [
    "A.N.I"
-  ]
+  ],
+  "noImg": "2026-12-22"
  },
  "Laurine": {
   "img": "https://static.ra.co/images/profiles/laurine.jpg?dateUpdated=1787144435867",
@@ -50946,10 +50988,10 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Tonks": {
-  "noImg": "2026-12-10",
-  "noLinks": "2026-12-10",
-  "infoChk": "2026-12-10",
-  "spChk": "2026-12-10",
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22",
+  "infoChk": "2026-12-22",
+  "spChk": "2026-12-22",
   "genres": [
    "House"
   ]
@@ -62192,6 +62234,29 @@ const AR={
   "noLinks": "2026-12-21",
   "spChk": "2026-12-21",
   "infoChk": "2026-12-21"
+ },
+ "KUSS": {
+  "genres": [
+   "Techno",
+   "Hypnotic Techno"
+  ],
+  "spChk": "2026-12-22",
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22",
+  "infoChk": "2026-12-22"
+ },
+ "Alhena_": {
+  "genres": [
+   "Techno",
+   "Hypnotic Techno"
+  ],
+  "spChk": "2026-12-22",
+  "noImg": "2026-12-22",
+  "noLinks": "2026-12-22",
+  "infoChk": "2026-12-22",
+  "src": [
+   "https://ra.co/events/2043287"
+  ]
  }
 };
 
