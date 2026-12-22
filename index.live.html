@@ -1047,6 +1047,15 @@ html.a-cursor :is(a,button,[role=button],label,summary,input,select,[data-vopen]
 #lmap .leaflet-bar a{background:var(--panel);color:var(--fg);border-color:var(--line)}
 .lhid{color:#8f96a3}
 .lmleg{position:absolute;left:20px;bottom:20px;z-index:500;display:flex;flex-wrap:wrap;max-width:calc(100% - 40px);gap:4px 14px;font-size:12px;color:#c9d1db;background:rgba(8,9,11,.78);padding:5px 10px;border-radius:4px;pointer-events:none}.lmleg i{display:inline-block;box-sizing:border-box;width:12px;height:12px;border-radius:50%;background:var(--c-ven);vertical-align:-1px;margin-right:5px}.lmleg i.n{background:transparent;border:1.5px solid var(--c-ven)}
+
+/* Liste (Handy): schmalere Seitenspalten, damit Titel seltener umbrechen */
+@container out (max-width:759.98px){
+.row.tk{grid-template-columns:auto minmax(0,1fr) 78px}
+.row.tk>.cov::before{width:48px}.row.tk>.cov img{width:48px;height:48px}
+.row.tk>.cflags .flags{grid-template-columns:repeat(2,21px)!important}
+.row.tk>.cflags .flag:not(.age){width:21px!important;height:21px!important}
+.row.tk .stub{padding-left:4px;padding-right:4px}.row.tk .stub .t{font-size:.86em}
+}
 </style>
 
 <header class="top">
