@@ -2555,49 +2555,6 @@ window.PRUEF=[
   "karten": []
  },
  {
-  "id": "spotify-art-mcr-t-links-sp",
-  "ts": "2026-12-22",
-  "lauf": "profil-lauf",
-  "typ": "spotify",
-  "titel": "MCR-T: zwei Spotify-Artist-Seiten",
-  "text": "Die Suche liefert zwei Artist-Seiten mit dem Namen MCR-T; welche dem Berliner Ghettotech-Produzenten gehört, ist ohne Seitenabruf nicht belegbar.",
-  "links": [
-   "https://open.spotify.com/artist/4m7q9onIm2bqhwHy9utqmw",
-   "https://open.spotify.com/artist/49d9HYpyDM5E4jhHijoIuE"
-  ],
-  "karten": [],
-  "vorschlag": {
-   "kind": "art",
-   "op": "edit",
-   "key": "MCR-T",
-   "title": "MCR-T",
-   "data": {
-    "links.sp": "https://open.spotify.com/artist/4m7q9onIm2bqhwHy9utqmw"
-   }
-  }
- },
- {
-  "id": "link-art-reika-dj-links-sc",
-  "ts": "2026-12-22",
-  "lauf": "profil-lauf",
-  "typ": "link",
-  "titel": "Reika_Dj: SoundCloud reikadj?",
-  "text": "Suche nach Reika DJ Techno Wien liefert soundcloud.com/reikadj als ersten Treffer; Zuordnung nicht belegt.",
-  "links": [
-   "https://soundcloud.com/reikadj"
-  ],
-  "karten": [],
-  "vorschlag": {
-   "kind": "art",
-   "op": "edit",
-   "key": "Reika_Dj",
-   "title": "Reika_Dj",
-   "data": {
-    "links.sc": "https://soundcloud.com/reikadj"
-   }
-  }
- },
- {
   "id": "link-art-kuss-links-ra",
   "ts": "2026-12-22",
   "lauf": "profil-lauf",
