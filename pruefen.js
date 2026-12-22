@@ -2587,5 +2587,41 @@ window.PRUEF=[
    "https://www.goabase.net/party/yulemorph/118724"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-genres-fehlen-2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze",
+  "ts": "2026-12-22",
+  "lauf": "luecken-e76",
+  "typ": "genre",
+  "titel": "Genres fehlen: 2027-01-09 LESBEN WRESTLEN ARM X OCCUPY THE GAZE",
+  "text": "Keine Quelle nennt Genres; Lineup-Artists und Veranstalter ohne Genre-Profil, Suche ohne Treffer.",
+  "links": [
+   "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-genres-fehlen-2027-01-08-s-o-u-l-utopia-lviii-supersexynova",
+  "ts": "2026-12-22",
+  "lauf": "luecken-e76",
+  "typ": "genre",
+  "titel": "Genres fehlen: 2027-01-08 S.O.U.L. Utopia LVIII – SUPERsexyNOVA",
+  "text": "Lineup TBA, Veranstalter S.O.U.L. ohne Genre-Profil, Suche ohne Treffer.",
+  "links": [
+   "https://www.soul-events.at/"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-genres-fehlen-2027-01-08-loose-rhythms-funkhaus",
+  "ts": "2026-12-22",
+  "lauf": "luecken-e76",
+  "typ": "genre",
+  "titel": "Genres fehlen: 2027-01-08 LOOSE RHYTHMS (Funkhaus)",
+  "text": "Lineup TBA, keine Genre-Angaben in den Kopien; RA gesperrt, Suche ohne Treffer.",
+  "links": [
+   "https://ra.co/events/2606079"
+  ],
+  "karten": []
  }
 ];
