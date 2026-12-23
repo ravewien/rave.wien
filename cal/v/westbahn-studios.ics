@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-21-ventil-records-pres-eardrum-residency-w-mariam-re@rave.wien
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=Europe/Vienna:20261221T200000
-DTEND;TZID=Europe/Vienna:20261221T230000
-SUMMARY:Ventil Records pres. Eardrum Residency w/ Mariam Rezaei
-LOCATION:Westbahn Studios\, Adresse noch TBA Wien
-DESCRIPTION:Mariam Rezaei\nVeranstalter: Ventil Records\nEintritt: 10 €
-  (Abendkasse oder online)\n\nAbschlussabend der Eardrum-Residency\, des 
- Artist-in-Residence-Programms von Ventil Records und den Westbahnstudios
- : Internationale Artists arbeiten einige Tage in den Studios an neuen Pr
- ojekten und zeigen die Ergebnisse danach live. Diesmal ist die britisch-
- iranische experimentelle Turntablistin und Komponistin Mariam Rezaei zu 
- Gast. Zu erwarten ist laute\, experimentelle Elektronik zwischen Turntab
- lism und Noise. Weitere Acts\, Preis und Ende sind noch nicht bekannt.\n
- \nhttps://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-w
- -mariam-re
-URL:https://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-
- w-mariam-re
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-14-heavy-listening-with-kobermann-mpu101-dino-spilut@rave.wien
 DTSTAMP:20261114T000000Z
 DTSTART;TZID=Europe/Vienna:20261114T193000
@@ -105,5 +85,25 @@ DESCRIPTION:balans\, Grubi\nVeranstalter: sama recordings\nEintritt: 15
  ter dulden kein diskriminierendes Verhalten.\n\nhttps://rave.wien/e/2026
  -12-16-sama-recordings-pres-schweben
 URL:https://rave.wien/e/2026-12-16-sama-recordings-pres-schweben
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-ventil-records-pres-eardrum-residency-w-mariam-re@rave.wien
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Vienna:20261221T200000
+DTEND;TZID=Europe/Vienna:20261221T230000
+SUMMARY:Ventil Records pres. Eardrum Residency w/ Mariam Rezaei
+LOCATION:Westbahn Studios\, Adresse noch TBA Wien
+DESCRIPTION:Mariam Rezaei\nVeranstalter: Ventil Records\nEintritt: 10 €
+  (Abendkasse oder online)\n\nAbschlussabend der Eardrum-Residency\, des 
+ Artist-in-Residence-Programms von Ventil Records und den Westbahnstudios
+ : Internationale Artists arbeiten einige Tage in den Studios an neuen Pr
+ ojekten und zeigen die Ergebnisse danach live. Diesmal ist die britisch-
+ iranische experimentelle Turntablistin und Komponistin Mariam Rezaei zu 
+ Gast. Zu erwarten ist laute\, experimentelle Elektronik zwischen Turntab
+ lism und Noise. Weitere Acts\, Preis und Ende sind noch nicht bekannt.\n
+ \nhttps://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-w
+ -mariam-re
+URL:https://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-
+ w-mariam-re
 END:VEVENT
 END:VCALENDAR

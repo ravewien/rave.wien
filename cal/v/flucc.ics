@@ -46,6 +46,23 @@ DESCRIPTION:DJ Soup\, Laebn\, dj ayran\, Meander\, Peter Spielmann\, Turs
 URL:https://rave.wien/e/2026-12-26-patches
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-26-rave-on-x-mess@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T230000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Rave On X-MESS
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: Rave On Vienna\nEintritt: AK 15 €\n\nWeihnach
+ tsausgabe von Rave On Vienna in der Wanne des FLUCC: „All you want for
+  Christmas is a RAVE?“ Diesmal bleibt die Zeitmaschine der Reihe\, die
+  sonst vor allem 90er-Rave und Tekno spielt\, nicht nur in den 90ern hä
+ ngen\, sondern es geht laut Ankündigung im Freestyle quer durch das Rav
+ e-Spektrum. Beginn 23 Uhr\, Eintritt 15 € nur an der Abendkassa\; ein 
+ Vorverkauf ist nicht angegeben. Die DJs sind noch nicht genannt.\n\nhttp
+ s://rave.wien/e/2026-12-26-rave-on-x-mess
+URL:https://rave.wien/e/2026-12-26-rave-on-x-mess
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-27-flut-x-callshop-radio-week-52@rave.wien
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Vienna:20261227T140000

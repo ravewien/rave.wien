@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Anna Ullrich\, TAUSEND2Ø\, Krawallbarbie\, DJ Shady MF\, Diz
+ zyDray\, MARØ\nEintritt: 10 €\n\nAm Stefanitag lädt Anna Ullrich zu 
+ ihrer „Achterbahn Allstars“-Nacht in den Club Praterstraße\, eine A
+ llstar-Ausgabe ihrer Reihe Achterbahn. Neben der Gastgeberin spielen TAU
+ SEND2Ø (Wiener DJ mit Speed House\, Garage\, Techno und Bounce)\, Krawa
+ llbarbie\, DJ Shady MF\, DizzyDray und MARØ. Laut Techno Airlines von 2
+ 2 bis 4 Uhr\; Tickets ab 10 € über ticket.io.\n\nhttps://rave.wien/e/
+ 2026-12-26-anna-ullrich-pres-achterbahn-allstars
+URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-05-11-tattu-tatta-glub-glub-hotline@rave.wien
 DTSTAMP:20240511T000000Z
 DTSTART;TZID=Europe/Vienna:20240511T230000

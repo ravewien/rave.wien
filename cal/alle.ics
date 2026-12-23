@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-21-ventil-records-pres-eardrum-residency-w-mariam-re@rave.wien
-DTSTAMP:20261221T000000Z
-DTSTART;TZID=Europe/Vienna:20261221T200000
-DTEND;TZID=Europe/Vienna:20261221T230000
-SUMMARY:Ventil Records pres. Eardrum Residency w/ Mariam Rezaei
-LOCATION:Westbahn Studios\, Adresse noch TBA Wien
-DESCRIPTION:Mariam Rezaei\nVeranstalter: Ventil Records\nEintritt: 10 €
-  (Abendkasse oder online)\n\nAbschlussabend der Eardrum-Residency\, des 
- Artist-in-Residence-Programms von Ventil Records und den Westbahnstudios
- : Internationale Artists arbeiten einige Tage in den Studios an neuen Pr
- ojekten und zeigen die Ergebnisse danach live. Diesmal ist die britisch-
- iranische experimentelle Turntablistin und Komponistin Mariam Rezaei zu 
- Gast. Zu erwarten ist laute\, experimentelle Elektronik zwischen Turntab
- lism und Noise. Weitere Acts\, Preis und Ende sind noch nicht bekannt.\n
- \nhttps://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-w
- -mariam-re
-URL:https://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-
- w-mariam-re
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-23-tocame-release-party@rave.wien
 DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Vienna:20261223T210000
@@ -254,14 +234,17 @@ BEGIN:VEVENT
 UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T220000
-DTEND;TZID=Europe/Vienna:20261227T030000
+DTEND;TZID=Europe/Vienna:20261227T040000
 SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Anna Ullrich\nEintritt: 10 €\n\nAm Stefanitag lädt Anna Ul
- lrich zu ihrer „Achterbahn Allstars“-Nacht in den Club Praterstraße
- . Weitere Acts sind noch nicht genannt. Beginn 22 Uhr\, Tickets ab 10 
- € über ticket.io.\n\nhttps://rave.wien/e/2026-12-26-anna-ullrich-pres
- -achterbahn-allstars
+DESCRIPTION:Anna Ullrich\, TAUSEND2Ø\, Krawallbarbie\, DJ Shady MF\, Diz
+ zyDray\, MARØ\nEintritt: 10 €\n\nAm Stefanitag lädt Anna Ullrich zu 
+ ihrer „Achterbahn Allstars“-Nacht in den Club Praterstraße\, eine A
+ llstar-Ausgabe ihrer Reihe Achterbahn. Neben der Gastgeberin spielen TAU
+ SEND2Ø (Wiener DJ mit Speed House\, Garage\, Techno und Bounce)\, Krawa
+ llbarbie\, DJ Shady MF\, DizzyDray und MARØ. Laut Techno Airlines von 2
+ 2 bis 4 Uhr\; Tickets ab 10 € über ticket.io.\n\nhttps://rave.wien/e/
+ 2026-12-26-anna-ullrich-pres-achterbahn-allstars
 URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
 END:VEVENT
 BEGIN:VEVENT
@@ -271,18 +254,19 @@ DTSTART;TZID=Europe/Vienna:20261226T230000
 DTEND;TZID=Europe/Vienna:20261227T060000
 SUMMARY:Synergy
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Synergy\, KARTELL.FM\, HEKTISCH\nEintritt: VVK 
- 10\,50–18 € (Early Bird 10\,50 €\, danach Phase 1–3 13/15/18 €
- ) / AK 15 € (bis 00:00)\, danach 18 €\n\nSYNERGY RAVE am Stefanitag 
- im Werk: eine Verbindung von Trance und Hard Techno auf zwei Floors\, vo
- n 23:00 bis 06:00. Den Trance-Floor gestaltet KARTELL.FM\, den Hard-Tech
- no-Floor HEKTISCH\; die Namen der DJs sind noch nicht veröffentlicht. R
- ave for a good cause – für jedes verkaufte Ticket spendet der Veranst
- alter an die Frauenhäuser Wien. Vorverkauf über Eventim Light (Early B
- ird 10\,50 €\, ab 19.12. 13 €\, ab 23.12. 15 €\, am Abend 18 €)\
- , Abendkassa 15 € bis Mitternacht\, danach 18 €. Zero Tolerance gege
- nüber Homophobie\, Sexismus\, Rassismus und Hass.\n\nhttps://rave.wien/
- e/2026-12-26-synergy
+DESCRIPTION:presso\, DJ Böhm\nVeranstalter: Synergy\, KARTELL.FM\, HEKTI
+ SCH\nEintritt: VVK 10\,50–18 € (Early Bird 10\,50 €\, danach Phase
+  1–3 13/15/18 €) / AK 15 € (bis 00:00)\, danach 18 €\n\nSYNERGY 
+ RAVE am Stefanitag im Werk: eine Verbindung von Trance und Hard Techno a
+ uf zwei Floors\, von 23:00 bis 06:00. Die Floors gestalten KARTELL.FM (T
+ rance) und HEKTISCH (Hard Techno)\; als erste Namen nennen Techno Airlin
+ es und RA presso und DJ Böhm\, die Zuordnung zu den Floors ist nicht an
+ gegeben. Rave for a good cause – für jedes verkaufte Ticket spendet d
+ er Veranstalter an die Frauenhäuser Wien. Vorverkauf über Eventim Ligh
+ t (Early Bird 10\,50 €\, ab 19.12. 13 €\, ab 23.12. 15 €\, am Aben
+ d 18 €)\, Abendkassa 15 € bis Mitternacht\, danach 18 €. Zero Tole
+ rance gegenüber Homophobie\, Sexismus\, Rassismus und Hass.\n\nhttps://
+ rave.wien/e/2026-12-26-synergy
 URL:https://rave.wien/e/2026-12-26-synergy
 END:VEVENT
 BEGIN:VEVENT
@@ -300,6 +284,23 @@ DESCRIPTION:CJ Bambi\, Franjazzco\, Harry Knaypp\nVeranstalter: Wohnzimme
  werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://ra
  ve.wien/e/2026-12-26-stefanie
 URL:https://rave.wien/e/2026-12-26-stefanie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-rave-on-x-mess@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T230000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Rave On X-MESS
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: Rave On Vienna\nEintritt: AK 15 €\n\nWeihnach
+ tsausgabe von Rave On Vienna in der Wanne des FLUCC: „All you want for
+  Christmas is a RAVE?“ Diesmal bleibt die Zeitmaschine der Reihe\, die
+  sonst vor allem 90er-Rave und Tekno spielt\, nicht nur in den 90ern hä
+ ngen\, sondern es geht laut Ankündigung im Freestyle quer durch das Rav
+ e-Spektrum. Beginn 23 Uhr\, Eintritt 15 € nur an der Abendkassa\; ein 
+ Vorverkauf ist nicht angegeben. Die DJs sind noch nicht genannt.\n\nhttp
+ s://rave.wien/e/2026-12-26-rave-on-x-mess
+URL:https://rave.wien/e/2026-12-26-rave-on-x-mess
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-morgengymnastik@rave.wien
@@ -1478,6 +1479,22 @@ DESCRIPTION:MEIOSISS\n\nDritte Ausgabe der Reihe „Funkloch Charged“ i
 URL:https://rave.wien/e/2027-01-22-funkloch-charged-003
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-23-kranke-welt@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T220000
+DTEND;TZID=Europe/Vienna:20270124T060000
+SUMMARY:Kranke Welt
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Eintritt: 10 € (Blind Ticket)\n\nErste Kranke-Welt-Ausgabe 
+ 2027 im Club Exil in Vösendorf\, von 22:00 bis 06:00. Die Reihe steht f
+ ür dunkle\, energiegeladene Sounds von treibendem Techno bis zu hartem 
+ Schranz (zuletzt mit dem Halloween Kick Off im Oktober 2026). Das Lineup
+  ist noch geheim: Verkauft werden zunächst Blind Tickets um 10 € übe
+ r den Exil-Ticketshop\, „bevor alle wissen\, wer spielt“.\n\nhttps:/
+ /rave.wien/e/2027-01-23-kranke-welt
+URL:https://rave.wien/e/2027-01-23-kranke-welt
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-23-switch@rave.wien
 DTSTAMP:20270123T000000Z
 DTSTART;TZID=Europe/Vienna:20270123T230000
@@ -1490,6 +1507,23 @@ DESCRIPTION:Veranstalter: Switch!\n\nDie Wiener Drum-&-Bass-Reihe Switch!
  at das Flex noch nicht veröffentlicht\; Tickets laufen wie üblich übe
  r den ticket.io-Shop der Reihe.\n\nhttps://rave.wien/e/2027-01-23-switch
 URL:https://rave.wien/e/2027-01-23-switch
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-fjaak-turbo@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T040000
+SUMMARY:Fjaak | TURBO
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Fjaak\nVeranstalter: TURBO\nEintritt: 13–15 €\n\nTURBO\, 
+ die Techno-Reihe von Turbo Projects in der Grellen Forelle\, holt das Be
+ rliner Techno-Projekt FJAAK nach Wien – bekannt für seine Live- und D
+ J-Sets\, Releases u. a. auf Monkeytown und das eigene Label SPANDAU20\, 
+ mit dem es schon mehrfach in der Forelle zu Gast war. Beginn 23 Uhr\; Ti
+ ckets gibt es im TURBO-Ticketshop bei Eventim Light ab 13 €. Weitere A
+ cts sind noch nicht genannt.\n\nhttps://rave.wien/e/2027-01-23-fjaak-tur
+ bo
+URL:https://rave.wien/e/2027-01-23-fjaak-turbo
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
@@ -1753,6 +1787,22 @@ DESCRIPTION:Mainfloor: GiGi FM\, Mischa Beton\, GYDAH\, Karolina\, Pink O
   den 06.02.\, der Ticketshop ntry dagegen Freitag\, 05.02.2027\, 23:00
  –06:00.\n\nhttps://rave.wien/e/2027-02-05-push-w-gigi-fm
 URL:https://rave.wien/e/2027-02-05-push-w-gigi-fm
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-redivider-pres-paquita-gordon@rave.wien
+DTSTAMP:20270205T000000Z
+DTSTART;TZID=Europe/Vienna:20270205T230000
+DTEND;TZID=Europe/Vienna:20270206T050000
+SUMMARY:REDIVIDER pres. Paquita Gordon
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Paquita Gordon\, Felix Rupprecht\, Dreya\nVeranstalter: Rediv
+ ider\n\nDie Wiener Reihe REDIVIDER holt die italienische DJ Paquita Gord
+ on in den Club Praterstraße. Dazu spielen Felix Rupprecht und Dreya\, d
+ ie schon im Dezember bei REDIVIDER im PRST auflegte. Laut Techno Airline
+ s von 23 bis 5 Uhr\; Tickets laufen über Resident Advisor\, ein Preis w
+ ar noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-05-redivider-pres-
+ paquita-gordon
+URL:https://rave.wien/e/2027-02-05-redivider-pres-paquita-gordon
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-sama-recordings-pres-schweben@rave.wien
@@ -30955,5 +31005,25 @@ DESCRIPTION:popsch\, Drehli Robnik\nEintritt: Freie Spende\n\nLetzte Ausg
  istellige) Spende.\n\nhttps://rave.wien/e/2026-12-20-sonntag-sdisco-vol-
  30
 URL:https://rave.wien/e/2026-12-20-sonntag-sdisco-vol-30
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-21-ventil-records-pres-eardrum-residency-w-mariam-re@rave.wien
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Vienna:20261221T200000
+DTEND;TZID=Europe/Vienna:20261221T230000
+SUMMARY:Ventil Records pres. Eardrum Residency w/ Mariam Rezaei
+LOCATION:Westbahn Studios\, Adresse noch TBA Wien
+DESCRIPTION:Mariam Rezaei\nVeranstalter: Ventil Records\nEintritt: 10 €
+  (Abendkasse oder online)\n\nAbschlussabend der Eardrum-Residency\, des 
+ Artist-in-Residence-Programms von Ventil Records und den Westbahnstudios
+ : Internationale Artists arbeiten einige Tage in den Studios an neuen Pr
+ ojekten und zeigen die Ergebnisse danach live. Diesmal ist die britisch-
+ iranische experimentelle Turntablistin und Komponistin Mariam Rezaei zu 
+ Gast. Zu erwarten ist laute\, experimentelle Elektronik zwischen Turntab
+ lism und Noise. Weitere Acts\, Preis und Ende sind noch nicht bekannt.\n
+ \nhttps://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-w
+ -mariam-re
+URL:https://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-
+ w-mariam-re
 END:VEVENT
 END:VCALENDAR

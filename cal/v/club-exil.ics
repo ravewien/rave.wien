@@ -44,6 +44,22 @@ DESCRIPTION:Adam Vandal\, Sevenum Six\, Enko\, Ling Ling\, TMH aka Tim Ha
 URL:https://rave.wien/e/2026-12-31-addicted-to-pressure-30h-nye-rave
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-23-kranke-welt@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T220000
+DTEND;TZID=Europe/Vienna:20270124T060000
+SUMMARY:Kranke Welt
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Eintritt: 10 € (Blind Ticket)\n\nErste Kranke-Welt-Ausgabe 
+ 2027 im Club Exil in Vösendorf\, von 22:00 bis 06:00. Die Reihe steht f
+ ür dunkle\, energiegeladene Sounds von treibendem Techno bis zu hartem 
+ Schranz (zuletzt mit dem Halloween Kick Off im Oktober 2026). Das Lineup
+  ist noch geheim: Verkauft werden zunächst Blind Tickets um 10 € übe
+ r den Exil-Ticketshop\, „bevor alle wissen\, wer spielt“.\n\nhttps:/
+ /rave.wien/e/2027-01-23-kranke-welt
+URL:https://rave.wien/e/2027-01-23-kranke-welt
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-13-kinky-galore-wien@rave.wien
 DTSTAMP:20270313T000000Z
 DTSTART;TZID=Europe/Vienna:20270313T210000

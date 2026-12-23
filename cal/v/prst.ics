@@ -44,14 +44,17 @@ BEGIN:VEVENT
 UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T220000
-DTEND;TZID=Europe/Vienna:20261227T030000
+DTEND;TZID=Europe/Vienna:20261227T040000
 SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Anna Ullrich\nEintritt: 10 €\n\nAm Stefanitag lädt Anna Ul
- lrich zu ihrer „Achterbahn Allstars“-Nacht in den Club Praterstraße
- . Weitere Acts sind noch nicht genannt. Beginn 22 Uhr\, Tickets ab 10 
- € über ticket.io.\n\nhttps://rave.wien/e/2026-12-26-anna-ullrich-pres
- -achterbahn-allstars
+DESCRIPTION:Anna Ullrich\, TAUSEND2Ø\, Krawallbarbie\, DJ Shady MF\, Diz
+ zyDray\, MARØ\nEintritt: 10 €\n\nAm Stefanitag lädt Anna Ullrich zu 
+ ihrer „Achterbahn Allstars“-Nacht in den Club Praterstraße\, eine A
+ llstar-Ausgabe ihrer Reihe Achterbahn. Neben der Gastgeberin spielen TAU
+ SEND2Ø (Wiener DJ mit Speed House\, Garage\, Techno und Bounce)\, Krawa
+ llbarbie\, DJ Shady MF\, DizzyDray und MARØ. Laut Techno Airlines von 2
+ 2 bis 4 Uhr\; Tickets ab 10 € über ticket.io.\n\nhttps://rave.wien/e/
+ 2026-12-26-anna-ullrich-pres-achterbahn-allstars
 URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
 END:VEVENT
 BEGIN:VEVENT
@@ -150,6 +153,22 @@ DESCRIPTION:Benwal\n\n„Klang909“ im Club Praterstraße mit Benwal\, B
   Preis und Ende sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
  2027-01-27-klang909-with-benwal
 URL:https://rave.wien/e/2027-01-27-klang909-with-benwal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-redivider-pres-paquita-gordon@rave.wien
+DTSTAMP:20270205T000000Z
+DTSTART;TZID=Europe/Vienna:20270205T230000
+DTEND;TZID=Europe/Vienna:20270206T050000
+SUMMARY:REDIVIDER pres. Paquita Gordon
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Paquita Gordon\, Felix Rupprecht\, Dreya\nVeranstalter: Rediv
+ ider\n\nDie Wiener Reihe REDIVIDER holt die italienische DJ Paquita Gord
+ on in den Club Praterstraße. Dazu spielen Felix Rupprecht und Dreya\, d
+ ie schon im Dezember bei REDIVIDER im PRST auflegte. Laut Techno Airline
+ s von 23 bis 5 Uhr\; Tickets laufen über Resident Advisor\, ein Preis w
+ ar noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-05-redivider-pres-
+ paquita-gordon
+URL:https://rave.wien/e/2027-02-05-redivider-pres-paquita-gordon
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-techno-in-der-strasse-with-dlv-misguided@rave.wien

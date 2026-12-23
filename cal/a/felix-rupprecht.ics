@@ -60,6 +60,22 @@ DESCRIPTION:Apua\, Felix Rupprecht\nVeranstalter: Morgengymnastik\nEintri
 URL:https://rave.wien/e/2027-01-10-morgengymnastik
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-05-redivider-pres-paquita-gordon@rave.wien
+DTSTAMP:20270205T000000Z
+DTSTART;TZID=Europe/Vienna:20270205T230000
+DTEND;TZID=Europe/Vienna:20270206T050000
+SUMMARY:REDIVIDER pres. Paquita Gordon
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Paquita Gordon\, Felix Rupprecht\, Dreya\nVeranstalter: Rediv
+ ider\n\nDie Wiener Reihe REDIVIDER holt die italienische DJ Paquita Gord
+ on in den Club Praterstraße. Dazu spielen Felix Rupprecht und Dreya\, d
+ ie schon im Dezember bei REDIVIDER im PRST auflegte. Laut Techno Airline
+ s von 23 bis 5 Uhr\; Tickets laufen über Resident Advisor\, ein Preis w
+ ar noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-05-redivider-pres-
+ paquita-gordon
+URL:https://rave.wien/e/2027-02-05-redivider-pres-paquita-gordon
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-03-20-fish-market-feat-lars-huismann-gerald-vdh-manu-ra@rave.wien
 DTSTAMP:20260320T000000Z
 DTSTART;VALUE=DATE:20260320

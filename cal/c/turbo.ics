@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-23-fjaak-turbo@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T040000
+SUMMARY:Fjaak | TURBO
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Fjaak\nVeranstalter: TURBO\nEintritt: 13–15 €\n\nTURBO\, 
+ die Techno-Reihe von Turbo Projects in der Grellen Forelle\, holt das Be
+ rliner Techno-Projekt FJAAK nach Wien – bekannt für seine Live- und D
+ J-Sets\, Releases u. a. auf Monkeytown und das eigene Label SPANDAU20\, 
+ mit dem es schon mehrfach in der Forelle zu Gast war. Beginn 23 Uhr\; Ti
+ ckets gibt es im TURBO-Ticketshop bei Eventim Light ab 13 €. Weitere A
+ cts sind noch nicht genannt.\n\nhttps://rave.wien/e/2027-01-23-fjaak-tur
+ bo
+URL:https://rave.wien/e/2027-01-23-fjaak-turbo
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-03-22-r-dhad-turbo@rave.wien
 DTSTAMP:20240322T000000Z
 DTSTART;VALUE=DATE:20240322
