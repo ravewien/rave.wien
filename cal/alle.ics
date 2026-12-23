@@ -1003,6 +1003,23 @@ DESCRIPTION:DJ Lucy Bakanal\, anxxxious_t\, Malounadou\n\nLesbisches Armd
 URL:https://rave.wien/e/2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-09-verirrt-vol-2@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T210000
+DTEND;TZID=Europe/Vienna:20270110T033000
+SUMMARY:Verirrt Vol. 2
+LOCATION:G5 Live Music Bar\, Heiligenstädter Straße 31\, Bogen 217\, 11
+ 90 Wien
+DESCRIPTION:DJ Delicious\, DJ Tara P\, Les Cuñadas\, DJ Critical Racoon\
+ , die dirigentin\nVeranstalter: Verirrt\n\nZweite Ausgabe des neuen Koll
+ ektivs Verirrt\, das zuletzt auf der Donauinsel geraved hat – diesmal 
+ in der G5 Live Music Bar\, mit Taras 30. Geburtstag. Der Abend steigert 
+ sich von groovigem Hip-Hop über Peak-Time-Techno\, Bounce und Trance bi
+ s zu Hard Bounce\, Hard House und Hard & Acid Techno.\n\nhttps://rave.wi
+ en/e/2027-01-09-verirrt-vol-2
+URL:https://rave.wien/e/2027-01-09-verirrt-vol-2
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-09-303-presents-let-it-roll-winter-warm-up-2027@rave.wien
 DTSTAMP:20270109T000000Z
 DTSTART;TZID=Europe/Vienna:20270109T220000
