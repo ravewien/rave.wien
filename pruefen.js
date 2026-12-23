@@ -2623,5 +2623,17 @@ window.PRUEF=[
    "https://ra.co/events/2606079"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-paul-van-dyk-im-prater-dome-am-15-10-2027",
+  "ts": "2026-12-23",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Paul van Dyk im Prater Dome am 15.10.2027?",
+  "text": "Techno Airlines listet „Paul van Dyk at Praterdom“ am 15.10.2027, der Ticketlink führt aber zu einem Glasgow-Event (Skiddle). Weder Prater Dome noch eine zweite Quelle bestätigen den Termin – deshalb nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/paul-van-dyk-at-praterdom-praterdom-2027-10-15"
+  ],
+  "karten": []
  }
 ];
