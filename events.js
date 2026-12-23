@@ -1276,6 +1276,12 @@ const CG={
  ],
  "BACKROOM": [
   "House"
+ ],
+ "Verirrt": [
+  "Techno",
+  "Hard Bounce",
+  "Hip-Hop",
+  "Acid Techno"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","BACKROOM","Barracuda Music","BARVY","Baseline","Bass Cave","BASS&BUNT","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","BUSY-ACTION","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOOSE RHYTHMS","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","Mutualism","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Night of the Dark Tales","Nightdelica","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verirrt","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","Wien Modern","Wiener Mischung","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Nights","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","ZwoKollektiv","Zyklop Audio"];
@@ -7240,7 +7246,12 @@ const CI={
   "en": "New Vienna rave collective that started out with a rave on the Danube Island; sound ranges from groovy hip-hop and peak-time techno to hard bounce and acid techno.",
   "src": [
    "https://www.instagram.com/p/DgvhGo5N-Bi/"
-  ]
+  ],
+  "type": [
+   "Kollektiv"
+  ],
+  "noLogo": "2026-12-23",
+  "infoChk": "2026-12-23"
  }
 };
 const VI={
@@ -8686,7 +8697,9 @@ const VI={
    "en": "Step-free according to the City of Vienna events calendar."
   },
   "accSrc": "https://www.wien.gv.at/veranstaltungen/herr-kinsky-und-md-baby-live",
-  "accChk": "2026-12-23"
+  "accChk": "2026-12-23",
+  "noLogo": "2026-12-23",
+  "infoChk": "2026-12-23"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -14358,7 +14371,8 @@ const AR={
    "https://ra.co/dj/djshadymf",
    "https://ra.co/dj/djshadymf/biography"
   ],
-  "setsChecked": "2026-11-03"
+  "setsChecked": "2026-11-03",
+  "spChk": "2026-12-23"
  },
  "Sonic Warfare": {
   "noImg": "2026-11-15",
@@ -62293,7 +62307,158 @@ const AR={
   "from": {
    "de": "Italien",
    "en": "Italy"
-  }
+  },
+  "bio": {
+   "de": "Paquita Gordon ist eine italienische DJ, die ausschließlich mit Vinyl spielt und Resident beim Terraforma Festival in Mailand ist. Nach einigen Jahren in London zog sie nach Sizilien, wo sie das Projekt „il Vulcano“ betreibt. Ihre Sets reichen von Psychedelia, Ambient, Dub und Spiritual Jazz bis zu House, Techno, Drum & Bass und Trance.",
+   "en": "Paquita Gordon is an Italian vinyl-only DJ and a resident at Milan's Terraforma Festival. After several years in London she moved to Sicily, where she runs the project 'il Vulcano'. Her sets range from psychedelia, ambient, dub and spiritual jazz to house, techno, drum & bass and trance."
+  },
+  "img": "https://triangleagency.com/wp-content/uploads/2021/12/Paquita-Gordon-by-Riccardo-Banfi-TF18.jpg",
+  "links": {
+   "ra": "https://ra.co/dj/paquitagordon",
+   "sc": "https://soundcloud.com/paquitagordon"
+  },
+  "festivals": [
+   "Terraforma",
+   "Dekmantel"
+  ],
+  "sets": [
+   {
+    "t": "Paquita Gordon @ Dekmantel Festival (2023)",
+    "u": "https://soundcloud.com/dkmntl/paquita-gordon-at-dekmantel-festival-2023"
+   },
+   {
+    "t": "Paquita Gordon – Terraforma 2022 1PM Mix",
+    "u": "https://soundcloud.com/paquitagordon/terraforma-2022-paquita-gordon-1pm-mix"
+   }
+  ],
+  "setsChecked": "2026-12-23",
+  "spChk": "2026-12-23",
+  "infoChk": "2026-12-23",
+  "src": [
+   "https://triangleagency.com/?p=1557",
+   "https://dekmantel.com/editorial/paquita-gordon",
+   "https://ra.co/dj/paquitagordon",
+   "https://ra.co/podcast/639"
+  ]
+ },
+ "Fjaak": {
+  "real": "Felix Wagner, Aaron Röbig",
+  "from": {
+   "de": "Berlin-Spandau, Deutschland",
+   "en": "Berlin-Spandau, Germany"
+  },
+  "genres": [
+   "Techno"
+  ],
+  "bio": {
+   "de": "FJAAK ist ein Techno-Act aus dem Berliner Bezirk Spandau, 2009 gegründet und heute ein Duo aus Felix Wagner und Aaron Röbig. Die ersten Releases erschienen auf Baalsaal Music, 2019 gründeten sie das Label Spandau20. Alben: „FJAAK“ (2017), „Havel“ (2018) und „FJAAK THE SYSTEM“ (2024).",
+   "en": "FJAAK is a techno act from Berlin's Spandau district, founded in 2009 and now a duo of Felix Wagner and Aaron Röbig. Their first releases came out on Baalsaal Music, and in 2019 they founded the label Spandau20. Albums: 'FJAAK' (2017), 'Havel' (2018) and 'FJAAK THE SYSTEM' (2024)."
+  },
+  "labels": [
+   "Spandau20",
+   "Baalsaal Music"
+  ],
+  "albums": [
+   "FJAAK (2017)",
+   "Havel (2018)",
+   "FJAAK THE SYSTEM (2024)"
+  ],
+  "img": "https://upload.wikimedia.org/wikipedia/commons/b/b1/FJAAK_Wet_Festival_Sindelfingen_31_Aug_2019.jpg",
+  "links": {
+   "ra": "https://ra.co/dj/fjaak",
+   "sc": "https://soundcloud.com/fjaak",
+   "sp": "https://open.spotify.com/artist/4qG1qjeHfkASTdyRGbLWbV",
+   "ig": "https://www.instagram.com/fjaak/"
+  },
+  "sets": [
+   {
+    "t": "FJAAK – Boiler Room Tbilisi Live Set",
+    "u": "https://soundcloud.com/platform/fjaak-1"
+   },
+   {
+    "t": "CLR Podcast 409 – FJAAK",
+    "u": "https://soundcloud.com/chris-liebing/clr-podcast-409-i-fjaak"
+   }
+  ],
+  "setsChecked": "2026-12-23",
+  "spChk": "2026-12-23",
+  "infoChk": "2026-12-23",
+  "src": [
+   "https://de.wikipedia.org/wiki/Fjaak",
+   "https://ra.co/dj/fjaak",
+   "https://open.spotify.com/artist/4qG1qjeHfkASTdyRGbLWbV"
+  ]
+ },
+ "Mr. Big": {
+  "genres": [
+   "Hands Up",
+   "Trance",
+   "Eurodance"
+  ],
+  "noImg": "2026-12-23",
+  "noLinks": "2026-12-23",
+  "infoChk": "2026-12-23",
+  "spChk": "2026-12-23"
+ },
+ "DJ Delicious": {
+  "genres": [
+   "Techno",
+   "Hard Techno",
+   "Bounce",
+   "Trance"
+  ],
+  "noImg": "2026-12-23",
+  "noLinks": "2026-12-23",
+  "infoChk": "2026-12-23",
+  "spChk": "2026-12-23"
+ },
+ "DJ Tara P": {
+  "genres": [
+   "Techno",
+   "Hard Techno",
+   "Bounce",
+   "Trance"
+  ],
+  "noImg": "2026-12-23",
+  "noLinks": "2026-12-23",
+  "infoChk": "2026-12-23",
+  "spChk": "2026-12-23"
+ },
+ "Les Cuñadas": {
+  "genres": [
+   "Techno",
+   "Hard Techno",
+   "Bounce",
+   "Trance"
+  ],
+  "noImg": "2026-12-23",
+  "noLinks": "2026-12-23",
+  "infoChk": "2026-12-23",
+  "spChk": "2026-12-23"
+ },
+ "DJ Critical Racoon": {
+  "genres": [
+   "Techno",
+   "Hard Techno",
+   "Bounce",
+   "Trance"
+  ],
+  "noImg": "2026-12-23",
+  "noLinks": "2026-12-23",
+  "infoChk": "2026-12-23",
+  "spChk": "2026-12-23"
+ },
+ "die dirigentin": {
+  "genres": [
+   "Techno",
+   "Hard Techno",
+   "Bounce",
+   "Trance"
+  ],
+  "noImg": "2026-12-23",
+  "noLinks": "2026-12-23",
+  "infoChk": "2026-12-23",
+  "spChk": "2026-12-23"
  }
 };
 

@@ -2635,5 +2635,17 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/paul-van-dyk-at-praterdom-praterdom-2027-10-15"
   ],
   "karten": []
+ },
+ {
+  "id": "ort-g5-live-music-bar-koordinaten-fehlen",
+  "ts": "2026-12-23",
+  "lauf": "profil-lauf",
+  "typ": "ort",
+  "titel": "G5 Live Music Bar: Koordinaten fehlen",
+  "text": "Für G5 Live Music Bar (Heiligenstädter Straße 31, Bogen 217, 1190) gibt es weder in VG noch in geo.js Koordinaten; das Patch-Skript kann VG nicht setzen. Ungefähre Lage in den U4-Stadtbahnbögen bei Spittelau: ca. 48.23850, 16.35810 – bitte auf der Karte prüfen.",
+  "links": [
+   "https://www.g5musicgroup.at/g5livemusicbar/"
+  ],
+  "karten": []
  }
 ];
