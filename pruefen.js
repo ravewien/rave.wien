@@ -2679,5 +2679,41 @@ window.PRUEF=[
    "https://www.goabase.net/api/party/json/118724"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-loose-rhythms-08-01-2027-funkhaus-ohne-genre",
+  "ts": "2026-12-23",
+  "lauf": "luecken-e78",
+  "typ": "genre",
+  "titel": "LOOSE RHYTHMS (08.01.2027, Funkhaus) ohne Genre",
+  "text": "Weder Quellen noch Suche nennen Lineup oder Musikrichtung; keine Ableitung möglich.",
+  "links": [
+   "https://www.technoairlines.com/event/loose-rhythms-funkhaus-wien-2027-01-08"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-s-o-u-l-utopia-lviii-supersexynova-08-01-2027-ohne-genre",
+  "ts": "2026-12-23",
+  "lauf": "luecken-e78",
+  "typ": "genre",
+  "titel": "S.O.U.L. Utopia LVIII – SUPERsexyNOVA (08.01.2027) ohne Genre",
+  "text": "Sexpositive Reihe ohne veröffentlichtes Lineup oder Genre; Suche ergab nichts Belastbares.",
+  "links": [
+   "https://www.soul-events.at/"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-lesben-wrestlen-arm-x-occupy-the-gaze-09-01-2027-funkhaus-ohne-genre",
+  "ts": "2026-12-23",
+  "lauf": "luecken-e78",
+  "typ": "genre",
+  "titel": "LESBEN WRESTLEN ARM X OCCUPY THE GAZE (09.01.2027, Funkhaus) ohne Genre",
+  "text": "DJs DJ Lucy Bakanal, anxxxious_t, Malounadou haben keine Genres im Profil; Suche ergab keine Einordnung.",
+  "links": [
+   "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
+  ],
+  "karten": []
  }
 ];
