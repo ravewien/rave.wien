@@ -2647,5 +2647,37 @@ window.PRUEF=[
    "https://www.g5musicgroup.at/g5livemusicbar/"
   ],
   "karten": []
+ },
+ {
+  "id": "loeschen-ev-2026-12-27-flut-x-callshop-radio-week-52-del",
+  "ts": "2026-12-23",
+  "lauf": "luecken-e77",
+  "typ": "loeschen",
+  "titel": "FLUT x Callshop Radio – Week 52 (27.12.) nicht mehr im FLUCC-Programm",
+  "text": "Die FLUCC-Eventseite liefert HTTP 404 und das Programm auf flucc.at führt am 27.12. kein Event mehr (nach 26.12. folgt direkt 29.12.). Vermutlich abgesagt – nicht ausdrücklich bestätigt.",
+  "links": [
+   "https://flucc.at/",
+   "https://flucc.at/events/3EzkC5-flut-x-callshop-radio-week-52-26/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "delete",
+   "key": "2026-12-27-flut-x-callshop-radio-week-52",
+   "title": "FLUT x Callshop Radio – Week 52"
+  }
+ },
+ {
+  "id": "hinweis-yulemorph-24-12-the-chamber-goabase-id-zeigt-anderes-event",
+  "ts": "2026-12-23",
+  "lauf": "luecken-e77",
+  "typ": "hinweis",
+  "titel": "YULEMORPH (24.12., The Chamber): goabase-ID zeigt anderes Event",
+  "text": "Die goabase-Seite/API 118724 zeigt jetzt „SILENT NIGHT EXPEDITION“ (18.12.2026, Unstoppable Organizerteam) statt YULEMORPH. Bitte prüfen, ob YULEMORPH am 24.12. noch stattfindet.",
+  "links": [
+   "https://www.goabase.net/party/yulemorph/118724",
+   "https://www.goabase.net/api/party/json/118724"
+  ],
+  "karten": []
  }
 ];
