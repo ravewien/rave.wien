@@ -24,7 +24,16 @@ h1 small{font-family:var(--f-mono);font-size:11px;color:var(--accent);font-weigh
 .seg button[aria-pressed="true"]{color:var(--fg);background:#1b1e24}
 .seg.cat button i{width:9px;height:9px;border-radius:50%;display:inline-block;opacity:.35}
 .seg.cat button[aria-pressed="true"] i{opacity:1}
-.seg.rng button[aria-pressed="true"]{background:var(--accent);color:#fff}
+.tl{display:flex;align-items:center;gap:10px;flex:1 1 260px;max-width:520px;min-width:0}
+.tlr{position:relative;flex:1;height:26px;min-width:0}
+.tlr::before{content:"";position:absolute;left:8px;right:8px;top:12px;height:2px;background:var(--line);border-radius:1px}
+.tlb{position:absolute;top:11px;height:4px;background:var(--accent);border-radius:2px}
+.tlr input{position:absolute;inset:0;width:100%;margin:0;background:none;-webkit-appearance:none;appearance:none;pointer-events:none;height:26px}
+.tlr input::-webkit-slider-runnable-track{background:none;height:26px}
+.tlr input::-moz-range-track{background:none}
+.tlr input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:16px;height:16px;margin-top:5px;border-radius:50%;background:var(--fg);border:3px solid var(--accent);cursor:grab}
+.tlr input::-moz-range-thumb{pointer-events:auto;width:10px;height:10px;border-radius:50%;background:var(--fg);border:3px solid var(--accent);cursor:grab}
+.tll{font-family:var(--f-mono);font-size:11px;color:var(--fg);white-space:nowrap}
 #q{background:var(--panel);border:1px solid var(--line);border-radius:3px;color:var(--fg);font:14px var(--f-body);padding:6px 10px;width:180px;max-width:100%}
 .stat{font-family:var(--f-mono);font-size:11px;color:var(--mute)}
 #info{position:fixed;z-index:6;left:max(14px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:min(420px,calc(100% - 28px));background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 14px;display:none}
@@ -47,10 +56,9 @@ h1 small{font-family:var(--f-mono);font-size:11px;color:var(--accent);font-weigh
     <button type="button" data-cat="c" aria-pressed="true"><i style="background:var(--c-col)"></i>Veranstalter</button>
     <button type="button" data-cat="v" aria-pressed="true"><i style="background:var(--c-ven)"></i>Locations</button>
   </div>
-  <div class="seg rng" role="group" aria-label="Zeitraum">
-    <button type="button" data-rng="up" aria-pressed="true">Kommend</button>
-    <button type="button" data-rng="3m" aria-pressed="false">3 Monate</button>
-    <button type="button" data-rng="all" aria-pressed="false">Alles</button>
+  <div class="tl" role="group" aria-label="Zeitraum">
+    <div class="tlr"><span class="tlb" id="tlbar"></span><input type="range" id="m0" min="0" step="1" aria-label="Startmonat"><input type="range" id="m1" min="0" step="1" aria-label="Endmonat"></div>
+    <span class="tll" id="tll"></span>
   </div>
   <input id="q" type="search" placeholder="Suchen …" aria-label="Im Graph suchen" list="names">
   <datalist id="names"></datalist>
@@ -67,7 +75,6 @@ const COL={e:"#1f8bff",a:"#b35cff",c:"#ff8c1a",v:"#2fd145"},KIND={e:"Event",a:"A
 const slug=t=>String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
 const fold=t=>slug(t).replace(/-/g,"");
 const TODAY=new Date(Date.now()+60*60e3).toISOString().slice(0,10);
-const D3=new Date(Date.now()-92*864e5).toISOString().slice(0,10);
 const CIx=typeof CI!=="undefined"?CI:{},VIx=typeof VI!=="undefined"?VI:{},ARx=typeof AR!=="undefined"?AR:{};
 // Namen vereinheitlichen (Aliase → Hauptname)
 const cMap=new Map(),vMap=new Map(),aMap=new Map();
@@ -82,8 +89,9 @@ const seen=new Set(),ALL=[];
 const mkId=(d,t)=>{let id=(d+"-"+slug(t)).slice(0,60).replace(/-$/,""),k=id,i=2;while(seen.has(k))k=id+"-"+i++;seen.add(k);return k};
 (typeof RAW!=="undefined"?RAW:[]).forEach(e=>ALL.push({id:mkId(e.d,e.title),d:e.d,t:e.title,v:e.venue,c:(e.coll||[]).map(cN),a:[...new Set(artsOf(e.floors))]}));
 (typeof PAST!=="undefined"?PAST:[]).filter(r=>r[0]<TODAY).forEach(r=>ALL.push({id:mkId(r[0],r[2]),d:r[0],t:r[2],v:r[1],c:(r[3]||[]).map(cN),a:[...new Set((r[4]||[]).map(x=>aN(String(x).trim())).filter(x=>x&&!NA.test(x)))]}));
+const MON=[];{const ds=ALL.map(e=>e.d).sort();let y=+ds[0].slice(0,4),m=+ds[0].slice(5,7);const ly=+ds[ds.length-1].slice(0,4),lm=+ds[ds.length-1].slice(5,7);while(y<ly||(y===ly&&m<=lm)){MON.push(y+"-"+String(m).padStart(2,"0"));if(++m>12){m=1;y++}}}
 ALL.forEach(e=>{e.v=e.v&&!/^(tba|secret location)$/i.test(e.v)?vN(e.v):null});
-const st={cat:{e:1,a:1,c:1,v:1},rng:"up",sel:null};
+const st={cat:{e:1,a:1,c:1,v:1},m0:0,m1:MON.length-1,sel:null};
 const el=id=>document.getElementById(id);
 const G=ForceGraph()(el("g")).backgroundColor("#08090b").nodeId("id").nodeVal(n=>n.val).nodeRelSize(3)
   .linkColor(l=>hl?(hl.has(l.source.id)&&hl.has(l.target.id)?"rgba(233,236,241,.55)":"rgba(143,150,163,.05)"):"rgba(143,150,163,.18)")
@@ -101,7 +109,7 @@ const G=ForceGraph()(el("g")).backgroundColor("#08090b").nodeId("id").nodeVal(n=
 G.d3Force("charge").strength(-28).distanceMax(420);G.d3Force("link").distance(28);
 let hl=null,DATA={nodes:[],links:[]},ADJ=new Map();
 function build(){
-  const evs=ALL.filter(e=>st.rng==="all"||(st.rng==="up"?e.d>=TODAY:e.d>=D3));
+  const a0=MON[st.m0],a1=MON[st.m1];const evs=ALL.filter(e=>{const m=e.d.slice(0,7);return m>=a0&&m<=a1});
   const nodes=new Map(),links=new Map();
   const node=(k,name,extra)=>{const id=k+":"+(k==="e"?name:name);if(!nodes.has(id))nodes.set(id,Object.assign({id,k,name,deg:0},extra||{}));return id};
   const link=(a,b)=>{if(a===b)return;const key=a<b?a+"\u0000"+b:b+"\u0000"+a;if(!links.has(key))links.set(key,{source:a,target:b})};
@@ -132,7 +140,11 @@ function select(id,center){st.sel=id;if(!id){hl=null;el("info").style.display="n
   i.querySelector(".n").textContent=n.name;i.style.display="block";el("close").onclick=()=>select(null);
   if(center){G.centerAt(n.x,n.y,600);G.zoom(Math.max(G.zoom(),1.6),600)}}
 document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{const k=b.dataset.cat;st.cat[k]=st.cat[k]?0:1;b.setAttribute("aria-pressed",!!st.cat[k]);build()});
-document.querySelectorAll("[data-rng]").forEach(b=>b.onclick=()=>{st.rng=b.dataset.rng;document.querySelectorAll("[data-rng]").forEach(x=>x.setAttribute("aria-pressed",x===b));build()});
+{const i0=el("m0"),i1=el("m1"),MN=["Jän","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"],fm=m=>MN[+m.slice(5)-1]+" "+m.slice(0,4);
+  [i0,i1].forEach(i=>{i.max=MON.length-1});i0.value=0;i1.value=MON.length-1;let tm=0;
+  const paint=()=>{const n=MON.length-1||1,a=+i0.value,b=+i1.value,bar=el("tlbar");bar.style.left=`calc(8px + (100% - 16px)*${a/n})`;bar.style.width=`calc((100% - 16px)*${(b-a)/n})`;el("tll").textContent=a===b?fm(MON[a]):fm(MON[a])+" – "+fm(MON[b])};
+  const on=src=>{if(+i0.value>+i1.value){if(src===i0)i1.value=i0.value;else i0.value=i1.value}paint();clearTimeout(tm);tm=setTimeout(()=>{if(st.m0!==+i0.value||st.m1!==+i1.value){st.m0=+i0.value;st.m1=+i1.value;build()}},220)};
+  i0.oninput=()=>on(i0);i1.oninput=()=>on(i1);paint()}
 el("q").addEventListener("change",()=>{const t=fold(el("q").value);if(!t)return;const n=DATA.nodes.find(x=>fold(x.name)===t)||DATA.nodes.filter(x=>fold(x.name).includes(t)).sort((a,b)=>b.deg-a.deg)[0];if(n&&n.id!==st.sel)select(n.id,true)});
 addEventListener("resize",()=>G.width(innerWidth).height(innerHeight));
 build();setTimeout(()=>G.zoomToFit(600,60),2500);
