@@ -40,10 +40,20 @@ function RWGModel(g) {
       if (cat.c) e.c.forEach(c => ents.push(node("c", c)));
       if (cat.a) e.a.forEach(a => ents.push(node("a", a)));
       if (cat.e) { const eid = "e:" + e.id; nodes.set(eid, { id: eid, k: "e", name: e.t, hid: e.id, d: e.d, deg: 0 }); ents.forEach(x => link(eid, x)); }
-      else { for (let i = 0; i < ents.length; i++) for (let j = i + 1; j < ents.length; j++) { if (ents[i][0] === "a" && ents[j][0] === "a") continue; link(ents[i], ents[j]); } }
+      // alles mit allem: wer beim selben Event dabei ist, ist verbunden (Artist↔Location, Artist↔Artist, Veranstalter↔Location …)
+      for (let i = 0; i < ents.length; i++) for (let j = i + 1; j < ents.length; j++) link(ents[i], ents[j]);
     }
-    // Reihe ↔ Veranstalter (CI.by)
-    if (cat.c) for (const k in CIx) (CIx[k].by || []).forEach(b => { const a = "c:" + k, p = "c:" + cN(b); if (nodes.has(a) && nodes.has(p)) link(a, p); });
+    // Beziehungen aus den Profilen (nur zwischen Punkten, die im Zeitraum vorkommen)
+    const rel = (a, b) => { if (nodes.has(a) && nodes.has(b)) link(a, b); };
+    for (const k in CIx) {
+      const c = CIx[k], ck = "c:" + k;
+      (c.by || []).forEach(b => rel(ck, "c:" + cN(b)));          // Reihe ↔ Veranstalter
+      (c.series || []).forEach(b => rel(ck, "c:" + cN(b)));      // Veranstalter ↔ Reihe
+      (c.members || []).forEach(m => rel(ck, "a:" + aN(m)));    // Mitglieder
+      (c.label || []).forEach(m => rel(ck, "a:" + aN(m)));      // Label-Artists
+    }
+    for (const k in ARx) (ARx[k].coll || []).forEach(c => rel("a:" + k, "c:" + cN(c)));   // Artist ↔ Kollektiv
+    for (const k in VIx) (VIx[k].residents || []).forEach(m => rel("v:" + k, "a:" + aN(m))); // Residents
     const L = [...links.values()], ADJ = new Map();
     const add = (a, b) => { let s = ADJ.get(a); if (!s) ADJ.set(a, s = new Set()); s.add(b); };
     L.forEach(l => { nodes.get(l.source).deg++; nodes.get(l.target).deg++; add(l.source, l.target); add(l.target, l.source); });

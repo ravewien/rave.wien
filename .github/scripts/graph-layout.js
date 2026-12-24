@@ -44,11 +44,11 @@ const OUT = path.join(root, "graph", "layout.js");
   // nur noch Kollision, bis nichts mehr überlappt
   const col = d3.forceCollide(n => n.r + 2).iterations(4);
   col.initialize(nodes, Math.random);
-  for (let k = 0; k < 200; k++) {
+  for (let k = 0; k < 600; k++) {
     nodes.forEach(n => { n.vx = 0; n.vy = 0; });
     col(1);
     let mv = 0; nodes.forEach(n => { n.x += n.vx; n.y += n.vy; mv += Math.abs(n.vx) + Math.abs(n.vy); });
-    if (mv < 0.5) break;
+    if (mv < 0.05) break;
   }
   // Kontrolle
   let ov = 0; const cs = 60, grid = new Map();
