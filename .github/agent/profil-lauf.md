@@ -124,3 +124,5 @@ Die Abschluss-Nachricht zusätzlich als Datei ins Repo legen, damit die täglich
 **WARTESCHLANGE MIT RESTBUDGET (vom Betreiber am 10.12.2026 verlangt):** Ist die eigentliche Arbeit dieses Profil-Laufs erledigt und noch Budget da, die Warteschlange `.github/agent/nacht-queue.txt` abarbeiten – genau wie in `.github/agent/luecken-lauf.md` (Schritte 1–3, höchstens 1 Auftrag pro Lauf). Erst den eigenen Daten-Commit und Bericht pushen, dann den Auftrag.
 
 **keinBio:1** bei einem Artist (vom Betreiber gesetzt): NIE eine Bio ergänzen, auch nicht als leeres Feld befüllen.
+
+- REIHE ↔ VERANSTALTER VERLINKEN (vom Betreiber am 24.12.2026 verlangt): Wird eine Reihe von einem Kollektiv/Promoter/Label gemacht (eigene Website, Beschreibung „veranstaltet von …“, Flyer „X presents“), trägt man das bei der REIHE als CI[Reihe].by:["Veranstalter-Schlüssel"] ein (Schlüssel genau wie in CI, z. B. Nachtschub → by:["GDN"]). Die Gegenrichtung (Reihen beim Kollektiv) zeigt die Seite automatisch. Fehlt der Veranstalter in CI, zuerst anlegen.
