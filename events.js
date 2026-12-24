@@ -1297,6 +1297,9 @@ const CI={
   "src": [
    "https://pl.ra.co/events/2311235",
    "https://dropthebass.co/events/303-goes-flex-291125"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "Ponyhof": {
@@ -1345,7 +1348,10 @@ const CI={
   "de": "Wiener Techno-Veranstalter, über dessen Ticketshop u. a. die Open-Air-Reihe „Techno am Wasser“ im USUS am Wasser an der Neuen Donau läuft – tagsüber beginnend mit House und später mit Techno, 2026 auch mit FLUCC-Aftershow.",
   "en": "Vienna techno promoter whose ticket shop handles the open-air series 'Techno am Wasser' at USUS am Wasser on the Neue Donau – starting with house in the daytime and moving into techno, in 2026 also with a FLUCC aftershow.",
   "infoChk": "2026-11-15",
-  "ig": "https://www.instagram.com/technovienna/"
+  "ig": "https://www.instagram.com/technovienna/",
+  "type": [
+   "Promoter"
+  ]
  },
  "Heimlich": {
   "de": "Downtempo-Kollektiv aus Wien (seit Dezember 2015), Projekt des Vereins für angewandte Beschallung; Partys meist unter 100 BPM, dazu das Label Heimlich Musik.",
@@ -1424,7 +1430,10 @@ const CI={
   "founded": "2015",
   "ig": "https://www.instagram.com/heimlichcrew/",
   "membersSrc": "https://heimlich.online/artists",
-  "logo": "https://images.squarespace-cdn.com/content/v1/584c26392e69cf97b9090b2b/1611049853178-TGV1HYVMOKWBB22MBJGQ/Heimlich-Vienna-Downtempo-Musik-Music-Label-Slow-House-Electronica-Rave.png?format=1500w"
+  "logo": "https://images.squarespace-cdn.com/content/v1/584c26392e69cf97b9090b2b/1611049853178-TGV1HYVMOKWBB22MBJGQ/Heimlich-Vienna-Downtempo-Musik-Music-Label-Slow-House-Electronica-Rave.png?format=1500w",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "hausgemacht": {
   "de": "Wiener Kollektiv (seit 2014, Crew von 40–50 Leuten) hinter der sexpositiven Eventreihe „ZusammenKommen“, u. a. in der Grellen Forelle und im Club Exil.",
@@ -1509,7 +1518,10 @@ const CI={
   "sc": "https://soundcloud.com/journeytotarab",
   "man": 1,
   "ig": "https://www.instagram.com/journeytotarab/",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Im Freudentaumel": {
   "de": "Wiener Partyreihe im FLUCC",
@@ -1526,7 +1538,10 @@ const CI={
   "infoChk": "2026-10-31",
   "ig": "https://www.instagram.com/im.freudentaumel",
   "logo": "https://assets-flucc-at.fra1.digitaloceanspaces.com/flucc-at-uploads/images/im-freudentaumel_KxbXHnR.max-2560x1440.png",
-  "man": 1
+  "man": 1,
+  "type": [
+   "Reihe"
+  ]
  },
  "Zuckerwatt": {
   "logo": "https://rave.wien/logos/zuckerwatt.png",
@@ -1541,7 +1556,10 @@ const CI={
   "man": 1,
   "tix": "https://zuckerwatt.ticket.io/",
   "infoChk": "2026-11-02",
-  "ig": "https://www.instagram.com/zuckerwatt"
+  "ig": "https://www.instagram.com/zuckerwatt",
+  "type": [
+   "Reihe"
+  ]
  },
  "Herzfrequenz": {
   "founded": "2023",
@@ -1568,7 +1586,10 @@ const CI={
   "lt": "https://linktr.ee/herzfrequenz.techno",
   "rules": {
    "lgbtq": 1
-  }
+  },
+  "type": [
+   "Reihe"
+  ]
  },
  "Contrast": {
   "founded": "2015",
@@ -1640,7 +1661,10 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-03",
   "bc": "https://merkwrdigrecords.bandcamp.com/",
-  "logo": "https://f4.bcbits.com/img/0024118710_2.jpg"
+  "logo": "https://f4.bcbits.com/img/0024118710_2.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "A Party Called Jack": {
   "founded": "2019",
@@ -1719,7 +1743,10 @@ const CI={
   "logo": "https://rave.wien/logos/ig/rave_am_mittwoch.jpg",
   "rules": {
    "aw": 1
-  }
+  },
+  "type": [
+   "Reihe"
+  ]
  },
  "Euphoria": {
   "founded": "2022",
@@ -1805,7 +1832,10 @@ const CI={
   "alias": [
    "Bass Bussi"
   ],
-  "logo": "https://rave.wien/logos/ig/bassxbussi.jpg"
+  "logo": "https://rave.wien/logos/ig/bassxbussi.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "KEN Club": {
   "founded": "2013",
@@ -1826,7 +1856,10 @@ const CI={
   "logo": "https://rave.wien/logos/ig/kenclub.vienna.jpg",
   "rules": {
    "lgbtq": 1
-  }
+  },
+  "type": [
+   "Reihe"
+  ]
  },
  "Gaze": {
   "founded": "2021",
@@ -2073,7 +2106,10 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "de": "Berliner Partyreihe bzw. Crew um DJ Frederic., der sie als Manager leitet; die Nächte laufen u. a. im RSO.Berlin. In Wien gastiert Selected regelmäßig in der Grelle Forelle, meist mit Frederic. im Lineup.",
-  "en": "Berlin party series and crew managed by DJ Frederic.; its nights take place at RSO.Berlin, among others. In Vienna, Selected regularly guests at Grelle Forelle, usually with Frederic. on the lineup."
+  "en": "Berlin party series and crew managed by DJ Frederic.; its nights take place at RSO.Berlin, among others. In Vienna, Selected regularly guests at Grelle Forelle, usually with Frederic. on the lineup.",
+  "type": [
+   "Reihe"
+  ]
  },
  "Achterbahn": {
   "de": "Trance- und Techno-Reihe von Anna Ullrich im PRST (Praterstraße), mit Gästen wie DJ Yarak und Andata sowie Kooperationen mit Fluffig und Schizo Records.",
@@ -2087,7 +2123,10 @@ const CI={
   "ig": "https://www.instagram.com/achterbahn.vie/",
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/achterbahn.vie.jpg"
+  "logo": "https://rave.wien/logos/ig/achterbahn.vie.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Feuchte Träume": {
   "de": "Gemeinnütziger, nicht gewinnorientierter Verein für sexpositive Partys: fördert lokale Artists, FLINTA*/LGBTQIA+, Workshops zu Konsens, Awareness-Team; Tickets nach Fragebogen.",
@@ -2113,7 +2152,10 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/feuchte_traeume.jpg"
+  "logo": "https://rave.wien/logos/ig/feuchte_traeume.jpg",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Sorry Mom": {
   "src": [
@@ -2136,7 +2178,10 @@ const CI={
   ],
   "logo": "https://ugc.production.linktr.ee/56ada16d-b647-4532-93c3-350fbac3c672_sorry-mom-logo-1080x1080-sw-kreis.png",
   "infoChk": "2026-11-02",
-  "lt": "https://linktr.ee/sorrymom.vienna"
+  "lt": "https://linktr.ee/sorrymom.vienna",
+  "type": [
+   "Reihe"
+  ]
  },
  "Kinky Galore": {
   "de": "Sexpositive Fetisch-Partyreihe von DJ Jan Ehret, die in vielen deutschen Städten (u. a. Berlin, München, Stuttgart, Köln) stattfindet und in Wien im Club Exil gastiert: Techno und Electro, Performances und Shows, Awareness-Team.",
@@ -2227,7 +2272,10 @@ const CI={
   "from": "Wien",
   "infoChk": "2026-11-02",
   "ig": "https://www.instagram.com/wienmodern/",
-  "sc": "https://soundcloud.com/wienmodern1"
+  "sc": "https://soundcloud.com/wienmodern1",
+  "type": [
+   "Promoter"
+  ]
  },
  "Pole Circle": {
   "rules": {
@@ -2242,7 +2290,10 @@ const CI={
    "https://www.libelle.at/events/sxxplicit-by-pole-circle-x-slutlabs/",
    "https://sexpositives.com/en/events/sxxplicit-wien-2026-11-07/"
   ],
-  "noLogo": "2026-11-02"
+  "noLogo": "2026-11-02",
+  "type": [
+   "Promoter"
+  ]
  },
  "Slutlabs": {
   "rules": {
@@ -2262,7 +2313,10 @@ const CI={
   "src": [
    "https://linktr.ee/slutlabsvienna"
   ],
-  "lt": "https://linktr.ee/slutlabsvienna"
+  "lt": "https://linktr.ee/slutlabsvienna",
+  "type": [
+   "Promoter"
+  ]
  },
  "STRICT!": {
   "rules": {
@@ -2278,7 +2332,10 @@ const CI={
   ],
   "noLogo": "2026-11-02",
   "ig": "https://www.instagram.com/strict_event/",
-  "logo": "https://rave.wien/logos/ig/strict_event.jpg"
+  "logo": "https://rave.wien/logos/ig/strict_event.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "SubRosaDictum": {
   "rules": {
@@ -2292,6 +2349,9 @@ const CI={
   "web": "https://subrosadictum.de/",
   "src": [
    "https://subrosadictum.de/events/wiener-blut/"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "HERZZZ": {
@@ -2330,7 +2390,10 @@ const CI={
    "Kein Sonntag ohne Techno"
   ],
   "man": 1,
-  "logo": "https://i1.sndcdn.com/avatars-000092680529-2xi74k-t500x500.jpg"
+  "logo": "https://i1.sndcdn.com/avatars-000092680529-2xi74k-t500x500.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "Auf der Lauer": {
   "from": "Wien",
@@ -2372,6 +2435,9 @@ const CI={
   "en": "Party format at O – der Klub playing current club charts and classics on the main floor (CORE) – for Halloween 2026 in a special spooky edition.",
   "src": [
    "https://www.volume.at/events/?genre=techno"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "Connecting People": {
@@ -2384,7 +2450,10 @@ const CI={
    "https://sassvienna.com/en/events/event/morgengymnastik-171"
   ],
   "ig": "https://www.instagram.com/connectingpeople.vienna/",
-  "logo": "https://rave.wien/logos/ig/connectingpeople.vienna.jpg"
+  "logo": "https://rave.wien/logos/ig/connectingpeople.vienna.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "The Hive": {
   "noLogo": "2026-11-15",
@@ -2394,6 +2463,9 @@ const CI={
   "src": [
    "https://flex.at/event/the-hive/",
    "https://ra.co/events/1934244"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "Tasteless": {
@@ -2410,7 +2482,10 @@ const CI={
   "ig": "https://www.instagram.com/tasteless.vie/",
   "logo": "https://i1.sndcdn.com/avatars-k1yXg6b9alUyMHMU-nVFfJQ-t500x500.jpg",
   "sc": "https://soundcloud.com/tasteless-583660871",
-  "lt": "https://linktr.ee/tasteless.vie"
+  "lt": "https://linktr.ee/tasteless.vie",
+  "type": [
+   "Reihe"
+  ]
  },
  "Ravenbogen": {
   "de": "Queere Partyreihe aus Graz, u. a. mit „Gayliens on Stardust“ im Theatercafé Hin & Wider.",
@@ -2440,7 +2515,10 @@ const CI={
    "https://www.volume.at/events/hardline-purge-night-2026-10-31/"
   ],
   "ig": "https://www.instagram.com/hardline_events/",
-  "logo": "https://rave.wien/logos/ig/hardline_events.jpg"
+  "logo": "https://rave.wien/logos/ig/hardline_events.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "YE": {
   "noLogo": "2026-11-15",
@@ -2449,6 +2527,9 @@ const CI={
   "en": "Event brand that held its first joint event with KSOT ('Kein Sonntag ohne Techno') at Halloween 2026 – the 'Bloody Masquerade' masked ball at the Hofburg – launching a partnership with electronic music, a large-scale production and a bespoke lighting concept.",
   "src": [
    "https://ksot.ticket.io/MKR1dxiZ/"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "Alles Allen": {
@@ -2505,6 +2586,9 @@ const CI={
   "en": "Drum & bass promoter whose first event, at Halloween 2026, turned the Lugner City shopping centre into a rave – aiming to bring drum & bass to places where you wouldn't expect it.",
   "src": [
    "https://www.volume.at/events/koere-halloween-rave-2026-2026-10-31/"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "Callshop Radio": {
@@ -2533,7 +2617,10 @@ const CI={
   "src": [
    "https://sassvienna.com/en/events/event/wreck-7"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Reihe"
+  ]
  },
  "AWSM": {
   "infoChk": "2026-11-15",
@@ -2599,7 +2686,10 @@ const CI={
    "https://de.ra.co/events/2086897"
   ],
   "infoChk": "2026-11-15",
-  "web": "https://www.collapse-recordings.com"
+  "web": "https://www.collapse-recordings.com",
+  "type": [
+   "Promoter"
+  ]
  },
  "Dunkelton Kollektiv": {
   "noLogo": "2026-11-15",
@@ -2689,7 +2779,10 @@ const CI={
    "https://frey-tag.at/kalender/pluesch?s=D58FzEGyT",
    "https://frey-tag.at/locations/tagada"
   ],
-  "logo": "https://rave.wien/logos/ig/houseofpluesch.jpg"
+  "logo": "https://rave.wien/logos/ig/houseofpluesch.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Fluffig": {
   "de": "Wiener Veranstalter von Trance- und Techno-Partys, u. a. der „Fluffig Punsch Party“ als Winter-Open-Air im Club U.",
@@ -2700,7 +2793,10 @@ const CI={
    "https://de.ra.co/events/2462572",
    "https://warda.at/?p=98277"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Promoter"
+  ]
  },
  "Empyreon": {
   "de": "Neue Eventreihe im Wiener The Loft mit dem Ziel, eine lokale Szene für Deep-, Progressive- und Melodic-House-Musik, DJs und Produzent:innen in Wien aufzubauen.",
@@ -2814,7 +2910,10 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
   "logo": "https://i1.sndcdn.com/avatars-vlQR7tLuDQNBTsxC-4bLxmA-t500x500.jpg",
-  "sc": "https://soundcloud.com/soularium-club"
+  "sc": "https://soundcloud.com/soularium-club",
+  "type": [
+   "Reihe"
+  ]
  },
  "euphonic records": {
   "de": "Label bzw. Musikproduktionsfirma „Euphonic“, 1997 von Ralph Kyau und Steven Möbius Albert (Kyau & Albert) gegründet.",
@@ -2878,6 +2977,9 @@ const CI={
   "lt": "https://linktr.ee/nineoninetechno",
   "alias": [
    "909techno"
+  ],
+  "type": [
+   "Kollektiv"
   ]
  },
  "LSH": {
@@ -3018,7 +3120,10 @@ const CI={
   "sc": "https://soundcloud.com/gassen-aus-zucker",
   "web": "https://gassenauszucker.at/",
   "man": 1,
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Paradies Garten": {
   "logo": "https://www.paradiesgartenfestival.at/assets/website/images/logo/paradies-garten.d1836a4e.svg",
@@ -3032,6 +3137,9 @@ const CI={
   "src": [
    "https://www.paradiesgartenfestival.at",
    "https://www.grelleforelle.com/project/1411-paradies-garten-w-paracek/"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "Fader Friends": {
@@ -3161,7 +3269,10 @@ const CI={
   "logo": "https://queertactics.at/wp-content/uploads/2025/10/queertactics_schriftzug_rot-scaled.png",
   "rules": {
    "lgbtq": 1
-  }
+  },
+  "type": [
+   "Promoter"
+  ]
  },
  "50 Herz": {
   "noLogo": "2026-11-15",
@@ -3253,7 +3364,10 @@ const CI={
   "src": [
    "https://www.theloft.at/rudebwoy-embassy-meets-bassclub-30-years-jah-power-sound/"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Luv Affair": {
   "de": "Wiener Disco- und House-Kollektiv mit Heimat im FLUCC am Praterstern; 2025 feierte es sein sechsjähriges Bestehen. Veranstaltet auch Floors in der Grellen Forelle und im Mon Ami.",
@@ -3303,7 +3417,10 @@ const CI={
   "ig": "https://www.instagram.com/cafe_mondo_/",
   "sc": "https://soundcloud.com/cafe-mondo",
   "logo": "https://i1.sndcdn.com/avatars-ZFsZGodnB47XWOxy-nPU6Gw-t500x500.jpg",
-  "lt": "https://linktr.ee/cafe.mondo"
+  "lt": "https://linktr.ee/cafe.mondo",
+  "type": [
+   "Reihe"
+  ]
  },
  "LustMusik": {
   "de": "Wiener Techno-Act und Veranstalter von Clubnächten wie „Schrille Marille“ im Rhiz.",
@@ -3313,7 +3430,10 @@ const CI={
   "src": [
    "https://de.ra.co/events/2531884"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Promoter"
+  ]
  },
  "Superego Records": {
   "de": "Wiener Label, das Labelnights mit Live-Acts und DJ-Sets veranstaltet, etwa im Celeste.",
@@ -3354,7 +3474,10 @@ const CI={
    "https://www.clublucia.at/event/drum-bassick-x-radiance/"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/radiance.at.jpg"
+  "logo": "https://rave.wien/logos/ig/radiance.at.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Kaisa Bodega": {
   "noLogo": "2026-11-15",
@@ -3491,7 +3614,10 @@ const CI={
    "https://ra.co/dj/meiosiss"
   ],
   "infoChk": "2026-11-15",
-  "sc": "https://soundcloud.com/NWFbb"
+  "sc": "https://soundcloud.com/NWFbb",
+  "type": [
+   "Promoter"
+  ]
  },
  "Derisch": {
   "noLogo": "2026-11-15",
@@ -3500,6 +3626,9 @@ const CI={
   "en": "Vienna party series that took place at Tagada in October 2026 and at Kramladen (U-Bahn arch, 1080 Vienna) in November 2026.",
   "src": [
    "https://de.ra.co/events/2563496"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "Bonkers": {
@@ -3538,6 +3667,9 @@ const CI={
   "en": "New Vienna club night with a house focus, debuting at Celeste on 20 Nov 2026 (with Malounadou, Anna Soto, Jule Feser and Aside).",
   "src": [
    "https://ra.co/events/2570049"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "Sub Zero": {
@@ -3551,6 +3683,9 @@ const CI={
   "src": [
    "https://www.theloft.at/sub-zero/",
    "https://ra.co/events/2550352"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "Tanz dich glücklich": {
@@ -3620,7 +3755,10 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "sc": "https://soundcloud.com/kartellfm",
-  "logo": "https://i1.sndcdn.com/avatars-PWlqojGyDVj36LQN-F0zLAQ-t500x500.jpg"
+  "logo": "https://i1.sndcdn.com/avatars-PWlqojGyDVj36LQN-F0zLAQ-t500x500.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "HEKTISCH": {
   "de": "Wiener Crew, die bei SYNERGY RAVE im Werk einen eigenen Floor gestaltet.",
@@ -3632,7 +3770,10 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/hektisch.vie.jpg"
+  "logo": "https://rave.wien/logos/ig/hektisch.vie.jpg",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "GLITCH": {
   "web": "https://www.enter-glitch.com/",
@@ -3709,7 +3850,10 @@ const CI={
    "https://www.club-exil.at/en"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Triple A Events": {
   "de": "Wiener Veranstalter (auch „AAA Events“) mit der Eventmarke „Access Another Atmosphere“ für Trance, Melodic Techno und verwandte Sounds, u. a. im Club Exil und im Prater Dome.",
@@ -3727,7 +3871,10 @@ const CI={
    "https://ra.co/events/2546243"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Promoter"
+  ]
  },
  "Flashback": {
   "de": "Partyreihe mit Techno-Klassikern („Techno Classics“) in der Grellen Forelle, mit Sommer-Ausgaben und mehreren Floors. 2026 gab es zudem ein Free-Open-Air-Special gemeinsam mit „Techno am Wasser“.",
@@ -3773,7 +3920,10 @@ const CI={
  },
  "High Voltage Fairies": {
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Reihe"
+  ]
  },
  "Ninecircles": {
   "de": "Partyreihe für Techno und Industrial im Werk – „ein kompromissloser Trip in den Underground“.",
@@ -3805,7 +3955,10 @@ const CI={
   "ig": "https://www.instagram.com/switchrecordings/",
   "sc": "https://soundcloud.com/switchrecordings",
   "logo": "https://i1.sndcdn.com/avatars-000220212937-flyzig-t500x500.jpg",
-  "lt": "https://linktr.ee/switchrecordings"
+  "lt": "https://linktr.ee/switchrecordings",
+  "type": [
+   "Promoter"
+  ]
  },
  "Cardio Cult": {
   "noLogo": "2026-11-15",
@@ -3875,7 +4028,10 @@ const CI={
   ],
   "noLogo": "2026-11-02",
   "infoChk": "2026-11-15",
-  "logo": "https://ugc.production.linktr.ee/0f35a1e4-0f3e-4ef0-9025-290e93f95cb4_Screenshot-2025-06-03-131432.png?io=true&size=avatar-v3_0"
+  "logo": "https://ugc.production.linktr.ee/0f35a1e4-0f3e-4ef0-9025-290e93f95cb4_Screenshot-2025-06-03-131432.png?io=true&size=avatar-v3_0",
+  "type": [
+   "Reihe"
+  ]
  },
  "VG+": {
   "de": "Wiener House-Kollektiv, das im Dezember 2026 erstmals gemeinsam mit Housetiere einen Weekender im Tagada (Courtyard, Club) und in der Soulkitchen veranstaltet.",
@@ -3939,7 +4095,10 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/untz.baby.untz.jpg"
+  "logo": "https://rave.wien/logos/ig/untz.baby.untz.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Resonance Social Artists": {
   "de": "Crew aus Mailand, befreundet mit der Reihe GLITCH; LLo (IT) von Resonance Social Artists spielt im Dezember 2026 bei GLITCH Vienna im The Loft.",
@@ -3949,7 +4108,10 @@ const CI={
    "https://www.theloft.at/glitch-vienna-pres-stef-davidse/"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Titti Queer Club": {
   "de": "Queere Partyreihe in Wien („Titti Titti Bang Bang“), die sich als Safe Space für queere Gäste und offene Bühne für queere Künstler:innen versteht. Drei Floors mit Pop, Rock und Techno, dazu Drag-Shows und Performances, u. a. im The Loft. Alle Geschlechter willkommen, keine Toleranz für Diskriminierung.",
@@ -4033,7 +4195,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/hallraum.vienna/",
-  "logo": "https://rave.wien/logos/ig/hallraum.vienna.jpg"
+  "logo": "https://rave.wien/logos/ig/hallraum.vienna.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Firlefunk": {
   "de": "Wiener Disco- und Funk-Abende, gemeinsam mit Cafe Disko u. a. im Fanialive und im Funkhaus (mit Gästen wie Diskohengst); auch zu Gast bei Callshop Radio.",
@@ -4046,7 +4211,10 @@ const CI={
    "https://www.instagram.com/firlefunk_/",
    "https://soundcloud.com/callshopradio/tropical-thunder-selectors-w-firlefunk"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Reihe"
+  ]
  },
  "Tayrona Records": {
   "noLogo": "2026-11-15",
@@ -4222,7 +4390,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/stepforwardmusic.jpg"
+  "logo": "https://rave.wien/logos/ig/stepforwardmusic.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "Soundhouse": {
   "de": "Soundhouse ist eine Wiener Partyreihe für Techno, Acid und House samt Subgenres, die sich selbst als „sophisticated listening“ beschreibt. Die Nächte finden u. a. im SASS Music Club und im Tagada statt.",
@@ -4288,7 +4459,10 @@ const CI={
    "https://warda.at/?p=109012",
    "https://ra.co/events/2396859"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Promoter"
+  ]
  },
  "Purradox": {
   "de": "Purradox ist eine Partyreihe in der Wiener Grelle Forelle, die dort seit mindestens 2024 regelmäßig stattfindet.",
@@ -4650,13 +4824,19 @@ const CI={
    "Überdruck Soundsystem"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Freeride Millenium": {
   "de": "Freeride Millenium ist eine Partyreihe im Wiener SASS Music Club.",
   "en": "Freeride Millenium is a party series at SASS Music Club in Vienna.",
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Reihe"
+  ]
  },
  "Verknallt": {
   "de": "VERKNALLT ist eine Techno-Partyreihe im Club Exil in Vösendorf bei Wien, mit Nachtausgaben und Daytime-Raves am Sonntag.",
@@ -4770,7 +4950,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "ig": "https://www.instagram.com/stay_acid/"
+  "ig": "https://www.instagram.com/stay_acid/",
+  "type": [
+   "Promoter"
+  ]
  },
  "Psytrance Universe": {
   "de": "Wiener Psytrance-Reihe mit „100% Psytrance und Psychedelic Trance“ – von melodischem Progressive bis Psychedelic, Hitech und Forest –, oft auf zwei Floors und mit bunter Deko. Stationen u. a. Das Werk, FLUCC, Grelle Forelle, Club Exil und Pratersauna.",
@@ -4910,7 +5093,10 @@ const CI={
   "from": "Wien",
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/schroedingersgroove.jpg"
+  "logo": "https://rave.wien/logos/ig/schroedingersgroove.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "BLUR": {
   "de": "Reihe im PRST mit House und Tech House und internationalen Headlinern (u. a. Rich NxT, Nu Zau); laut RA veranstaltet vom Kollektiv Ost:West.",
@@ -5079,6 +5265,9 @@ const CI={
   "alias": [
    "PUSH - Female DJ Network",
    "Push Network"
+  ],
+  "type": [
+   "Kollektiv"
   ]
  },
  "Endless Grooves": {
@@ -5172,13 +5361,19 @@ const CI={
   "ig": "https://www.instagram.com/gartenvoneben/",
   "man": 1,
   "logo": "https://i1.sndcdn.com/avatars-4v7JbrreSMHy6m9N-Janguw-t500x500.jpg",
-  "sc": "https://soundcloud.com/gartenvoneben"
+  "sc": "https://soundcloud.com/gartenvoneben",
+  "type": [
+   "Reihe"
+  ]
  },
  "Store Beats": {
   "de": "Reihe im Kramladen, u. a. mit einer „Mind Entertainment Edition“.",
   "en": "Series at Kramladen, including a “Mind Entertainment Edition”.",
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "type": [
+   "Reihe"
+  ]
  },
  "Mind Entertainment": {
   "de": "Veranstalter bzw. Label (Mind Entertainment Records) mit Events im Kramladen und Weberknecht, darunter „RaveCon“ zum 50. Release.",
@@ -5207,13 +5402,20 @@ const CI={
    "Richard Steinschlag"
   ],
   "membersSrc": "https://mindentertainment.org/kuenstler",
-  "logo": "https://mindentertainment.org/files/bilder/MindER_Logo.png"
+  "logo": "https://mindentertainment.org/files/bilder/MindER_Logo.png",
+  "type": [
+   "Promoter",
+   "Label"
+  ]
  },
  "Cosmic Connection": {
   "de": "Nummerierte Reihe im Kramladen (bis mindestens vol. 14).",
   "en": "Numbered series at Kramladen (up to at least vol. 14).",
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "type": [
+   "Reihe"
+  ]
  },
  "Herrensauna": {
   "de": "Queere Techno-Party aus Berlin, 2015 von den DJs CEM und MCMLXXXV gegründet und seit 2017 im Tresor zu Hause; steht für harten, schnellen Techno und betreibt ein eigenes Label. In Wien gemeinsame Nächte mit der Reihe Euphoria, etwa in der Pratersauna (2025).",
@@ -5252,7 +5454,10 @@ const CI={
   "logo": "https://dv7zfk0hwmxgu.cloudfront.net/sites/default/files/styles/logo_200_200/public/promoter-images/139686/logo-1691685252.png",
   "rules": {
    "sexpos": 1
-  }
+  },
+  "type": [
+   "Reihe"
+  ]
  },
  "Techno Komet": {
   "de": "Wiener Techno-Veranstalter mit Events seit mindestens 2021 an wechselnden Orten – Usus am Wasser, Ottakringer Brauerei, Pratersauna und Grelle Forelle – und Gästen wie Umek, Annika Stein und Kim She; dazu das Format „Female Authority“ mit rein weiblichen Line-ups.",
@@ -5332,7 +5537,10 @@ const CI={
   "logo": "https://rave.wien/logos/ig/schere3000.jpg",
   "rules": {
    "lgbtq": 1
-  }
+  },
+  "type": [
+   "Promoter"
+  ]
  },
  "Dualism": {
   "de": "Berliner Partyreihe (DUALISM Berlin) für Trance und Techno, u. a. mit dem 50-stündigen „Dualism Weekender“ im ://about blank. In Wien gastierte Dualism im Club Exil – angekündigt mit „bouncy trance, happy vibes“.",
@@ -5403,7 +5611,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/void.vienna.jpg"
+  "logo": "https://rave.wien/logos/ig/void.vienna.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "Addicted to Pressure": {
   "de": "Rave-Reihe im Club Exil in Vösendorf, bekannt für ihre 30-stündigen Silvester-Raves mit Acid, Tekno, Techno, Hardtechno, Acidcore, Psy und Neoacid; als Veranstalter tritt auf RA sunmoonevents auf.",
@@ -5453,7 +5664,10 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/festklub_.jpg"
+  "logo": "https://rave.wien/logos/ig/festklub_.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Zorro Azul": {
   "de": "Veranstalter von Tech-House- und Afro-House-Abenden, in Wien als Reihe „Zorro Azul x PRST“ in der Praterstraße (u. a. Krampus-Special 2024).",
@@ -5468,7 +5682,10 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/_zorro_azul/",
-  "logo": "https://rave.wien/logos/ig/_zorro_azul.jpg"
+  "logo": "https://rave.wien/logos/ig/_zorro_azul.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "Multicolor": {
   "de": "Freitagsreihe der Pratersauna („der neue Freitag mit elektronischer Musik in ihren schönsten Facetten“), 2024 mit Techno und House auf Mainfloor und Bunker; Gäste u. a. ESH, Ross From Friends, Dan Shake, Themba sowie Mr. Belt & Wezol.",
@@ -5625,7 +5842,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "nichtVenue": 1
+  "nichtVenue": 1,
+  "type": [
+   "Reihe"
+  ]
  },
  "[kju:t]": {
   "infoChk": "2026-11-15",
@@ -5664,7 +5884,10 @@ const CI={
    "https://ra.co/events/2576335",
    "https://ra.co/events/2299426"
   ],
-  "logo": "https://rave.wien/logos/ig/meetdiscordia.jpg"
+  "logo": "https://rave.wien/logos/ig/meetdiscordia.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Rhythmic Playground": {
   "infoChk": "2026-11-15",
@@ -5676,7 +5899,10 @@ const CI={
   ],
   "rules": {
    "aw": 1
-  }
+  },
+  "type": [
+   "Reihe"
+  ]
  },
  "Danza Obscura": {
   "infoChk": "2026-11-15",
@@ -5753,7 +5979,10 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/ig/spaetschicht.oida.jpg"
+  "logo": "https://rave.wien/logos/ig/spaetschicht.oida.jpg",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Hot & Flirty": {
   "de": "Flirt-Party im Wiener FLUCC (seit 2025, 2026 bereits Teil 4): Liebe in allen Formen feiern, Singles sollen Partner, Crush oder Freunde finden. Musikalisch Pop, Groove, Trance, Bounce, Acid und Techno; auf RA eingetragen von MEIOSISS.",
@@ -5897,7 +6126,10 @@ const CI={
    "https://ra.co/events/2433008"
   ],
   "logo": "https://i1.sndcdn.com/avatars-K9PT8S3Sx0nnG2s7-qSlB5A-t500x500.jpg",
-  "sc": "https://soundcloud.com/techno-kult-official"
+  "sc": "https://soundcloud.com/techno-kult-official",
+  "type": [
+   "Promoter"
+  ]
  },
  "Bassic Instinct": {
   "de": "Clubnacht des Wiener Drum-&-Bass-DJs BIG Z für Old School Drum & Bass und Jungle, zum Auftakt oft mit Bass, Breaks und Garage; 2025 im Loop in den Stadtbahnbögen, 2026 im Club Lucia, u. a. mit DKAY und Paul SG.",
@@ -6109,7 +6341,10 @@ const CI={
    "https://ra.co/events/2559561"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "type": [
+   "Promoter"
+  ]
  },
  "ELEMNT": {
   "de": "Drum-&-Bass-Veranstalter, der im Oktober 2026 Kanine mit der Show „Reflections“ sowie Arcando, Basstripper, Grafix und Skiye in die Arena Wien holte.",
@@ -6120,7 +6355,10 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
   "ig": "https://www.instagram.com/elemnt.at/",
-  "logo": "https://rave.wien/logos/ig/elemnt.at.jpg"
+  "logo": "https://rave.wien/logos/ig/elemnt.at.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "Du Tanzt Mich Mal": {
   "de": "Wiener Veranstalter von House- und Tech-House-Open-Airs, etwa dem „Frühlings Tanz Open Air Rave“ auf der Donauinsel (2026) und dem Open Air am Karlsplatz beim Club U mit Afterparty im Vestibül des Burgtheaters im Rahmen von ImPulsTanz. 2024 auch im PRST zusammen mit Frieden & Liebe.",
@@ -6135,7 +6373,10 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
   "ig": "https://www.instagram.com/dutanztmichmal.at/",
-  "logo": "https://rave.wien/logos/ig/dutanztmichmal.at.jpg"
+  "logo": "https://rave.wien/logos/ig/dutanztmichmal.at.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "Subwaves": {
   "de": "Wiener Veranstaltungsreihe für House und Garage, auch UK Garage, Hardgroove und Breaks. Sie veranstaltet Gratis-Open-Airs am Wiener Würstelstand Spittelau, Raves auf der Donauinsel und 2026 ein Event mit Der Radio im Club U.",
@@ -6166,7 +6407,10 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-04",
   "logo": "https://static.ra.co/images/labels/nomind..jpg?dateUpdated=1779731854570",
-  "founded": "2025"
+  "founded": "2025",
+  "type": [
+   "Promoter"
+  ]
  },
  "Lighthouse": {
   "de": "Lighthouse Festival auf der Halbinsel Lanterna bei Poreč (Istrien, Kroatien), das auch Ableger und Warm-ups in Wien veranstaltet – etwa Lighthouse x Parallel Vienna im Otto-Wagner-Areal (2024) und ein Warm-up in der Grelle Forelle (2026).",
@@ -6188,7 +6432,10 @@ const CI={
   "ig": "https://www.instagram.com/lhfofficial/",
   "sc": "https://soundcloud.com/lighthousefestival",
   "logo": "https://ugc.production.linktr.ee/d296d187-bf19-4dfc-b582-46a080438a1c_Komp-5-1.gif?io=true&size=avatar-v3_0",
-  "founded": "2013"
+  "founded": "2013",
+  "type": [
+   "Promoter"
+  ]
  },
  "Vitamin.BPM": {
   "de": "Wiener Techno-Veranstalter mit eigener Website; präsentiert u. a. die Techno-Reihe „Org“ im Loop am Gürtel und wird bei Partys wie „Schrille Marille“ (Rhiz) und „Techno Banane“ (Tagada) beworben.",
@@ -6201,7 +6448,10 @@ const CI={
    "https://www.technoairlines.com/event/5-org-loop-2026-11-06"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Promoter"
+  ]
  },
  "Entropy": {
   "de": "Neu gegründeter Wiener Kulturverein (auf Instagram „Collective Entropy“), der Artists unterstützen, Vernetzung ermöglichen und Raum für neue Ideen schaffen will; musikalisch Hardgroove, Hard Dance, Hardbounce und Hard Techno. Erste offizielle Party im November 2026 im Loop.",
@@ -6214,7 +6464,10 @@ const CI={
    "https://loop.co.at/event/entropy/"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "VIE'n'B": {
   "de": "Wiener Drum-&-Bass-Kollektiv mit Partys im Loop, die von Liquid und Deep über Dancefloor bis Jump-Up und Neurofunk die ganze Bandbreite des Genres abdecken.",
@@ -6241,7 +6494,10 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/citruscue/",
-  "logo": "https://i1.sndcdn.com/avatars-t4bY1nDm7VD91uaR-2MAsIA-t500x500.jpg"
+  "logo": "https://i1.sndcdn.com/avatars-t4bY1nDm7VD91uaR-2MAsIA-t500x500.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "Clubgewandte": {
   "de": "Clubnacht im Gebäude der Universität für angewandte Kunst in der ehemaligen Postsparkasse (Angewandte PSK) mit Live-Musik, DJ-Sets und Kunst, meist bei freiem Eintritt.",
@@ -6252,6 +6508,9 @@ const CI={
   "src": [
    "https://ra.co/promoters/191529",
    "https://ra.co/events/2574665"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "nomenklatur": {
@@ -6266,7 +6525,10 @@ const CI={
   "src": [
    "https://ra.co/events/2543911"
   ],
-  "logo": "https://rave.wien/logos/ig/nomenklatur.notes.jpg"
+  "logo": "https://rave.wien/logos/ig/nomenklatur.notes.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "AIMmanagemnt": {
   "de": "Veranstalter von Psytrance-Nächten in Wien, etwa „OUT OF SPACE“ im Weberknecht.",
@@ -6275,6 +6537,9 @@ const CI={
   "infoChk": "2026-11-15",
   "src": [
    "https://ra.co/events/2575241"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "Patches": {
@@ -6286,7 +6551,10 @@ const CI={
    "https://ra.co/events/2575843"
   ],
   "ig": "https://www.instagram.com/patches.vienna/",
-  "logo": "https://rave.wien/logos/ig/patches.vienna.jpg"
+  "logo": "https://rave.wien/logos/ig/patches.vienna.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Kleingeld Kollektiv": {
   "de": "Wiener Kollektiv, das Klubnächte im Club Lucia veranstaltet.",
@@ -6295,6 +6563,9 @@ const CI={
   "infoChk": "2026-11-15",
   "src": [
    "https://www.technoairlines.com/event/kleingeld-kollektiv-klubnacht-club-lucia-2026-11-21"
+  ],
+  "type": [
+   "Kollektiv"
   ]
  },
  "Schall & Schabernack": {
@@ -6311,6 +6582,9 @@ const CI={
   "infoChk": "2026-11-15",
   "src": [
    "https://de.ra.co/events/2375539"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "Apartment Acht": {
@@ -6475,7 +6749,10 @@ const CI={
   "sc": "https://soundcloud.com/kann_und_will",
   "rules": {
    "aw": 1
-  }
+  },
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Acidic Juice": {
   "noLogo": "2026-11-10",
@@ -6554,7 +6831,10 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/uniquely.journeys/",
-  "logo": "https://rave.wien/logos/ig/uniquely.journeys.jpg"
+  "logo": "https://rave.wien/logos/ig/uniquely.journeys.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "FromDuskTillDawn": {
   "noLogo": "2026-11-15",
@@ -6569,7 +6849,10 @@ const CI={
    "https://www.goabase.net/party/teknoteka-vol5/118542"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Promoter"
+  ]
  },
  "NachtAktiv": {
   "de": "Wiener Veranstalter elektronischer Clubnächte in The Chamber am Hernalser Gürtel, u. a. „NachtAktiv presents PsyJungle“ am 18.12.2026 und das abgesagte „Bass Therapy“ mit DJ Emsion im August 2026.",
@@ -6580,7 +6863,10 @@ const CI={
    "https://www.goabase.net/party/?bPast=0&nPos=0&saAtt%5Bgeolat%5D=48.2&saAtt%5Bgeoloc%5D=Wien&saAtt%5Bgeolon%5D=16.3&saAtt%5Bradius%5D=100"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "type": [
+   "Promoter"
+  ]
  },
  "Xperiment Records": {
   "de": "Österreichisches Techno-Label (laut RA seit etwa 2018), das im Wiener Kramladen die Reihe „Xperiment Nights“ unter dem Motto „Techno without Judgment!“ mit seinen Label-Artists veranstaltet.",
@@ -6616,6 +6902,9 @@ const CI={
    "https://ra.co/promoters/152906",
    "https://ra.co/events/2359400",
    "https://de.ra.co/events/2524100"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "AUDIO303": {
@@ -6657,7 +6946,10 @@ const CI={
   "rules": {
    "lgbtq": 1
   },
-  "man": 1
+  "man": 1,
+  "type": [
+   "Promoter"
+  ]
  },
  "Ungeniert": {
   "de": "Wiener Party-Reihe „Ungeniert“, deren Ausgaben auf sexpositives.com angekündigt werden (Vol. 5 in der Libelle).",
@@ -6671,7 +6963,10 @@ const CI={
   "rules": {
    "sexpos": 1
   },
-  "man": 1
+  "man": 1,
+  "type": [
+   "Reihe"
+  ]
  },
  "the zound partisans": {
   "infoChk": "2026-11-15",
@@ -6689,7 +6984,10 @@ const CI={
    "https://ra.co/promoters/198028",
    "https://ra.co/events/2586433"
   ],
-  "infoChk": "2026-11-17"
+  "infoChk": "2026-11-17",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "Exceso": {
   "de": "Techno-Crew aus Salzburg. Im Dezember 2026 ist sie bei ALERT[A] im Wiener Club Lucia zu Gast.",
@@ -6699,7 +6997,10 @@ const CI={
   "src": [
    "https://ra.co/events/2586433"
   ],
-  "infoChk": "2026-11-17"
+  "infoChk": "2026-11-17",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "BASST SCHO": {
   "de": "Wiener Partyreihe im Loop für dunkle, rohe und basslastige Nächte mit UKG, 140 und Drum & Bass.",
@@ -6711,7 +7012,10 @@ const CI={
    "https://ra.co/events/2586324"
   ],
   "infoChk": "2026-11-17",
-  "logo": "https://rave.wien/logos/ig/basstscho.event.jpg"
+  "logo": "https://rave.wien/logos/ig/basstscho.event.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Wums": {
   "alias": [
@@ -6740,7 +7044,10 @@ const CI={
   "src": [
    "https://ra.co/events/2100181"
   ],
-  "logo": "https://rave.wien/logos/ig/fourcast.vienna.jpg"
+  "logo": "https://rave.wien/logos/ig/fourcast.vienna.jpg",
+  "type": [
+   "Promoter"
+  ]
  },
  "Melodic Monday": {
   "type": [
@@ -6767,6 +7074,9 @@ const CI={
   "src": [
    "https://ra.co/events/2033747",
    "https://ra.co/events/2251866"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "Homesounds": {
@@ -6777,6 +7087,9 @@ const CI={
   "infoChk": "2026-11-18",
   "src": [
    "https://ra.co/events/2136044"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "PURRR": {
@@ -6870,6 +7183,9 @@ const CI={
    "https://shpilki.com/",
    "https://luma.com/user/shpilki",
    "https://luma.com/3pgt9zy5"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "BARVY": {
@@ -6904,6 +7220,9 @@ const CI={
   "src": [
    "https://www.theloft.at/dubstation-interchange/",
    "https://www.volume.at/events/dubstation-interchange-2027-03-19/"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "unlock|me": {
@@ -6956,6 +7275,9 @@ const CI={
   "infoChk": "2026-11-20",
   "src": [
    "https://eventfrog.at/en/p/parties/rave/tram-bass-vol-4-our-longest-ride-yet-wien-7523030925770287970.html"
+  ],
+  "type": [
+   "Kollektiv"
   ]
  },
  "Bionic Ritual": {
@@ -6969,6 +7291,9 @@ const CI={
   "infoChk": "2026-11-20",
   "src": [
    "https://www.goabase.net/de/party/soundlab-pirates/118332"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "Sniffin´ Glue": {
@@ -7066,7 +7391,10 @@ const CI={
    "https://verumgaudium.at/",
    "https://www.findxrave.at/"
   ],
-  "infoChk": "2026-11-23"
+  "infoChk": "2026-11-23",
+  "type": [
+   "Promoter"
+  ]
  },
  "Febration": {
   "alias": [
@@ -7082,7 +7410,10 @@ const CI={
    "https://moments.febration.com/",
    "https://flatticket.at/de/event/54b263348b0dccc9"
   ],
-  "logo": "https://rave.wien/logos/ig/febration.jpg"
+  "logo": "https://rave.wien/logos/ig/febration.jpg",
+  "type": [
+   "Reihe"
+  ]
  },
  "Bassbehörde": {
   "ig": "https://www.instagram.com/bassbehoerde/",
@@ -7099,7 +7430,11 @@ const CI={
    "https://ra.co/events/2121088",
    "https://soundcloud.com/bassbehoerde"
   ],
-  "logo": "https://rave.wien/logos/ig/bassbehoerde.jpg"
+  "logo": "https://rave.wien/logos/ig/bassbehoerde.jpg",
+  "type": [
+   "Kollektiv",
+   "Reihe"
+  ]
  },
  "Sachsentrance": {
   "ig": "https://www.instagram.com/sachsentrance/",
@@ -7141,6 +7476,9 @@ const CI={
   "src": [
    "https://soundcloud.com/aggressiverecords/sets/welcometothegangvol1",
    "https://open.spotify.com/artist/0shtoUsRcgpNLG2CdH0O5k"
+  ],
+  "type": [
+   "Kollektiv"
   ]
  },
  "Groovers": {
@@ -7152,6 +7490,9 @@ const CI={
   "src": [
    "https://rausgegangen.de/en/events/groovers-x-it-s-all-about-house-free-open-air-kunstkraftwerk-0/",
    "https://de.ra.co/events/2470380"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "Non Funxion": {
@@ -7163,6 +7504,9 @@ const CI={
   "src": [
    "https://soundcloud.com/non-funxion",
    "https://www.technoairlines.com/event/shuttle-service-by-non-funxion-b72-2026-12-11"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "Vitality Base": {
@@ -7175,7 +7519,10 @@ const CI={
    "https://www.eventbrite.com/o/vitality-base-121362412467",
    "https://www.eventbrite.com/e/dayrave-christmas-birthday-celebration-tickets-2005504381592"
   ],
-  "eigeneLocation": 1
+  "eigeneLocation": 1,
+  "type": [
+   "Promoter"
+  ]
  },
  "BLVZE": {
   "de": "Wiener Bass-Music-Reihe, die seit rund zehn Jahren Drum-&-Bass-, Dubstep- und Bass-Nächte veranstaltet – u. a. im FLUCC, Club U und Tagada, mit Gästen wie Mala, Sam Binga oder Scratchclart.",
@@ -7192,6 +7539,9 @@ const CI={
    "https://ra.co/events/2536078",
    "https://ra.co/events/1207086",
    "https://www.facebook.com/blazevienna/"
+  ],
+  "type": [
+   "Reihe"
   ]
  },
  "ZwoKollektiv": {
@@ -7206,7 +7556,10 @@ const CI={
    "https://loop.co.at/event/tiefklang-sound-system-rebrand-reveal_2_1_26/"
   ],
   "infoChk": "2026-12-10",
-  "noLogo": "2026-12-10"
+  "noLogo": "2026-12-10",
+  "type": [
+   "Kollektiv"
+  ]
  },
  "DONAURAVE": {
   "de": "Wiener Rave-Kollektiv mit eigenem, nachhaltigem Soundsystem (KLEINE FABRIK). DONAURAVE macht intime, nicht-kommerzielle Outdoor-Raves im öffentlichen Raum und in der Natur – immer gratis; in den kältesten Monaten gibt es Indoor-Floors, um das Projekt zu finanzieren. Klare Haltung gegen jede Form von Diskriminierung, mit eigenem Code of Conduct.",
