@@ -33,6 +33,8 @@ h1 small{font-family:var(--f-mono);font-size:11px;color:var(--accent);font-weigh
 .tlr input::-moz-range-track{background:none}
 .tlr input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:16px;height:16px;margin-top:5px;border-radius:50%;background:var(--fg);border:3px solid var(--accent);cursor:grab}
 .tlr input::-moz-range-thumb{pointer-events:auto;width:10px;height:10px;border-radius:50%;background:var(--fg);border:3px solid var(--accent);cursor:grab}
+.play{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--fg);font-size:12px;cursor:pointer;display:grid;place-items:center;padding:0 0 0 2px}
+.play[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;padding:0}
 .tll{font-family:var(--f-mono);font-size:11px;color:var(--fg);white-space:nowrap}
 #q{background:var(--panel);border:1px solid var(--line);border-radius:3px;color:var(--fg);font:14px var(--f-body);padding:6px 10px;width:180px;max-width:100%}
 .stat{font-family:var(--f-mono);font-size:11px;color:var(--mute)}
@@ -57,6 +59,7 @@ h1 small{font-family:var(--f-mono);font-size:11px;color:var(--accent);font-weigh
     <button type="button" data-cat="v" aria-pressed="true"><i style="background:var(--c-ven)"></i>Locations</button>
   </div>
   <div class="tl" role="group" aria-label="Zeitraum">
+    <button type="button" class="play" id="play" aria-label="Verlauf abspielen" title="Verlauf abspielen">▶</button>
     <div class="tlr"><span class="tlb" id="tlbar"></span><input type="range" id="m0" min="0" step="1" aria-label="Startmonat"><input type="range" id="m1" min="0" step="1" aria-label="Endmonat"></div>
     <span class="tll" id="tll"></span>
   </div>
@@ -94,20 +97,66 @@ ALL.forEach(e=>{e.v=e.v&&!/^(tba|secret location)$/i.test(e.v)?vN(e.v):null});
 const st={cat:{e:1,a:1,c:1,v:1},m0:0,m1:MON.length-1,sel:null};
 const el=id=>document.getElementById(id);
 const G=ForceGraph()(el("g")).backgroundColor("#08090b").nodeId("id").nodeVal(n=>n.val).nodeRelSize(3)
-  .linkColor(l=>hl?(hl.has(l.source.id)&&hl.has(l.target.id)?"rgba(233,236,241,.55)":"rgba(143,150,163,.05)"):"rgba(143,150,163,.18)")
-  .linkWidth(l=>hl&&hl.has(l.source.id)&&hl.has(l.target.id)?1.2:.5)
+  .linkVisibility(false)
   .nodeLabel(n=>`${KIND[n.k]}: ${n.name}`)
-  .nodeCanvasObject((n,ctx,s)=>{const r=Math.sqrt(n.val)*3;const dim=hl&&!hl.has(n.id);ctx.globalAlpha=dim?.15:1;
+  .onRenderFramePre((ctx,s)=>{const t=ctx.getTransform(),W=ctx.canvas.width,H=ctx.canvas.height;VB=[-t.e/t.a,-t.f/t.d,(W-t.e)/t.a,(H-t.f)/t.d];drawLinks(ctx,s)})
+  .nodeCanvasObject((n,ctx,s)=>{const r=Math.sqrt(n.val)*3;if(VB&&(n.x+r<VB[0]||n.x-r>VB[2]||n.y+r<VB[1]||n.y-r>VB[3]))return;const dim=hl&&!hl.has(n.id);ctx.globalAlpha=dim?.15:1;
     ctx.beginPath();ctx.arc(n.x,n.y,r,0,2*Math.PI);ctx.fillStyle=COL[n.k];ctx.fill();
     if(st.sel&&n.id===st.sel){ctx.lineWidth=2/s;ctx.strokeStyle="#fff";ctx.stroke()}
-    const show=(hl&&hl.has(n.id))||r*s>9;if(show){const fs=(n.deg>15?14:12)/s;ctx.font=`600 ${fs}px Barlow, Arial, sans-serif`;ctx.textAlign="center";ctx.textBaseline="top";ctx.lineWidth=3/s;ctx.strokeStyle="rgba(8,9,11,.85)";ctx.lineJoin="round";ctx.strokeText(n.name.length>34?n.name.slice(0,33)+"…":n.name,n.x,n.y+r+2/s);ctx.fillStyle=dim?"rgba(233,236,241,.3)":"#e9ecf1";ctx.fillText(n.name.length>34?n.name.slice(0,33)+"…":n.name,n.x,n.y+r+2/s)}
-    ctx.globalAlpha=1})
+    n._s=s;ctx.globalAlpha=1})
   .nodePointerAreaPaint((n,c,ctx)=>{const r=Math.sqrt(n.val)*3+2;ctx.fillStyle=c;ctx.beginPath();ctx.arc(n.x,n.y,r,0,2*Math.PI);ctx.fill()})
   .onNodeClick(n=>select(n.id,false)).onBackgroundClick(()=>select(null))
   .onNodeDragEnd(n=>{n.fx=n.x;n.fy=n.y})
-  .cooldownTime(9000).d3VelocityDecay(.35);
-G.d3Force("charge").strength(-28).distanceMax(420);G.d3Force("link").distance(28);
+  .cooldownTime(9000).d3VelocityDecay(.35)
+  .onRenderFramePost((ctx,s)=>{const ns=DATA.nodes;if(!ns.length||(RUN&&!hl))return;
+    const tf=ctx.getTransform(),W=ctx.canvas.width,H=ctx.canvas.height,pr=tf.a/s;
+    const cand=[];for(const n of ns){if(n.x==null)continue;const r=Math.sqrt(n.val)*3;const on=hl?hl.has(n.id):r*s>9;if(!on)continue;
+      const sx=tf.a*n.x+tf.e,sy=tf.d*n.y+tf.f;if(sx<-200*pr||sx>W+200*pr||sy<-50*pr||sy>H+50*pr)continue;
+      cand.push({n,r,p:(n.id===st.sel?1e9:0)+(hl&&hl.has(n.id)?1e6:0)+n.deg})}
+    cand.sort((a,b)=>b.p-a.p);const put=[];ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.textAlign="center";ctx.textBaseline="top";ctx.lineJoin="round";
+    // Punkte als Hindernisse für Namen (nur die sichtbar großen)
+    const CS=80*pr,OG=new Map();for(const n of ns){if(n.x==null)continue;const rr=Math.sqrt(n.val)*3*tf.a;if(rr<3*pr)continue;const sx=tf.a*n.x+tf.e,sy=tf.d*n.y+tf.f;if(sx<-rr||sx>W+rr||sy<-rr||sy>H+rr)continue;
+      const o=[sx,sy,rr,n];for(let gx=Math.floor((sx-rr)/CS);gx<=Math.floor((sx+rr)/CS);gx++)for(let gy=Math.floor((sy-rr)/CS);gy<=Math.floor((sy+rr)/CS);gy++){const k=gx*7919+gy;let c=OG.get(k);if(!c)OG.set(k,c=[]);c.push(o)}}
+    const hit=(x0,y0,x1,y1,own)=>{for(const b of put)if(x0<b[2]&&x1>b[0]&&y0<b[3]&&y1>b[1])return true;
+      for(let gx=Math.floor(x0/CS);gx<=Math.floor(x1/CS);gx++)for(let gy=Math.floor(y0/CS);gy<=Math.floor(y1/CS);gy++)for(const o of OG.get(gx*7919+gy)||[]){if(o[3]===own)continue;const cx=Math.max(x0,Math.min(o[0],x1)),cy=Math.max(y0,Math.min(o[1],y1));if((cx-o[0])**2+(cy-o[1])**2<o[2]*o[2])return true}return false};
+    let cnt=0;for(const c of cand){if(cnt>160)break;const n=c.n,fs=(n.deg>15?14:12)*pr;ctx.font=`600 ${fs}px Barlow, Arial, sans-serif`;
+      const t=n.name.length>34?n.name.slice(0,33)+"…":n.name,w=ctx.measureText(t).width,sx=tf.a*n.x+tf.e,sy=tf.d*n.y+tf.f+c.r*tf.a+2*pr;
+      const box=[sx-w/2-2*pr,sy-1*pr,sx+w/2+2*pr,sy+fs+1*pr];if(hit(...box,n))continue;put.push(box);cnt++;
+      const dim=hl&&!hl.has(n.id);ctx.lineWidth=3*pr;ctx.strokeStyle="rgba(8,9,11,.85)";ctx.strokeText(t,sx,sy);ctx.fillStyle=dim?"rgba(233,236,241,.3)":"#e9ecf1";ctx.fillText(t,sx,sy)}
+    ctx.restore()});
+// Abstoßung gröber (theta) und nur jeden 2. Schritt, dafür doppelt so stark: halbe Rechenzeit, gleiches Bild
+{const ch=G.d3Force("charge").strength(-56).distanceMax(300).theta(1.2);let t=0;const w=Object.assign(a=>{if(++t%2===0)ch(a)},{initialize:(...x)=>ch.initialize(...x)});G.d3Force("charge",w)}G.d3Force("link").distance(l=>Math.sqrt(l.source.val||1)*3+Math.sqrt(l.target.val||1)*3+14);
+// Kollision: Punkte stoßen sich ab, sobald sie sich berühren (Raster statt n², flott auch bei 5000+ Punkten)
+function collide(){let ns=[];const PAD=2;
+  const f=()=>{let mx=0;for(const n of ns){n._r=Math.sqrt(n.val)*3+PAD;if(n._r>mx)mx=n._r}
+    for(let it=0;it<f.iters;it++){const cs=Math.max(10,mx),grid=new Map();
+      for(const n of ns){const k=Math.floor(n.x/cs)*100003+Math.floor(n.y/cs);let c=grid.get(k);if(!c)grid.set(k,c=[]);c.push(n)}
+      for(const n of ns){const gx=Math.floor(n.x/cs),gy=Math.floor(n.y/cs),rg=Math.ceil((n._r+mx)/cs);
+        for(let i=-rg;i<=rg;i++)for(let j=-rg;j<=rg;j++){const c=grid.get((gx+i)*100003+gy+j);if(!c)continue;
+          for(const m of c){if(m.index<=n.index)continue;let dx=m.x-n.x,dy=m.y-n.y,d=Math.hypot(dx,dy);const min=n._r+m._r;
+            if(d>=min)continue;if(d<1e-3){dx=Math.random()-.5;dy=Math.random()-.5;d=Math.hypot(dx,dy)}
+            const o=(min-d)/d,fn=n.fx!=null,fm=m.fx!=null,wn=fm?1:fn?0:m._r*m._r/(n._r*n._r+m._r*m._r),wm=1-wn;
+            n.x-=dx*o*wn;n.y-=dy*o*wn;m.x+=dx*o*wm;m.y+=dy*o*wm;
+            n.vx=(n.vx||0)-dx*o*wn*.3;n.vy=(n.vy||0)-dy*o*wn*.3;m.vx=(m.vx||0)+dx*o*wm*.3;m.vy=(m.vy||0)+dy*o*wm*.3}}}}};
+  f.iters=1;f.initialize=x=>{ns=x};
+  f.relax=all=>{ns=all;const b=all.map(n=>n.x+n.y);f();let mv=0;all.forEach((n,i)=>{mv+=Math.abs(n.x+n.y-b[i])});return mv>.5};
+  return f}
+const COL_F=collide();G.d3Force("collide",Object.assign(a=>{if(++TICK%3===0)COL_F(a)},{initialize:x=>COL_F.initialize(x)}));
+// nach dem Einpendeln: reine Kollisions-Runden, bis nichts mehr überlappt
+G.onEngineStop(()=>{RUN=false;const ns=DATA.nodes;if(!ns.length)return;COL_F.iters=3;for(let k=0;k<80;k++){if(!COL_F.relax(ns))break}COL_F.iters=1;savePos();G.zoom(G.zoom()*1.0001,0)});
+let VB=null,RUN=false,TICK=0;
+function setHl(h){hl=h}
+function drawLinks(ctx,s){const ls=DATA.links;if(!ls.length||!VB)return;const[x0,y0,x1,y1]=VB;
+  const pass=(col,w,test)=>{ctx.beginPath();for(const l of ls){const a=l.source,b=l.target;if(a.x==null||test&&!test(l))continue;
+      if((a.x<x0&&b.x<x0)||(a.x>x1&&b.x>x1)||(a.y<y0&&b.y<y0)||(a.y>y1&&b.y>y1))continue;ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y)}
+    ctx.strokeStyle=col;ctx.lineWidth=w/s;ctx.stroke()};
+  if(!hl)pass("rgba(143,150,163,.18)",.5);
+  else{const on=l=>hl.has(l.source.id)&&hl.has(l.target.id);pass("rgba(143,150,163,.05)",.5,l=>!on(l));pass("rgba(233,236,241,.55)",1.2,on)}}
 let hl=null,DATA={nodes:[],links:[]},ADJ=new Map();
+const PKEY="rw-graph-pos",PVER=ALL.length+"|"+MON[0]+"|"+MON[MON.length-1];
+function loadPos(){try{const o=JSON.parse(localStorage.getItem(PKEY)||"null");return o&&o.v===PVER?o.p:null}catch(e){return null}}
+function savePos(){if(st.m0!==0||st.m1!==MON.length-1||!st.cat.e||!st.cat.a||!st.cat.c||!st.cat.v)return;
+  try{const p={};DATA.nodes.forEach(n=>{p[n.id]=[Math.round(n.x),Math.round(n.y)]});localStorage.setItem(PKEY,JSON.stringify({v:PVER,p}))}catch(e){}}
 function build(){
   const a0=MON[st.m0],a1=MON[st.m1];const evs=ALL.filter(e=>{const m=e.d.slice(0,7);return m>=a0&&m<=a1});
   const nodes=new Map(),links=new Map();
@@ -126,14 +175,18 @@ function build(){
   const L=[...links.values()];ADJ=new Map();
   L.forEach(l=>{nodes.get(l.source).deg++;nodes.get(l.target).deg++;(ADJ.get(l.source)||ADJ.set(l.source,new Set()).get(l.source)).add(l.target);(ADJ.get(l.target)||ADJ.set(l.target,new Set()).get(l.target)).add(l.source)});
   const N=[...nodes.values()].filter(n=>n.deg>0);N.forEach(n=>n.val=1+n.deg);
-  DATA={nodes:N,links:L};hl=null;st.sel=null;el("info").style.display="none";
+  {const old=new Map(DATA.nodes.map(n=>[n.id,n]));let kept=0;N.forEach(n=>{const o=old.get(n.id);if(o&&o.x!=null){n.x=o.x;n.y=o.y;n.fx=o.fx;n.fy=o.fy;kept++}});
+   if(kept)N.forEach(n=>{if(n.x!=null)return;for(const m of ADJ.get(n.id)||[]){const o=old.get(m);if(o&&o.x!=null){const a=Math.random()*6.283,d=Math.sqrt(o.val||1)*3+12;n.x=o.x+Math.cos(a)*d;n.y=o.y+Math.sin(a)*d;return}}});
+   let cached=0;if(!kept){const C=loadPos();if(C)N.forEach(n=>{const p=C[n.id];if(p){n.x=p[0];n.y=p[1];cached++}})}
+   G.d3AlphaDecay(cached>N.length*.9?.25:kept>N.length*.6?.08:.045)}
+  DATA={nodes:N,links:L};setHl(null);RUN=true;TICK=0;st.sel=null;el("info").style.display="none";
   G.graphData(DATA);el("stat").textContent=`${N.length} Punkte · ${L.length} Verbindungen`;
   el("names").innerHTML=N.slice().sort((a,b)=>b.deg-a.deg).slice(0,400).map(n=>`<option value="${n.name.replace(/"/g,"&quot;")}">`).join("");
   if(N.length>2500)G.cooldownTime(6000);else G.cooldownTime(9000);
 }
 function href(n){return n.k==="e"?"/#"+encodeURIComponent(n.hid):"/#"+n.k+"/"+slug(n.name)}
-function select(id,center){st.sel=id;if(!id){hl=null;el("info").style.display="none";G.nodeColor(G.nodeColor());return}
-  const n=DATA.nodes.find(x=>x.id===id);if(!n)return;hl=new Set([id,...(ADJ.get(id)||[])]);
+function select(id,center){st.sel=id;if(!id){setHl(null);el("info").style.display="none";G.nodeColor(G.nodeColor());return}
+  const n=DATA.nodes.find(x=>x.id===id);if(!n)return;setHl(new Set([id,...(ADJ.get(id)||[])]));
   const nb=[...(ADJ.get(id)||[])].map(x=>DATA.nodes.find(y=>y.id===x)).filter(Boolean);const cnt={};nb.forEach(x=>cnt[x.k]=(cnt[x.k]||0)+1);
   const parts=Object.entries(cnt).map(([k,v])=>`${v} ${k==="e"?(v>1?"Events":"Event"):k==="a"?(v>1?"Artists":"Artist"):k==="c"?"Veranstalter":(v>1?"Locations":"Location")}`).join(" · ");
   const i=el("info");i.innerHTML=`<div class="k" style="color:${COL[n.k]}">${KIND[n.k]}${n.d?" · "+n.d.split("-").reverse().join("."):""}</div><div class="n"></div><div class="m">${parts||"keine Verbindungen"}</div><div class="row"><a class="go" href="${href(n)}">Karte öffnen</a><button type="button" id="close">Schließen</button></div>`;
@@ -144,10 +197,17 @@ document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{const k=b.data
   [i0,i1].forEach(i=>{i.max=MON.length-1});i0.value=0;i1.value=MON.length-1;let tm=0;
   const paint=()=>{const n=MON.length-1||1,a=+i0.value,b=+i1.value,bar=el("tlbar");bar.style.left=`calc(8px + (100% - 16px)*${a/n})`;bar.style.width=`calc((100% - 16px)*${(b-a)/n})`;el("tll").textContent=a===b?fm(MON[a]):fm(MON[a])+" – "+fm(MON[b])};
   const on=src=>{if(+i0.value>+i1.value){if(src===i0)i1.value=i0.value;else i0.value=i1.value}paint();clearTimeout(tm);tm=setTimeout(()=>{if(st.m0!==+i0.value||st.m1!==+i1.value){st.m0=+i0.value;st.m1=+i1.value;build()}},220)};
-  i0.oninput=()=>on(i0);i1.oninput=()=>on(i1);paint()}
+  // Verlauf: Endmonat läuft Schritt für Schritt nach vorn, Punkte kommen nach und nach dazu
+  let PT=0;const pb=el("play");
+  const stop=()=>{clearTimeout(PT);PT=0;pb.setAttribute("aria-pressed","false");pb.textContent="▶";pb.setAttribute("aria-label","Verlauf abspielen")};
+  window.__play=fast=>{stop();const a=+i0.value;let b=a;pb.setAttribute("aria-pressed","true");pb.textContent="❚❚";pb.setAttribute("aria-label","Verlauf anhalten");
+    const step=()=>{i1.value=b;paint();st.m0=a;st.m1=b;build(true);if(b%3===0||b===MON.length-1)G.zoomToFit(fast?250:500,60);
+      if(b>=MON.length-1){stop();setTimeout(()=>G.zoomToFit(600,60),1500);return}b++;PT=setTimeout(step,fast?140:650)};step()};
+  pb.onclick=()=>PT?stop():__play(false);
+  i0.oninput=()=>{stop();on(i0)};i1.oninput=()=>{stop();on(i1)};paint()}
 el("q").addEventListener("change",()=>{const t=fold(el("q").value);if(!t)return;const n=DATA.nodes.find(x=>fold(x.name)===t)||DATA.nodes.filter(x=>fold(x.name).includes(t)).sort((a,b)=>b.deg-a.deg)[0];if(n&&n.id!==st.sel)select(n.id,true)});
 addEventListener("resize",()=>G.width(innerWidth).height(innerHeight));
-build();setTimeout(()=>G.zoomToFit(600,60),2500);
+if(loadPos()){build();setTimeout(()=>G.zoomToFit(600,60),1200)}else __play(true);
 })();
 </script>
 </body></html>
