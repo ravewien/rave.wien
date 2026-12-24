@@ -1058,12 +1058,14 @@ html.a-cursor :is(a,button,[role=button],label,summary,input,select,[data-vopen]
 .row.tk .stub{padding-left:4px;padding-right:4px}.row.tk .stub .t{font-size:.86em}
 }
 
-/* Veranstalter: Filter nach Art (Reihe, Kollektiv, Label, Promoter) */
-.ctyp{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
-.ctyp button{display:inline-flex;align-items:baseline;gap:6px;min-height:36px;border:1px solid var(--line);background:transparent;color:var(--mute);border-radius:3px;padding:7px 11px;font-family:var(--f-display);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
-.ctyp button small{font-size:11px;opacity:.75;letter-spacing:0}
-.ctyp button:hover{border-color:var(--mute);color:var(--fg)}
-.ctyp button[aria-pressed="true"]{background:var(--c-col);border-color:var(--c-col);color:#111}
+/* Veranstalter: Filter nach Art (Reihe, Kollektiv, Label, Promoter) – Stil wie Hauptmenü */
+.ctyp{display:flex;margin:0 0 12px;border:1px solid var(--line);border-radius:3px;overflow-x:auto;scrollbar-width:none;background:var(--bg)}
+.ctyp::-webkit-scrollbar{display:none}
+.ctyp button{flex:1 0 auto;display:inline-flex;align-items:baseline;justify-content:center;gap:5px;border:0;background:transparent;color:var(--mute);padding:6px 10px;font-family:var(--f-display);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+.ctyp button small{font-size:10px;opacity:.7;letter-spacing:0}
+.ctyp button:hover{color:var(--fg)}
+.ctyp button[aria-pressed="true"]{background:var(--c-col);color:#111}
+@media (max-width:600px){.ctyp button{padding:6px 7px;font-size:11px;letter-spacing:.04em}.ctyp button small{font-size:9px}}
 </style>
 
 <header class="top">

@@ -90,7 +90,7 @@ for (const [sha, iso] of commits) {
         ...(r === "all" ? { hid: ak.filter(k => oldHide(HA.get(k), has((ARf[k] || {}).img))).length } : {}),
         srch: A.filter(a => has(a.img) || has(a.noImg) || has(a.infoChk) || has(a.noLinks)).length }, nw(first.art, ak)),
       col: Object.assign({ n: ck.length, txt: Cc.filter(x => has(x.de) || has(x.en)).length, web: Cc.filter(x => has(x.web) || has(x.ig)).length,
-        logo: Cc.filter(x => has(x.logo)).length, genres: ck.filter(k => CGf[k]).length, empty: Cc.filter(emptyC).length,
+        logo: Cc.filter(x => has(x.logo)).length, typ: Cc.filter(x => has(x.type)).length, genres: ck.filter(k => CGf[k]).length, empty: Cc.filter(emptyC).length,
         ...(r === "all" ? { hid: ck.filter(k => oldHide(HC.get(k), has((CIf[k] || {}).logo))).length } : {}),
         srch: Cc.filter(x => has(x.infoChk) || has(x.noLogo) || has(x.logo)).length }, nw(first.col, ck)),
       ven: Object.assign({ n: vk.length, txt: Vv.filter(x => has(x.de) || has(x.en)).length, io: Vv.filter(x => has(x.io)).length,
