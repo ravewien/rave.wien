@@ -2356,7 +2356,8 @@ const CI={
   ],
   "type": [
    "Promoter"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/c/subrosadictum.png"
  },
  "HERZZZ": {
   "members": [
@@ -2693,7 +2694,8 @@ const CI={
   "web": "https://www.collapse-recordings.com",
   "type": [
    "Promoter"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/c/collapse.svg"
  },
  "Dunkelton Kollektiv": {
   "noLogo": "2026-11-15",
@@ -6291,7 +6293,8 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "web": "https://fm4.orf.at/radio/stories/fm4unlimited/"
+  "web": "https://fm4.orf.at/radio/stories/fm4unlimited/",
+  "logo": "https://rave.wien/logos/c/fm4-unlimited.svg"
  },
  "Nass vom Bass": {
   "infoChk": "2026-11-15",
@@ -6485,7 +6488,8 @@ const CI={
   "infoChk": "2026-11-15",
   "type": [
    "Promoter"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/c/vitamin-bpm.jpg"
  },
  "Entropy": {
   "de": "Neu gegründeter Wiener Kulturverein (auf Instagram „Collective Entropy“), der Artists unterstützen, Vernetzung ermöglichen und Raum für neue Ideen schaffen will; musikalisch Hardgroove, Hard Dance, Hardbounce und Hard Techno. Erste offizielle Party im November 2026 im Loop.",
@@ -7000,7 +7004,8 @@ const CI={
   "man": 1,
   "type": [
    "Reihe"
-  ]
+  ],
+  "logo": "https://rave.wien/logos/c/ungeniert.png"
  },
  "the zound partisans": {
   "infoChk": "2026-11-15",
@@ -7411,7 +7416,10 @@ const CI={
    "https://soundcloud.com/klangschlacht/klangschlacht-ravecon-2211-werk-vienna"
   ],
   "noLogo": "2026-11-23",
-  "infoChk": "2026-11-23"
+  "infoChk": "2026-11-23",
+  "by": [
+   "Mind Entertainment"
+  ]
  },
  "Verum Gaudium": {
   "de": "Wiener Veranstalter, der seit 2021 Raves an ungewöhnlichen Orten macht – etwa in der Straßenbahn (BIM-Rave), auf der Besucherterrasse des Flughafens (Aerum Gaudium), am Karlsplatz (Open Church Sound) oder auf Almhütten (Hütten Gaudium).",
