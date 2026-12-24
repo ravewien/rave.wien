@@ -1721,7 +1721,11 @@ const CI={
    "Reihe"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "by": [
+   "Nine O Nine",
+   "LSH"
+  ]
  },
  "Rave am Mittwoch": {
   "founded": "2022",
@@ -3736,7 +3740,10 @@ const CI={
    "https://ra.co/events/2423221"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "by": [
+   "KARTELL.FM"
+  ]
  },
  "KARTELL.FM": {
   "de": "Wiener Veranstalter hinter der Reihe SYNERGY RAVE (Trance und Hard Techno) im Werk.",
@@ -3838,6 +3845,9 @@ const CI={
   "infoChk": "2026-11-15",
   "type": [
    "Reihe"
+  ],
+  "by": [
+   "Stay Acid"
   ]
  },
  "CPE": {
@@ -4276,7 +4286,10 @@ const CI={
   "rules": {
    "aw": 1,
    "nophoto": 1
-  }
+  },
+  "by": [
+   "GDN"
+  ]
  },
  "Impulse": {
   "de": "Techno-Reihe in der Wiener Grelle Forelle mit nummerierten „Rounds“ (2025 Round VII) und Gästen wie Dax J, DJ Rush, Somewhen, CLTX oder Johannes Schuster (All Night Long); veranstaltet von Kevin Primus.",
@@ -4724,7 +4737,10 @@ const CI={
   "src": [
    "https://de.ra.co/events/2412334"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-11-15",
+  "by": [
+   "GDN"
+  ]
  },
  "Between Us": {
   "de": "Between Us ist eine Wiener Partyreihe, die einen intimen Raum für soulful Dance Music schaffen will und internationale Selector, Kollektive und Tänzer:innen zusammenbringt. Die Reihe ist seit 2024 aktiv, unter anderem im PRST, im Tagada und im Celeste.",
@@ -5108,7 +5124,10 @@ const CI={
    "https://ra.co/events/2218855"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "by": [
+   "Kollektiv Ost:West"
+  ]
  },
  "Donnerstrada": {
   "de": "Donnerstags-Reihe im PRST mit Tech House, oft bei freiem Eintritt.",
@@ -5145,7 +5164,10 @@ const CI={
    "https://ra.co/events/2416071"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "by": [
+   "Schroedinger's Groove"
+  ]
  },
  "Hart & Zart": {
   "de": "Clubnacht im Kramladen nach dem Motto „nomen est omen“: House, Tech House und Minimal Deep Tech, „solange ihr stehen könnt“ – meist bei freiem Eintritt.",
@@ -5281,7 +5303,10 @@ const CI={
    "https://ra.co/events/2385899"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "by": [
+   "Groove Operators"
+  ]
  },
  "Deep Dive": {
   "de": "Wiener House-Reihe („the deep dive into house music and all its facets“) mit Minimal, Deep Tech, Tech House und Deep House; Events u. a. im SASS Music Club, im Camera Club und im FLUCC.",
@@ -5491,7 +5516,10 @@ const CI={
    "https://ohschonhell.at/date/grelle-forelle-vienna-03-05-2024-duality-x-demolate"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "by": [
+   "hausgemacht"
+  ]
  },
  "Cosmic Space Disco": {
   "de": "Wiener Psytrance-Reihe, die im April 2017 ihr zehnjähriges Bestehen feierte; auf der Space Stage laufen Progressive Psy, Full-On und Psytrance. Ausgaben fanden u. a. im Planetarium, in der Pratersauna, der Kantine, im WUK und in der Grelle Forelle statt.",
@@ -5902,6 +5930,9 @@ const CI={
   },
   "type": [
    "Reihe"
+  ],
+  "by": [
+   "Klanggerecht"
   ]
  },
  "Danza Obscura": {
@@ -5999,7 +6030,10 @@ const CI={
    "https://ra.co/events/2310895"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "by": [
+   "MEIOSISS"
+  ]
  },
  "Superstate": {
   "infoChk": "2026-11-15",
