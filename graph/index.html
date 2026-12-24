@@ -93,7 +93,7 @@ const G=ForceGraph()(el("g")).backgroundColor("#08090b").nodeId("id").nodeVal(n=
     if(st.sel&&n.id===st.sel){ctx.lineWidth=2/s;ctx.strokeStyle="#fff";ctx.stroke()}
     ctx.globalAlpha=1})
   .nodePointerAreaPaint((n,c,ctx)=>{ctx.fillStyle=c;ctx.beginPath();ctx.arc(n.x,n.y,n.r+2,0,2*Math.PI);ctx.fill()})
-  .onNodeClick(n=>select(n.id,false)).onBackgroundClick(()=>select(null))
+  .onNodeClick(n=>{if(n.id===st.sel){select(null);el("q").value=""}else select(n.id,false)}).onBackgroundClick(()=>select(null))
   .onRenderFramePost((ctx,s)=>{const ns=DATA.nodes;if(!ns.length)return;
     const tf=ctx.getTransform(),W=ctx.canvas.width,H=ctx.canvas.height,pr=tf.a/s;
     const cand=[];for(const n of ns){const on=hl?hl.has(n.id):n.r*s>9;if(!on)continue;
