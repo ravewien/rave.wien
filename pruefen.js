@@ -2715,5 +2715,68 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-31-12-loop-psyjungle-nye-oder-vvax",
+  "ts": "2026-12-24",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "31.12. Loop: PsyJungle NYE oder VVAX?",
+  "text": "Die frühere Loop-Eventseite von PsyJungle New Year's Eve zeigt jetzt „VVAX – Vinyl Techno“ (22–6 Uhr, freie Spende); goabase und Techno Airlines führen weiter PsyJungle. Eintrag bleibt vorerst, bitte klären, ob PsyJungle ersetzt wurde.",
+  "links": [
+   "https://loop.co.at/event/vvax/",
+   "https://loop.co.at/event/nachtaktiv-presents-psyjungle-new-years-eve_31_12_26/",
+   "https://www.goabase.net/party/psyjungle-new-years-eve-loop-vienna/118726"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-09-01-wiener-wetter-pres-sturmwarnung-2-0-roter-bogen",
+  "ts": "2026-12-24",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "09.01. Wiener Wetter pres. STURMWARNUNG 2.0 (Roter Bogen)",
+  "text": "Bei Techno Airlines/RA gelistet, 20:00, ohne Lineup und Genre; Roter Bogen ist keine bekannte Location. Nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/wiener-wetter-pres-sturmwarnung-2-0-roter-bogen-2027-01-09",
+   "https://ra.co/events/2614981"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-ev-2027-01-16-am-topia-genres",
+  "ts": "2026-12-24",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "16.01. am:topia (Tagada): Genre unbekannt",
+  "text": "Keine Quelle nennt Genres für am:topia; Vermutung Techno.",
+  "links": [
+   "https://www.technoairlines.com/event/amtopia-tagada-2027-01-16"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-16-am-topia",
+   "title": "am:topia",
+   "data": {
+    "genres": [
+     "Techno"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hinweis-08-01-stems-the-loft-und-16-01-matsumoto-is-calling-flucc-deck",
+  "ts": "2026-12-24",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "08.01. STEMS (The Loft) und 16.01. Matsumoto is calling (FLUCC Deck)",
+  "text": "Beide Partys ohne Genre-Angabe (STEMS: Franchise, Massi, Osive, Tori, 10/15 €; Matsumoto is calling: DJ Sandy, DJ Querbeet, DJ leiji_matsumoto, DJ Kruzio, frei). Nicht eingetragen, weil unklar, ob elektronisch.",
+  "links": [
+   "https://www.theloft.at/event/stems-8/",
+   "https://flucc.at/events/4JnrLZ-matsumoto-is-calling/"
+  ],
+  "karten": []
  }
 ];
