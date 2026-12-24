@@ -1,0 +1,5 @@
+# Sonderlauf Events – Liste e81 (4) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen
+2027-01-16-saschka-invites	2027-01-16	SASS Music Club	saschka invites …	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/stefanie
+2027-01-17-morgengymnastik	2027-01-17	SASS Music Club	Morgengymnastik	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/morgengymnastik-181
+2027-01-21-donnerstag-nacht-selektion-005	2027-01-21	SASS Music Club	Donnerstag Nacht – selektion 005	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/donnerstag-nacht-61
+2027-01-21-flotte-karotte-2	2027-01-21	Kramladen	Flotte Karotte #2	price,lineup,flyer	2026-12-24	https://www.technoairlines.com/event/flotte-karotte-2-kramladen-2027-01-21 https://www.technoairlines.com/events/vienna/2027-01 https://ra.co/events/2615329
