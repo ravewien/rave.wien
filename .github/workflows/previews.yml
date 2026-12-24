@@ -4,7 +4,7 @@ name: Vorschauseiten
 on:
   push:
     branches: [main]
-    paths: [events.js, past.js, .github/scripts/previews.js, .github/scripts/og-bilder.js, .github/scripts/stats.js, .github/scripts/logos.js, .github/scripts/geocode.js, .github/scripts/ics.js, .github/scripts/version.js, .github/scripts/quellen.js, .github/agent/quellen.json]
+    paths: [events.js, past.js, .github/scripts/previews.js, .github/scripts/og-bilder.js, .github/scripts/stats.js, .github/scripts/logos.js, .github/scripts/geocode.js, .github/scripts/ics.js, .github/scripts/version.js, .github/scripts/quellen.js, .github/agent/quellen.json, .github/scripts/graph-layout.js, graph/model.js]
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,7 +22,7 @@ jobs:
         with:
           node-version: 20
       - name: Werkzeuge
-        run: npm i --no-save --no-package-lock --silent sharp@0.33.5
+        run: npm i --no-save --no-package-lock --silent sharp@0.33.5 d3-force@3.0.0
       - name: Erzeugen und speichern
         run: |
           git config user.name "rave.wien Vorschau"
@@ -39,7 +39,8 @@ jobs:
             node .github/scripts/stats.js
             node .github/scripts/ics.js
             node .github/scripts/version.js
-            git add -A og e a c v cal stats.json logos.js logos-kaputt.txt geo.js ver.js quellen.html "quellen-*.html"
+            node .github/scripts/graph-layout.js || true
+            git add -A og e a c v cal stats.json logos.js logos-kaputt.txt geo.js ver.js quellen.html "quellen-*.html" graph/layout.js
             if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
             git commit -q -m "Vorschauseiten und Statistik aktualisiert"
             git push -q origin HEAD:main && exit 0
