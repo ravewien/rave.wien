@@ -1285,6 +1285,9 @@ const CG={
  ],
  "DONAURAVE": [
   "Techno"
+ ],
+ "Phase Vault Vienna": [
+  "Techno"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","am:topia","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","BACKROOM","Barracuda Music","BARVY","Baseline","Bass Cave","BASS&BUNT","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","BUSY-ACTION","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOOSE RHYTHMS","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","Mutualism","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Night of the Dark Tales","Nightdelica","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Phase Vault Vienna","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schimmer Records","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","selektion","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verirrt","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","Wien Modern","Wiener Mischung","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Nights","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","ZwoKollektiv","Zyklop Audio"];
@@ -7664,6 +7667,48 @@ const CI={
    "https://ra.co/events/2615690"
   ],
   "infoChk": "2026-12-24"
+ },
+ "Schimmer Records": {
+  "de": "Label für elektronische Musik (laut Bandcamp mit Sitz in Stuttgart), auf dem u. a. der Wiener Artist Egotot veröffentlicht; richtet im SASS Music Club eine Donnerstag Nacht aus.",
+  "en": "Label for electronic music (based in Stuttgart according to Bandcamp) that releases, among others, Viennese artist Egotot; hosts a Thursday night at SASS Music Club.",
+  "type": [
+   "Label"
+  ],
+  "bc": "https://schimmerstuttgart.bandcamp.com/",
+  "logo": "https://f4.bcbits.com/img/0034182722_10.jpg",
+  "infoChk": "2026-12-24",
+  "src": [
+   "https://schimmerstuttgart.bandcamp.com/",
+   "https://schimmerstuttgart.bandcamp.com/artists",
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "am:topia": {
+  "de": "Wiener Partyreihe, die im August 2026 im Celeste stattfand und im Jänner 2027 ins Tagada zieht.",
+  "en": "Vienna party series that took place at Celeste in August 2026 and moves to Tagada in January 2027.",
+  "type": [
+   "Reihe"
+  ],
+  "from": "Wien",
+  "noLogo": "2026-12-24",
+  "infoChk": "2026-12-24",
+  "src": [
+   "https://ra.co/events/2503455",
+   "https://ra.co/events/2615069"
+  ]
+ },
+ "Phase Vault Vienna": {
+  "de": "Wiener Veranstalter der neuen Partyreihe PHASE mit Raw, Deep und Groove Techno; die erste Ausgabe PHASE 01 findet am 29. Jänner 2027 im Loop statt, Eintritt als freie Spende für die Artists.",
+  "en": "Vienna organiser of the new PHASE party series for raw, deep and groove techno; the first edition, PHASE 01, takes place at Loop on 29 January 2027, with entry by donation for the artists.",
+  "type": [
+   "Promoter"
+  ],
+  "from": "Wien",
+  "noLogo": "2026-12-24",
+  "infoChk": "2026-12-24",
+  "src": [
+   "https://loop.co.at/events/kategorie/club/"
+  ]
  }
 };
 const VI={
@@ -9497,12 +9542,16 @@ const AR={
   "links": {
    "web": "https://www.hi-mija.com",
    "sc": "https://soundcloud.com/hi_mija",
-   "sp": "https://open.spotify.com/intl-de/artist/1NpKmfDYMhw1KJIIUCsX4O?si=fm7KHrvLSdScD-Zw2SiiHA"
+   "sp": "https://open.spotify.com/intl-de/artist/1NpKmfDYMhw1KJIIUCsX4O?si=fm7KHrvLSdScD-Zw2SiiHA",
+   "ra": "https://ra.co/dj/mija",
+   "ig": "https://www.instagram.com/hi_mija/",
+   "bc": "https://hi-mija.bandcamp.com/"
   },
   "src": [
    "https://en.wikipedia.org/wiki/Mija_(DJ)",
    "https://tmnl.live/event/opening-festival/",
-   "https://ra.co/events/1546683"
+   "https://ra.co/events/1546683",
+   "https://mija.bot/"
   ],
   "img": "https://i1.sndcdn.com/avatars-QL7aVE7zOoo3pxkF-zY0tYQ-t500x500.jpg",
   "man": 1,
@@ -12961,7 +13010,8 @@ const AR={
    "Progressive",
    "House"
   ],
-  "infoChk": "2026-10-31"
+  "infoChk": "2026-10-31",
+  "spChk": "2026-12-24"
  },
  "Weazl": {
   "img": "https://static.ra.co/images/profiles/square/weazl.jpg?dateUpdated=1713883742000",
@@ -16483,7 +16533,8 @@ const AR={
   "src": [
    "https://ra.co/dj/menalbatti"
   ],
-  "infoChk": "2026-11-01"
+  "infoChk": "2026-11-01",
+  "spChk": "2026-12-24"
  },
  "Pink Concrete": {
   "img": "https://static.ra.co/images/profiles/square/pinkconcrete.jpg?dateUpdated=1561540594000",
@@ -16978,7 +17029,8 @@ const AR={
     "u": "https://www.mixcloud.com/ulfersson_dkm/nachtschwimmer-closing-3hours/"
    }
   ],
-  "setsChecked": "2026-11-02"
+  "setsChecked": "2026-11-02",
+  "spChk": "2026-12-24"
  },
  "Drehli Robnik": {
   "from": {
@@ -17713,7 +17765,8 @@ const AR={
   "links": {
    "ra": "https://ra.co/dj/voltmarie",
    "sc": "https://soundcloud.com/voltmarie",
-   "ig": "https://www.instagram.com/volt.marie"
+   "ig": "https://www.instagram.com/volt.marie",
+   "bc": "https://bandcamp.com/voltmarie"
   },
   "from": {
    "de": "Westösterreich, lebt in Wien",
@@ -17730,7 +17783,8 @@ const AR={
   "src": [
    "https://ra.co/dj/voltmarie",
    "https://ra.co/dj/voltmarie/biography",
-   "https://ra.co/events/2400422"
+   "https://ra.co/events/2400422",
+   "https://bandcamp.com/voltmarie"
   ],
   "sets": [
    {
@@ -21946,7 +22000,8 @@ const AR={
    "https://ra.co/events/2199660",
    "https://ra.co/events/2500898"
   ],
-  "infoChk": "2026-11-02"
+  "infoChk": "2026-11-02",
+  "spChk": "2026-12-24"
  },
  "Qamareen": {
   "img": "https://static.ra.co/images/profiles/square/qamareen.jpg?dateUpdated=1718977105000",
@@ -25886,7 +25941,8 @@ const AR={
    "https://soundcloud.com/nina-schuster-2"
   ],
   "infoChk": "2026-11-03",
-  "setsChecked": "2026-11-03"
+  "setsChecked": "2026-11-03",
+  "spChk": "2026-12-24"
  },
  "Kim Swim": {
   "img": "https://static.ra.co/images/profiles/square/kimswim.jpg?dateUpdated=1764142220930",
@@ -27274,7 +27330,8 @@ const AR={
    "https://soundcloud.com/mela_leone"
   ],
   "infoChk": "2026-11-03",
-  "noImg": "2026-11-03"
+  "noImg": "2026-11-03",
+  "spChk": "2026-12-24"
  },
  "Sabu": {
   "alias": [
@@ -33869,7 +33926,8 @@ const AR={
  "wanek": {
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "spChk": "2026-12-24"
  },
  "Välth": {
   "infoChk": "2026-11-03",
@@ -51447,6 +51505,12 @@ const AR={
   "spChk": "2026-12-10",
   "genres": [
    "House"
+  ],
+  "links": {
+   "ig": "https://www.instagram.com/tonks.dj/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
   ]
  },
  "wldfee": {
@@ -62878,7 +62942,323 @@ const AR={
  "SKIMA": {
   "links": {
    "ig": "https://www.instagram.com/claasrohl/"
-  }
+  },
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "genres": [
+   "Techno"
+  ],
+  "noImg": "2026-12-24",
+  "src": [
+   "https://loop.co.at/events/kategorie/club/"
+  ]
+ },
+ "Moff & Tarkin": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "real": "Magnús Felix",
+  "from": {
+   "de": "Reykjavík, lebt in Wien",
+   "en": "Reykjavík, based in Vienna"
+  },
+  "genres": [
+   "House",
+   "Deep House",
+   "Electro"
+  ],
+  "labels": [
+   "Studio Barnhus",
+   "Dirt Crew",
+   "Fortunea Records",
+   "Lagaffe Tales"
+  ],
+  "bio": {
+   "de": "Soloprojekt des Isländers Magnús Felix, der aus Reykjavík stammt und in Wien lebt („One man supergroup“). Seine verspielten House-Tracks zwischen Deep House, Electro und Tribal-Grooves erschienen u. a. auf Studio Barnhus, Dirt Crew, Lagaffe Tales und Fortunea Records (zuletzt die „Sit Down To“-EP).",
+   "en": "Solo project of Icelander Magnús Felix, originally from Reykjavík and now based in Vienna ('one man supergroup'). His playful house tracks between deep house, electro and tribal grooves have come out on Studio Barnhus, Dirt Crew, Lagaffe Tales and Fortunea Records (most recently the 'Sit Down To' EP)."
+  },
+  "img": "https://f4.bcbits.com/img/0028985302_10.jpg",
+  "links": {
+   "ra": "https://ra.co/dj/mofftarkin",
+   "sc": "https://soundcloud.com/moffandtarkin",
+   "bc": "https://mofftarkin.bandcamp.com/",
+   "ig": "https://www.instagram.com/moffandtarkin/"
+  },
+  "sets": [
+   {
+    "t": "H.H.A.S. Mix #28: Moff & Tarkin",
+    "u": "https://soundcloud.com/hihatappreciationsociety/hhas-mix-28-moff-tarkin"
+   },
+   {
+    "t": "Moff & Tarkin: Growing Older with Dance Music (12.05.2020)",
+    "u": "https://soundcloud.com/threadsradio/moff-tarkin-growing-older-with-dance-music"
+   }
+  ],
+  "setsChecked": "2026-12-24",
+  "src": [
+   "https://magneticmag.com/2026/09/moff-tarkin-interview-icelandic-roots-wonky-grooves-not-taking-things-too-seriously/",
+   "https://mofftarkin.bandcamp.com/",
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Nilya": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "genres": [
+   "Techno"
+  ],
+  "noImg": "2026-12-24",
+  "links": {
+   "ra": "https://ra.co/dj/nilya",
+   "sc": "https://soundcloud.com/nilya420"
+  },
+  "sets": [
+   {
+    "t": "Techno for Friends – Nilya",
+    "u": "https://soundcloud.com/technoforfriends/nilya"
+   },
+   {
+    "t": "HYBRID 09 – Nilya",
+    "u": "https://soundcloud.com/trevemusicofficial/hybrid-09-nilya"
+   }
+  ],
+  "setsChecked": "2026-12-24",
+  "src": [
+   "https://ra.co/dj/nilya"
+  ]
+ },
+ "RENIA": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "links": {
+   "ra": "https://ra.co/dj/renia",
+   "sc": "https://soundcloud.com/reniaonline"
+  },
+  "setsChecked": "2026-12-24",
+  "src": [
+   "https://ra.co/dj/renia"
+  ]
+ },
+ "Stefan Löffler": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Techno"
+  ],
+  "noImg": "2026-12-24",
+  "links": {
+   "sc": "https://soundcloud.com/stefanloeffler",
+   "bc": "https://bandcamp.com/stefanloeffler"
+  },
+  "setsChecked": "2026-12-24",
+  "src": [
+   "https://bandcamp.com/stefanloeffler"
+  ]
+ },
+ "Chris Rhythm": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Disco"
+  ],
+  "labels": [
+   "Record Shack Vienna"
+  ],
+  "noImg": "2026-12-24",
+  "bio": {
+   "de": "Wiener DJ und Edit-Produzent; auf Record Shack Vienna erschienen seine Disco- und Soul-Edits, etwa für King Tutt, Soul Bros. Inc. und Gwen McCrae.",
+   "en": "Viennese DJ and edit producer whose disco and soul edits – for King Tutt, Soul Bros. Inc. and Gwen McCrae, among others – came out on Record Shack Vienna."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/chrisrhythm",
+   "sc": "https://soundcloud.com/chrisrhythm",
+   "ig": "https://www.instagram.com/chrisrhythm/"
+  },
+  "setsChecked": "2026-12-24",
+  "src": [
+   "https://ra.co/dj/chrisrhythm",
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Kolobok": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "coll": [
+   "Gassen aus Zucker"
+  ],
+  "noImg": "2026-12-24",
+  "links": {
+   "sc": "https://soundcloud.com/kolobokmusic",
+   "ig": "https://www.instagram.com/kolobok_ufg/"
+  },
+  "sets": [
+   {
+    "t": "Kolobok @ Stadtflucht 2024",
+    "u": "https://soundcloud.com/kolobokmusic/kolobok-stadtflucht-2024"
+   }
+  ],
+  "setsChecked": "2026-12-24",
+  "src": [
+   "https://gassenauszucker.at/",
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Big Stein": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "links": {
+   "ig": "https://www.instagram.com/big_stein/"
+  },
+  "sets": [
+   {
+    "t": "Big Stein @ Radio Rudina",
+    "u": "https://soundcloud.com/radiorudina/big-stein-radio-rudina"
+   }
+  ],
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Die Verleger": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "links": {
+   "ra": "https://ra.co/dj/verleger",
+   "ig": "https://www.instagram.com/verleger_/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "burberryher": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24",
+  "links": {
+   "ig": "https://www.instagram.com/djburberryher/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "E.Royal": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24",
+  "links": {
+   "ig": "https://www.instagram.com/e.royal_jay/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "D.Ø. Dorant": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24",
+  "links": {
+   "ig": "https://www.instagram.com/egotot.schimmer/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Hainrich": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24",
+  "links": {
+   "ig": "https://www.instagram.com/__hainrich/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Navid": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24",
+  "links": {
+   "ig": "https://www.instagram.com/navid.officialdj/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Igor": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24",
+  "links": {
+   "ig": "https://www.instagram.com/____igz/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Votiv": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24",
+  "links": {
+   "ig": "https://www.instagram.com/votiv90/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
+ },
+ "Philsbad": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24"
+ },
+ "DJ Nicotinho": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24"
+ },
+ "Ænis": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24",
+  "genres": [
+   "Techno"
+  ]
+ },
+ "Don Augusti": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24",
+  "genres": [
+   "Techno"
+  ]
+ },
+ "Kat.lysa": {
+  "infoChk": "2026-12-24",
+  "spChk": "2026-12-24",
+  "noImg": "2026-12-24",
+  "noLinks": "2026-12-24"
  }
 };
 

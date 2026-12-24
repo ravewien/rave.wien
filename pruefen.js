@@ -2778,5 +2778,123 @@ window.PRUEF=[
    "https://flucc.at/events/4JnrLZ-matsumoto-is-calling/"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-nilya-links-sp",
+  "ts": "2026-12-24",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Nilya – Spotify-Profil?",
+  "text": "Spotify-Suche fand einen Artist „Nilya“ (Track „Reality Ripple“). Ob das der Techno-Act Nilya (am:topia, Tagada 16.01.2027) ist, ist nicht belegt.",
+  "links": [
+   "https://open.spotify.com/artist/5G2kXFj9mCTmGVxWbTCs6k",
+   "https://soundcloud.com/nilya420"
+  ],
+  "karten": [
+   [
+    "art",
+    "Nilya"
+   ]
+  ],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Nilya",
+   "title": "Nilya",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/5G2kXFj9mCTmGVxWbTCs6k"
+   }
+  }
+ },
+ {
+  "id": "spotify-art-renia-links-sp",
+  "ts": "2026-12-24",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "RENIA – Spotify-Profil?",
+  "text": "Spotify-Suche fand einen Artist „renia“. Zuordnung zum Act RENIA (am:topia, Tagada 16.01.2027) nicht belegt.",
+  "links": [
+   "https://open.spotify.com/artist/6rI1pxANINKkoidSNVMUCK",
+   "https://soundcloud.com/reniaonline"
+  ],
+  "karten": [
+   [
+    "art",
+    "RENIA"
+   ]
+  ],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "RENIA",
+   "title": "RENIA",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/6rI1pxANINKkoidSNVMUCK"
+   }
+  }
+ },
+ {
+  "id": "hinweis-schimmer-records-stuttgart-oder-wien",
+  "ts": "2026-12-24",
+  "lauf": "profil-lauf",
+  "typ": "hinweis",
+  "titel": "Schimmer Records – Stuttgart oder Wien?",
+  "text": "Bandcamp nennt Stuttgart als Sitz (schimmerstuttgart), die Event-Notiz vom 14.01.2027 spricht von einem Wiener Label. Wiener Artist Egotot ist dort gelistet; D.Ø. Dorant nutzt den Instagram-Namen egotot.schimmer.",
+  "links": [
+   "https://schimmerstuttgart.bandcamp.com/",
+   "https://sassvienna.com/de/programm"
+  ],
+  "karten": [
+   [
+    "col",
+    "Schimmer Records"
+   ]
+  ]
+ },
+ {
+  "id": "doppelt-art-d-dorant-alias",
+  "ts": "2026-12-24",
+  "lauf": "profil-lauf",
+  "typ": "doppelt",
+  "titel": "D.Ø. Dorant = Egotot?",
+  "text": "D.Ø. Dorant tritt mit dem Instagram-Namen egotot.schimmer auf; Egotot (Wien) veröffentlicht auf Schimmer Records. Möglicherweise derselbe Artist – Alias „Egotot“ prüfen.",
+  "links": [
+   "https://sassvienna.com/de/programm",
+   "https://schimmerstuttgart.bandcamp.com/artists"
+  ],
+  "karten": [
+   [
+    "art",
+    "D.Ø. Dorant"
+   ]
+  ],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "D.Ø. Dorant",
+   "title": "D.Ø. Dorant",
+   "data": {
+    "alias": [
+     "Egotot"
+    ]
+   }
+  }
+ },
+ {
+  "id": "spotify-moff-tarkin-spotify-artist-link-fehlt",
+  "ts": "2026-12-24",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Moff & Tarkin – Spotify-Artist-Link fehlt",
+  "text": "Viele Tracks von Moff & Tarkin auf Spotify (u. a. EP „Sit Down To“, „Big Mango Bangers“), aber die Artist-ID war über die Suche nicht zu sehen; bitte Artist-Link aus einer Trackseite übernehmen.",
+  "links": [
+   "https://open.spotify.com/album/0AqwOUL2JDfD2uNZmI20ct"
+  ],
+  "karten": [
+   [
+    "art",
+    "Moff & Tarkin"
+   ]
+  ]
  }
 ];
