@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>rave.wien Graph</title>
+<meta name="description" content="Alle Verbindungen der Wiener Rave-Szene als Netz: Events, Artists, Veranstalter und Locations.">
+<link rel="stylesheet" href="/fonts.css">
+<style>
+:root{--bg:#08090b;--panel:#131519;--line:#2a2e36;--fg:#e9ecf1;--mute:#8f96a3;--accent:#1f8bff;
+--c-ev:#1f8bff;--c-art:#b35cff;--c-col:#ff8c1a;--c-ven:#2fd145;
+--f-pixel:"Doto","Courier New",monospace;--f-display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;--f-body:"Barlow","Helvetica Neue",Arial,sans-serif;--f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--fg);font:14px/1.4 var(--f-body);overflow:hidden}
+#g{position:fixed;inset:0}
+.top{position:fixed;left:0;right:0;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:calc(10px + env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) 10px max(14px,env(safe-area-inset-left,0px));background:linear-gradient(var(--bg) 70%,rgba(8,9,11,0));pointer-events:none}
+.top>*{pointer-events:auto}
+h1{font-family:var(--f-pixel);font-weight:900;font-size:24px;margin:0;letter-spacing:.02em;text-transform:lowercase;white-space:nowrap}
+h1 a{color:inherit;text-decoration:none}
+h1 i{display:inline-block;width:.16em;height:.16em;background:var(--accent);margin:0 .12em 0 0}
+h1 small{font-family:var(--f-mono);font-size:11px;color:var(--accent);font-weight:700;margin-left:8px;letter-spacing:.06em}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:var(--bg)}
+.seg button{background:transparent;border:0;border-left:1px solid var(--line);color:var(--mute);font:600 12px var(--f-display);letter-spacing:.08em;text-transform:uppercase;padding:6px 9px;cursor:pointer;white-space:nowrap;display:inline-flex;align-items:center;gap:6px}
+.seg button:first-child{border-left:0}
+.seg button[aria-pressed="true"]{color:var(--fg);background:#1b1e24}
+.seg.cat button i{width:9px;height:9px;border-radius:50%;display:inline-block;opacity:.35}
+.seg.cat button[aria-pressed="true"] i{opacity:1}
+.seg.rng button[aria-pressed="true"]{background:var(--accent);color:#fff}
+#q{background:var(--panel);border:1px solid var(--line);border-radius:3px;color:var(--fg);font:14px var(--f-body);padding:6px 10px;width:180px;max-width:100%}
+.stat{font-family:var(--f-mono);font-size:11px;color:var(--mute)}
+#info{position:fixed;z-index:6;left:max(14px,env(safe-area-inset-left,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));max-width:min(420px,calc(100% - 28px));background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 14px;display:none}
+#info .k{font-family:var(--f-display);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12px}
+#info .n{font-family:var(--f-pixel);font-weight:900;font-size:22px;line-height:1.1;margin:2px 0 6px;overflow-wrap:anywhere}
+#info .m{color:var(--mute);font-size:13px}
+#info .row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+#info a,#info button{font:700 12px var(--f-display);letter-spacing:.1em;text-transform:uppercase;border-radius:3px;padding:8px 12px;cursor:pointer;text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--fg)}
+#info a.go{background:var(--accent);border-color:var(--accent);color:#fff}
+.hint{position:fixed;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:4;font-family:var(--f-mono);font-size:11px;color:var(--mute);text-align:right;pointer-events:none}
+@media (max-width:700px){h1{font-size:20px}.seg button{padding:6px 7px;font-size:11px;letter-spacing:.04em}#q{width:100%}.hint{display:none}}
+</style></head>
+<body>
+<div id="g" aria-label="Netz aus Events, Artists, Veranstaltern und Locations"></div>
+<div class="top">
+  <h1><a href="/">rave<i></i>wien</a><small>GRAPH</small></h1>
+  <div class="seg cat" role="group" aria-label="Kategorien">
+    <button type="button" data-cat="e" aria-pressed="true"><i style="background:var(--c-ev)"></i>Events</button>
+    <button type="button" data-cat="a" aria-pressed="true"><i style="background:var(--c-art)"></i>Artists</button>
+    <button type="button" data-cat="c" aria-pressed="true"><i style="background:var(--c-col)"></i>Veranstalter</button>
+    <button type="button" data-cat="v" aria-pressed="true"><i style="background:var(--c-ven)"></i>Locations</button>
+  </div>
+  <div class="seg rng" role="group" aria-label="Zeitraum">
+    <button type="button" data-rng="up" aria-pressed="true">Kommend</button>
+    <button type="button" data-rng="3m" aria-pressed="false">3 Monate</button>
+    <button type="button" data-rng="all" aria-pressed="false">Alles</button>
+  </div>
+  <input id="q" type="search" placeholder="Suchen …" aria-label="Im Graph suchen" list="names">
+  <datalist id="names"></datalist>
+  <span class="stat" id="stat"></span>
+</div>
+<div id="info" role="dialog" aria-live="polite"></div>
+<div class="hint">Ziehen · Zoomen · Punkt antippen</div>
+<script src="/events.js"></script>
+<script src="/past.js"></script>
+<script src="/vendor/force-graph.min.js"></script>
+<script>
+(()=>{
+const COL={e:"#1f8bff",a:"#b35cff",c:"#ff8c1a",v:"#2fd145"},KIND={e:"Event",a:"Artist",c:"Veranstalter",v:"Location"};
+const slug=t=>String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const fold=t=>slug(t).replace(/-/g,"");
+const TODAY=new Date(Date.now()+60*60e3).toISOString().slice(0,10);
+const D3=new Date(Date.now()-92*864e5).toISOString().slice(0,10);
+const CIx=typeof CI!=="undefined"?CI:{},VIx=typeof VI!=="undefined"?VI:{},ARx=typeof AR!=="undefined"?AR:{};
+// Namen vereinheitlichen (Aliase → Hauptname)
+const cMap=new Map(),vMap=new Map(),aMap=new Map();
+for(const k in CIx){cMap.set(fold(k),k);(CIx[k].alias||[]).forEach(a=>cMap.set(fold(a),k))}
+for(const k in VIx){vMap.set(fold(k),k);(VIx[k].alias||[]).forEach(a=>vMap.set(fold(a),k))}
+for(const k in ARx){aMap.set(fold(k),k);(ARx[k].alias||[]).forEach(a=>aMap.set(fold(a),k))}
+const cN=n=>cMap.get(fold(n))||n,vN=n=>vMap.get(fold(n))||n,aN=n=>aMap.get(fold(n))||n;
+const NA=/^(open ?decks?( session)?|residents?|friends|special guests?|surprise guests?|secret guests?|\+ ?more|and more|tba|tbc|tbd|lineup tba|line-up tba|guests?|dj|djs)$/i;
+const artsOf=fl=>(fl||[]).flatMap(f=>(f.a||[]).map(x=>String(x).replace(/^\d{1,2}:\d{2}\|/,"").trim())).filter(x=>x&&!NA.test(x)).map(aN);
+// alle Events (kommend aus RAW, vergangen aus PAST), mit stabiler id wie auf der Hauptseite
+const seen=new Set(),ALL=[];
+const mkId=(d,t)=>{let id=(d+"-"+slug(t)).slice(0,60).replace(/-$/,""),k=id,i=2;while(seen.has(k))k=id+"-"+i++;seen.add(k);return k};
+(typeof RAW!=="undefined"?RAW:[]).forEach(e=>ALL.push({id:mkId(e.d,e.title),d:e.d,t:e.title,v:e.venue,c:(e.coll||[]).map(cN),a:[...new Set(artsOf(e.floors))]}));
+(typeof PAST!=="undefined"?PAST:[]).filter(r=>r[0]<TODAY).forEach(r=>ALL.push({id:mkId(r[0],r[2]),d:r[0],t:r[2],v:r[1],c:(r[3]||[]).map(cN),a:[...new Set((r[4]||[]).map(x=>aN(String(x).trim())).filter(x=>x&&!NA.test(x)))]}));
+ALL.forEach(e=>{e.v=e.v&&!/^(tba|secret location)$/i.test(e.v)?vN(e.v):null});
+const st={cat:{e:1,a:1,c:1,v:1},rng:"up",sel:null};
+const el=id=>document.getElementById(id);
+const G=ForceGraph()(el("g")).backgroundColor("#08090b").nodeId("id").nodeVal(n=>n.val).nodeRelSize(3)
+  .linkColor(l=>hl?(hl.has(l.source.id)&&hl.has(l.target.id)?"rgba(233,236,241,.55)":"rgba(143,150,163,.05)"):"rgba(143,150,163,.18)")
+  .linkWidth(l=>hl&&hl.has(l.source.id)&&hl.has(l.target.id)?1.2:.5)
+  .nodeLabel(n=>`${KIND[n.k]}: ${n.name}`)
+  .nodeCanvasObject((n,ctx,s)=>{const r=Math.sqrt(n.val)*3;const dim=hl&&!hl.has(n.id);ctx.globalAlpha=dim?.15:1;
+    ctx.beginPath();ctx.arc(n.x,n.y,r,0,2*Math.PI);ctx.fillStyle=COL[n.k];ctx.fill();
+    if(st.sel&&n.id===st.sel){ctx.lineWidth=2/s;ctx.strokeStyle="#fff";ctx.stroke()}
+    const show=(hl&&hl.has(n.id))||r*s>9;if(show){const fs=(n.deg>15?14:12)/s;ctx.font=`600 ${fs}px Barlow, Arial, sans-serif`;ctx.textAlign="center";ctx.textBaseline="top";ctx.lineWidth=3/s;ctx.strokeStyle="rgba(8,9,11,.85)";ctx.lineJoin="round";ctx.strokeText(n.name.length>34?n.name.slice(0,33)+"…":n.name,n.x,n.y+r+2/s);ctx.fillStyle=dim?"rgba(233,236,241,.3)":"#e9ecf1";ctx.fillText(n.name.length>34?n.name.slice(0,33)+"…":n.name,n.x,n.y+r+2/s)}
+    ctx.globalAlpha=1})
+  .nodePointerAreaPaint((n,c,ctx)=>{const r=Math.sqrt(n.val)*3+2;ctx.fillStyle=c;ctx.beginPath();ctx.arc(n.x,n.y,r,0,2*Math.PI);ctx.fill()})
+  .onNodeClick(n=>select(n.id,false)).onBackgroundClick(()=>select(null))
+  .onNodeDragEnd(n=>{n.fx=n.x;n.fy=n.y})
+  .cooldownTime(9000).d3VelocityDecay(.35);
+G.d3Force("charge").strength(-28).distanceMax(420);G.d3Force("link").distance(28);
+let hl=null,DATA={nodes:[],links:[]},ADJ=new Map();
+function build(){
+  const evs=ALL.filter(e=>st.rng==="all"||(st.rng==="up"?e.d>=TODAY:e.d>=D3));
+  const nodes=new Map(),links=new Map();
+  const node=(k,name,extra)=>{const id=k+":"+(k==="e"?name:name);if(!nodes.has(id))nodes.set(id,Object.assign({id,k,name,deg:0},extra||{}));return id};
+  const link=(a,b)=>{if(a===b)return;const key=a<b?a+"\u0000"+b:b+"\u0000"+a;if(!links.has(key))links.set(key,{source:a,target:b})};
+  for(const e of evs){
+    const ents=[];
+    if(st.cat.v&&e.v)ents.push(node("v",e.v));
+    if(st.cat.c)e.c.forEach(c=>ents.push(node("c",c)));
+    if(st.cat.a)e.a.forEach(a=>ents.push(node("a",a)));
+    if(st.cat.e){const eid="e:"+e.id;nodes.set(eid,{id:eid,k:"e",name:e.t,hid:e.id,d:e.d,deg:0});ents.forEach(x=>link(eid,x))}
+    else{for(let i=0;i<ents.length;i++)for(let j=i+1;j<ents.length;j++){if(ents[i][0]==="a"&&ents[j][0]==="a")continue;link(ents[i],ents[j])}}
+  }
+  // Reihe ↔ Veranstalter (CI.by)
+  if(st.cat.c)for(const k in CIx)(CIx[k].by||[]).forEach(b=>{const a="c:"+k,p="c:"+cN(b);if(nodes.has(a)&&nodes.has(p))link(a,p)});
+  const L=[...links.values()];ADJ=new Map();
+  L.forEach(l=>{nodes.get(l.source).deg++;nodes.get(l.target).deg++;(ADJ.get(l.source)||ADJ.set(l.source,new Set()).get(l.source)).add(l.target);(ADJ.get(l.target)||ADJ.set(l.target,new Set()).get(l.target)).add(l.source)});
+  const N=[...nodes.values()].filter(n=>n.deg>0);N.forEach(n=>n.val=1+n.deg);
+  DATA={nodes:N,links:L};hl=null;st.sel=null;el("info").style.display="none";
+  G.graphData(DATA);el("stat").textContent=`${N.length} Punkte · ${L.length} Verbindungen`;
+  el("names").innerHTML=N.slice().sort((a,b)=>b.deg-a.deg).slice(0,400).map(n=>`<option value="${n.name.replace(/"/g,"&quot;")}">`).join("");
+  if(N.length>2500)G.cooldownTime(6000);else G.cooldownTime(9000);
+}
+function href(n){return n.k==="e"?"/#"+encodeURIComponent(n.hid):"/#"+n.k+"/"+slug(n.name)}
+function select(id,center){st.sel=id;if(!id){hl=null;el("info").style.display="none";G.nodeColor(G.nodeColor());return}
+  const n=DATA.nodes.find(x=>x.id===id);if(!n)return;hl=new Set([id,...(ADJ.get(id)||[])]);
+  const nb=[...(ADJ.get(id)||[])].map(x=>DATA.nodes.find(y=>y.id===x)).filter(Boolean);const cnt={};nb.forEach(x=>cnt[x.k]=(cnt[x.k]||0)+1);
+  const parts=Object.entries(cnt).map(([k,v])=>`${v} ${k==="e"?(v>1?"Events":"Event"):k==="a"?(v>1?"Artists":"Artist"):k==="c"?"Veranstalter":(v>1?"Locations":"Location")}`).join(" · ");
+  const i=el("info");i.innerHTML=`<div class="k" style="color:${COL[n.k]}">${KIND[n.k]}${n.d?" · "+n.d.split("-").reverse().join("."):""}</div><div class="n"></div><div class="m">${parts||"keine Verbindungen"}</div><div class="row"><a class="go" href="${href(n)}">Karte öffnen</a><button type="button" id="close">Schließen</button></div>`;
+  i.querySelector(".n").textContent=n.name;i.style.display="block";el("close").onclick=()=>select(null);
+  if(center){G.centerAt(n.x,n.y,600);G.zoom(Math.max(G.zoom(),1.6),600)}}
+document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{const k=b.dataset.cat;st.cat[k]=st.cat[k]?0:1;b.setAttribute("aria-pressed",!!st.cat[k]);build()});
+document.querySelectorAll("[data-rng]").forEach(b=>b.onclick=()=>{st.rng=b.dataset.rng;document.querySelectorAll("[data-rng]").forEach(x=>x.setAttribute("aria-pressed",x===b));build()});
+el("q").addEventListener("change",()=>{const t=fold(el("q").value);if(!t)return;const n=DATA.nodes.find(x=>fold(x.name)===t)||DATA.nodes.filter(x=>fold(x.name).includes(t)).sort((a,b)=>b.deg-a.deg)[0];if(n&&n.id!==st.sel)select(n.id,true)});
+addEventListener("resize",()=>G.width(innerWidth).height(innerHeight));
+build();setTimeout(()=>G.zoomToFit(600,60),2500);
+})();
+</script>
+</body></html>
