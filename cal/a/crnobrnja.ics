@@ -26,6 +26,27 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-05-selektion-002@rave.wien
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Vienna:20270105T230000
+DTEND;TZID=Europe/Vienna:20270106T050000
+SUMMARY:selektion 002
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:burberryher\, E.Royal\, Crnobrnja\nEintritt: 10–15 €\n\nA
+ usgabe der Reihe „selektion“ im SASS Music Club in der Nacht vor dem
+  Dreikönigs-Feiertag\, von 23 bis 5 Uhr. burberryher bewegt sich laut C
+ lub zwischen Underground-Rave und Tagtraum – euphorisch\, feminin und 
+ mit viel Gefühl für den Moment. E.Royal verbindet Minimal mit Maximal 
+ und ist aus dem Club Auslage sowie von der Regenbogenparade mit dem Lege
+ ndary TruckPack bekannt. Crnobrnja (Luka) kommt aus Belgrad\, ist eine H
+ älfte des Duos brÅk\, hatte Residencies im KC Grad und in der Galaksij
+ a\, betreibt die Partyreihe BTCHN und spielte u. a. bei Boiler Room. Ein
+ tritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltung
+ en werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps:/
+ /rave.wien/e/2027-01-05-selektion-002
+URL:https://rave.wien/e/2027-01-05-selektion-002
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-26-donnerstag-nacht@rave.wien
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Vienna:20261126T230000

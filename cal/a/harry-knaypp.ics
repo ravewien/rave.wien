@@ -42,6 +42,24 @@ DESCRIPTION:CJ Bambi\, Franjazzco\, Harry Knaypp\nVeranstalter: Wohnzimme
 URL:https://rave.wien/e/2026-12-26-stefanie
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-14-donnerstag-nacht-schimmer-records@rave.wien
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=Europe/Vienna:20270114T230000
+DTEND;TZID=Europe/Vienna:20270115T060000
+SUMMARY:Donnerstag Nacht – Schimmer Records
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:D.Ø. Dorant\, Harry Knaypp\, PAUNA\, Nunø\nVeranstalter: Sc
+ himmer Records\nEintritt: 10–15 € / Studierende 0–5 €\n\nDonners
+ tag Nacht im SASS Music Club\, ausgerichtet vom Wiener Label Schimmer Re
+ cords\, von 23 bis 6 Uhr. An den Decks stehen D.Ø. Dorant\, Harry Knayp
+ p\, PAUNA und Nunø\; weitere Acts sind laut Club noch offen. Eintritt 1
+ 0–15 €\, für Studierende 0–5 €\, jeweils inklusive Willkommensg
+ etränk. Alle SASS-Veranstaltungen werden von einem Awareness-Team begle
+ itet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-14-donnerstag-nacht
+ -schimmer-records
+URL:https://rave.wien/e/2027-01-14-donnerstag-nacht-schimmer-records
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-27-qualia@rave.wien
 DTSTAMP:20261127T000000Z
 DTSTART;TZID=Europe/Vienna:20261127T235900

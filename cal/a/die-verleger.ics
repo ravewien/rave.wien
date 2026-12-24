@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Die Verleger · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-24-morgengymnastik-die-verleger@rave.wien
+DTSTAMP:20270124T000000Z
+DTSTART;TZID=Europe/Vienna:20270124T060000
+DTEND;TZID=Europe/Vienna:20270124T110000
+SUMMARY:Morgengymnastik – Die Verleger
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Die Verleger\nVeranstalter: Morgengymnastik\nEintritt: 15 €
+ \n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club: Diesmal
+  übernehmen Die Verleger von 6 bis 11 Uhr und sorgen laut Club dafür\,
+  dass die Tanzfläche bis zum Mittag voll bleibt. Eintritt 15 €. Alle 
+ SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass
+  ab 18.\n\nhttps://rave.wien/e/2027-01-24-morgengymnastik-die-verleger
+URL:https://rave.wien/e/2027-01-24-morgengymnastik-die-verleger
+END:VEVENT
+END:VCALENDAR

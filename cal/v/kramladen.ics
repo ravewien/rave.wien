@@ -42,6 +42,21 @@ DESCRIPTION:Flip\, MARRE\, ARX\, PR0N0IA\nVeranstalter: Forbidden Frequen
 URL:https://rave.wien/e/2026-12-25-forbidden-frequency-kramladen
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-21-flotte-karotte-2@rave.wien
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=Europe/Vienna:20270121T230000
+DTEND;TZID=Europe/Vienna:20270122T040000
+SUMMARY:Flotte Karotte #2
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:\nZweite Ausgabe der Clubnacht Flotte Karotte im Kramladen in
+  den Gürtelbögen\, Donnerstag ab 23 Uhr. Lineup\, Eintritt und Flyer w
+ aren bei der Prüfung noch nicht veröffentlicht\; Details und Tickets 
+ über Resident Advisor.\n\nhttps://rave.wien/e/2027-01-21-flotte-karotte
+ -2
+URL:https://rave.wien/e/2027-01-21-flotte-karotte-2
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-06-progressive-madness@rave.wien
 DTSTAMP:20270206T000000Z
 DTSTART;TZID=Europe/Vienna:20270206T235900

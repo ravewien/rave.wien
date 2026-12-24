@@ -40,6 +40,36 @@ DESCRIPTION:\nClubnacht „Salvation Disko“ am Stefanitag im Tagada\, l
 URL:https://rave.wien/e/2026-12-26-salvation-disko
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-donau-rave-new-year-special@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:Donau Rave – New Year Special
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Ænis\, Stefan Löffler\, Don Augusti\nVeranstalter: Donau Ra
+ ve\nEintritt: 10–15 €\n\nSilvesterparty des Kollektivs Donau Rave im
+  Tagada in Ottakring ab 23 Uhr: Das Kollektiv feiert den Jahreswechsel m
+ it Ænis\, Stefan Löffler und Don Augusti an den Decks. Eintritt laut f
+ rey-tag 10/15 €\; Endzeit und Ticketverkauf sind nicht angegeben.\n\nh
+ ttps://rave.wien/e/2026-12-31-donau-rave-new-year-special
+URL:https://rave.wien/e/2026-12-31-donau-rave-new-year-special
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-am-topia@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T220000
+DTEND;TZID=Europe/Vienna:20270117T030000
+SUMMARY:am:topia
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Kat.lysa\, Nilya\, RENIA\nVeranstalter: am:topia\n\nNeue Ausg
+ abe der Reihe am:topia\, diesmal im Tagada in Ottakring ab 22 Uhr (die l
+ etzte Ausgabe fand im August 2026 im Celeste statt). Es spielen Kat.lysa
+ \, Nilya und RENIA. Eintritt\, Endzeit und Flyer waren bei der Prüfung 
+ noch nicht bekannt\; Details und Tickets über Resident Advisor.\n\nhttp
+ s://rave.wien/e/2027-01-16-am-topia
+URL:https://rave.wien/e/2027-01-16-am-topia
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-30-soundhouse-with-telicho-fabian-hofer-mize-hetner@rave.wien
 DTSTAMP:20270130T000000Z
 DTSTART;TZID=Europe/Vienna:20270130T200000

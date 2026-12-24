@@ -26,6 +26,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-06-morgengymnastik-klanggerecht@rave.wien
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=Europe/Vienna:20270106T060000
+DTEND;TZID=Europe/Vienna:20270106T110000
+SUMMARY:Morgengymnastik – Klanggerecht
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:NooK\, wldfee\, Tonks\nVeranstalter: Morgengymnastik\, Klangg
+ erecht\nEintritt: 15 €\n\nMorgengymnastik\, die Afterhour im SASS Musi
+ c Club\, diesmal am Dreikönigs-Feiertag (Mittwoch) von 6 bis 11 Uhr mit
+  Besuch vom Wiener Kollektiv Klanggerecht. NooK lebt elektronische Musik
+  seit über 15 Jahren\, hat vom Sónar in Barcelona über Red Rocks bis 
+ zu Ibiza viel erlebt und spielt warm und groovig. wldfee kommt von der K
+ larinette aus dem Orchester und spielt am liebsten B2B. Tonks komplettie
+ rt das Trio. Eintritt 15 €. Alle SASS-Veranstaltungen werden von einem
+  Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-0
+ 1-06-morgengymnastik-klanggerecht
+URL:https://rave.wien/e/2027-01-06-morgengymnastik-klanggerecht
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
 DTSTAMP:20270123T000000Z
 DTSTART;TZID=Europe/Vienna:20270123T233000

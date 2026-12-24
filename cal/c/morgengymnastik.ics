@@ -56,6 +56,25 @@ DESCRIPTION:Malek\, Elias Vo\nVeranstalter: Morgengymnastik\nEintritt: 15
 URL:https://rave.wien/e/2027-01-03-morgengymnastik
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-06-morgengymnastik-klanggerecht@rave.wien
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=Europe/Vienna:20270106T060000
+DTEND;TZID=Europe/Vienna:20270106T110000
+SUMMARY:Morgengymnastik – Klanggerecht
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:NooK\, wldfee\, Tonks\nVeranstalter: Morgengymnastik\, Klangg
+ erecht\nEintritt: 15 €\n\nMorgengymnastik\, die Afterhour im SASS Musi
+ c Club\, diesmal am Dreikönigs-Feiertag (Mittwoch) von 6 bis 11 Uhr mit
+  Besuch vom Wiener Kollektiv Klanggerecht. NooK lebt elektronische Musik
+  seit über 15 Jahren\, hat vom Sónar in Barcelona über Red Rocks bis 
+ zu Ibiza viel erlebt und spielt warm und groovig. wldfee kommt von der K
+ larinette aus dem Orchester und spielt am liebsten B2B. Tonks komplettie
+ rt das Trio. Eintritt 15 €. Alle SASS-Veranstaltungen werden von einem
+  Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-0
+ 1-06-morgengymnastik-klanggerecht
+URL:https://rave.wien/e/2027-01-06-morgengymnastik-klanggerecht
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-10-morgengymnastik@rave.wien
 DTSTAMP:20270110T000000Z
 DTSTART;TZID=Europe/Vienna:20270110T060000
@@ -69,6 +88,52 @@ DESCRIPTION:Apua\, Felix Rupprecht\nVeranstalter: Morgengymnastik\nEintri
  S-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab
   18.\n\nhttps://rave.wien/e/2027-01-10-morgengymnastik
 URL:https://rave.wien/e/2027-01-10-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-morgengymnastik@rave.wien
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Vienna:20270117T060000
+DTEND;TZID=Europe/Vienna:20270117T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Coco Love\, Randalia\, DJ Sprudel\nVeranstalter: Morgengymnas
+ tik\nEintritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SAS
+ S Music Club\, von 6 bis 11 Uhr mit drei DJs: Coco Love\, Randalia und D
+ J Sprudel\; weitere Acts folgen laut Club. Eintritt 15 €. Alle SASS-Ve
+ ranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab 18.
+ \n\nhttps://rave.wien/e/2027-01-17-morgengymnastik
+URL:https://rave.wien/e/2027-01-17-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-morgengymnastik-die-verleger@rave.wien
+DTSTAMP:20270124T000000Z
+DTSTART;TZID=Europe/Vienna:20270124T060000
+DTEND;TZID=Europe/Vienna:20270124T110000
+SUMMARY:Morgengymnastik – Die Verleger
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Die Verleger\nVeranstalter: Morgengymnastik\nEintritt: 15 €
+ \n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club: Diesmal
+  übernehmen Die Verleger von 6 bis 11 Uhr und sorgen laut Club dafür\,
+  dass die Tanzfläche bis zum Mittag voll bleibt. Eintritt 15 €. Alle 
+ SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass
+  ab 18.\n\nhttps://rave.wien/e/2027-01-24-morgengymnastik-die-verleger
+URL:https://rave.wien/e/2027-01-24-morgengymnastik-die-verleger
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-morgengymnastik-flashback@rave.wien
+DTSTAMP:20270131T000000Z
+DTSTART;TZID=Europe/Vienna:20270131T060000
+DTEND;TZID=Europe/Vienna:20270131T110000
+SUMMARY:Morgengymnastik – Flashback
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Joro & Joabo\nVeranstalter: Morgengymnastik\, Flashback\nEint
+ ritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music C
+ lub\, diesmal mit der Reihe Flashback\, von 6 bis 11 Uhr. An den Decks s
+ teht das Duo Joro & Joabo\; weitere Acts folgen laut Club. Eintritt 15 
+ €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet
+ \; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-31-morgengymnastik-flas
+ hback
+URL:https://rave.wien/e/2027-01-31-morgengymnastik-flashback
 END:VEVENT
 BEGIN:VEVENT
 UID:2025-04-20-morgengymnastik@rave.wien

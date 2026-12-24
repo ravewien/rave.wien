@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-21-donnerstag-nacht-selektion-005@rave.wien
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=Europe/Vienna:20270121T230000
+DTEND;TZID=Europe/Vienna:20270122T060000
+SUMMARY:Donnerstag Nacht – selektion 005
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mariephi\, Moff & Tarkin\, Kolobok\nEintritt: 10–15 € / S
+ tudierende 0–5 €\n\nDonnerstag Nacht im SASS Music Club als fünfte 
+ Ausgabe der Reihe „selektion“\, von 23 bis 6 Uhr mit Mariephi\, dem 
+ Duo Moff & Tarkin und Kolobok\; weitere Details folgen laut Club. Eintri
+ tt 10–15 €\, für Studierende 0–5 €\, inklusive Willkommensgetr
+ änk. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleite
+ t\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-21-donnerstag-nacht-se
+ lektion-005
+URL:https://rave.wien/e/2027-01-21-donnerstag-nacht-selektion-005
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-14-paradies-garten-w-paracek@rave.wien
 DTSTAMP:20261114T000000Z
 DTSTART;TZID=Europe/Vienna:20261114T230000

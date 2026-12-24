@@ -144,6 +144,46 @@ DESCRIPTION:Malek\, Elias Vo\nVeranstalter: Morgengymnastik\nEintritt: 15
 URL:https://rave.wien/e/2027-01-03-morgengymnastik
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-selektion-002@rave.wien
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Vienna:20270105T230000
+DTEND;TZID=Europe/Vienna:20270106T050000
+SUMMARY:selektion 002
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:burberryher\, E.Royal\, Crnobrnja\nEintritt: 10–15 €\n\nA
+ usgabe der Reihe „selektion“ im SASS Music Club in der Nacht vor dem
+  Dreikönigs-Feiertag\, von 23 bis 5 Uhr. burberryher bewegt sich laut C
+ lub zwischen Underground-Rave und Tagtraum – euphorisch\, feminin und 
+ mit viel Gefühl für den Moment. E.Royal verbindet Minimal mit Maximal 
+ und ist aus dem Club Auslage sowie von der Regenbogenparade mit dem Lege
+ ndary TruckPack bekannt. Crnobrnja (Luka) kommt aus Belgrad\, ist eine H
+ älfte des Duos brÅk\, hatte Residencies im KC Grad und in der Galaksij
+ a\, betreibt die Partyreihe BTCHN und spielte u. a. bei Boiler Room. Ein
+ tritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltung
+ en werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps:/
+ /rave.wien/e/2027-01-05-selektion-002
+URL:https://rave.wien/e/2027-01-05-selektion-002
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-morgengymnastik-klanggerecht@rave.wien
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=Europe/Vienna:20270106T060000
+DTEND;TZID=Europe/Vienna:20270106T110000
+SUMMARY:Morgengymnastik – Klanggerecht
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:NooK\, wldfee\, Tonks\nVeranstalter: Morgengymnastik\, Klangg
+ erecht\nEintritt: 15 €\n\nMorgengymnastik\, die Afterhour im SASS Musi
+ c Club\, diesmal am Dreikönigs-Feiertag (Mittwoch) von 6 bis 11 Uhr mit
+  Besuch vom Wiener Kollektiv Klanggerecht. NooK lebt elektronische Musik
+  seit über 15 Jahren\, hat vom Sónar in Barcelona über Red Rocks bis 
+ zu Ibiza viel erlebt und spielt warm und groovig. wldfee kommt von der K
+ larinette aus dem Orchester und spielt am liebsten B2B. Tonks komplettie
+ rt das Trio. Eintritt 15 €. Alle SASS-Veranstaltungen werden von einem
+  Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-0
+ 1-06-morgengymnastik-klanggerecht
+URL:https://rave.wien/e/2027-01-06-morgengymnastik-klanggerecht
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-07-donnerstag-nacht-fabiano-s-birthday-bash@rave.wien
 DTSTAMP:20270107T000000Z
 DTSTART;TZID=Europe/Vienna:20270107T230000
@@ -165,13 +205,13 @@ URL:https://rave.wien/e/2027-01-07-donnerstag-nacht-fabiano-s-birthday-ba
  sh
 END:VEVENT
 BEGIN:VEVENT
-UID:2027-01-08-selektion-002@rave.wien
+UID:2027-01-08-selektion-003@rave.wien
 DTSTAMP:20270108T000000Z
 DTSTART;TZID=Europe/Vienna:20270108T230000
 DTEND;TZID=Europe/Vienna:20270109T060000
-SUMMARY:selektion 002
+SUMMARY:selektion 003
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Mareia\, Weise\, Aras\nEintritt: 10–15 €\n\nZweite Ausgab
+DESCRIPTION:Mareia\, Weise\, Aras\nEintritt: 10–15 €\n\nDritte Ausgab
  e der Reihe „selektion“ im SASS Music Club am ersten Wochenende des 
  Jahres – laut Club teilen sich drei Generationen Wiener Clubkultur die
   Nacht. Mareia ist seit zehn Jahren in der Clubkultur unterwegs\, produz
@@ -183,8 +223,8 @@ DESCRIPTION:Mareia\, Weise\, Aras\nEintritt: 10–15 €\n\nZweite Ausgab
  \, Nova Rock und Donauinselfest und zeigt zum Abschluss ihre House-Seite
  . Von 23 bis 6 Uhr\, Eintritt 10–15 € inklusive Willkommensgetränk.
   Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; E
- inlass ab 18.\n\nhttps://rave.wien/e/2027-01-08-selektion-002
-URL:https://rave.wien/e/2027-01-08-selektion-002
+ inlass ab 18.\n\nhttps://rave.wien/e/2027-01-08-selektion-003
+URL:https://rave.wien/e/2027-01-08-selektion-003
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-09-romantica-x-sass@rave.wien
@@ -224,6 +264,162 @@ DESCRIPTION:Apua\, Felix Rupprecht\nVeranstalter: Morgengymnastik\nEintri
 URL:https://rave.wien/e/2027-01-10-morgengymnastik
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-14-donnerstag-nacht-schimmer-records@rave.wien
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=Europe/Vienna:20270114T230000
+DTEND;TZID=Europe/Vienna:20270115T060000
+SUMMARY:Donnerstag Nacht – Schimmer Records
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:D.Ø. Dorant\, Harry Knaypp\, PAUNA\, Nunø\nVeranstalter: Sc
+ himmer Records\nEintritt: 10–15 € / Studierende 0–5 €\n\nDonners
+ tag Nacht im SASS Music Club\, ausgerichtet vom Wiener Label Schimmer Re
+ cords\, von 23 bis 6 Uhr. An den Decks stehen D.Ø. Dorant\, Harry Knayp
+ p\, PAUNA und Nunø\; weitere Acts sind laut Club noch offen. Eintritt 1
+ 0–15 €\, für Studierende 0–5 €\, jeweils inklusive Willkommensg
+ etränk. Alle SASS-Veranstaltungen werden von einem Awareness-Team begle
+ itet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-14-donnerstag-nacht
+ -schimmer-records
+URL:https://rave.wien/e/2027-01-14-donnerstag-nacht-schimmer-records
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-selektion-004@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T230000
+DTEND;TZID=Europe/Vienna:20270116T060000
+SUMMARY:selektion 004
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mela Leone\, Chris Rhythm\, wanek\nEintritt: 10–15 €\n\nV
+ ierte Ausgabe der Reihe „selektion“ im SASS Music Club\, Freitag von
+  23 bis 6 Uhr mit Mela Leøne\, Chris Rhythm und Wanek\; weitere Details
+  folgen laut Club. Eintritt 10–15 € inklusive Willkommensgetränk. A
+ lle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Ein
+ lass ab 18.\n\nhttps://rave.wien/e/2027-01-15-selektion-004
+URL:https://rave.wien/e/2027-01-15-selektion-004
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-saschka-invites@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T050000
+SUMMARY:saschka invites …
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:saschka\, Menal Batti\, Big Stein\nEintritt: 10–15 €\n\ns
+ aschka ist Gastgeber im SASS Music Club und lädt Menal Batti und Big St
+ ein ein\, von 23 bis 5 Uhr. Die drei sind in Stuttgart\, Schweden und Ne
+ w York aufgewachsen und leben alle in Wien\; laut Club eint sie die Vorl
+ iebe\, sich auf keine Schublade festzulegen – eine Nacht mit geteilten
+  Decks. Eintritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Ve
+ ranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab 18.
+ \n\nhttps://rave.wien/e/2027-01-16-saschka-invites
+URL:https://rave.wien/e/2027-01-16-saschka-invites
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-17-morgengymnastik@rave.wien
+DTSTAMP:20270117T000000Z
+DTSTART;TZID=Europe/Vienna:20270117T060000
+DTEND;TZID=Europe/Vienna:20270117T110000
+SUMMARY:Morgengymnastik
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Coco Love\, Randalia\, DJ Sprudel\nVeranstalter: Morgengymnas
+ tik\nEintritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SAS
+ S Music Club\, von 6 bis 11 Uhr mit drei DJs: Coco Love\, Randalia und D
+ J Sprudel\; weitere Acts folgen laut Club. Eintritt 15 €. Alle SASS-Ve
+ ranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab 18.
+ \n\nhttps://rave.wien/e/2027-01-17-morgengymnastik
+URL:https://rave.wien/e/2027-01-17-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-donnerstag-nacht-selektion-005@rave.wien
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=Europe/Vienna:20270121T230000
+DTEND;TZID=Europe/Vienna:20270122T060000
+SUMMARY:Donnerstag Nacht – selektion 005
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mariephi\, Moff & Tarkin\, Kolobok\nEintritt: 10–15 € / S
+ tudierende 0–5 €\n\nDonnerstag Nacht im SASS Music Club als fünfte 
+ Ausgabe der Reihe „selektion“\, von 23 bis 6 Uhr mit Mariephi\, dem 
+ Duo Moff & Tarkin und Kolobok\; weitere Details folgen laut Club. Eintri
+ tt 10–15 €\, für Studierende 0–5 €\, inklusive Willkommensgetr
+ änk. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleite
+ t\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-21-donnerstag-nacht-se
+ lektion-005
+URL:https://rave.wien/e/2027-01-21-donnerstag-nacht-selektion-005
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-selektion-006@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T060000
+SUMMARY:selektion 006
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Hainrich\, Navid\nEintritt: 10–15 €\n\nSechste Ausgabe de
+ r Reihe „selektion“ im SASS Music Club\, Freitag von 23 bis 6 Uhr mi
+ t Hainrich und Navid\; weitere Details folgen laut Club. Eintritt 10–1
+ 5 € inklusive Willkommensgetränk. Alle SASS-Veranstaltungen werden vo
+ n einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e
+ /2027-01-22-selektion-006
+URL:https://rave.wien/e/2027-01-22-selektion-006
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-selektion-007@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T050000
+SUMMARY:selektion 007
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Foxloe\, Konman\, Rizmo\nEintritt: 10–15 €\n\nSiebte Ausg
+ abe der Reihe „selektion“ im SASS Music Club\, Samstag von 23 bis 5 
+ Uhr mit Foxloe\, Konman und Rizmo\; weitere Details folgen laut Club. Ei
+ ntritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltun
+ gen werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps:
+ //rave.wien/e/2027-01-23-selektion-007
+URL:https://rave.wien/e/2027-01-23-selektion-007
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-24-morgengymnastik-die-verleger@rave.wien
+DTSTAMP:20270124T000000Z
+DTSTART;TZID=Europe/Vienna:20270124T060000
+DTEND;TZID=Europe/Vienna:20270124T110000
+SUMMARY:Morgengymnastik – Die Verleger
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Die Verleger\nVeranstalter: Morgengymnastik\nEintritt: 15 €
+ \n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music Club: Diesmal
+  übernehmen Die Verleger von 6 bis 11 Uhr und sorgen laut Club dafür\,
+  dass die Tanzfläche bis zum Mittag voll bleibt. Eintritt 15 €. Alle 
+ SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass
+  ab 18.\n\nhttps://rave.wien/e/2027-01-24-morgengymnastik-die-verleger
+URL:https://rave.wien/e/2027-01-24-morgengymnastik-die-verleger
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-donnerstag-nacht@rave.wien
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=Europe/Vienna:20270128T230000
+DTEND;TZID=Europe/Vienna:20270129T060000
+SUMMARY:Donnerstag Nacht
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Reinhard Zach\, Izy\, Igor\nEintritt: 10–15 €\n\nDonnerst
+ ag Nacht im SASS Music Club von 23 bis 6 Uhr mit Reinhard Zach\, Izy und
+  Igor\; weitere Details folgen laut Club. Eintritt 10–15 € inklusive
+  Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem Awarene
+ ss-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-28-don
+ nerstag-nacht
+URL:https://rave.wien/e/2027-01-28-donnerstag-nacht
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-votiv-session@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T230000
+DTEND;TZID=Europe/Vienna:20270130T060000
+SUMMARY:Votiv Session
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Votiv\nEintritt: 10–15 €\n\nVotiv Session im SASS Music C
+ lub: Freitag von 23 bis 6 Uhr steht Votiv an den Decks\; weitere Details
+  folgen laut Club. Eintritt 10–15 € inklusive Willkommensgetränk. A
+ lle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; Ein
+ lass ab 18.\n\nhttps://rave.wien/e/2027-01-29-votiv-session
+URL:https://rave.wien/e/2027-01-29-votiv-session
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-30-zyklop-first-spin-with-gibs-jesus-genius-and-korm@rave.wien
 DTSTAMP:20270130T000000Z
 DTSTART;TZID=Europe/Vienna:20270130T230000
@@ -239,6 +435,22 @@ DESCRIPTION:Gibs\, Jesus&Genius\, Kormos\nVeranstalter: Zyklop Audio\n\nZ
  gibs-jesus-genius-and-korm
 URL:https://rave.wien/e/2027-01-30-zyklop-first-spin-with-gibs-jesus-geni
  us-and-korm
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-31-morgengymnastik-flashback@rave.wien
+DTSTAMP:20270131T000000Z
+DTSTART;TZID=Europe/Vienna:20270131T060000
+DTEND;TZID=Europe/Vienna:20270131T110000
+SUMMARY:Morgengymnastik – Flashback
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Joro & Joabo\nVeranstalter: Morgengymnastik\, Flashback\nEint
+ ritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music C
+ lub\, diesmal mit der Reihe Flashback\, von 6 bis 11 Uhr. An den Decks s
+ teht das Duo Joro & Joabo\; weitere Acts folgen laut Club. Eintritt 15 
+ €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet
+ \; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-31-morgengymnastik-flas
+ hback
+URL:https://rave.wien/e/2027-01-31-morgengymnastik-flashback
 END:VEVENT
 BEGIN:VEVENT
 UID:2025-04-20-morgengymnastik@rave.wien

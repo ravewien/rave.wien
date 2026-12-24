@@ -49,6 +49,21 @@ DESCRIPTION:Mainfloor: Marcel Fengler\, Steya\, Alex Maurer\, Manu:ra\, P
 URL:https://rave.wien/e/2026-12-31-nye2027-grelle-forelle
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-23-selektion-007@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T050000
+SUMMARY:selektion 007
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Foxloe\, Konman\, Rizmo\nEintritt: 10–15 €\n\nSiebte Ausg
+ abe der Reihe „selektion“ im SASS Music Club\, Samstag von 23 bis 5 
+ Uhr mit Foxloe\, Konman und Rizmo\; weitere Details folgen laut Club. Ei
+ ntritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Veranstaltun
+ gen werden von einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps:
+ //rave.wien/e/2027-01-23-selektion-007
+URL:https://rave.wien/e/2027-01-23-selektion-007
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-31-housetiere-w-chata@rave.wien
 DTSTAMP:20261031T000000Z
 DTSTART;TZID=Europe/Vienna:20261031T220000

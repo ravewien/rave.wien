@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:D.Ø. Dorant · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-14-donnerstag-nacht-schimmer-records@rave.wien
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=Europe/Vienna:20270114T230000
+DTEND;TZID=Europe/Vienna:20270115T060000
+SUMMARY:Donnerstag Nacht – Schimmer Records
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:D.Ø. Dorant\, Harry Knaypp\, PAUNA\, Nunø\nVeranstalter: Sc
+ himmer Records\nEintritt: 10–15 € / Studierende 0–5 €\n\nDonners
+ tag Nacht im SASS Music Club\, ausgerichtet vom Wiener Label Schimmer Re
+ cords\, von 23 bis 6 Uhr. An den Decks stehen D.Ø. Dorant\, Harry Knayp
+ p\, PAUNA und Nunø\; weitere Acts sind laut Club noch offen. Eintritt 1
+ 0–15 €\, für Studierende 0–5 €\, jeweils inklusive Willkommensg
+ etränk. Alle SASS-Veranstaltungen werden von einem Awareness-Team begle
+ itet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-14-donnerstag-nacht
+ -schimmer-records
+URL:https://rave.wien/e/2027-01-14-donnerstag-nacht-schimmer-records
+END:VEVENT
+END:VCALENDAR

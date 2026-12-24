@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-16-saschka-invites@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T050000
+SUMMARY:saschka invites …
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:saschka\, Menal Batti\, Big Stein\nEintritt: 10–15 €\n\ns
+ aschka ist Gastgeber im SASS Music Club und lädt Menal Batti und Big St
+ ein ein\, von 23 bis 5 Uhr. Die drei sind in Stuttgart\, Schweden und Ne
+ w York aufgewachsen und leben alle in Wien\; laut Club eint sie die Vorl
+ iebe\, sich auf keine Schublade festzulegen – eine Nacht mit geteilten
+  Decks. Eintritt 10–15 € inklusive Willkommensgetränk. Alle SASS-Ve
+ ranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab 18.
+ \n\nhttps://rave.wien/e/2027-01-16-saschka-invites
+URL:https://rave.wien/e/2027-01-16-saschka-invites
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-06-12-pre-pride-party-by-grelle-x-meat-market-x-rhinopl@rave.wien
 DTSTAMP:20260612T000000Z
 DTSTART;VALUE=DATE:20260612

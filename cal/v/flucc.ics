@@ -63,20 +63,6 @@ DESCRIPTION:Veranstalter: Rave On Vienna\nEintritt: AK 15 €\n\nWeihnach
 URL:https://rave.wien/e/2026-12-26-rave-on-x-mess
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-27-flut-x-callshop-radio-week-52@rave.wien
-DTSTAMP:20261227T000000Z
-DTSTART;TZID=Europe/Vienna:20261227T140000
-DTEND;TZID=Europe/Vienna:20261227T200000
-SUMMARY:FLUT x Callshop Radio – Week 52
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Veranstalter: Callshop Radio\, Spumante Records\nEintritt fre
- i\n\nSonntägliche Ausgabe der Reihe FLUT x Callshop Radio am FLUCC Deck
- \, präsentiert von Callshop Radio und Spumante\, in Kalenderwoche 52. B
- eginn 14:00\, der Eintritt ist frei. Ein Lineup ist noch nicht veröffen
- tlicht.\n\nhttps://rave.wien/e/2026-12-27-flut-x-callshop-radio-week-52
-URL:https://rave.wien/e/2026-12-27-flut-x-callshop-radio-week-52
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-mit-fortuna-im-freudentaumel-new-years-eve-day-14@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900

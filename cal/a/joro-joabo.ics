@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-31-morgengymnastik-flashback@rave.wien
+DTSTAMP:20270131T000000Z
+DTSTART;TZID=Europe/Vienna:20270131T060000
+DTEND;TZID=Europe/Vienna:20270131T110000
+SUMMARY:Morgengymnastik – Flashback
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Joro & Joabo\nVeranstalter: Morgengymnastik\, Flashback\nEint
+ ritt: 15 €\n\nMorgengymnastik\, die Sonntags-Afterhour im SASS Music C
+ lub\, diesmal mit der Reihe Flashback\, von 6 bis 11 Uhr. An den Decks s
+ teht das Duo Joro & Joabo\; weitere Acts folgen laut Club. Eintritt 15 
+ €. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet
+ \; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-31-morgengymnastik-flas
+ hback
+URL:https://rave.wien/e/2027-01-31-morgengymnastik-flashback
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-05-31-flashback-techno-classics-grelle-forelle@rave.wien
 DTSTAMP:20240531T000000Z
 DTSTART;TZID=Europe/Vienna:20240531T230000

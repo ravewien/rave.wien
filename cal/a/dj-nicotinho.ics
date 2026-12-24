@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:DJ Nicotinho · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-31-cosmic-new-year-secret-rave-marathon@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:Cosmic New Year – Secret Rave Marathon
+DESCRIPTION:Enoltra\, Luminoise\, Philsbad\, DJ Nicotinho\n\nSilvester-Ra
+ ve als „Secret Rave Marathon“ an einer geheimen Location in Wien\, B
+ eginn um 23 Uhr. Im Lineup stehen Enoltra und Luminoise. Ort\, Preis und
+  Flyer werden über RA bekanntgegeben bzw. waren bei der Prüfung noch n
+ icht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-31-cosmic-new-year-
+ secret-rave-marathon
+URL:https://rave.wien/e/2026-12-31-cosmic-new-year-secret-rave-marathon
+END:VEVENT
+END:VCALENDAR

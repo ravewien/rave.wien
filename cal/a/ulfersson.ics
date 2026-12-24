@@ -26,6 +26,25 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester@rave.wien
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Vienna:20270101T010000
+DTEND;TZID=Europe/Vienna:20270101T070000
+SUMMARY:Auf der Lauer – The Greatest of All Time Silvester
+DESCRIPTION:Anni Herzer\, Florian Scheibein\, Scheibosan\, Ulfersson\, Th
+ omas Grün\, Seba Kayan\nVeranstalter: Auf der Lauer\n\nSilvester-Ausgab
+ e der Wiener Partyreihe Auf der Lauer (treibender House\, Tech House und
+  dunkle Grooves) unter dem Motto „The Greatest of All Time“ – Begi
+ nn in der Neujahrsnacht um 1 Uhr\, Ende um 7 Uhr. Die Location ist noch 
+ nicht angekündigt\; im Vorjahr feierte die Reihe ihre Silvestersause im
+  Funkhaus. Im Line-up stehen Anni Herzer\, Florian Scheibein\, Scheibosa
+ n\, Thomas Grün und Seba Kayan\; Preise folgen\, Tickets laufen über R
+ A.\n\nhttps://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-t
+ ime-silvester
+URL:https://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-time
+ -silvester
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-04-05-morgengymnastik-with-ulfersson-b2b-housetiere@rave.wien
 DTSTAMP:20260405T000000Z
 DTSTART;VALUE=DATE:20260405

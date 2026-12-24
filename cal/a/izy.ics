@@ -43,4 +43,19 @@ DESCRIPTION:James Creed\, Izy\, LUCA.\, Isi\, Dorian Mast\, Da Vid\, Alic
 URL:https://rave.wien/e/2027-01-15-paradies-garten-with-james-creed-the-g
  host
 END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-28-donnerstag-nacht@rave.wien
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=Europe/Vienna:20270128T230000
+DTEND;TZID=Europe/Vienna:20270129T060000
+SUMMARY:Donnerstag Nacht
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Reinhard Zach\, Izy\, Igor\nEintritt: 10–15 €\n\nDonnerst
+ ag Nacht im SASS Music Club von 23 bis 6 Uhr mit Reinhard Zach\, Izy und
+  Igor\; weitere Details folgen laut Club. Eintritt 10–15 € inklusive
+  Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem Awarene
+ ss-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-28-don
+ nerstag-nacht
+URL:https://rave.wien/e/2027-01-28-donnerstag-nacht
+END:VEVENT
 END:VCALENDAR
