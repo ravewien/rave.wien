@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-GXzSKsrOv+gJQpPSre14vlnT9uD64m47g1eVshNDPZQ=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-z47dWiC1hAcGS7bJA3EjYs3wf+dgeBL+/Wu+gwUC1+o=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Alle Techno-, House- und Rave-Events in Wien auf einen Blick: Lineups, Timetables, Preise, Locations, Kollektive und Artists – täglich aktualisiert.">
 <meta property="og:site_name" content="rave.wien">
@@ -1069,6 +1069,12 @@ html.a-cursor :is(a,button,[role=button],label,summary,input,select,[data-vopen]
 
 /* Veranstalter-Karte: Reihe ↔ Kollektiv verlinkt */
 .crel{align-items:center}.crel .crl{font-family:var(--f-display);font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-right:2px}
+
+/* verlinkte Namen in Beschreibungen */
+.note .ilk{display:inline;border:0;background:none;padding:0;margin:0;font:inherit;font-weight:600;cursor:pointer;text-align:left;text-decoration:none}
+.note .ilk .ii,.note .ilk .ph-ico{width:.82em;height:.82em;vertical-align:-.05em;margin-right:.22em}
+.note .ilk.co{color:var(--c-col)}.note .ilk.ve{color:var(--c-ven,#2fd145)}.note .ilk.ar{color:var(--c-art)}
+.note .ilk:hover{text-decoration:underline}
 </style>
 
 <header class="top">
@@ -1784,6 +1790,22 @@ function logoTile(n,cls,info,kind){let vi=info||VINFO[n]||{};if(kind==="c"&&!vi.
   const bg=/^#[0-9a-f]{3,6}$/i.test(vi.logoBg||"")?vi.logoBg:(fit&&fit.bg)||(vi.logo?"#000":"");
   return `<span class="lgt${cls?" "+cls:""}${vi.img&&!vi.logo?" ph":""}" aria-hidden="true"${bg&&ok?` style="background:${bg}"`:""}${ok?` data-flyer="${esc(lu)}" data-ft="${esc(n)}"`:""}>${kind==="a"?IPERSON:kind==="c"?IGROUP:esc(initials(n))}${ok?`<img src="${esc(lu)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"${fit?` style="${fit.st}"`:""}>`:""}</span>`}
 const akaH=(k,n)=>{const a=aliasOf(k,n);return a.length?`<div class="aka">${L().aka} ${a.map(esc).join(" · ")}</div>`:""};
+/* Beschreibungstexte: bekannte Namen (Veranstalter, Locations, Artists inkl. Aliase) automatisch verlinken */
+const LKSTOP=new Set(["wien","vienna","techno","house","trance","rave","raves","club","clubs","party","partys","open air","live","love","music","musik","bass","acid","disco","sound","night","nacht","team","crew","kollektiv","label","records","festival","dance","tanz","floor","mainfloor","garden","garten","bar","kitchen","halle","hall","stage","area","friends","guest","guests","resident","residents","special","edition","vol","the","and","und","free","tba","secret location","djane","hardtechno","hard techno","drum & bass","dubstep","psytrance","goa","minimal","electro","breakbeat","jungle","footwork","ambient","disco","funk","soul","hip hop","pop","rock","jazz","dub","reggae","dancehall","electronic","underground","awareness","flinta","queer","donauinsel","prater","karlsplatz","gürtel","guertel"]);
+let LKX=null;
+function lkIndex(){if(LKX)return LKX;const m=new Map();const add=(t,k,n)=>{t=String(t||"").trim();if(t.length<4||LKSTOP.has(t.toLowerCase())||m.has(t))return;m.set(t,[k,n])};
+  UNI.v.forEach(n=>{add(n,"v",n);((VINFO[n]||{}).alias||[]).forEach(a=>add(a,"v",n))});
+  Object.keys(CINFO).forEach(n=>{add(n,"c",n);(CINFO[n].alias||[]).forEach(a=>add(a,"c",n))});
+  Object.values(ARK).forEach(a=>{add(a.name,"a",a.name);(a.alias||[]).forEach(x=>add(x,"a",a.name))});
+  const ks=[...m.keys()].sort((a,b)=>b.length-a.length).map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));
+  let re=null;try{re=ks.length?new RegExp("(^|[^\\p{L}\\p{N}_-]|[^\\p{L}]-)("+ks.join("|")+")(?![\\p{L}\\p{N}_]|-\\p{L})","gu"):null}catch(_){}
+  return LKX={m,re}}
+function linkText(t,sk,sn){t=String(t||"");const X=lkIndex();if(!X.re)return esc(t);const used=new Set();let out="",last=0;
+  t.replace(X.re,(full,pre,name,off)=>{const hit=X.m.get(name);if(!hit)return full;const [k,n]=hit;const st=off+pre.length;
+    if((k===sk&&(k==="c"?sameColl(n,sn):n===sn))||used.has(k+"|"+n))return full;used.add(k+"|"+n);
+    out+=esc(t.slice(last,st))+(k==="c"?`<button type="button" class="ilk co" data-coll="${esc(n)}">${ICOL}${esc(name)}</button>`:k==="v"?`<button type="button" class="ilk ve" data-vopen="${esc(n)}">${IPIN}${esc(name)}</button>`:`<button type="button" class="ilk ar" data-aopen="${esc(n)}">${IPERSON}${esc(name)}</button>`);
+    last=st+name.length;return full});
+  return out+esc(t.slice(last))}
 const noVen=v=>!v||v==="TBA"||v==="Secret Location";
 const venTag=(v,on)=>noVen(v)?`<span class="tag ve na">${IPIN}${esc(v||"TBA")}</span>`:`<span class="tag ve${on?" on":""}" data-tov="${esc(v)}">${IPIN}<span class="tx">${esc(v)}</span></span>`;
 const colTag=c=>`<span class="tag co${st.c.has(c)?" on":""}" data-toc="${esc(c)}">${ICOL}<span class="tx">${esc(c)}</span></span>`;
@@ -2165,7 +2187,7 @@ function renderColl(cd,n){
     ${c.rules&&FLAGS.some(f=>c.rules[f[0]])?`<div class="flags">${ruleTags(c.rules,l.collRule)}</div>`:""}
     ${topV.length?`<div class="tags">${topV.map(v=>`<button class="tag ve" data-vopen="${esc(v)}">${IPIN}${esc(v)}</button>`).join("")}</div>`:""}
   </div>${statsHTML([[l.since,c.founded?(c.foundedNote?"≈":"")+c.founded:"–",1],[l.djs,String(mem.length)],[l.upShortU,String(evs.length)],[l.archive,String(pastC.length)]])}</div>
-  ${c[st.lang]?`<div class="note">${esc(c[st.lang])}</div>`:""}
+  ${c[st.lang]?`<div class="note">${linkText(c[st.lang],"c",n)}</div>`:""}
   <div>${secH(l.upShortU,evs.length)}${upList(evs,"col")}</div>${pastC.length?`<div>${secH(l.pastU,pastC.length)}${pastList(pastC,"col",n)}</div>`:""}
   ${mem.length?`<div>${secH(l.members,mem.length)}${namesHTML(mem,12,1)}</div>`:""}
   ${c.friends?`<div>${secH(l.friends,c.friends.length)}${namesHTML(c.friends.map(canon),8)}</div>`:""}
@@ -2198,7 +2220,7 @@ function renderArtist(ad,name){
     ${a&&(a.from||a.real)?`<span class="sub2">${a.from?IPIN+esc(a.from[st.lang]||a.from.de):""}${a.real?(a.from?" · ":"")+esc(a.real):""}</span>`:""}
     ${gclHTML(genres)}
   </div>${statsHTML([[l.nextS,evs[0]?fmtDay(evs[0].d):"–",1],[l.upShortU,String(evs.length)],[l.cPast,String(past.length)]])}</div>
-  ${a&&a.bio?`<div class="note">${esc(a.bio[st.lang]||a.bio.de)}</div>`:""}
+  ${a&&a.bio?`<div class="note">${linkText(a.bio[st.lang]||a.bio.de,"a",name)}</div>`:""}
   <div>${secH(l.upShortU,evs.length)}${upList(evs,"art")}</div>
   ${past.length?`<div>${secH(l.pastU,past.length)}${pastList(past,"art",name)}</div>`:""}
   ${listen?`<div>${secH(l.listen)}${listen}${!EMBED&&playable.length?`<div class="src">${l.embedHint}</div>`:""}</div>`:""}
@@ -2222,7 +2244,7 @@ function renderPastEv(dk,p){
       ${addr?`<span class="addr">${esc(addr)}</span>`:""}
       ${vibe.length?`<div class="flags">${vibe.join("")}</div>`:""}
     </div><span class="stub"><span class="dt" style="color:var(--mute)">${fmtDay(p.d)}<br>${p.d.slice(0,4)}</span><span class="t" style="color:var(--mute)">${p.x.s||"--:--"}<small>${p.x.e?"-"+p.x.e:""}</small></span><span></span><span class="price">${pm.length?esc(pm[0]):"–"}${pm.length>1?`<small>${esc(pm.slice(1).join(" · "))}</small>`:""}</span></span></div>
-    ${p.x.note?`<div class="note">${esc(p.x.note[st.lang]||p.x.note.de)}</div>`:""}
+    ${p.x.note?`<div class="note">${linkText(p.x.note[st.lang]||p.x.note.de)}</div>`:""}
     ${p.a.length?`<div><h3>${l.lineup}</h3><div class="pad"><span class="key" style="background:var(--line)">A</span><div><div class="artists">${p.a.map(a=>{const pb=aplay(canon(a),1);return pb?`<span class="an"><button data-aopen="${esc(a)}">${esc(a)}</button>${pb}</span>`:`<button data-aopen="${esc(a)}">${esc(a)}</button>`}).join("")}</div>${p.x.sound?`<div class="snd"><span class="sndk">SOUND</span>${esc(p.x.sound)}</div>`:""}</div></div></div>`:""}
     <div class="src">${p.x.lu?l.pastNoteLu:l.pastNote}<br>${vibe.length?"* "+esc(l.collRule)+"<br>":""}${p.x.src==="https://rave.wien/"?esc(l.manS):l.source+": "+(p.x.src?`<a href="${esc(su(p.x.src))}" target="_blank" rel="noopener">${esc(p.x.src.split("/")[2].replace(/^www\./,""))}</a>`:`<a href="${esc(su(vsrc||"https://ohschonhell.at/"))}" target="_blank" rel="noopener">ohschonhell.at</a>`)}</div>
     <div class="sharebox" hidden><input class="shareurl" readonly value="https://rave.wien/e/${esc(p.id)}" aria-label="Link"><span class="sharemsg"></span></div><div class="cbar"><button class="ibtn" data-share="" data-su="https://rave.wien/e/${esc(p.id)}" title="${l.share}" aria-label="${l.share}">${ISHARE}</button><a class="ibtn" href="${reportURL(p.t+" ("+p.d+")","")}" title="${l.report}" aria-label="${l.report}">${IFLAG}</a></div>`;
@@ -2251,7 +2273,7 @@ function renderVen(vd,n){
     ${FLAGS.some(f=>vr[f[0]])||(vi.io||[]).length?`<div class="flags">${ioTags(ioOf(vi.io))}${ruleTags(vr,l.house)}</div>`:""}
     ${gclHTML(tg)}
   </div>${statsHTML([[l.since,vi.opened||"–",1],[l.age,vr.age||"–"],[l.upShortU,String(up.length)],[l.archive,String(past.length)]])}</div>
-  ${vi[st.lang]?`<div class="note">${esc(vi[st.lang])}</div>`:""}${vr.accNote?`<div class="note acnote">${vr.access?`<span class="flag ac"><i class="ico ac">${FLAGS.find(f=>f[0]==="access")[4]}</i>${esc(l.fAc)}</span> `:"♿︎ "}${esc(vr.accNote[st.lang]||vr.accNote.de)}</div>`:""}
+  ${vi[st.lang]?`<div class="note">${linkText(vi[st.lang],"v",n)}</div>`:""}${vr.accNote?`<div class="note acnote">${vr.access?`<span class="flag ac"><i class="ico ac">${FLAGS.find(f=>f[0]==="access")[4]}</i>${esc(l.fAc)}</span> `:"♿︎ "}${esc(vr.accNote[st.lang]||vr.accNote.de)}</div>`:""}
   ${floorsH?`<div>${secH(l.floorsSound)}${floorsH}</div>`:""}
   ${res.length?`<div>${secH(l.residents,res.length)}${namesHTML(res)}</div>`:""}
   <div>${secH(l.upShortU,up.length)}${upList(up,"ven",5)}</div>${past.length?`<div>${secH(l.pastU,past.length)}${pastList(past,"ven",n)}</div>`:""}
@@ -2423,7 +2445,7 @@ function renderEv(dk,id){
       ${e.genres.length?`<span class="tags"><span class="gcl"><b>♫</b>${e.genres.map(g=>`<button data-f="g" data-n="${esc(g)}"${e.typGenres.includes(g)?` class="typ" title="${esc(l.typ)}"`:""}>${esc(g)}${e.typGenres.includes(g)?"*":""}</button>`).join("")}</span></span>`:""}
       ${vibe.length||e.ioK.length?`<div class="flags">${ioTags(e.ioK)}${wxHTML(e,1)}${vibe.join("")}</div>`:""}
     </div><span class="stub"><span class="dt">${fmtDay(e.d)}</span><span class="t">${e.s||"--:--"}<small>-${e.e||"?"}</small></span>${e.age?`<span class="flag age"${e.clubAge&&e.age!==e.clubAge?` title="${esc(l.clubRule+" "+e.clubAge)}"`:""}>${esc(e.age)}</span>`:""}${pm.length||e.altPrice?`<span class="price">${pm.length?esc(pm[0]):""}${pm.length>1?`<small>${esc(pm.slice(1).join(" · "))}</small>`:""}${e.altPrice?`<small>${l.alt}: ${esc(e.altPrice)}</small>`:""}</span>`:""}</span></div>
-    ${e.note?`<div class="note">${esc(e.note[st.lang])}</div>`:""}
+    ${e.note?`<div class="note">${linkText(e.note[st.lang])}</div>`:""}
     <div><h3>${hasTimes?l.timetable:l.lineup}</h3>${e.sound&&!anyFloorSound?`<div class="sndline"><span class="sndk">SOUND</span>${esc(sfl?Object.values(sfl).map(x=>x[st.lang]||x.de).join(" · "):(e.sound[st.lang]||e.sound.de))}</div>`:""}${pads}</div>
     <div class="src">${vf?`<span style="color:var(--accent)">${e.loc&&e.org?"✓✓":"✓"}</span> ${esc(vf)}<br>`:""}${e.multi?`<span style="color:var(--mute);font-weight:800">✓</span> ${esc(l.rMulti)}.<br>`:""}${viaRules.length?"* "+esc(viaRules.join(" · "))+"<br>":""}${e.typGenres.length?"* "+esc(l.typ)+"<br>":""}${e.sound&&e.sound.src?`<span class="sndk">SOUND</span><a href="${esc(su(e.sound.src))}" target="_blank" rel="noopener">${esc(e.sound.src.split("/")[2].replace(/^www\./,""))}</a><br>`:""}${e.manual&&!e.src.some(([k])=>k!=="man")?esc(l.manS):l.source+": "+e.src.map(([k,u])=>k==="man"?esc(l.manS):`<a href="${esc(su(u))}" target="_blank" rel="noopener">${esc(S[k]||k)}</a>`).join(" · ")}</div>
     <div class="sharebox" hidden><input class="shareurl" readonly value="${shareURL(e)}" aria-label="Link"><span class="sharemsg"></span></div>
