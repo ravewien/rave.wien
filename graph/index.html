@@ -63,15 +63,16 @@ h1 small{font-family:var(--f-mono);font-size:11px;color:var(--accent);font-weigh
 <div class="hint">Zoomen · Punkt antippen</div>
 <script src="/events.js"></script>
 <script src="/past.js"></script>
-<script src="/vendor/force-graph.min.js"></script>
+<script src="/vendor/graphology-0.25.4.min.js"></script>
+<script src="/vendor/sigma-3.0.2.min.js"></script>
 <script src="/graph/model.js"></script>
 <script src="/graph/layout.js"></script>
 <script>
 (()=>{
-const COL={e:"#1f8bff",a:"#b35cff",c:"#ff8c1a",v:"#2fd145"},KIND={e:"Event",a:"Artist",c:"Veranstalter",v:"Location"};
+const COL={e:"#1f8bff",a:"#b35cff",c:"#ff8c1a",v:"#2fd145"},DIM={e:"#13243a",a:"#2a1d38",c:"#3a2814",v:"#163a1e"};
 const TODAY=new Date(Date.now()+60*60e3).toISOString().slice(0,10);
 const M=RWGModel({CI:typeof CI!=="undefined"?CI:{},VI:typeof VI!=="undefined"?VI:{},AR:typeof AR!=="undefined"?AR:{},RAW:typeof RAW!=="undefined"?RAW:[],PAST:typeof PAST!=="undefined"?PAST:[],TODAY});
-const {slug,fold,MON}=M,el=id=>document.getElementById(id);
+const {fold,MON}=M,el=id=>document.getElementById(id);
 // feste Positionen und Größen aus dem vorab berechneten Gesamtgraph
 const FULL=M.build(M.ALLCAT),POS=new Map(),RAD=new Map(),LP=(typeof GRAPH_LAYOUT!=="undefined"&&GRAPH_LAYOUT.p)||{};
 FULL.nodes.forEach(n=>RAD.set(n.id,M.radius(n.deg)));
@@ -82,77 +83,73 @@ FULL.nodes.forEach(n=>{const p=LP[n.id];if(p)POS.set(n.id,{x:p[0],y:p[1]})});
    for(const m of FULL.ADJ.get(n.id)||[]){const o=POS.get(m);if(o){const a=(fold(n.id).length*2.399)%6.283,d=RAD.get(m)+r+16;POS.set(n.id,{x:o.x+Math.cos(a)*d,y:o.y+Math.sin(a)*d});return}}
    const a=ring++*2.399;POS.set(n.id,{x:Math.cos(a)*(mx+40),y:Math.sin(a)*(mx+40)})})}
 const st={cat:{e:1,a:1,c:1,v:1},m0:0,m1:MON.length-1,sel:null};
-let hl=null,DATA={nodes:[],links:[]},ADJ=new Map(),VB=null;
-const G=ForceGraph()(el("g")).backgroundColor("#08090b").nodeId("id").nodeVal(n=>n.val).nodeRelSize(3)
-  .enableNodeDrag(false).cooldownTicks(0).warmupTicks(0)
-  .linkVisibility(false)
-  .nodeLabel(n=>`${KIND[n.k]}: ${n.name}`)
-  .onRenderFramePre((ctx,s)=>{const t=ctx.getTransform(),W=ctx.canvas.width,H=ctx.canvas.height;VB=[-t.e/t.a,-t.f/t.d,(W-t.e)/t.a,(H-t.f)/t.d];drawLinks(ctx,s)})
-  .nodeCanvasObject((n,ctx,s)=>{const r=n.r;if(VB&&(n.x+r<VB[0]||n.x-r>VB[2]||n.y+r<VB[1]||n.y-r>VB[3]))return;const dim=hl&&!hl.has(n.id);ctx.globalAlpha=dim?.15:1;
-    ctx.beginPath();ctx.arc(n.x,n.y,r,0,2*Math.PI);ctx.fillStyle=COL[n.k];ctx.fill();
-    if(st.sel&&n.id===st.sel){ctx.lineWidth=2/s;ctx.strokeStyle="#fff";ctx.stroke()}
-    ctx.globalAlpha=1})
-  .nodePointerAreaPaint((n,c,ctx)=>{ctx.fillStyle=c;ctx.beginPath();ctx.arc(n.x,n.y,n.r+2,0,2*Math.PI);ctx.fill()})
-  .onNodeClick(n=>{if(n.id===st.sel){select(null);el("q").value=""}else select(n.id,false)}).onBackgroundClick(()=>select(null))
-  .onRenderFramePost((ctx,s)=>{const ns=DATA.nodes;if(!ns.length)return;
-    const tf=ctx.getTransform(),W=ctx.canvas.width,H=ctx.canvas.height,pr=tf.a/s;
-    const cand=[];for(const n of ns){const on=hl?hl.has(n.id):n.r*s>9;if(!on)continue;
-      const sx=tf.a*n.x+tf.e,sy=tf.d*n.y+tf.f;if(sx<-200*pr||sx>W+200*pr||sy<-50*pr||sy>H+50*pr)continue;
-      cand.push({n,p:(n.id===st.sel?1e9:0)+(hl&&hl.has(n.id)?1e6:0)+n.r})}
-    cand.sort((a,b)=>b.p-a.p);const put=[];ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.textAlign="center";ctx.textBaseline="top";ctx.lineJoin="round";
-    // Punkte als Hindernisse für Namen
-    const CS=80*pr,OG=new Map();for(const n of ns){if(hl&&!hl.has(n.id))continue;const rr=n.r*tf.a;if(rr<3*pr)continue;const sx=tf.a*n.x+tf.e,sy=tf.d*n.y+tf.f;if(sx<-rr||sx>W+rr||sy<-rr||sy>H+rr)continue;
-      const o=[sx,sy,rr,n];for(let gx=Math.floor((sx-rr)/CS);gx<=Math.floor((sx+rr)/CS);gx++)for(let gy=Math.floor((sy-rr)/CS);gy<=Math.floor((sy+rr)/CS);gy++){const k=gx*7919+gy;let c=OG.get(k);if(!c)OG.set(k,c=[]);c.push(o)}}
-    const hit=(x0,y0,x1,y1,own)=>{for(const b of put)if(x0<b[2]&&x1>b[0]&&y0<b[3]&&y1>b[1])return true;
-      for(let gx=Math.floor(x0/CS);gx<=Math.floor(x1/CS);gx++)for(let gy=Math.floor(y0/CS);gy<=Math.floor(y1/CS);gy++)for(const o of OG.get(gx*7919+gy)||[]){if(o[3]===own)continue;const cx=Math.max(x0,Math.min(o[0],x1)),cy=Math.max(y0,Math.min(o[1],y1));if((cx-o[0])**2+(cy-o[1])**2<o[2]*o[2])return true}return false};
-    let cnt=0;for(const c of cand){if(cnt>160)break;const n=c.n,fs=(n.r>12?14:12)*pr;ctx.font=`600 ${fs}px Barlow, Arial, sans-serif`;
-      const t=n.name.length>34?n.name.slice(0,33)+"…":n.name,w=ctx.measureText(t).width,cx=tf.a*n.x+tf.e,cy=tf.d*n.y+tf.f,rr=n.r*tf.a+2*pr;
-      // Platz suchen: unter, über, rechts, links vom Punkt (markierte Punkte probieren alle Seiten)
-      const spots=[[cx,cy+rr],[cx,cy-rr-fs],[cx+rr+w/2+2*pr,cy-fs/2],[cx-rr-w/2-2*pr,cy-fs/2]].slice(0,hl?4:1);
-      let sx=0,sy=0,box=null;for(const[x,y]of spots){const b=[x-w/2-2*pr,y-1*pr,x+w/2+2*pr,y+fs+1*pr];if(n.id===st.sel||!hit(...b,n)){sx=x;sy=y;box=b;break}}
-      if(!box)continue;put.push(box);cnt++;
-      const dim=hl&&!hl.has(n.id);ctx.lineWidth=3*pr;ctx.strokeStyle="rgba(8,9,11,.85)";ctx.strokeText(t,sx,sy);ctx.fillStyle=dim?"rgba(233,236,241,.3)":"#e9ecf1";ctx.fillText(t,sx,sy)}
-    ctx.restore()});
-// keine Simulation: alle Kräfte aus, Punkte stehen fest
-G.d3Force("charge",null);G.d3Force("center",null);G.d3Force("link").strength(0);
-const redraw=()=>G.zoom(G.zoom()*(1+1e-9),0);
-function drawLinks(ctx,s){const ls=DATA.links;if(!ls.length||!VB)return;const[x0,y0,x1,y1]=VB;
-  const pass=(col,w,test)=>{ctx.beginPath();for(const l of ls){const a=l.source,b=l.target;if(a.x==null||test&&!test(l))continue;
-      if((a.x<x0&&b.x<x0)||(a.x>x1&&b.x>x1)||(a.y<y0&&b.y<y0)||(a.y>y1&&b.y>y1))continue;ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y)}
-    ctx.strokeStyle=col;ctx.lineWidth=w/s;ctx.stroke()};
-  if(!hl)pass("rgba(143,150,163,.18)",.5);
-  else{const on=l=>l.source.id===st.sel||l.target.id===st.sel;pass("rgba(143,150,163,.05)",.5,l=>!on(l));pass("rgba(233,236,241,.55)",1.2,on)}}
+let hl=null,ADJ=new Map();
+// Darstellung über die Grafikkarte (WebGL, sigma.js); Größen in Layout-Einheiten, damit nichts überlappt
+const GR=new graphology.Graph({type:"undirected",multi:false,allowSelfLoops:false});
+// alle Punkte einmal anlegen (fixe Lage) – Zeitraum/Kategorien blenden nur aus
+FULL.nodes.forEach(n=>{const p=POS.get(n.id);GR.addNode(n.id,{x:p.x,y:-p.y,size:RAD.get(n.id),color:COL[n.k],label:n.name,k:n.k})});
+let VIS=new Set(),LSET=new Set();
+function hoverLabel(ctx,d,set){const fs=13;ctx.font=`600 ${fs}px Barlow, Arial, sans-serif`;const t=d.label||"";if(!t)return;
+  ctx.lineWidth=4;ctx.strokeStyle="rgba(8,9,11,.9)";ctx.lineJoin="round";ctx.strokeText(t,d.x+d.size+4,d.y+fs/3);ctx.fillStyle="#fff";ctx.fillText(t,d.x+d.size+4,d.y+fs/3)}
+// Namen: pro Bild eine Liste belegter Flächen, jeder Name sucht sich einen freien Platz (rechts, links, unten, oben)
+let PUT=[];
+function drawLabel(ctx,d,set){const t=d.label;if(!t)return;const fs=d.size>14?14:12;ctx.font=`600 ${fs}px Barlow, Arial, sans-serif`;
+  const w=ctx.measureText(t).width,g=3,sp=[[d.x+d.size+g,d.y-fs/2],[d.x-d.size-g-w,d.y-fs/2],[d.x-w/2,d.y+d.size+g],[d.x-w/2,d.y-d.size-g-fs]];
+  for(const[x,y]of sp){const b=[x-2,y-1,x+w+2,y+fs+1];if(PUT.some(o=>b[0]<o[2]&&b[2]>o[0]&&b[1]<o[3]&&b[3]>o[1]))continue;PUT.push(b);
+    ctx.lineWidth=3;ctx.strokeStyle="#08090b";ctx.lineJoin="round";ctx.textBaseline="top";ctx.strokeText(t,x,y);ctx.fillStyle="#e9ecf1";ctx.fillText(t,x,y);return}}
+const S=new Sigma(GR,el("g"),{
+  itemSizesReference:"positions",zoomToSizeRatioFunction:x=>x,
+  defaultEdgeColor:"#1c2027",minEdgeThickness:.6,
+  renderEdgeLabels:false,labelRenderedSizeThreshold:9,labelDensity:.9,labelGridCellSize:90,
+  defaultDrawNodeLabel:drawLabel,defaultDrawNodeHover:hoverLabel,
+  zIndex:true,minCameraRatio:.004,maxCameraRatio:3,enableEdgeEvents:false,
+  nodeReducer:(id,d)=>{if(!VIS.has(id))return{...d,hidden:true};
+    if(!hl)return d;
+    if(hl.has(id))return{...d,zIndex:id===st.sel?2:1,forceLabel:true,size:d.size*(id===st.sel?1:1)};
+    return{...d,color:DIM[d.k],label:null,zIndex:0}},
+  edgeReducer:(id,d)=>{if(!LSET.has(id))return{...d,hidden:true};
+    if(!hl)return d;const[a,b]=GR.extremities(id);
+    if(a===st.sel||b===st.sel)return{...d,color:"#c9ced6",size:1.6,zIndex:1};
+    return{...d,color:"#0d0f12"}}
+});
 function build(){
-  const g=M.build(st.cat,st.m0,st.m1);ADJ=g.ADJ;
-  g.nodes.forEach(n=>{const p=POS.get(n.id)||{x:0,y:0};n.x=n.fx=p.x;n.y=n.fy=p.y;n.r=RAD.get(n.id)||M.radius(n.deg);n.val=(n.r/3)**2});
-  DATA={nodes:g.nodes,links:g.links};hl=null;st.sel=null;
-  G.graphData(DATA);el("stat").textContent=`${g.nodes.length} Punkte · ${g.links.length} Verbindungen`;
+  const g=M.build(st.cat,st.m0,st.m1);ADJ=g.ADJ;VIS=new Set(g.nodes.map(n=>n.id));
+  // Kanten: nur die fehlenden ergänzen, sichtbare merken
+  LSET=new Set();g.links.forEach(l=>{let e=GR.edge(l.source,l.target);if(e===undefined)e=GR.addEdge(l.source,l.target,{size:.35});LSET.add(e)});
+  hl=null;st.sel=null;S.refresh();
+  el("stat").textContent=`${g.nodes.length} Punkte · ${g.links.length} Verbindungen`;
   el("names").innerHTML=g.nodes.slice().sort((a,b)=>b.deg-a.deg).slice(0,400).map(n=>`<option value="${n.name.replace(/"/g,"&quot;")}">`).join("");
 }
-// Anklicken: nur der Punkt und seine direkten Verbindungen werden hervorgehoben
-function select(id,center){st.sel=id;if(!id){hl=null;redraw();return}
-  const n=DATA.nodes.find(x=>x.id===id);if(!n)return;hl=new Set([id,...(ADJ.get(id)||[])]);
-  // so zoomen, dass alle direkt verbundenen Punkte im Bild sind
-  const pad=Math.min(innerWidth,innerHeight)*.12+40;G.zoomToFit(600,pad,x=>hl.has(x.id));setTimeout(redraw,650)}
+// Kamera auf eine Menge von Punkten ausrichten
+function fit(ids,ms,pad){const nd=S.getNodeDisplayData.bind(S);let x0=1/0,y0=1/0,x1=-1/0,y1=-1/0;
+  ids.forEach(id=>{const d=nd(id);if(!d)return;x0=Math.min(x0,d.x);x1=Math.max(x1,d.x);y0=Math.min(y0,d.y);y1=Math.max(y1,d.y)});
+  if(!isFinite(x0))return;const {width:w,height:h}=S.getDimensions(),top=document.querySelector(".top").offsetHeight;
+  const vw=w,vh=Math.max(100,h-top);const dx=Math.max(x1-x0,.004),dy=Math.max(y1-y0,.004);
+  // framed-graph-Einheiten: Verhältnis 1 = ganzer Graph sichtbar (kürzere Seite)
+  const sm=Math.min(w,h),ratio=Math.max(dx*sm/vw,dy*sm/vh)*(pad||1.35)+.002;
+  S.getCamera().animate({x:(x0+x1)/2,y:(y0+y1)/2-(top/2)/sm*ratio,ratio},{duration:ms||600})}
+function select(id){st.sel=id;hl=id?new Set([id,...(ADJ.get(id)||[])]):null;S.refresh({skipIndexation:true});if(id)fit([...hl])}
+S.on("beforeRender",()=>{PUT=[]});
+S.on("clickNode",({node})=>{if(node===st.sel){select(null);el("q").value=""}else select(node)});
+S.on("clickStage",()=>{if(st.sel){select(null);el("q").value=""}});
+S.on("enterNode",()=>{el("g").style.cursor="pointer"});S.on("leaveNode",()=>{el("g").style.cursor=""});
 document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{const k=b.dataset.cat;st.cat[k]=st.cat[k]?0:1;b.setAttribute("aria-pressed",!!st.cat[k]);build()});
 {const i0=el("m0"),i1=el("m1"),MN=["Jän","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"],fm=m=>MN[+m.slice(5)-1]+" "+m.slice(0,4);
   [i0,i1].forEach(i=>{i.max=MON.length-1});i0.value=0;i1.value=MON.length-1;let tm=0;
   const paint=()=>{const n=MON.length-1||1,a=+i0.value,b=+i1.value,bar=el("tlbar");bar.style.left=`calc(8px + (100% - 16px)*${a/n})`;bar.style.width=`calc((100% - 16px)*${(b-a)/n})`;el("tll").textContent=a===b?fm(MON[a]):fm(MON[a])+" – "+fm(MON[b])};
   const on=src=>{if(+i0.value>+i1.value){if(src===i0)i1.value=i0.value;else i0.value=i1.value}paint();clearTimeout(tm);tm=setTimeout(()=>{if(st.m0!==+i0.value||st.m1!==+i1.value){st.m0=+i0.value;st.m1=+i1.value;build()}},60)};
-  // Verlauf: Endmonat läuft Schritt für Schritt nach vorn, Punkte kommen an ihrem festen Platz dazu
   let PT=0;const pb=el("play");
   const stop=()=>{clearTimeout(PT);PT=0;pb.setAttribute("aria-pressed","false");pb.textContent="▶";pb.setAttribute("aria-label","Verlauf abspielen")};
   const play=()=>{stop();const a=+i0.value;let b=a;pb.setAttribute("aria-pressed","true");pb.textContent="❚❚";pb.setAttribute("aria-label","Verlauf anhalten");
     const step=()=>{i1.value=b;paint();st.m0=a;st.m1=b;build();if(b>=MON.length-1){stop();return}b++;PT=setTimeout(step,400)};step()};
   pb.onclick=()=>PT?stop():play();
   i0.oninput=()=>{stop();on(i0)};i1.oninput=()=>{stop();on(i1)};paint()}
-el("q").addEventListener("change",()=>{const t=fold(el("q").value);if(!t)return;const n=DATA.nodes.find(x=>fold(x.name)===t)||DATA.nodes.filter(x=>fold(x.name).includes(t)).sort((a,b)=>b.deg-a.deg)[0];if(n&&n.id!==st.sel)select(n.id,true)});
-addEventListener("resize",()=>G.width(innerWidth).height(innerHeight));
+el("q").addEventListener("change",()=>{const t=fold(el("q").value);if(!t)return;
+  const ids=[...VIS];const id=ids.find(x=>fold(GR.getNodeAttribute(x,"label"))===t)||ids.filter(x=>fold(GR.getNodeAttribute(x,"label")).includes(t)).sort((a,b)=>(ADJ.get(b)||new Set()).size-(ADJ.get(a)||new Set()).size)[0];
+  if(id&&id!==st.sel)select(id)});
 build();
-// auf den Gesamtgraph zoomen
-{let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;POS.forEach((p,id)=>{const r=RAD.get(id)||3;x0=Math.min(x0,p.x-r);y0=Math.min(y0,p.y-r);x1=Math.max(x1,p.x+r);y1=Math.max(y1,p.y+r)});
- const top=el("g").getBoundingClientRect().top+document.querySelector(".top").offsetHeight,w=innerWidth-24,h=innerHeight-top-24;
- G.zoom(Math.min(w/(x1-x0),h/(y1-y0)),0);G.centerAt((x0+x1)/2,(y0+y1)/2-(top/2)/Math.min(w/(x1-x0),h/(y1-y0)),0)}
+// Start: ganzer Graph, Platz für die Leiste oben lassen
+fit([...VIS],0,1.08);
 })();
 </script>
 </body></html>
