@@ -50,7 +50,7 @@ for (const [sha, iso] of commits) {
   const E = [];
   RAW.forEach(e => E.push({ k: e.d + "|" + slug(e.title), d: e.d, venue: e.venue, title: e.title, s: e.s || "",
     arts: (e.floors || []).flatMap(f => (f.a || []).map(nm).flatMap(splitA)), cols: e.coll || [],
-    note: !!(e.note && (e.note.de || e.note.en)), price: has(e.price), genres: has(e.genres), flyer: has(e.flyer), tix: has(e.tickets),
+    note: !!(e.note && (e.note.de || e.note.en)) || (e.na || []).includes("note"), price: has(e.price), genres: has(e.genres), flyer: has(e.flyer), tix: has(e.tickets),
     srch: has(e.chk) }));
   PAST.forEach(r => { const x = r[5] || {}; E.push({ k: r[0] + "|" + slug(r[2]), d: r[0], venue: r[1], title: r[2], past: true,
     arts: (r[4] || []).flatMap(splitA), cols: r[3] || [],
@@ -83,7 +83,7 @@ for (const [sha, iso] of commits) {
     const A = ak.map(k => ARf[k] || {}), Cc = ck.map(k => CIf[k] || {}), Vv = vk.map(k => VIf[k] || {});
     const ek = [...new Set(es.map(e => e.k))];
     R[r] = {
-      ev: Object.assign({ n: es.length, note: es.filter(e => e.note).length, price: es.filter(e => e.price).length, lineup: es.filter(e => e.lineup).length,
+      ev: Object.assign({ n: es.length, note: es.filter(e => e.note || (e.na || []).includes("note")).length, price: es.filter(e => e.price).length, lineup: es.filter(e => e.lineup).length,
         genres: es.filter(e => e.genres).length, flyer: es.filter(e => e.flyer).length, tix: es.filter(e => e.tix).length, srch: es.filter(e => e.srch).length }, nw(first.ev, ek)),
       art: Object.assign({ n: ak.length, links: A.filter(a => has(a.links)).length, img: A.filter(a => has(a.img)).length,
         bio: A.filter(a => a.bio && (a.bio.de || a.bio.en)).length, sets: A.filter(a => has(a.sets)).length, sp: A.filter(a => a.links && has(a.links.sp)).length, genres: A.filter(a => has(a.genres)).length, empty: A.filter(emptyA).length,
