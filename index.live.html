@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-HyxD89+G/zUZAc1ldnNFizrTKmAd2+i8ozEZ/dozpSA=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-sW9iM9jcx3UiSsgVY6A85vw3KMzrY6H/daV0ESrCuNU=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Alle Techno-, House- und Rave-Events in Wien auf einen Blick: Lineups, Timetables, Preise, Locations, Kollektive und Artists – täglich aktualisiert.">
 <meta property="og:site_name" content="rave.wien">
@@ -2190,7 +2190,7 @@ function renderColl(cd,n){
   ${c[st.lang]?`<div class="note">${linkText(c[st.lang],"c",n)}</div>`:""}
   <div>${secH(l.upShortU,evs.length)}${upList(evs,"col")}</div>${pastC.length?`<div>${secH(l.pastU,pastC.length)}${pastList(pastC,"col",n)}</div>`:""}
   ${mem.length?`<div>${secH(l.members,mem.length)}${namesHTML(mem,12,1)}</div>`:""}
-  ${c.friends?`<div>${secH(l.friends,c.friends.length)}${namesHTML(c.friends.map(canon),8)}</div>`:""}
+  
   ${c.label?`<div>${secH(l.labelArt,c.label.length)}${namesHTML(c.label.map(canon),8)}</div>`:""}
   
   
