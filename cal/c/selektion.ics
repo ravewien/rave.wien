@@ -1,0 +1,157 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:selektion · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-02-selektion-001@rave.wien
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Vienna:20270102T230000
+DTEND;TZID=Europe/Vienna:20270103T050000
+SUMMARY:selektion 001
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Tsodor\, Frau Hofmann\, Manu Script\nVeranstalter: selektion\
+ nEintritt: 10–15 €\n\nErste Ausgabe der neuen Reihe „selektion“ 
+ im SASS Music Club am Karlsplatz\, am ersten Samstag des Jahres von 23 b
+ is 5 Uhr. Tsodor (Theodor Striese) stammt aus Braunschweig\, ist eigentl
+ ich Komponist für Neue Musik\, lebt derzeit auf Ibiza\, hat am Abbey Ro
+ ad Institute in Berlin gelernt\, auf Cocoon Recordings veröffentlicht u
+ nd das Label Microbrew Records mitgegründet. Frau Hofmann steht seit ü
+ ber 15 Jahren hinter den Decks – von kleinen Clubs bis zu großen Fest
+ ivals in Deutschland und darüber hinaus – und bewegt sich gern zwisch
+ en Altem und Neuem. Manu Script baut seine Sets langsam auf und bringt d
+ ie Tanzfläche mit Präzision zum Kochen. Eintritt 10–15 € inklusive
+  Willkommensgetränk\; Awareness-Team vor Ort\, Einlass ab 18.\n\nhttps:
+ //rave.wien/e/2027-01-02-selektion-001
+URL:https://rave.wien/e/2027-01-02-selektion-001
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-selektion-002@rave.wien
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Vienna:20270105T230000
+DTEND;TZID=Europe/Vienna:20270106T050000
+SUMMARY:selektion 002
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:burberryher\, E.Royal\, Crnobrnja\nVeranstalter: selektion\nE
+ intritt: 10–15 €\n\nAusgabe der Reihe „selektion“ im SASS Music 
+ Club in der Nacht vor dem Dreikönigs-Feiertag\, von 23 bis 5 Uhr. burbe
+ rryher bewegt sich laut Club zwischen Underground-Rave und Tagtraum – 
+ euphorisch\, feminin und mit viel Gefühl für den Moment. E.Royal verbi
+ ndet Minimal mit Maximal und ist aus dem Club Auslage sowie von der Rege
+ nbogenparade mit dem Legendary TruckPack bekannt. Crnobrnja (Luka) kommt
+  aus Belgrad\, ist eine Hälfte des Duos brÅk\, hatte Residencies im KC
+  Grad und in der Galaksija\, betreibt die Partyreihe BTCHN und spielte u
+ . a. bei Boiler Room. Eintritt 10–15 € inklusive Willkommensgetränk
+ . Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\; 
+ Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-05-selektion-002
+URL:https://rave.wien/e/2027-01-05-selektion-002
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-08-selektion-003@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T230000
+DTEND;TZID=Europe/Vienna:20270109T060000
+SUMMARY:selektion 003
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mareia\, Weise\, Aras\nVeranstalter: selektion\nEintritt: 10
+ –15 €\n\nDritte Ausgabe der Reihe „selektion“ im SASS Music Club
+  am ersten Wochenende des Jahres – laut Club teilen sich drei Generati
+ onen Wiener Clubkultur die Nacht. Mareia ist seit zehn Jahren in der Clu
+ bkultur unterwegs\, produziert selbst und gehört zum Heimlich-Kollektiv
+ \; Hip-Hop reist in ihren Sets immer mit. Weise kommt für diese Nacht a
+ us der DJ-Pension zurück – bekannt aus Destroy\, WRCKD\, puff zack! u
+ nd dem Bubble Club\, mit einer Liebe zum gepflegten 4/4-Takt. Aras aus O
+ berösterreich legt seit fast acht Jahren auf\, ist seit 2025 FM4-Reside
+ nt\, spielte auf Frequency\, Nova Rock und Donauinselfest und zeigt zum 
+ Abschluss ihre House-Seite. Von 23 bis 6 Uhr\, Eintritt 10–15 € inkl
+ usive Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem Aw
+ areness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-0
+ 8-selektion-003
+URL:https://rave.wien/e/2027-01-08-selektion-003
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-selektion-004@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T230000
+DTEND;TZID=Europe/Vienna:20270116T060000
+SUMMARY:selektion 004
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mela Leone\, Chris Rhythm\, wanek\nVeranstalter: selektion\nE
+ intritt: 10–15 €\n\nVierte Ausgabe der Reihe „selektion“ im SASS
+  Music Club\, Freitag von 23 bis 6 Uhr mit Mela Leøne\, Chris Rhythm un
+ d Wanek\; weitere Details folgen laut Club. Eintritt 10–15 € inklusi
+ ve Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem Aware
+ ness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-15-s
+ elektion-004
+URL:https://rave.wien/e/2027-01-15-selektion-004
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-21-donnerstag-nacht-selektion-005@rave.wien
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=Europe/Vienna:20270121T230000
+DTEND;TZID=Europe/Vienna:20270122T060000
+SUMMARY:Donnerstag Nacht – selektion 005
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Mariephi\, Moff & Tarkin\, Kolobok\nVeranstalter: selektion\n
+ Eintritt: 10–15 € / Studierende 0–5 €\n\nDonnerstag Nacht im SAS
+ S Music Club als fünfte Ausgabe der Reihe „selektion“\, von 23 bis 
+ 6 Uhr mit Mariephi\, dem Duo Moff & Tarkin und Kolobok\; weitere Details
+  folgen laut Club. Eintritt 10–15 €\, für Studierende 0–5 €\, i
+ nklusive Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem
+  Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-0
+ 1-21-donnerstag-nacht-selektion-005
+URL:https://rave.wien/e/2027-01-21-donnerstag-nacht-selektion-005
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-selektion-006@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T060000
+SUMMARY:selektion 006
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Hainrich\, Navid\nVeranstalter: selektion\nEintritt: 10–15 
+ €\n\nSechste Ausgabe der Reihe „selektion“ im SASS Music Club\, Fr
+ eitag von 23 bis 6 Uhr mit Hainrich und Navid\; weitere Details folgen l
+ aut Club. Eintritt 10–15 € inklusive Willkommensgetränk. Alle SASS-
+ Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab 1
+ 8.\n\nhttps://rave.wien/e/2027-01-22-selektion-006
+URL:https://rave.wien/e/2027-01-22-selektion-006
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-23-selektion-007@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T050000
+SUMMARY:selektion 007
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Foxloe\, Konman\, Rizmo\nVeranstalter: selektion\nEintritt: 1
+ 0–15 €\n\nSiebte Ausgabe der Reihe „selektion“ im SASS Music Clu
+ b\, Samstag von 23 bis 5 Uhr mit Foxloe\, Konman und Rizmo\; weitere Det
+ ails folgen laut Club. Eintritt 10–15 € inklusive Willkommensgeträn
+ k. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet\;
+  Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-23-selektion-007
+URL:https://rave.wien/e/2027-01-23-selektion-007
+END:VEVENT
+END:VCALENDAR
