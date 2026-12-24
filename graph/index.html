@@ -106,8 +106,11 @@ const G=ForceGraph()(el("g")).backgroundColor("#08090b").nodeId("id").nodeVal(n=
     const hit=(x0,y0,x1,y1,own)=>{for(const b of put)if(x0<b[2]&&x1>b[0]&&y0<b[3]&&y1>b[1])return true;
       for(let gx=Math.floor(x0/CS);gx<=Math.floor(x1/CS);gx++)for(let gy=Math.floor(y0/CS);gy<=Math.floor(y1/CS);gy++)for(const o of OG.get(gx*7919+gy)||[]){if(o[3]===own)continue;const cx=Math.max(x0,Math.min(o[0],x1)),cy=Math.max(y0,Math.min(o[1],y1));if((cx-o[0])**2+(cy-o[1])**2<o[2]*o[2])return true}return false};
     let cnt=0;for(const c of cand){if(cnt>160)break;const n=c.n,fs=(n.r>12?14:12)*pr;ctx.font=`600 ${fs}px Barlow, Arial, sans-serif`;
-      const t=n.name.length>34?n.name.slice(0,33)+"…":n.name,w=ctx.measureText(t).width,sx=tf.a*n.x+tf.e,sy=tf.d*n.y+tf.f+n.r*tf.a+2*pr;
-      const box=[sx-w/2-2*pr,sy-1*pr,sx+w/2+2*pr,sy+fs+1*pr];if(n.id!==st.sel&&hit(...box,n))continue;put.push(box);cnt++;
+      const t=n.name.length>34?n.name.slice(0,33)+"…":n.name,w=ctx.measureText(t).width,cx=tf.a*n.x+tf.e,cy=tf.d*n.y+tf.f,rr=n.r*tf.a+2*pr;
+      // Platz suchen: unter, über, rechts, links vom Punkt (markierte Punkte probieren alle Seiten)
+      const spots=[[cx,cy+rr],[cx,cy-rr-fs],[cx+rr+w/2+2*pr,cy-fs/2],[cx-rr-w/2-2*pr,cy-fs/2]].slice(0,hl?4:1);
+      let sx=0,sy=0,box=null;for(const[x,y]of spots){const b=[x-w/2-2*pr,y-1*pr,x+w/2+2*pr,y+fs+1*pr];if(n.id===st.sel||!hit(...b,n)){sx=x;sy=y;box=b;break}}
+      if(!box)continue;put.push(box);cnt++;
       const dim=hl&&!hl.has(n.id);ctx.lineWidth=3*pr;ctx.strokeStyle="rgba(8,9,11,.85)";ctx.strokeText(t,sx,sy);ctx.fillStyle=dim?"rgba(233,236,241,.3)":"#e9ecf1";ctx.fillText(t,sx,sy)}
     ctx.restore()});
 // keine Simulation: alle Kräfte aus, Punkte stehen fest
@@ -129,7 +132,8 @@ function build(){
 // Anklicken: nur der Punkt und seine direkten Verbindungen werden hervorgehoben
 function select(id,center){st.sel=id;if(!id){hl=null;redraw();return}
   const n=DATA.nodes.find(x=>x.id===id);if(!n)return;hl=new Set([id,...(ADJ.get(id)||[])]);
-  if(center){G.centerAt(n.x,n.y,600);G.zoom(Math.max(G.zoom(),1.6),600)}else redraw()}
+  // so zoomen, dass alle direkt verbundenen Punkte im Bild sind
+  const pad=Math.min(innerWidth,innerHeight)*.12+40;G.zoomToFit(600,pad,x=>hl.has(x.id));setTimeout(redraw,650)}
 document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{const k=b.dataset.cat;st.cat[k]=st.cat[k]?0:1;b.setAttribute("aria-pressed",!!st.cat[k]);build()});
 {const i0=el("m0"),i1=el("m1"),MN=["Jän","Feb","Mär","Apr","Mai","Jun","Jul","Aug","Sep","Okt","Nov","Dez"],fm=m=>MN[+m.slice(5)-1]+" "+m.slice(0,4);
   [i0,i1].forEach(i=>{i.max=MON.length-1});i0.value=0;i1.value=MON.length-1;let tm=0;
