@@ -1,0 +1,393 @@
+{
+ "SubRosaDictum": {
+  "dir": "subrosadictum",
+  "seiten": [
+   {
+    "u": "https://subrosadictum.de/",
+    "final": "https://subrosadictum.de/",
+    "title": "SubRosaDictum | Exklusive Fetisch- &amp; BDSM-Events mit Stil"
+   }
+  ],
+  "kand": [
+   {
+    "u": "http://subrosadictum.de/wp-content/uploads/2025/05/2025-11-29-SRD-HotelLust-Logo-SRD.png",
+    "why": "schema",
+    "n": 1,
+    "datei": "1.png",
+    "w": 1800,
+    "h": 1800,
+    "format": "png"
+   },
+   {
+    "u": "http://subrosadictum.de/wp-content/uploads/2025/02/SRD_Weiss.png",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 1275,
+    "h": 849,
+    "format": "png"
+   },
+   {
+    "u": "https://subrosadictum.de/wp-content/uploads/2025/02/Subrosadictum_Logo.png",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.png",
+    "w": 2048,
+    "h": 1447,
+    "format": "png"
+   },
+   {
+    "u": "https://subrosadictum.de/wp-content/uploads/2025/02/SRD_Favicon-150x150.png",
+    "why": "icon",
+    "n": 4,
+    "datei": "4.png",
+    "w": 150,
+    "h": 150,
+    "format": "png"
+   },
+   {
+    "u": "https://subrosadictum.de/wp-content/uploads/2025/02/SRD_Favicon-300x300.png",
+    "why": "icon",
+    "n": 5,
+    "datei": "5.png",
+    "w": 300,
+    "h": 300,
+    "format": "png"
+   }
+  ]
+ },
+ "Collapse": {
+  "dir": "collapse",
+  "seiten": [
+   {
+    "u": "https://www.collapse-recordings.com",
+    "final": "https://www.collapse-recordings.com/",
+    "title": "Collapse Recordings"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://www.collapse-recordings.com/assets/Logo_Header_Left.svg",
+    "why": "img-logo",
+    "n": 1,
+    "datei": "1.svg",
+    "w": 2039,
+    "h": 400,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.collapse-recordings.com/assets/hero/HeroLogo.svg",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 525,
+    "h": 423,
+    "format": "svg"
+   },
+   {
+    "u": "https://www.collapse-recordings.com/assets/FooterLogo.svg",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.svg",
+    "w": 206,
+    "h": 167,
+    "format": "svg"
+   }
+  ]
+ },
+ "Bestand": {
+  "dir": "bestand",
+  "seiten": [
+   {
+    "u": "https://bestand.org",
+    "final": "https://bestand.org/",
+    "title": "Bestand"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://bestand.org/apple-icon-12o0cb.png?a8572fc0c30aedb8",
+    "why": "apple-touch-icon",
+    "n": 1,
+    "datei": "1.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "up/or": {
+  "dir": "up-or",
+  "seiten": [
+   {
+    "u": "https://bestand.org/",
+    "final": "https://bestand.org/",
+    "title": "Bestand"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://bestand.org/apple-icon-12o0cb.png?a8572fc0c30aedb8",
+    "why": "apple-touch-icon",
+    "n": 1,
+    "datei": "1.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   }
+  ]
+ },
+ "euphonic records": {
+  "dir": "euphonic-records",
+  "seiten": [
+   {
+    "u": "https://www.euphonic.de/",
+    "err": "fetch failed"
+   }
+  ],
+  "kand": []
+ },
+ "Triple A Events": {
+  "dir": "triple-a-events",
+  "seiten": [
+   {
+    "u": "https://www.aaa-events.at/",
+    "final": "https://www.aaa-events.at/",
+    "title": "Triple A Events — Access Another Atmosphere"
+   }
+  ],
+  "kand": []
+ },
+ "FM4 Unlimited": {
+  "dir": "fm4-unlimited",
+  "seiten": [
+   {
+    "u": "https://fm4.orf.at/radio/stories/fm4unlimited/",
+    "final": "https://fm4.orf.at/radio/stories/fm4unlimited/",
+    "title": "FM4 Unlimited - fm4.ORF.at Radio"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/fm4.logo.svg",
+    "why": "img-logo",
+    "n": 1,
+    "datei": "1.svg",
+    "w": 274,
+    "h": 252,
+    "format": "svg"
+   },
+   {
+    "u": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/orf-brick.svg",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 81,
+    "h": 35,
+    "format": "svg"
+   },
+   {
+    "u": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/favicon.ico",
+    "why": "shortcut icon",
+    "err": "kein Bild"
+   },
+   {
+    "u": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-iphone.png",
+    "why": "apple-touch-icon",
+    "n": 3,
+    "datei": "3.png",
+    "w": 60,
+    "h": 60,
+    "format": "png"
+   },
+   {
+    "u": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-ipad.png",
+    "why": "apple-touch-icon",
+    "n": 4,
+    "datei": "4.png",
+    "w": 76,
+    "h": 76,
+    "format": "png"
+   },
+   {
+    "u": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-iphone-retina.png",
+    "why": "apple-touch-icon",
+    "n": 5,
+    "datei": "5.png",
+    "w": 120,
+    "h": 120,
+    "format": "png"
+   },
+   {
+    "u": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-ipad-retina.png",
+    "why": "apple-touch-icon",
+    "n": 6,
+    "datei": "6.png",
+    "w": 152,
+    "h": 152,
+    "format": "png"
+   },
+   {
+    "u": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-iphone7.png",
+    "why": "apple-touch-icon",
+    "n": 7,
+    "datei": "7.png",
+    "w": 180,
+    "h": 180,
+    "format": "png"
+   },
+   {
+    "u": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-android.png",
+    "why": "icon",
+    "n": 8,
+    "datei": "8.png",
+    "w": 192,
+    "h": 192,
+    "format": "png"
+   }
+  ]
+ },
+ "Vitamin.BPM": {
+  "dir": "vitamin-bpm",
+  "seiten": [
+   {
+    "u": "https://vitaminbpm.com",
+    "final": "https://vitaminbpm.com/",
+    "title": "Vitamin.BPM — Techno Kollektiv & DJ-Booking aus Wien"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://vitaminbpm.com/logo.jpeg",
+    "why": "schema",
+    "n": 1,
+    "datei": "1.jpg",
+    "w": 640,
+    "h": 640,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://vitaminbpm.com/favicon.svg",
+    "why": "icon",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 133,
+    "h": 133,
+    "format": "svg"
+   },
+   {
+    "u": "https://vitaminbpm.com/og-card.jpg",
+    "why": "og",
+    "n": 3,
+    "datei": "3.jpg",
+    "w": 1200,
+    "h": 628,
+    "format": "jpeg"
+   },
+   {
+    "u": "https://vitaminbpm.com/1200",
+    "why": "og",
+    "err": "kein Bild"
+   },
+   {
+    "u": "https://vitaminbpm.com/628",
+    "why": "og",
+    "err": "kein Bild"
+   },
+   {
+    "u": "https://vitaminbpm.com/Vitamin.BPM%20%E2%80%94%20TECHNO-KOLLEKTIV%20aus%20Wien.",
+    "why": "og",
+    "err": "kein Bild"
+   }
+  ]
+ },
+ "Ungeniert": {
+  "dir": "ungeniert",
+  "seiten": [
+   {
+    "u": "https://ungeniert.org/",
+    "final": "https://ungeniert.org/",
+    "title": "UNGENIERT – Sex Positive Parties @ Libelle Wien"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://ungeniert.org/images/logo-ungeniert.png",
+    "why": "img-logo",
+    "n": 1,
+    "datei": "1.png",
+    "w": 1600,
+    "h": 323,
+    "format": "png"
+   },
+   {
+    "u": "https://ungeniert.org/favicon.svg",
+    "why": "icon",
+    "n": 2,
+    "datei": "2.svg",
+    "w": 133,
+    "h": 133,
+    "format": "svg"
+   },
+   {
+    "u": "https://ungeniert.org/images/og-default.jpg",
+    "why": "og",
+    "n": 3,
+    "datei": "3.jpg",
+    "w": 1200,
+    "h": 630,
+    "format": "jpeg"
+   }
+  ]
+ },
+ "Panzerschokolade": {
+  "dir": "panzerschokolade",
+  "seiten": [
+   {
+    "u": "https://panzerschokolade.klingt.org/",
+    "final": "https://panzerschokolade.klingt.org/",
+    "title": "Panzerschokolade - Ӎ¥§ŁƎȐӋ ѺӺ ӍɅͶԞіŋÐ"
+   }
+  ],
+  "kand": []
+ },
+ "RaveCon": {
+  "dir": "ravecon",
+  "seiten": [
+   {
+    "u": "https://mindentertainment.org/events",
+    "final": "https://mindentertainment.org/events",
+    "title": "Events - Mind Entertainment | Electronic Dance Music Collective"
+   }
+  ],
+  "kand": [
+   {
+    "u": "https://mindentertainment.org/files/design/logo_small.png",
+    "why": "img-logo",
+    "n": 1,
+    "datei": "1.png",
+    "w": 200,
+    "h": 53,
+    "format": "png"
+   },
+   {
+    "u": "https://mindentertainment.org/files/bilder/MindER_Logo.png",
+    "why": "img-logo",
+    "n": 2,
+    "datei": "2.png",
+    "w": 500,
+    "h": 500,
+    "format": "png"
+   },
+   {
+    "u": "https://mindentertainment.org/files/bilder/MindE_Logo2024_Trans_Weiss_500x500.png",
+    "why": "img-logo",
+    "n": 3,
+    "datei": "3.png",
+    "w": 500,
+    "h": 500,
+    "format": "png"
+   }
+  ]
+ }
+}
