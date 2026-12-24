@@ -2896,5 +2896,60 @@ window.PRUEF=[
     "Moff & Tarkin"
    ]
   ]
+ },
+ {
+  "id": "lineup-ev-2026-12-26-salvation-disko-floors",
+  "ts": "2026-12-24",
+  "lauf": "luecken-e79",
+  "typ": "lineup",
+  "titel": "Salvation Disko 26.12. (Tagada): Lineup unklar getrennt",
+  "text": "frey-tag.at nennt als Lineup die Zeilen „Derrick F.“ und „Raw Plu69“. In AR gibt es „Derrick Raw“ mit Alias „Derrick F. Raw“ – vermutlich ist das Lineup Derrick F. Raw + Plu69. Nicht eingetragen, weil die Trennung unsicher ist.",
+  "links": [
+   "https://frey-tag.at/kalender/salvation-disko?s=rkkTgGr2R"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2026-12-26-salvation-disko",
+   "title": "Salvation Disko",
+   "data": {
+    "floors": [
+     {
+      "f": "",
+      "a": [
+       "Derrick Raw",
+       "Plu69"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "hinweis-psyjungle-nye-31-12-loop-eventseite-zeigt-jetzt-vvax",
+  "ts": "2026-12-24",
+  "lauf": "luecken-e79",
+  "typ": "hinweis",
+  "titel": "PsyJungle NYE 31.12. (Loop): Eventseite zeigt jetzt „VVAX“",
+  "text": "Die Loop-Adresse des PsyJungle-Events leitet inzwischen auf „VVAX“ (31.12., 22–06 Uhr, Vinyl Techno, freie Spende) weiter. goabase führt PsyJungle weiter. Bitte prüfen, ob PsyJungle bei Loop noch stattfindet oder ersetzt wurde.",
+  "links": [
+   "https://loop.co.at/event/nachtaktiv-presents-psyjungle-new-years-eve_31_12_26/",
+   "https://www.goabase.net/party/psyjungle-new-years-eve-loop-vienna/118726",
+   "https://ra.co/events/2586705"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-yulemorph-24-12-the-chamber-goabase-seite-zeigt-anderes-event",
+  "ts": "2026-12-24",
+  "lauf": "luecken-e79",
+  "typ": "hinweis",
+  "titel": "YULEMORPH 24.12. (The Chamber): goabase-Seite zeigt anderes Event",
+  "text": "Die goabase-Seite 118724 von YULEMORPH zeigt jetzt „Silent Night Expedition“ (18.12.) desselben Veranstalters. Bitte prüfen, ob YULEMORPH noch stattfindet.",
+  "links": [
+   "https://www.goabase.net/party/yulemorph/118724"
+  ],
+  "karten": []
  }
 ];
