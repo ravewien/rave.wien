@@ -13,6 +13,7 @@ const LOGOBOX={
 "https://f4.bcbits.com/img/0024118710_2.jpg":[350,350,0,0,350,350,"#ffffff"],
 "https://f4.bcbits.com/img/0024915830_10.jpg":[480,480,98,0,382,480,"#f6f6f6"],
 "https://f4.bcbits.com/img/0033112042_10.jpg":[1200,1200,120,122,1080,1080,"#ffffff"],
+"https://f4.bcbits.com/img/0034182722_10.jpg":[1000,1000,5,266,994,734,"#000000"],
 "https://f4.bcbits.com/img/0034374240_10.jpg":[1200,1200,0,0,1200,1200,"#ffffff"],
 "https://f4.bcbits.com/img/0037847998_21.jpg":[120,120,7,43,113,76,"#d4d4d4"],
 "https://f4.bcbits.com/img/0037885999_10.jpg":[1200,1200,299,277,912,897,"#000000"],
