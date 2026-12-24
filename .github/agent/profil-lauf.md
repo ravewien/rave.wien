@@ -126,3 +126,5 @@ Die Abschluss-Nachricht zusätzlich als Datei ins Repo legen, damit die täglich
 **keinBio:1** bei einem Artist (vom Betreiber gesetzt): NIE eine Bio ergänzen, auch nicht als leeres Feld befüllen.
 
 - REIHE ↔ VERANSTALTER VERLINKEN (vom Betreiber am 24.12.2026 verlangt): Wird eine Reihe von einem Kollektiv/Promoter/Label gemacht (eigene Website, Beschreibung „veranstaltet von …“, Flyer „X presents“), trägt man das bei der REIHE als CI[Reihe].by:["Veranstalter-Schlüssel"] ein (Schlüssel genau wie in CI, z. B. Nachtschub → by:["GDN"]). Die Gegenrichtung (Reihen beim Kollektiv) zeigt die Seite automatisch. Fehlt der Veranstalter in CI, zuerst anlegen.
+
+- VERANSTALTER-ART (vom Betreiber am 24.12.2026 verlangt): Jeder Veranstalter in CI braucht type – ["Reihe"], ["Kollektiv"], ["Label"], ["Promoter"] oder Kombinationen. Bei jedem bearbeiteten CI ohne type die Art aus eigener Website/Instagram/RA bestimmen und setzen; Reihenfolge: Veranstalter mit Events in den nächsten 2 Wochen, dann alle kommenden, dann vergangene. Radios, Läden und einzelne DJs bekommen kein type.
