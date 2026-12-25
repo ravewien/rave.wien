@@ -3003,5 +3003,19 @@ window.PRUEF=[
    "https://soundcloud.com/kanderuk"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-31-12-psyjungle-new-year-s-eve-loop-fuhrt-das-event-nicht-mehr",
+  "ts": "2026-12-25",
+  "lauf": "luecken-e82",
+  "typ": "hinweis",
+  "titel": "31.12. PsyJungle New Year's Eve – Loop führt das Event nicht mehr",
+  "text": "Die frühere Loop-Eventseite für PsyJungle (31.12.) zeigt jetzt das Event VVAX (Vinyl Techno, 22–06 Uhr); im Loop-Programm steht für Silvester nur noch VVAX. Goabase führt PsyJungle weiter als „Scheduled“ im Loop – möglicherweise verlegt oder abgesagt, vok:1 ist evtl. nicht mehr richtig.",
+  "links": [
+   "https://loop.co.at/event/nachtaktiv-presents-psyjungle-new-years-eve_31_12_26/",
+   "https://loop.co.at/events/kategorie/club/",
+   "https://www.goabase.net/party/psyjungle-new-years-eve-loop-vienna/118726"
+  ],
+  "karten": []
  }
 ];
