@@ -1,0 +1,41 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Raw Plu69 · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2026-12-26-salvation-disko@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T210000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Salvation Disko
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Derrick F.\, Raw Plu69\n\nDer Nebel schluckt das Weihnachtsli
+ ed\, ein tiefer Ton\, der heilend bebt. Wir treiben fort\, wohins versch
+ ied\, bis nur die Nacht allein noch lebt …\n\nhttps://rave.wien/e/2026
+ -12-26-salvation-disko
+URL:https://rave.wien/e/2026-12-26-salvation-disko
+END:VEVENT
+END:VCALENDAR

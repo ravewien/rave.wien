@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-23-tocame-release-party@rave.wien
-DTSTAMP:20261223T000000Z
-DTSTART;TZID=Europe/Vienna:20261223T210000
-DTEND;TZID=Europe/Vienna:20261224T030000
-SUMMARY:TÓCAME Release Party
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:JP Bechamel\, Rumi de Baires\n\nRelease-Party „TÓCAME“ a
- m Mittwoch vor Weihnachten im Club Praterstraße\, laut Techno Airlines 
- von 21 bis 3 Uhr. Es legen JP Bechamel und Rumi de Baires auf. Welche Ve
- röffentlichung gefeiert wird\, Preis und Flyer waren bei Redaktionsschl
- uss noch nicht bekannt\; Tickets laufen über Resident Advisor.\n\nhttps
- ://rave.wien/e/2026-12-23-tocame-release-party
-URL:https://rave.wien/e/2026-12-23-tocame-release-party
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
 DTSTAMP:20261224T000000Z
 DTSTART;TZID=Europe/Vienna:20261224T220000
@@ -172,12 +157,10 @@ DTSTART;TZID=Europe/Vienna:20261226T210000
 DTEND;TZID=Europe/Vienna:20261227T040000
 SUMMARY:Salvation Disko
 LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:\nSalvation Disko im Tagada am Stefanitag: eine Techno-Nacht 
- von 21 bis 4 Uhr. Angekündigt wird sie mit einem kurzen Gedicht über N
- ebel\, einen tiefen\, heilend bebenden Ton und eine Nacht\, die das Weih
- nachtslied verschluckt. Laut frey-tag.at stehen Derrick F. und Raw Plu69
-  im Lineup. Ein Eintrittspreis ist noch nicht angegeben.\n\nhttps://rave
- .wien/e/2026-12-26-salvation-disko
+DESCRIPTION:Derrick F.\, Raw Plu69\n\nDer Nebel schluckt das Weihnachtsli
+ ed\, ein tiefer Ton\, der heilend bebt. Wir treiben fort\, wohins versch
+ ied\, bis nur die Nacht allein noch lebt …\n\nhttps://rave.wien/e/2026
+ -12-26-salvation-disko
 URL:https://rave.wien/e/2026-12-26-salvation-disko
 END:VEVENT
 BEGIN:VEVENT
@@ -411,6 +394,17 @@ DESCRIPTION:Veranstalter: Ausländer Haus\nEintritt: Early Bird 13\,65
  en Süden\; das Lineup ist noch nicht veröffentlicht.\n\nhttps://rave.w
  ien/e/2026-12-31-auslander-haus-new-year-s-party
 URL:https://rave.wien/e/2026-12-31-auslander-haus-new-year-s-party
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-vvax@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:VVAX
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Veranstalter: VVAX\nEintritt frei (freie Spende)\n\nhttps://r
+ ave.wien/e/2026-12-31-vvax
+URL:https://rave.wien/e/2026-12-31-vvax
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-new-year-s-eve@rave.wien
@@ -1285,6 +1279,18 @@ DESCRIPTION:Kat.lysa\, Nilya\, RENIA\nVeranstalter: am:topia\n\nNeue Ausg
 URL:https://rave.wien/e/2027-01-16-am-topia
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-16-hypertrash-x-rosarote-bar-pres-gfoty@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T223000
+DTEND;TZID=Europe/Vienna:20270117T043000
+SUMMARY:HYPERTRASH x Rosarote Bar pres. GFOTY
+LOCATION:Rote Bar – Volkstheater\, Arthur-Schnitzler-Platz 1\, 1070 Wien
+DESCRIPTION:GFOTY\, FVLCRVM\, Antonia XM\, yarx\, Peter Puenktlich\, hapu
+ k\nVeranstalter: Hypertrash\n\nhttps://rave.wien/e/2027-01-16-hypertrash
+ -x-rosarote-bar-pres-gfoty
+URL:https://rave.wien/e/2027-01-16-hypertrash-x-rosarote-bar-pres-gfoty
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-16-contrast-pres-the-return-of-noisia@rave.wien
 DTSTAMP:20270116T000000Z
 DTSTART;TZID=Europe/Vienna:20270116T230000
@@ -1834,6 +1840,21 @@ DESCRIPTION:Votiv\nEintritt: 10–15 €\n\nVotiv Session im SASS Music C
 URL:https://rave.wien/e/2027-01-29-votiv-session
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-29-wawa-all-black-edition@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T230000
+DTEND;TZID=Europe/Vienna:20270130T050000
+SUMMARY:WAWA – All Black Edition
+LOCATION:Dam Dam\, Landstraßer Hauptstraße 2\, 1030 Wien
+DESCRIPTION:Eunice Beckmann\, Xnia\, Johanna\, Alice (Zurich)\, Kuelo\, M
+ c Toya\nVeranstalter: WAWA\nEintritt: 11\,99 €\n\nZum ersten Mal über
+ nimmt WAWA Wien – mit einem rein weiblichen Line-up und zusätzlichen 
+ Community-Slots für aufstrebende Künstlerinnen\, die das Publikum mitb
+ estimmt. Dresscode: all black\; Einlass laut Veranstalter ab 20 Jahren.\
+ n\nhttps://rave.wien/e/2027-01-29-wawa-all-black-edition
+URL:https://rave.wien/e/2027-01-29-wawa-all-black-edition
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-29-phase-01@rave.wien
 DTSTAMP:20270129T000000Z
 DTSTART;TZID=Europe/Vienna:20270129T235500
@@ -1945,6 +1966,17 @@ DESCRIPTION:Veranstalter: AWSM\nEintritt: 20–35 € zzgl. Gebühr\n\nDi
 URL:https://rave.wien/e/2027-01-30-awsm-skyscraper-edition
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-30-flashback-techno-classics-allstars@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T230000
+DTEND;TZID=Europe/Vienna:20270131T040000
+SUMMARY:FLASHBACK – Techno Classics „Allstars“
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Flashback\n\nhttps://rave.wien/e/2027-01-30-fla
+ shback-techno-classics-allstars
+URL:https://rave.wien/e/2027-01-30-flashback-techno-classics-allstars
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-31-morgengymnastik-flashback@rave.wien
 DTSTAMP:20270131T000000Z
 DTSTART;TZID=Europe/Vienna:20270131T060000
@@ -2012,6 +2044,23 @@ DESCRIPTION:Paquita Gordon\, Felix Rupprecht\, Dreya\nVeranstalter: Rediv
  ar noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-05-redivider-pres-
  paquita-gordon
 URL:https://rave.wien/e/2027-02-05-redivider-pres-paquita-gordon
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-verknallt-w-clara-cuve-kander@rave.wien
+DTSTAMP:20270205T000000Z
+DTSTART;TZID=Europe/Vienna:20270205T230000
+DTEND;TZID=Europe/Vienna:20270206T060000
+SUMMARY:VERKNALLT w/ Clara Cuvé & Kander
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Clara Cuvé\, Kander\nVeranstalter: Verknallt\nEintritt: ab 2
+ 2\,90 €\n\nZwei Debüts\, zwei Sounds\, ein Dancefloor. Die deutsche K
+ ünstlerin Clara Cuvé bringt eine große Bandbreite mit – von schnell
+ em\, groovigem Techno bis zu Schranz und Hard Techno. Der in Manchester 
+ geborene Kander ergänzt sie mit seiner eigenen Spielart von Hard Bounce
+ \, Schranz und Hard Techno. Eine Nacht\, die nie an einem Ort bleibt. Th
+ at's VERKNALLT. Weitere Acts folgen.\n\nhttps://rave.wien/e/2027-02-05-v
+ erknallt-w-clara-cuve-kander
+URL:https://rave.wien/e/2027-02-05-verknallt-w-clara-cuve-kander
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-06-sama-recordings-pres-schweben@rave.wien
@@ -31234,5 +31283,20 @@ DESCRIPTION:Mariam Rezaei\nVeranstalter: Ventil Records\nEintritt: 10 €
  -mariam-re
 URL:https://rave.wien/e/2026-12-21-ventil-records-pres-eardrum-residency-
  w-mariam-re
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-23-tocame-release-party@rave.wien
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Vienna:20261223T210000
+DTEND;TZID=Europe/Vienna:20261224T030000
+SUMMARY:TÓCAME Release Party
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:JP Bechamel\, Rumi de Baires\n\nRelease-Party „TÓCAME“ a
+ m Mittwoch vor Weihnachten im Club Praterstraße\, laut Techno Airlines 
+ von 21 bis 3 Uhr. Es legen JP Bechamel und Rumi de Baires auf. Welche Ve
+ röffentlichung gefeiert wird\, Preis und Flyer waren bei Redaktionsschl
+ uss noch nicht bekannt\; Tickets laufen über Resident Advisor.\n\nhttps
+ ://rave.wien/e/2026-12-23-tocame-release-party
+URL:https://rave.wien/e/2026-12-23-tocame-release-party
 END:VEVENT
 END:VCALENDAR

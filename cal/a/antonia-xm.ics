@@ -41,4 +41,16 @@ DESCRIPTION:acideplastique\, Amblio\, Antonia XM\, Xavior™\, CHAYA\, es
  ld-nye-2027
 URL:https://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-2027
 END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-16-hypertrash-x-rosarote-bar-pres-gfoty@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T223000
+DTEND;TZID=Europe/Vienna:20270117T043000
+SUMMARY:HYPERTRASH x Rosarote Bar pres. GFOTY
+LOCATION:Rote Bar – Volkstheater\, Arthur-Schnitzler-Platz 1\, 1070 Wien
+DESCRIPTION:GFOTY\, FVLCRVM\, Antonia XM\, yarx\, Peter Puenktlich\, hapu
+ k\nVeranstalter: Hypertrash\n\nhttps://rave.wien/e/2027-01-16-hypertrash
+ -x-rosarote-bar-pres-gfoty
+URL:https://rave.wien/e/2027-01-16-hypertrash-x-rosarote-bar-pres-gfoty
+END:VEVENT
 END:VCALENDAR

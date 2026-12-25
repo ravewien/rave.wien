@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eunice Beckmann · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-29-wawa-all-black-edition@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T230000
+DTEND;TZID=Europe/Vienna:20270130T050000
+SUMMARY:WAWA – All Black Edition
+LOCATION:Dam Dam\, Landstraßer Hauptstraße 2\, 1030 Wien
+DESCRIPTION:Eunice Beckmann\, Xnia\, Johanna\, Alice (Zurich)\, Kuelo\, M
+ c Toya\nVeranstalter: WAWA\nEintritt: 11\,99 €\n\nZum ersten Mal über
+ nimmt WAWA Wien – mit einem rein weiblichen Line-up und zusätzlichen 
+ Community-Slots für aufstrebende Künstlerinnen\, die das Publikum mitb
+ estimmt. Dresscode: all black\; Einlass laut Veranstalter ab 20 Jahren.\
+ n\nhttps://rave.wien/e/2027-01-29-wawa-all-black-edition
+URL:https://rave.wien/e/2027-01-29-wawa-all-black-edition
+END:VEVENT
+END:VCALENDAR

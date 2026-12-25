@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-30-flashback-techno-classics-allstars@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T230000
+DTEND;TZID=Europe/Vienna:20270131T040000
+SUMMARY:FLASHBACK – Techno Classics „Allstars“
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Flashback\n\nhttps://rave.wien/e/2027-01-30-fla
+ shback-techno-classics-allstars
+URL:https://rave.wien/e/2027-01-30-flashback-techno-classics-allstars
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-31-morgengymnastik-flashback@rave.wien
 DTSTAMP:20270131T000000Z
 DTSTART;TZID=Europe/Vienna:20270131T060000

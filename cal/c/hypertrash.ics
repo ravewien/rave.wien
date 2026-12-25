@@ -26,6 +26,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-16-hypertrash-x-rosarote-bar-pres-gfoty@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T223000
+DTEND;TZID=Europe/Vienna:20270117T043000
+SUMMARY:HYPERTRASH x Rosarote Bar pres. GFOTY
+LOCATION:Rote Bar – Volkstheater\, Arthur-Schnitzler-Platz 1\, 1070 Wien
+DESCRIPTION:GFOTY\, FVLCRVM\, Antonia XM\, yarx\, Peter Puenktlich\, hapu
+ k\nVeranstalter: Hypertrash\n\nhttps://rave.wien/e/2027-01-16-hypertrash
+ -x-rosarote-bar-pres-gfoty
+URL:https://rave.wien/e/2027-01-16-hypertrash-x-rosarote-bar-pres-gfoty
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-01-31-hypertrash-loud-queer-annoying@rave.wien
 DTSTAMP:20260131T000000Z
 DTSTART;VALUE=DATE:20260131

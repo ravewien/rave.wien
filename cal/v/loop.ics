@@ -43,6 +43,17 @@ DESCRIPTION:Ananda\, Lee U Mash\, Petronik\, Progtamin\nVeranstalter: Nac
 URL:https://rave.wien/e/2026-12-31-psyjungle-new-year-s-eve
 END:VEVENT
 BEGIN:VEVENT
+UID:2026-12-31-vvax@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:VVAX
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Veranstalter: VVAX\nEintritt frei (freie Spende)\n\nhttps://r
+ ave.wien/e/2026-12-31-vvax
+URL:https://rave.wien/e/2026-12-31-vvax
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-02-tiefklang-sound-system-rebrand-reveal@rave.wien
 DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Vienna:20270102T210000

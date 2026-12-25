@@ -174,6 +174,17 @@ DESCRIPTION:Mainfloor: Supergloss\, DJ Hyperdrive\, MARØ\, Max Wagner\,
 URL:https://rave.wien/e/2027-01-29-mahlwerk-supergloss-dj-hyperdrive
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-30-flashback-techno-classics-allstars@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T230000
+DTEND;TZID=Europe/Vienna:20270131T040000
+SUMMARY:FLASHBACK – Techno Classics „Allstars“
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Flashback\n\nhttps://rave.wien/e/2027-01-30-fla
+ shback-techno-classics-allstars
+URL:https://rave.wien/e/2027-01-30-flashback-techno-classics-allstars
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-05-push-w-gigi-fm@rave.wien
 DTSTAMP:20270205T000000Z
 DTSTART;TZID=Europe/Vienna:20270205T230000

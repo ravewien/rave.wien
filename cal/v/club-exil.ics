@@ -60,6 +60,23 @@ DESCRIPTION:Eintritt: 10 € (Blind Ticket)\n\nErste Kranke-Welt-Ausgabe
 URL:https://rave.wien/e/2027-01-23-kranke-welt
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-05-verknallt-w-clara-cuve-kander@rave.wien
+DTSTAMP:20270205T000000Z
+DTSTART;TZID=Europe/Vienna:20270205T230000
+DTEND;TZID=Europe/Vienna:20270206T060000
+SUMMARY:VERKNALLT w/ Clara Cuvé & Kander
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Clara Cuvé\, Kander\nVeranstalter: Verknallt\nEintritt: ab 2
+ 2\,90 €\n\nZwei Debüts\, zwei Sounds\, ein Dancefloor. Die deutsche K
+ ünstlerin Clara Cuvé bringt eine große Bandbreite mit – von schnell
+ em\, groovigem Techno bis zu Schranz und Hard Techno. Der in Manchester 
+ geborene Kander ergänzt sie mit seiner eigenen Spielart von Hard Bounce
+ \, Schranz und Hard Techno. Eine Nacht\, die nie an einem Ort bleibt. Th
+ at's VERKNALLT. Weitere Acts folgen.\n\nhttps://rave.wien/e/2027-02-05-v
+ erknallt-w-clara-cuve-kander
+URL:https://rave.wien/e/2027-02-05-verknallt-w-clara-cuve-kander
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-13-kinky-galore-wien@rave.wien
 DTSTAMP:20270313T000000Z
 DTSTART;TZID=Europe/Vienna:20270313T210000
