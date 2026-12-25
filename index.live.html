@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-qmZ8EB/FrmbN5yVavCf1jTuwl8MQh8ekIgahRsawtDY=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-TyvuaUE/RG86f8ehj3d8h6eAm8oDtL6jrSMT5FZMv5o=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-9WlBBINDyh3sMfjo3YUx/QzlHFHBDzKnx4st/vVbYH8=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Alle Techno-, House- und Rave-Events in Wien auf einen Blick: Lineups, Timetables, Preise, Locations, Kollektive und Artists – täglich aktualisiert.">
 <meta property="og:site_name" content="rave.wien">
@@ -2307,9 +2307,12 @@ function loadLeaflet(){if(LEAF)return Promise.resolve(LEAF);if(LEAFP)return LEAF
   LEAFP=new Promise((ok,no)=>{if(!document.getElementById("leafcss")){const c=document.createElement("style");c.id="leafcss";c.textContent=LEAFCSS;document.head.appendChild(c)}
     const sc=document.createElement("script");sc.src="vendor/leaflet.js?v=1.9.4";sc.onload=()=>{LEAF=window.L;try{LEAF.noConflict()}catch(_){}ok(LEAF)};sc.onerror=no;document.head.appendChild(sc)});return LEAFP}
 // Desktop: Karte füllt den Bildschirm bis zum unteren Rand
-function fitMapH(){const el=$("lmap");if(!el)return;if(innerWidth<900){el.style.height="";return}
-  const top=el.getBoundingClientRect().top+scrollY;const pad=el.closest(".lmapwrap"),pb=pad?parseFloat(getComputedStyle(pad).paddingBottom)||0:0;el.style.height=Math.max(420,innerHeight-top-pb-34)+"px";if(LMAP)LMAP.invalidateSize()}
-addEventListener("resize",()=>{if(st.view==="loc")fitMapH()},{passive:true});
+// Karte füllt den Bildschirm bis zum unteren Rand, Legende bleibt sichtbar (auch am Handy)
+function fitMapH(){const el=$("lmap");if(!el)return;const mob=innerWidth<900;
+  const top=el.getBoundingClientRect().top+scrollY;const pad=el.closest(".lmapwrap"),pb=pad?parseFloat(getComputedStyle(pad).paddingBottom)||0:0;
+  const vh=(window.visualViewport&&visualViewport.height)||innerHeight;el.style.height=Math.max(mob?300:420,Math.round(vh-top-pb-(mob?18:34)))+"px";if(LMAP)LMAP.invalidateSize()}
+// am Handy nur bei Breitenänderung neu rechnen (nicht wenn die Adressleiste ein-/ausfährt)
+let FMW=innerWidth;addEventListener("resize",()=>{if(st.view!=="loc")return;if(innerWidth<900&&innerWidth===FMW)return;FMW=innerWidth;fitMapH()},{passive:true});
 // Locations: Untermenü Karte (Standard) | Liste
 let LVW="map";
 document.addEventListener("click",ev=>{const b=ev.target.closest("[data-lvw]");if(!b||b.dataset.lvw===LVW)return;LVW=b.dataset.lvw;gc("locations-ansicht/"+(LVW==="map"?"karte":"liste"),"Locations: "+(LVW==="map"?"Karte":"Liste"));renderList()});
