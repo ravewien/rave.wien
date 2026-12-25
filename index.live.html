@@ -1066,6 +1066,8 @@ html.a-cursor :is(a,button,[role=button],label,summary,input,select,[data-vopen]
 .ctyp button:hover{color:var(--fg)}
 .ctyp button[aria-pressed="true"]{background:var(--c-col);color:#111}
 .ctyp.lvw button[aria-pressed="true"]{background:var(--c-ven);color:#06140a}
+/* iOS zoomt bei Eingabefeldern unter 16px automatisch hinein und bleibt dann verschoben – darum am Handy mindestens 16px */
+@media (max-width:899.98px){input,select,textarea{font-size:max(16px,1em)!important}}
 @media (max-width:600px){.ctyp button{padding:6px 7px;font-size:11px;letter-spacing:.04em}.ctyp button small{font-size:9px}}
 
 /* Veranstalter-Karte: Reihe ↔ Kollektiv verlinkt */
