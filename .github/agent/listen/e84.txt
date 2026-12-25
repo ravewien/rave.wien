@@ -1,0 +1,10 @@
+# Sonderlauf Events – Liste e84 (9) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen
+2027-01-17-morgengymnastik	2027-01-17	SASS Music Club	Morgengymnastik	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/morgengymnastik-181
+2027-01-21-donnerstag-nacht-selektion-005	2027-01-21	SASS Music Club	Donnerstag Nacht – selektion 005	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/donnerstag-nacht-61
+2027-01-21-flotte-karotte-2	2027-01-21	Kramladen	Flotte Karotte #2	price,lineup,flyer	2026-12-24	https://www.technoairlines.com/event/flotte-karotte-2-kramladen-2027-01-21 https://www.technoairlines.com/events/vienna/2027-01 https://ra.co/events/2615329
+2027-01-22-shadow-yard-4-0	2027-01-22	Loop	Shadow Yard 4.0	lineup	2026-12-14	https://loop.co.at/event/shadow-yard-4-0_22_1_26/ https://loop.co.at/events/kategorie/club/
+2027-01-22-semmelweisklinik-open-decks	2027-01-22	Semmelweisklinik	Semmelweisklinik Open Decks	genres,price,lineup,flyer,tickets	2026-12-13	https://ra.co/events/2593224
+2027-01-22-ungeniert-vol-6	2027-01-22	Libelle	Ungeniert Vol. 6	lineup	2026-12-17	https://ungeniert.org/events/ungeniert-vol-6/
+2027-01-22-alert-a	2027-01-22	FLUCC	ALERT[A]	price	2026-12-13	https://www.technoairlines.com/event/alerta-flucc-2027-01-22 https://ra.co/events/2599446
+2027-01-22-selektion-006	2027-01-22	SASS Music Club	selektion 006	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/selektion-006
+2027-01-22-funkloch-charged-003	2027-01-22	Club Lucia	Funkloch Charged 003	price,flyer	2026-12-18	https://www.technoairlines.com/event/funkloch-charged-003-club-lucia-2027-01-22 https://www.technoairlines.com/club/club-lucia-vienna https://ra.co/events/2611444
