@@ -1290,6 +1290,12 @@ const CG={
  ],
  "Phase Vault Vienna": [
   "Techno"
+ ],
+ "WAWA": [
+  "Amapiano",
+  "Afro House",
+  "Afro Tech",
+  "Afrobeats"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","am:topia","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","BACKROOM","Barracuda Music","BARVY","Baseline","Bass Cave","BASS&BUNT","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","BUSY-ACTION","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOOSE RHYTHMS","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","Mutualism","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Night of the Dark Tales","Nightdelica","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Phase Vault Vienna","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schimmer Records","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","selektion","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verirrt","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","WAWA","Wien Modern","Wiener Mischung","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Nights","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","ZwoKollektiv","Zyklop Audio"];
@@ -7711,6 +7717,19 @@ const CI={
   "src": [
    "https://loop.co.at/events/kategorie/club/"
   ]
+ },
+ "WAWA": {
+  "de": "WAWA ist eine Partyreihe mit rein weiblichem Lineup für Amapiano, Afro House, Afro Tech, Afrobeats und Gqom; Wien-Premiere im Jänner 2027 im DAM DAM.",
+  "en": "WAWA is a party series with all-female line-ups for amapiano, afro house, afro tech, afrobeats and gqom; its Vienna debut is in January 2027 at DAM DAM.",
+  "type": [
+   "Reihe"
+  ],
+  "ig": "https://www.instagram.com/wawa.weare/",
+  "noLogo": "2026-12-25",
+  "infoChk": "2026-12-25",
+  "src": [
+   "https://stagedates.com/events/wawa-dam-dam-20270129-JdojX"
+  ]
  }
 };
 const VI={
@@ -9172,8 +9191,13 @@ const VI={
   ],
   "src": [
    "https://stagedates.com/events/wawa-dam-dam-20270129-JdojX",
-   "https://ra.co/clubs/252571"
-  ]
+   "https://ra.co/clubs/252571",
+   "https://www.vienna.at/comeback-des-tipsy-tuesday-im-neuen-club-dam-dam-in-wien/9095626"
+  ],
+  "opened": "2024",
+  "noLogo": "2026-12-25",
+  "infoChk": "2026-12-25",
+  "accChk": "2026-12-25"
  },
  "Rote Bar – Volkstheater": {
   "de": "Bar im Wiener Volkstheater, in der neben dem Theaterbetrieb auch Clubnächte und DJ-Abende stattfinden.",
@@ -9188,8 +9212,12 @@ const VI={
   ],
   "src": [
    "https://ra.co/clubs/29757",
-   "https://www.technoairlines.com/event/hypertrash-x-rosarote-bar-pres-gfoty-rote-bar-volkstheater-2027-01-16"
-  ]
+   "https://www.technoairlines.com/event/hypertrash-x-rosarote-bar-pres-gfoty-rote-bar-volkstheater-2027-01-16",
+   "https://www.volkstheater.at/rote-bar"
+  ],
+  "noLogo": "2026-12-25",
+  "infoChk": "2026-12-25",
+  "accChk": "2026-12-25"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -45332,7 +45360,19 @@ const AR={
   "src": [
    "https://ra.co/dj/kander"
   ],
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "sets": [
+   {
+    "t": "IOD Podcast #013 – Kander",
+    "u": "https://soundcloud.com/instruments-of-discipline/iod-podcast-013-kander"
+   },
+   {
+    "t": "Kander @ The White Hotel, Manchester (04.10.2019)",
+    "u": "https://soundcloud.com/meat-free-djs/meat-free-presents-kander-041019"
+   }
+  ],
+  "setsChecked": "2026-12-25",
+  "spChk": "2026-12-25"
  },
  "DKAY": {
   "img": "https://static.ra.co/images/profiles/d.kay.jpg?dateUpdated=1199030453937",
@@ -47748,7 +47788,8 @@ const AR={
   "links": {
    "ra": "https://ra.co/dj/claracuve",
    "sc": "https://soundcloud.com/claracuve",
-   "ig": "https://www.instagram.com/clara_cuve"
+   "ig": "https://www.instagram.com/clara_cuve",
+   "sp": "https://open.spotify.com/artist/7daFW9cX9jHmOxZ0PIofRm"
   },
   "from": {
    "de": "Deutschland, lebt in Berlin",
@@ -47763,7 +47804,23 @@ const AR={
    "https://ra.co/events/1681292",
    "https://ra.co/events/1813557"
   ],
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "sets": [
+   {
+    "t": "Clara Cuvé @ 44 Festival 2026 (Schranz Set)",
+    "u": "https://soundcloud.com/claracuve/clar-cuve-44-festival-2026"
+   },
+   {
+    "t": "Awakenings Podcast S202 – Clara Cuvé",
+    "u": "https://soundcloud.com/awakenings/awakenings-podcast-s202-clara-cuve"
+   },
+   {
+    "t": "Clara Cuvé – HATE Podcast 258",
+    "u": "https://soundcloud.com/hate_music/clara-cuve-hate-podcast-258"
+   }
+  ],
+  "setsChecked": "2026-12-25",
+  "spChk": "2026-12-25"
  },
  "Silsan": {
   "img": "https://static.ra.co/images/profiles/square/silsan.jpg?dateUpdated=1743629046947",
@@ -62984,7 +63041,8 @@ const AR={
   "noImg": "2026-12-24",
   "src": [
    "https://loop.co.at/events/kategorie/club/"
-  ]
+  ],
+  "noLinks": "2026-12-25"
  },
  "Moff & Tarkin": {
   "infoChk": "2026-12-24",
@@ -63159,7 +63217,8 @@ const AR={
   ],
   "src": [
    "https://sassvienna.com/de/programm"
-  ]
+  ],
+  "noLinks": "2026-12-25"
  },
  "Die Verleger": {
   "infoChk": "2026-12-24",
@@ -63297,7 +63356,191 @@ const AR={
   "genres": [
    "Hyperpop",
    "Electro"
+  ],
+  "real": "Polly-Louisa Salmon",
+  "from": {
+   "de": "London, Großbritannien",
+   "en": "London, UK"
+  },
+  "albums": [
+   "GFOTYBUCKS",
+   "Gfotv"
+  ],
+  "bio": {
+   "de": "GFOTY ist das Projekt der Londoner Sängerin, Songwriterin und Performance-Künstlerin Polly-Louisa Salmon. Als frühes Mitglied des Kollektivs PC Music prägte sie den Hyperpop mit hektischen Beats, verfremdeten Vocals und überdrehten Parodien auf kommerzielle Clubkultur.",
+   "en": "GFOTY is the project of London singer, songwriter and performance artist Polly-Louisa Salmon. An early member of the PC Music collective, she helped shape hyperpop with frantic beats, manipulated vocals and over-the-top parodies of commercial club culture."
+  },
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25",
+  "src": [
+   "https://www.thecityceleb.com/biography/celebrity/musician/gfoty-biography-real-name-net-worth-age-boyfriend-parents-height-songs-nationality-instagram/",
+   "https://open.spotify.com/album/2k5HlmocImUDMDh80YXFXH"
   ]
+ },
+ "FVLCRVM": {
+  "from": {
+   "de": "Bratislava, Slowakei",
+   "en": "Bratislava, Slovakia"
+  },
+  "genres": [
+   "Electro",
+   "Footwork"
+  ],
+  "img": "https://f4.bcbits.com/img/0045217718_10.jpg",
+  "links": {
+   "ra": "https://ra.co/dj/fvlcrvm",
+   "sc": "https://soundcloud.com/fvlcrvm",
+   "bc": "https://fvlcrvm.bandcamp.com"
+  },
+  "bio": {
+   "de": "FVLCRVM ist ein Produzent und DJ aus Bratislava. Er kam über Jazz- und Funkgitarre und Synthesizer zur elektronischen Musik, spielt auch in einer Band und trat u. a. bei Pohoda, Grape Festival und Rock for People auf; bekannt sind seine Remixes etwa für Machinedrum.",
+   "en": "FVLCRVM is a producer and DJ from Bratislava. He came to electronic music via jazz and funk guitar and synths, also plays in a band and has performed at Pohoda, Grape Festival and Rock for People; he is known for remixes for artists such as Machinedrum."
+  },
+  "sets": [
+   {
+    "t": "Chronic Guest Mix 002: FVLCRVM",
+    "u": "https://soundcloud.com/thechronicmusic/guest-mix-002-fvlcrvm"
+   }
+  ],
+  "setsChecked": "2026-12-25",
+  "spChk": "2026-12-25",
+  "infoChk": "2026-12-25",
+  "src": [
+   "https://fvlcrvm.bandcamp.com/",
+   "https://www.nts.live/artists/32822-fvlcrvm",
+   "https://www.pohodafestival.sk/en/artist/fvlcrvm-2024"
+  ]
+ },
+ "hapuk": {
+  "links": {
+   "ra": "https://ra.co/dj/hapuk"
+  },
+  "genres": [
+   "Hyperpop",
+   "Electro"
+  ],
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "spChk": "2026-12-25",
+  "src": [
+   "https://de.ra.co/dj/hapuk"
+  ]
+ },
+ "Eunice Beckmann": {
+  "from": {
+   "de": "Berlin",
+   "en": "Berlin"
+  },
+  "genres": [
+   "Afro House"
+  ],
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25",
+  "src": [
+   "https://stagedates.com/events/wawa-dam-dam-20270129-JdojX"
+  ]
+ },
+ "Xnia": {
+  "from": {
+   "de": "Paris, Frankreich",
+   "en": "Paris, France"
+  },
+  "genres": [
+   "Afro House"
+  ],
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25",
+  "src": [
+   "https://stagedates.com/events/wawa-dam-dam-20270129-JdojX"
+  ]
+ },
+ "Johanna": {
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Afro House"
+  ],
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25",
+  "src": [
+   "https://stagedates.com/events/wawa-dam-dam-20270129-JdojX"
+  ]
+ },
+ "Alice (Zurich)": {
+  "from": {
+   "de": "Zürich, Schweiz",
+   "en": "Zurich, Switzerland"
+  },
+  "genres": [
+   "Afro House"
+  ],
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25",
+  "src": [
+   "https://stagedates.com/events/wawa-dam-dam-20270129-JdojX"
+  ]
+ },
+ "Kuelo": {
+  "from": {
+   "de": "Zürich, Schweiz",
+   "en": "Zurich, Switzerland"
+  },
+  "genres": [
+   "Afro House"
+  ],
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25",
+  "src": [
+   "https://stagedates.com/events/wawa-dam-dam-20270129-JdojX"
+  ]
+ },
+ "Mc Toya": {
+  "from": {
+   "de": "Paris, Frankreich",
+   "en": "Paris, France"
+  },
+  "genres": [
+   "Afro House"
+  ],
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25",
+  "src": [
+   "https://stagedates.com/events/wawa-dam-dam-20270129-JdojX"
+  ]
+ },
+ "Derrick F.": {
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25"
+ },
+ "Raw Plu69": {
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25"
+ },
+ "Peter Puenktlich": {
+  "infoChk": "2026-12-25",
+  "noImg": "2026-12-25",
+  "noLinks": "2026-12-25",
+  "spChk": "2026-12-25"
  }
 };
 

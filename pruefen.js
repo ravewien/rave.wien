@@ -2989,5 +2989,19 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/loose-rhythms-funkhaus-wien-2027-01-08"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-kander-spotify-kandidat-r002",
+  "ts": "2026-12-25",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Kander – Spotify-Kandidat (R002)",
+  "text": "Bei Spotify gibt es die Single „R002“ von „Kander“ (vermutlich auf Kobosils Label R - Label Group) und den Track „Blood Shed“; die Artist-Adresse war ohne Seitenabruf nicht zu ermitteln. Bitte prüfen, ob es der Kander aus Manchester ist, und den Artist-Link eintragen.",
+  "links": [
+   "https://open.spotify.com/album/352G1OtcZuZ3pMEvo72IwZ",
+   "https://open.spotify.com/track/4EeHYsz8z5EG9psyhabDlU",
+   "https://soundcloud.com/kanderuk"
+  ],
+  "karten": []
  }
 ];
