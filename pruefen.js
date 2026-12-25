@@ -2951,5 +2951,43 @@ window.PRUEF=[
    "https://www.goabase.net/party/yulemorph/118724"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-2027-01-09-wiener-wetter-pres-sturmwarnung-2-0-roter-bogen",
+  "ts": "2026-12-25",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2027-01-09 Wiener Wetter pres. STURMWARNUNG 2.0 (Roter Bogen)",
+  "text": "Techno Airlines listet das Event (20:00–02:00, RA 2614981), aber Genres, Lineup und die Location „Roter Bogen“ ließen sich nicht belegen – daher nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/wiener-wetter-pres-sturmwarnung-2-0-roter-bogen-2027-01-09",
+   "https://ra.co/events/2614981"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-2026-12-31-silvester-am-badeschiff",
+  "ts": "2026-12-25",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2026-12-31 Silvester am Badeschiff",
+  "text": "Techno Airlines listet „Silvester am Badeschiff“ (18:30–00:30, RA 2607785); ein Treffer deutet auf einen Swing-Abend hin. Ohne Belege für elektronische Musik nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/silvester-am-badeschiff-badeschiff-2026-12-31",
+   "https://www.viennawurstelstand.com/event/silvester-am-badeschiff/"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-events-ohne-genre-5",
+  "ts": "2026-12-25",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Events ohne Genre (5)",
+  "text": "Für S.O.U.L. Utopia LVIII (08.01.), LOOSE RHYTHMS (08.01.), LESBEN WRESTLEN ARM X OCCUPY THE GAZE (09.01.), Semmelweisklinik Open Decks (22.01.) und AOS X votiv90 (26.03.) fanden sich weder in den Quellen noch per Websuche Genres.",
+  "links": [
+   "https://www.technoairlines.com/event/loose-rhythms-funkhaus-wien-2027-01-08"
+  ],
+  "karten": []
  }
 ];
