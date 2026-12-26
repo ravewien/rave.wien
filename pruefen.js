@@ -3070,5 +3070,34 @@ window.PRUEF=[
    "https://www.goabase.net/party/psyjungle-new-years-eve-loop-vienna/118726"
   ],
   "karten": []
+ },
+ {
+  "id": "lineup-ev-2027-01-09-303-presents-let-it-roll-winter-warm-up-2027-floors",
+  "ts": "2026-12-26",
+  "lauf": "luecken-e86",
+  "typ": "lineup",
+  "titel": "09.01. 303 presents LET IT ROLL WINTER WARM UP 2027 (Flex) – Haaland936?",
+  "text": "Songkick führt 'Haaland936 at Flex, 09 Jan 2027' (nur Suchtreffer-Titel). Flex nennt noch kein Lineup; vermutlich gehört Haaland936 zu diesem Event.",
+  "links": [
+   "https://songkick.com/concerts/43243010-haaland936-at-flex",
+   "https://flex.at/event/303-presents-let-it-roll-winter-warm-up-2027/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-09-303-presents-let-it-roll-winter-warm-up-2027",
+   "title": "303 presents LET IT ROLL WINTER WARM UP 2027",
+   "data": {
+    "floors": [
+     {
+      "f": "",
+      "a": [
+       "Haaland936"
+      ]
+     }
+    ]
+   }
+  }
  }
 ];
