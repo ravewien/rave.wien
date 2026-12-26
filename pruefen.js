@@ -3056,5 +3056,19 @@ window.PRUEF=[
    "https://ra.co/clubs/303574"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-31-12-psyjungle-new-year-s-eve-loop-eventseite-zeigt-jetzt-vvax",
+  "ts": "2026-12-26",
+  "lauf": "luecken-e85",
+  "typ": "hinweis",
+  "titel": "31.12. PsyJungle New Year's Eve (Loop) – Eventseite zeigt jetzt VVAX",
+  "text": "Die Loop-Adresse des PsyJungle-Events zeigt inzwischen das Event VVAX (31.12., 22–06 Uhr); im Loop-Club-Kalender steht am 31.12. nur VVAX. Goabase führt PsyJungle weiter als 'Scheduled'. Möglicherweise abgesagt oder verlegt – bitte prüfen.",
+  "links": [
+   "https://loop.co.at/event/nachtaktiv-presents-psyjungle-new-years-eve_31_12_26/",
+   "https://loop.co.at/events/kategorie/club/",
+   "https://www.goabase.net/party/psyjungle-new-years-eve-loop-vienna/118726"
+  ],
+  "karten": []
  }
 ];
