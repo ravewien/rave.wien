@@ -3099,5 +3099,27 @@ window.PRUEF=[
     ]
    }
   }
+ },
+ {
+  "id": "genre-08-01-s-o-u-l-utopia-lviii-supersexynova-keine-genres",
+  "ts": "2026-12-26",
+  "lauf": "luecken-e86",
+  "typ": "genre",
+  "titel": "08.01. S.O.U.L. Utopia LVIII – SUPERsexyNOVA – keine Genres",
+  "text": "Keine Quelle und kein Suchtreffer nennt Genres oder Lineup; bitte Genres festlegen.",
+  "links": [],
+  "karten": []
+ },
+ {
+  "id": "genre-09-01-lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-keine-genres",
+  "ts": "2026-12-26",
+  "lauf": "luecken-e86",
+  "typ": "genre",
+  "titel": "09.01. LESBEN WRESTLEN ARM X OCCUPY THE GAZE (Funkhaus) – keine Genres",
+  "text": "Techno Airlines/RA nennen keine Genres; Suchtreffer betreffen nur das Armdrück-Format. Bitte Genres festlegen.",
+  "links": [
+   "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
+  ],
+  "karten": []
  }
 ];
