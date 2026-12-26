@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-24-donnerstag-nacht-ho-ho-housetiere@rave.wien
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Vienna:20261224T230000
-DTEND;TZID=Europe/Vienna:20261225T060000
-SUMMARY:Donnerstag Nacht – Ho Ho Housetiere
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Reinhard Zach\, Duplikate\nVeranstalter: Housetiere\nEintritt
- : 10–15 € / Studierende 0–5 €\n\nWir laden euch zu unserer Weihn
- achtsfeier ins Sass ein! Reinhard Zach und Duplikate begleiten euch mit 
- ihrem Sound durch die Nacht. Wir freuen uns mit euch gemeinsam in die Fe
- iertage zu starten!\n\nhttps://rave.wien/e/2026-12-24-donnerstag-nacht-h
- o-ho-housetiere
-URL:https://rave.wien/e/2026-12-24-donnerstag-nacht-ho-ho-housetiere
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-25-lampenfieber@rave.wien
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Vienna:20261225T230000
@@ -4180,5 +4165,20 @@ DESCRIPTION:Bryan Kessler\, Oliviero\nVeranstalter: Morgengymnastik\nEint
  em Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2026
  -12-20-morgengymnastik-wos-soundsystem
 URL:https://rave.wien/e/2026-12-20-morgengymnastik-wos-soundsystem
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-donnerstag-nacht-ho-ho-housetiere@rave.wien
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Vienna:20261224T230000
+DTEND;TZID=Europe/Vienna:20261225T060000
+SUMMARY:Donnerstag Nacht – Ho Ho Housetiere
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Reinhard Zach\, Duplikate\nVeranstalter: Housetiere\nEintritt
+ : 10–15 € / Studierende 0–5 €\n\nWir laden euch zu unserer Weihn
+ achtsfeier ins Sass ein! Reinhard Zach und Duplikate begleiten euch mit 
+ ihrem Sound durch die Nacht. Wir freuen uns mit euch gemeinsam in die Fe
+ iertage zu starten!\n\nhttps://rave.wien/e/2026-12-24-donnerstag-nacht-h
+ o-ho-housetiere
+URL:https://rave.wien/e/2026-12-24-donnerstag-nacht-ho-ho-housetiere
 END:VEVENT
 END:VCALENDAR

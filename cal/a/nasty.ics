@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Vienna:20261224T220000
-DTEND;TZID=Europe/Vienna:20261225T060000
-SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psyt
- rance Night
-LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
-DESCRIPTION:Nasty\, Lee U Mash\, Cougar\, Fullip\, Serex\, Oblix\nVeranst
- alter: Bassproduction\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome
-  Shot)\n\n„TWO NIGHTS • TWO DIFFERENT WORLDS • ONE DANCEFLOOR“ 
- – zwei Weihnachtsnächte im Weberknecht: zuerst Psytrance\, am Christt
- ag dann Hi-Tech. Die Deko kommt von Deeprog.\n\nhttps://rave.wien/e/2026
- -12-24-bassproduction-christmas-psytrance-hi-tech-experi
-URL:https://rave.wien/e/2026-12-24-bassproduction-christmas-psytrance-hi-
- tech-experi
-END:VEVENT
-BEGIN:VEVENT
 UID:2025-05-10-tattu-tatta-glub-macht-pau-se-grelle-forelle@rave.wien
 DTSTAMP:20250510T000000Z
 DTSTART;VALUE=DATE:20250510
@@ -91,5 +74,22 @@ DESCRIPTION:UV Project\, Norg3n\, Nasty\nEintritt frei / free entry\n\nTE
  mit energiegeladenen Techno-Sets und Nasty mit Acid-Sounds. Der Eintritt
   ist frei.\n\nhttps://rave.wien/e/2026-11-19-teknoteka
 URL:https://rave.wien/e/2026-11-19-teknoteka
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Vienna:20261224T220000
+DTEND;TZID=Europe/Vienna:20261225T060000
+SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psyt
+ rance Night
+LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
+DESCRIPTION:Nasty\, Lee U Mash\, Cougar\, Fullip\, Serex\, Oblix\nVeranst
+ alter: Bassproduction\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome
+  Shot)\n\n„TWO NIGHTS • TWO DIFFERENT WORLDS • ONE DANCEFLOOR“ 
+ – zwei Weihnachtsnächte im Weberknecht: zuerst Psytrance\, am Christt
+ ag dann Hi-Tech. Die Deko kommt von Deeprog.\n\nhttps://rave.wien/e/2026
+ -12-24-bassproduction-christmas-psytrance-hi-tech-experi
+URL:https://rave.wien/e/2026-12-24-bassproduction-christmas-psytrance-hi-
+ tech-experi
 END:VEVENT
 END:VCALENDAR

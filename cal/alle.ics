@@ -26,52 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Vienna:20261224T220000
-DTEND;TZID=Europe/Vienna:20261225T060000
-SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psyt
- rance Night
-LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
-DESCRIPTION:Nasty\, Lee U Mash\, Cougar\, Fullip\, Serex\, Oblix\nVeranst
- alter: Bassproduction\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome
-  Shot)\n\n„TWO NIGHTS • TWO DIFFERENT WORLDS • ONE DANCEFLOOR“ 
- – zwei Weihnachtsnächte im Weberknecht: zuerst Psytrance\, am Christt
- ag dann Hi-Tech. Die Deko kommt von Deeprog.\n\nhttps://rave.wien/e/2026
- -12-24-bassproduction-christmas-psytrance-hi-tech-experi
-URL:https://rave.wien/e/2026-12-24-bassproduction-christmas-psytrance-hi-
- tech-experi
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-24-yulemorph-awakening-the-long-night@rave.wien
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Vienna:20261224T230000
-DTEND;TZID=Europe/Vienna:20261225T060000
-SUMMARY:YULEMORPH – Awakening the Long Night
-LOCATION:The Chamber\, Hernalser Gürtel 18\, 1080 Wien
-DESCRIPTION:Baltazar\, Askeladd\, Attrick\, Bahosh\, Gatodelic\nVeranstal
- ter: Unstoppable Organizerteam\n\nDarkpsy und Forest in der längsten Na
- cht – mit Baltazar aus Brünn. Als Willkommensgetränk gibt es selbstg
- emachten Eierlikör\, solange der Vorrat reicht.\n\nhttps://rave.wien/e/
- 2026-12-24-yulemorph-awakening-the-long-night
-URL:https://rave.wien/e/2026-12-24-yulemorph-awakening-the-long-night
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-24-donnerstag-nacht-ho-ho-housetiere@rave.wien
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Vienna:20261224T230000
-DTEND;TZID=Europe/Vienna:20261225T060000
-SUMMARY:Donnerstag Nacht – Ho Ho Housetiere
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Reinhard Zach\, Duplikate\nVeranstalter: Housetiere\nEintritt
- : 10–15 € / Studierende 0–5 €\n\nWir laden euch zu unserer Weihn
- achtsfeier ins Sass ein! Reinhard Zach und Duplikate begleiten euch mit 
- ihrem Sound durch die Nacht. Wir freuen uns mit euch gemeinsam in die Fe
- iertage zu starten!\n\nhttps://rave.wien/e/2026-12-24-donnerstag-nacht-h
- o-ho-housetiere
-URL:https://rave.wien/e/2026-12-24-donnerstag-nacht-ho-ho-housetiere
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-25-ar-gang-xmas-party-w-malice-sickmode-the-straiker@rave.wien
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Vienna:20261225T230000
@@ -1853,6 +1807,21 @@ DESCRIPTION:Eunice Beckmann\, Xnia\, Johanna\, Alice (Zurich)\, Kuelo\, M
  estimmt. Dresscode: all black\; Einlass laut Veranstalter ab 20 Jahren.\
  n\nhttps://rave.wien/e/2027-01-29-wawa-all-black-edition
 URL:https://rave.wien/e/2027-01-29-wawa-all-black-edition
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-offbeat-vol-1-with-chris-eru-x-discounter-all-nig@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T230000
+DTEND;TZID=Europe/Vienna:20270130T040000
+SUMMARY:OFFBEAT / Vol. 1 with Chris Eru x DISCOUNTER All Night Long
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Chris Eru\, DISCOUNTER\nVeranstalter: OFFBEAT\n\nAuftakt der 
+ neuen Reihe OFFBEAT: Chris Eru und DISCOUNTER spielen gemeinsam die ganz
+ e Nacht (All Night Long). Techno Airlines nennt im Lineup zusätzlich Pa
+ ul Mile.\n\nhttps://rave.wien/e/2027-01-29-offbeat-vol-1-with-chris-eru-
+ x-discounter-all-nig
+URL:https://rave.wien/e/2027-01-29-offbeat-vol-1-with-chris-eru-x-discoun
+ ter-all-nig
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-phase-01@rave.wien
@@ -31298,5 +31267,51 @@ DESCRIPTION:JP Bechamel\, Rumi de Baires\n\nRelease-Party „TÓCAME“ a
  uss noch nicht bekannt\; Tickets laufen über Resident Advisor.\n\nhttps
  ://rave.wien/e/2026-12-23-tocame-release-party
 URL:https://rave.wien/e/2026-12-23-tocame-release-party
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Vienna:20261224T220000
+DTEND;TZID=Europe/Vienna:20261225T060000
+SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psyt
+ rance Night
+LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
+DESCRIPTION:Nasty\, Lee U Mash\, Cougar\, Fullip\, Serex\, Oblix\nVeranst
+ alter: Bassproduction\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome
+  Shot)\n\n„TWO NIGHTS • TWO DIFFERENT WORLDS • ONE DANCEFLOOR“ 
+ – zwei Weihnachtsnächte im Weberknecht: zuerst Psytrance\, am Christt
+ ag dann Hi-Tech. Die Deko kommt von Deeprog.\n\nhttps://rave.wien/e/2026
+ -12-24-bassproduction-christmas-psytrance-hi-tech-experi
+URL:https://rave.wien/e/2026-12-24-bassproduction-christmas-psytrance-hi-
+ tech-experi
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-yulemorph-awakening-the-long-night@rave.wien
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Vienna:20261224T230000
+DTEND;TZID=Europe/Vienna:20261225T060000
+SUMMARY:YULEMORPH – Awakening the Long Night
+LOCATION:The Chamber\, Hernalser Gürtel 18\, 1080 Wien
+DESCRIPTION:Baltazar\, Askeladd\, Attrick\, Bahosh\, Gatodelic\nVeranstal
+ ter: Unstoppable Organizerteam\n\nDarkpsy und Forest in der längsten Na
+ cht – mit Baltazar aus Brünn. Als Willkommensgetränk gibt es selbstg
+ emachten Eierlikör\, solange der Vorrat reicht.\n\nhttps://rave.wien/e/
+ 2026-12-24-yulemorph-awakening-the-long-night
+URL:https://rave.wien/e/2026-12-24-yulemorph-awakening-the-long-night
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-donnerstag-nacht-ho-ho-housetiere@rave.wien
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Vienna:20261224T230000
+DTEND;TZID=Europe/Vienna:20261225T060000
+SUMMARY:Donnerstag Nacht – Ho Ho Housetiere
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Reinhard Zach\, Duplikate\nVeranstalter: Housetiere\nEintritt
+ : 10–15 € / Studierende 0–5 €\n\nWir laden euch zu unserer Weihn
+ achtsfeier ins Sass ein! Reinhard Zach und Duplikate begleiten euch mit 
+ ihrem Sound durch die Nacht. Wir freuen uns mit euch gemeinsam in die Fe
+ iertage zu starten!\n\nhttps://rave.wien/e/2026-12-24-donnerstag-nacht-h
+ o-ho-housetiere
+URL:https://rave.wien/e/2026-12-24-donnerstag-nacht-ho-ho-housetiere
 END:VEVENT
 END:VCALENDAR

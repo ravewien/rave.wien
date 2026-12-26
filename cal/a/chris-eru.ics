@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-29-offbeat-vol-1-with-chris-eru-x-discounter-all-nig@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T230000
+DTEND;TZID=Europe/Vienna:20270130T040000
+SUMMARY:OFFBEAT / Vol. 1 with Chris Eru x DISCOUNTER All Night Long
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Chris Eru\, DISCOUNTER\nVeranstalter: OFFBEAT\n\nAuftakt der 
+ neuen Reihe OFFBEAT: Chris Eru und DISCOUNTER spielen gemeinsam die ganz
+ e Nacht (All Night Long). Techno Airlines nennt im Lineup zusätzlich Pa
+ ul Mile.\n\nhttps://rave.wien/e/2027-01-29-offbeat-vol-1-with-chris-eru-
+ x-discounter-all-nig
+URL:https://rave.wien/e/2027-01-29-offbeat-vol-1-with-chris-eru-x-discoun
+ ter-all-nig
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-11-kostlich-x-gurtelgroove@rave.wien
 DTSTAMP:20261111T000000Z
 DTSTART;TZID=Europe/Vienna:20261111T210000

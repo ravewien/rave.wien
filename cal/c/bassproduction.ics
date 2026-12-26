@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Vienna:20261224T220000
-DTEND;TZID=Europe/Vienna:20261225T060000
-SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psyt
- rance Night
-LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
-DESCRIPTION:Nasty\, Lee U Mash\, Cougar\, Fullip\, Serex\, Oblix\nVeranst
- alter: Bassproduction\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome
-  Shot)\n\n„TWO NIGHTS • TWO DIFFERENT WORLDS • ONE DANCEFLOOR“ 
- – zwei Weihnachtsnächte im Weberknecht: zuerst Psytrance\, am Christt
- ag dann Hi-Tech. Die Deko kommt von Deeprog.\n\nhttps://rave.wien/e/2026
- -12-24-bassproduction-christmas-psytrance-hi-tech-experi
-URL:https://rave.wien/e/2026-12-24-bassproduction-christmas-psytrance-hi-
- tech-experi
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-25-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
 DTSTAMP:20261225T000000Z
 DTSTART;TZID=Europe/Vienna:20261225T230000
@@ -81,5 +64,22 @@ DESCRIPTION:Mijk van Dijk\, Joro & Joabo\, Norg3n\, Peter Pan\, JP eXbert
  limitiert)\, regulär 15 €.\n\nhttps://rave.wien/e/2026-10-30-mijk-van
  -dijk-live-joro-joabo-atomik
 URL:https://rave.wien/e/2026-10-30-mijk-van-dijk-live-joro-joabo-atomik
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Vienna:20261224T220000
+DTEND;TZID=Europe/Vienna:20261225T060000
+SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Psyt
+ rance Night
+LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
+DESCRIPTION:Nasty\, Lee U Mash\, Cougar\, Fullip\, Serex\, Oblix\nVeranst
+ alter: Bassproduction\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome
+  Shot)\n\n„TWO NIGHTS • TWO DIFFERENT WORLDS • ONE DANCEFLOOR“ 
+ – zwei Weihnachtsnächte im Weberknecht: zuerst Psytrance\, am Christt
+ ag dann Hi-Tech. Die Deko kommt von Deeprog.\n\nhttps://rave.wien/e/2026
+ -12-24-bassproduction-christmas-psytrance-hi-tech-experi
+URL:https://rave.wien/e/2026-12-24-bassproduction-christmas-psytrance-hi-
+ tech-experi
 END:VEVENT
 END:VCALENDAR

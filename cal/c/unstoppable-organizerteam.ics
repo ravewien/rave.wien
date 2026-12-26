@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-24-yulemorph-awakening-the-long-night@rave.wien
-DTSTAMP:20261224T000000Z
-DTSTART;TZID=Europe/Vienna:20261224T230000
-DTEND;TZID=Europe/Vienna:20261225T060000
-SUMMARY:YULEMORPH – Awakening the Long Night
-LOCATION:The Chamber\, Hernalser Gürtel 18\, 1080 Wien
-DESCRIPTION:Baltazar\, Askeladd\, Attrick\, Bahosh\, Gatodelic\nVeranstal
- ter: Unstoppable Organizerteam\n\nDarkpsy und Forest in der längsten Na
- cht – mit Baltazar aus Brünn. Als Willkommensgetränk gibt es selbstg
- emachten Eierlikör\, solange der Vorrat reicht.\n\nhttps://rave.wien/e/
- 2026-12-24-yulemorph-awakening-the-long-night
-URL:https://rave.wien/e/2026-12-24-yulemorph-awakening-the-long-night
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-18-silent-night-expedition@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T220000
@@ -53,5 +39,19 @@ DESCRIPTION:Veranstalter: Unstoppable Organizerteam\n\nClubnacht des Unst
  digt war – ob beide Termine stattfinden\, ist offen.\n\nhttps://rave.w
  ien/e/2026-12-18-silent-night-expedition
 URL:https://rave.wien/e/2026-12-18-silent-night-expedition
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-yulemorph-awakening-the-long-night@rave.wien
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Vienna:20261224T230000
+DTEND;TZID=Europe/Vienna:20261225T060000
+SUMMARY:YULEMORPH – Awakening the Long Night
+LOCATION:The Chamber\, Hernalser Gürtel 18\, 1080 Wien
+DESCRIPTION:Baltazar\, Askeladd\, Attrick\, Bahosh\, Gatodelic\nVeranstal
+ ter: Unstoppable Organizerteam\n\nDarkpsy und Forest in der längsten Na
+ cht – mit Baltazar aus Brünn. Als Willkommensgetränk gibt es selbstg
+ emachten Eierlikör\, solange der Vorrat reicht.\n\nhttps://rave.wien/e/
+ 2026-12-24-yulemorph-awakening-the-long-night
+URL:https://rave.wien/e/2026-12-24-yulemorph-awakening-the-long-night
 END:VEVENT
 END:VCALENDAR
