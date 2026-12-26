@@ -1221,15 +1221,15 @@ BEGIN:VEVENT
 UID:2027-01-16-am-topia@rave.wien
 DTSTAMP:20270116T000000Z
 DTSTART;TZID=Europe/Vienna:20270116T220000
-DTEND;TZID=Europe/Vienna:20270117T030000
+DTEND;TZID=Europe/Vienna:20270117T040000
 SUMMARY:am:topia
 LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:Kat.lysa\, Nilya\, RENIA\nVeranstalter: am:topia\n\nNeue Ausg
- abe der Reihe am:topia\, diesmal im Tagada in Ottakring ab 22 Uhr (die l
- etzte Ausgabe fand im August 2026 im Celeste statt). Es spielen Kat.lysa
- \, Nilya und RENIA. Eintritt\, Endzeit und Flyer waren bei der Prüfung 
- noch nicht bekannt\; Details und Tickets über Resident Advisor.\n\nhttp
- s://rave.wien/e/2027-01-16-am-topia
+DESCRIPTION:Kat.lysa\, Nilya\, RENIA\nVeranstalter: am:topia\nEintritt: 8
+  €\n\nNeue Ausgabe der Reihe am:topia\, diesmal im Tagada in Ottakring
+  ab 22 Uhr (die letzte Ausgabe fand im August 2026 im Celeste statt). Es
+  spielen Kat.lysa\, Nilya und RENIA. Eintritt\, Endzeit und Flyer waren 
+ bei der Prüfung noch nicht bekannt\; Details und Tickets über Resident
+  Advisor.\n\nhttps://rave.wien/e/2027-01-16-am-topia
 URL:https://rave.wien/e/2027-01-16-am-topia
 END:VEVENT
 BEGIN:VEVENT
