@@ -7741,7 +7741,8 @@ const CI={
   "nichtVenue": 1,
   "src": [
    "https://www.technoairlines.com/event/offbeat-vol-1-with-chris-eru-x-discounter-all-night-long-club-lucia-2027-01-29"
-  ]
+  ],
+  "infoChk": "2026-12-26"
  }
 };
 const VI={
@@ -17445,7 +17446,14 @@ const AR={
  "Chris Eru": {
   "noImg": "2026-11-03",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-26",
+  "links": {
+   "ra": "https://ra.co/dj/chriseru"
+  },
+  "src": [
+   "https://ra.co/dj/chriseru"
+  ]
  },
  "Mahofsky": {
   "noImg": "2026-11-03",
@@ -63553,6 +63561,12 @@ const AR={
   "noImg": "2026-12-25",
   "noLinks": "2026-12-25",
   "spChk": "2026-12-25"
+ },
+ "DISCOUNTER": {
+  "noImg": "2026-12-26",
+  "noLinks": "2026-12-26",
+  "infoChk": "2026-12-26",
+  "spChk": "2026-12-26"
  }
 };
 
