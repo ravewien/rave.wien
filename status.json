@@ -1,0 +1,32 @@
+{
+ "zeit": "2026-12-26T13:26:05.925Z",
+ "adressen": 10,
+ "ok": 5,
+ "fehler": 5,
+ "hosts": {
+  "boomtownfair.co.uk": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "teamwass.com": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.frontstagefestivals.com": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.technoairlines.com": {
+   "n": 2,
+   "grund": [
+    "fetch failed"
+   ]
+  }
+ }
+}
