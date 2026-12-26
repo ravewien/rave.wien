@@ -251,12 +251,13 @@ DTSTART;TZID=Europe/Vienna:20261231T200000
 DTEND;TZID=Europe/Vienna:20270101T050000
 SUMMARY:The Grand NYE
 LOCATION:Schloss Cobenzl\, Am Cobenzl 94\, 1190 Wien
-DESCRIPTION:Veranstalter: KSOT\nEintritt: VVK ab 20 €\n\nSilvester-Rave
-  von KSOT (Kein Sonntag ohne Techno) im Schloss Cobenzl. Laut Veranstalt
- er kehrt damit die jährliche Silvester-Tradition von KSOT zurück – h
- och über Wien\, umgeben von den Weinbergen und mit Blick über die ganz
- e Stadt. Gefeiert wird von 20 Uhr bis 5 Uhr früh. Ein Lineup ist noch n
- icht bekannt.\n\nhttps://rave.wien/e/2026-12-31-the-grand-nye
+DESCRIPTION:Veranstalter: KSOT\nEintritt: 35–50 € (VVK Phase 3 bis La
+ st Release) / Gruppenticket ab 32\,50 € p. P.\n\nSilvester-Rave von KS
+ OT (Kein Sonntag ohne Techno) im Schloss Cobenzl. Laut Veranstalter kehr
+ t damit die jährliche Silvester-Tradition von KSOT zurück – hoch üb
+ er Wien\, umgeben von den Weinbergen und mit Blick über die ganze Stadt
+ . Gefeiert wird von 20 Uhr bis 5 Uhr früh. Ein Lineup ist noch nicht be
+ kannt.\n\nhttps://rave.wien/e/2026-12-31-the-grand-nye
 URL:https://rave.wien/e/2026-12-31-the-grand-nye
 END:VEVENT
 BEGIN:VEVENT
@@ -298,7 +299,7 @@ BEGIN:VEVENT
 UID:2026-12-31-nye2027-grelle-forelle@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T030000
+DTEND;TZID=Europe/Vienna:20270101T060000
 SUMMARY:NYE2027 | Grelle Forelle
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Mainfloor: Marcel Fengler\, Steya\, Alex Maurer\, Manu:ra\, P
@@ -321,7 +322,7 @@ BEGIN:VEVENT
 UID:2026-12-31-infract@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T030000
+DTEND;TZID=Europe/Vienna:20270101T060000
 SUMMARY:INFRACT
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
 DESCRIPTION:Sequent\n\nSilvesternacht „INFRACT“ im Club Lucia in Rudo
@@ -433,14 +434,13 @@ BEGIN:VEVENT
 UID:2026-12-31-cosmic-new-year-secret-rave-marathon@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T230000
-DTEND;TZID=Europe/Vienna:20270101T040000
+DTEND;TZID=Europe/Vienna:20270101T140000
 SUMMARY:Cosmic New Year – Secret Rave Marathon
-DESCRIPTION:Enoltra\, Luminoise\, Philsbad\, DJ Nicotinho\n\nSilvester-Ra
- ve als „Secret Rave Marathon“ an einer geheimen Location in Wien\, B
- eginn um 23 Uhr. Im Lineup stehen Enoltra und Luminoise. Ort\, Preis und
-  Flyer werden über RA bekanntgegeben bzw. waren bei der Prüfung noch n
- icht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-31-cosmic-new-year-
- secret-rave-marathon
+DESCRIPTION:Enoltra\, Luminoise\, Philsbad\, DJ Nicotinho\nVeranstalter: 
+ Fader Friends\nEintritt: 20 €\n\nSilvester-Marathon der Fader Friends 
+ an einer geheimen Location: 15 Stunden durch die Neujahrsnacht bis in de
+ n Nachmittag\, quer durch die BPMs.\n\nhttps://rave.wien/e/2026-12-31-co
+ smic-new-year-secret-rave-marathon
 URL:https://rave.wien/e/2026-12-31-cosmic-new-year-secret-rave-marathon
 END:VEVENT
 BEGIN:VEVENT
@@ -481,7 +481,7 @@ BEGIN:VEVENT
 UID:2026-12-31-ashida-park-x-underworld-nye-2027@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T045900
+DTEND;TZID=Europe/Vienna:20270101T070000
 SUMMARY:Ashida Park x Underworld NYE 2027
 LOCATION:Opera Club\, Mittersteig 30\, 1040 Wien
 DESCRIPTION:acideplastique\, Amblio\, Antonia XM\, Xavior™\, CHAYA\, es
@@ -517,16 +517,16 @@ BEGIN:VEVENT
 UID:2026-12-31-funkhaus-very-last-new-year-s-boogie@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T045900
+DTEND;TZID=Europe/Vienna:20270101T120000
 SUMMARY:Funkhaus' very last New Year's Boogie
 LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Felix Wolfs\, Malounadou\nVeranstalter: Yolo Taxi\n\nSilveste
- rparty im Funkhaus Wien in der Argentinierstraße\, angekündigt als „
- very last New Year's Boogie“ – also die letzte Silvesternacht im Fun
- khaus. Beginn um Mitternacht\, es spielen Felix Wolfs und Malounadou\, m
- it dabei ist Yolo Taxi. Preis und Flyer waren bei der Prüfung noch nich
- t bekannt\; Tickets und Details über RA.\n\nhttps://rave.wien/e/2026-12
- -31-funkhaus-very-last-new-year-s-boogie
+DESCRIPTION:Felix Wolfs\, Malounadou\nVeranstalter: Yolo Taxi\nEintritt: 
+ 40 €\n\nSilvesterparty im Funkhaus Wien in der Argentinierstraße\, an
+ gekündigt als „very last New Year's Boogie“ – also die letzte Sil
+ vesternacht im Funkhaus. Beginn um Mitternacht\, es spielen Felix Wolfs 
+ und Malounadou\, mit dabei ist Yolo Taxi. Preis und Flyer waren bei der 
+ Prüfung noch nicht bekannt\; Tickets und Details über RA.\n\nhttps://r
+ ave.wien/e/2026-12-31-funkhaus-very-last-new-year-s-boogie
 URL:https://rave.wien/e/2026-12-31-funkhaus-very-last-new-year-s-boogie
 END:VEVENT
 BEGIN:VEVENT

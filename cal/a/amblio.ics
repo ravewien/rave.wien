@@ -29,7 +29,7 @@ BEGIN:VEVENT
 UID:2026-12-31-ashida-park-x-underworld-nye-2027@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T045900
+DTEND;TZID=Europe/Vienna:20270101T070000
 SUMMARY:Ashida Park x Underworld NYE 2027
 LOCATION:Opera Club\, Mittersteig 30\, 1040 Wien
 DESCRIPTION:acideplastique\, Amblio\, Antonia XM\, Xavior™\, CHAYA\, es

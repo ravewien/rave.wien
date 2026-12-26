@@ -29,16 +29,16 @@ BEGIN:VEVENT
 UID:2026-12-31-funkhaus-very-last-new-year-s-boogie@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T045900
+DTEND;TZID=Europe/Vienna:20270101T120000
 SUMMARY:Funkhaus' very last New Year's Boogie
 LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:Felix Wolfs\, Malounadou\nVeranstalter: Yolo Taxi\n\nSilveste
- rparty im Funkhaus Wien in der Argentinierstraße\, angekündigt als „
- very last New Year's Boogie“ – also die letzte Silvesternacht im Fun
- khaus. Beginn um Mitternacht\, es spielen Felix Wolfs und Malounadou\, m
- it dabei ist Yolo Taxi. Preis und Flyer waren bei der Prüfung noch nich
- t bekannt\; Tickets und Details über RA.\n\nhttps://rave.wien/e/2026-12
- -31-funkhaus-very-last-new-year-s-boogie
+DESCRIPTION:Felix Wolfs\, Malounadou\nVeranstalter: Yolo Taxi\nEintritt: 
+ 40 €\n\nSilvesterparty im Funkhaus Wien in der Argentinierstraße\, an
+ gekündigt als „very last New Year's Boogie“ – also die letzte Sil
+ vesternacht im Funkhaus. Beginn um Mitternacht\, es spielen Felix Wolfs 
+ und Malounadou\, mit dabei ist Yolo Taxi. Preis und Flyer waren bei der 
+ Prüfung noch nicht bekannt\; Tickets und Details über RA.\n\nhttps://r
+ ave.wien/e/2026-12-31-funkhaus-very-last-new-year-s-boogie
 URL:https://rave.wien/e/2026-12-31-funkhaus-very-last-new-year-s-boogie
 END:VEVENT
 BEGIN:VEVENT
