@@ -1,0 +1,218 @@
+{
+ "zeit": "2026-12-26T05:41:06.650Z",
+ "adressen": 504,
+ "ok": 248,
+ "fehler": 256,
+ "hosts": {
+  "analogique.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "de.ra.co": {
+   "n": 5,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "eventfrog.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "gesindeldernacht.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "linktr.ee": {
+   "n": 17,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "magika.fm": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "mahlwerkmoves.com": {
+   "n": 6,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "o-klub.at": {
+   "n": 13,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "queertactics.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "quicket.wien-ticket.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "ra.co": {
+   "n": 70,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "shamanz.online": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "shop.o-klub.at": {
+   "n": 7,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "theinnercircle.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "verumgaudium.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.euphonic.de": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.eventim-light.com": {
+   "n": 14,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.g5musicgroup.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.grelleforelle.com": {
+   "n": 8,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.hallmann-dome.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.himmel.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.himmelundwasser.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.isleofsummer.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.libelle.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.melia.com": {
+   "n": 1,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.motorenwerk.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.oeticket.com": {
+   "n": 5,
+   "grund": [
+    "Zeitüberschreitung"
+   ]
+  },
+  "www.regioactive.de": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.songkick.com": {
+   "n": 7,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "www.szenewien.com": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.technoairlines.com": {
+   "n": 74,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.theloft.at": {
+   "n": 7,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.u4.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.ventil-records.com": {
+   "n": 1,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.zorro-azul.com": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  }
+ }
+}
