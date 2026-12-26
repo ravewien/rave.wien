@@ -1,0 +1,11 @@
+# Sonderlauf Events – Liste e87 (10) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen
+2027-01-22-shadow-yard-4-0	2027-01-22	Loop	Shadow Yard 4.0	lineup	2026-12-14	https://loop.co.at/event/shadow-yard-4-0_22_1_26/ https://loop.co.at/events/kategorie/club/
+2027-01-22-semmelweisklinik-open-decks	2027-01-22	Semmelweisklinik	Semmelweisklinik Open Decks	genres,price,lineup,flyer,tickets	2026-12-13	https://ra.co/events/2593224
+2027-01-22-ungeniert-vol-6	2027-01-22	Libelle	Ungeniert Vol. 6	lineup	2026-12-17	https://ungeniert.org/events/ungeniert-vol-6/
+2027-01-22-alert-a	2027-01-22	FLUCC	ALERT[A]	price	2026-12-13	https://www.technoairlines.com/event/alerta-flucc-2027-01-22 https://ra.co/events/2599446
+2027-01-22-selektion-006	2027-01-22	SASS Music Club	selektion 006	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/selektion-006
+2027-01-22-funkloch-charged-003	2027-01-22	Club Lucia	Funkloch Charged 003	price,flyer	2026-12-18	https://www.technoairlines.com/event/funkloch-charged-003-club-lucia-2027-01-22 https://www.technoairlines.com/club/club-lucia-vienna https://ra.co/events/2611444
+2027-01-23-kranke-welt	2027-01-23	Club Exil	Kranke Welt	lineup	2026-12-23	https://exil.ticket.io/ https://exil.ticket.io/DtfUHlrq/
+2027-01-23-switch	2027-01-23	Flex	SWITCH!	price,lineup,flyer	2026-12-19	https://flex.at/event/switch-3/ https://flex.at/
+2027-01-23-selektion-007	2027-01-23	SASS Music Club	selektion 007	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/selektion_007
+2027-01-23-tanzinstanz-raw-edition	2027-01-23	Club Lucia	Tanzinstanz – RAW Edition	price,flyer	2026-12-13	https://www.technoairlines.com/event/kollektiv-klanggerecht-tanzinstanz-raw-edition-club-lucia-2027-01-23 https://ra.co/events/2601280
