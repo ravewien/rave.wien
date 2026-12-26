@@ -3017,5 +3017,44 @@ window.PRUEF=[
    "https://www.goabase.net/party/psyjungle-new-years-eve-loop-vienna/118726"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-ev-2027-01-29-offbeat-vol-1-with-chris-eru-x-discounter-all-night-long-genres",
+  "ts": "2026-12-26",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres für OFFBEAT Vol. 1 (Club Lucia, 29.01.)",
+  "text": "Neu eingetragen aus Techno Airlines/RA, aber keine Genres in den Quellen; Chris Eru und DISCOUNTER haben keine Genre-Profile. Vermutung: Techno/House.",
+  "links": [
+   "https://www.technoairlines.com/event/offbeat-vol-1-with-chris-eru-x-discounter-all-night-long-club-lucia-2027-01-29",
+   "https://ra.co/events/2616683"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-29-offbeat-vol-1-with-chris-eru-x-discounter-all-night-long",
+   "title": "OFFBEAT / Vol. 1 with Chris Eru x DISCOUNTER All Night Long",
+   "data": {
+    "genres": [
+     "Techno",
+     "House"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hinweis-wiener-wetter-pres-sturmwarnung-2-0-roter-bogen-09-01",
+  "ts": "2026-12-26",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Wiener Wetter pres. STURMWARNUNG 2.0 (Roter Bogen, 09.01.)",
+  "text": "Techno Airlines listet das Event (ab 20:00, RA 2614981), aber ohne Lineup und Genres; die Location Roter Bogen gibt es bei uns noch nicht (Website nicht abrufbar). Nicht eingetragen – bitte entscheiden.",
+  "links": [
+   "https://www.technoairlines.com/event/wiener-wetter-pres-sturmwarnung-2-0-roter-bogen-2027-01-09",
+   "https://ra.co/events/2614981",
+   "https://ra.co/clubs/303574"
+  ],
+  "karten": []
  }
 ];
