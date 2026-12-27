@@ -244,6 +244,7 @@ const LOGOBOX={
 "https://www.celeste.co.at/img/logosmall.png":[50,51,0,0,50,50,"#000000"],
 "https://www.club-exil.at/logo.svg":[3150,337,39,28,3111,309,"#000000"],
 "https://www.clublucia.at/wp-content/uploads/2025/05/LUCIA-FINAL-white-1-1024x968.png":[1024,968,4,8,1020,961,"#000000"],
+"https://www.culture-clubhouse.com/wp-content/themes/culture-clubhouse/assets/img/cch-logo.png":[1056,1323,0,0,1056,1323,"#000000"],
 "https://www.cupraofficial.com/etc.clientlibs/cupra-website/components/clientlibs/resources/icons/logos/logo-cupra.svg":[402,83,9,12,393,71,"#000000"],
 "https://www.funkhaus.wien/images/site/logo_white.svg":[2529,248,0,0,2529,248,"#000000"],
 "https://www.grelleforelle.com/wp-content/uploads/2016/08/cropped-favicon-270x270.png":[270,270,0,0,270,270,"#ffffff"],
