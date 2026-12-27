@@ -3121,5 +3121,95 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-ev-2027-01-08-s-o-u-l-utopia-lviii-supersexynova-genres",
+  "ts": "2026-12-27",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres für „S.O.U.L. Utopia LVIII – SUPERsexyNOVA“ (2027-01-08)",
+  "text": "Keine Genres in den Quellen und kein Profil beim Veranstalter; Vermutung.",
+  "links": [],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-08-s-o-u-l-utopia-lviii-supersexynova",
+   "title": "S.O.U.L. Utopia LVIII – SUPERsexyNOVA",
+   "data": {
+    "genres": [
+     "House",
+     "Techno"
+    ]
+   }
+  }
+ },
+ {
+  "id": "genre-ev-2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze-genres",
+  "ts": "2026-12-27",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres für „LESBEN WRESTLEN ARM X OCCUPY THE GAZE“ (2027-01-09)",
+  "text": "Lineup ohne Genre-Profile; Vermutung.",
+  "links": [],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze",
+   "title": "LESBEN WRESTLEN ARM X OCCUPY THE GAZE",
+   "data": {
+    "genres": [
+     "Techno"
+    ]
+   }
+  }
+ },
+ {
+  "id": "genre-ev-2027-01-29-offbeat-vol-1-with-chris-eru-x-discounter-all-nig-genres",
+  "ts": "2026-12-27",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres für „OFFBEAT / Vol. 1 with Chris Eru x DISCOUNTER All Night Long“ (2027-01-29)",
+  "text": "RA-Profile von Chris Eru/DISCOUNTER nicht lesbar; Vermutung.",
+  "links": [],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-29-offbeat-vol-1-with-chris-eru-x-discounter-all-nig",
+   "title": "OFFBEAT / Vol. 1 with Chris Eru x DISCOUNTER All Night Long",
+   "data": {
+    "genres": [
+     "House",
+     "Tech House"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hinweis-wiener-wetter-pres-sturmwarnung-2-0-roter-bogen-09-01-2027",
+  "ts": "2026-12-27",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Wiener Wetter pres. STURMWARNUNG 2.0 – Roter Bogen (09.01.2027)",
+  "text": "Techno Airlines listet das Event am 09.01. ab 20:00 im „Roter Bogen“ (RA-Club 303574). Adresse der Location und Details waren nicht auffindbar, daher nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/wiener-wetter-pres-sturmwarnung-2-0-roter-bogen-2027-01-09",
+   "https://ra.co/clubs/303574"
+  ],
+  "karten": []
+ },
+ {
+  "id": "lineup-psytrance-werk-09-01-schreibweisen-im-lineup",
+  "ts": "2026-12-27",
+  "lauf": "event-update",
+  "typ": "lineup",
+  "titel": "Psytrance @ Werk 09.01. – Schreibweisen im Lineup",
+  "text": "Lineup aus Instagram-Kürzeln im Werk-Programm übernommen (cabanlunar → Caban Lunar, djanehappines → Djane Happiness, pixiewings.fly → Pixie Wings, leeumash → Leeumash). Schreibweisen unsicher.",
+  "links": [
+   "https://www.daswerk.org/program"
+  ],
+  "karten": []
  }
 ];
