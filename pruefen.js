@@ -3280,5 +3280,17 @@ window.PRUEF=[
    "https://open.spotify.com/album/0NhSJWyBkmgGsUGzwSFqoi"
   ],
   "karten": []
+ },
+ {
+  "id": "lineup-08-01-2027-herzfrequenz-resident-flinta-showcase-lineup-laut-das-werk",
+  "ts": "2026-12-27",
+  "lauf": "luecken-e88",
+  "typ": "lineup",
+  "titel": "08.01.2027 Herzfrequenz Resident FLINTA* Showcase – Lineup laut Das Werk",
+  "text": "daswerk.org nennt nur Instagram-Handles: rantom.official, joey.vienna, babu104, 0promille, melissah_official, keha__, dorah.bpm, dj_wolle1, crystal.o.vienna. Bisher stehen nur Crystal O und Joey; Künstlernamen der übrigen Handles unsicher.",
+  "links": [
+   "https://www.daswerk.org/"
+  ],
+  "karten": []
  }
 ];
