@@ -3211,5 +3211,18 @@ window.PRUEF=[
    "https://www.daswerk.org/program"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-fehlt-2027-01-09-wiener-wetter-pres-sturmwarnung-2-0-roter-bogen",
+  "ts": "2026-12-27",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "Fehlt? 2027-01-09 Wiener Wetter pres. STURMWARNUNG 2.0 – Roter Bogen",
+  "text": "Tiefensuche: Techno Airlines und RA (Event 2614981) führen am Sa 9.1.2027 ab 20:00 „Wiener Wetter pres. STURMWARNUNG 2.0“ im „Roter Bogen“, Wien. Kein Lineup, keine Genres, keine Adresse der Location auffindbar (RA gesperrt) – daher nicht eingetragen. Bitte Location/Art des Events prüfen.",
+  "links": [
+   "https://www.technoairlines.com/event/wiener-wetter-pres-sturmwarnung-2-0-roter-bogen-2027-01-09",
+   "https://ra.co/events/2614981"
+  ],
+  "karten": []
  }
 ];
