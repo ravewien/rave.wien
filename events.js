@@ -1297,6 +1297,11 @@ const CG={
   "Afro House",
   "Afro Tech",
   "Afrobeats"
+ ],
+ "ACT OUT": [
+  "Techno",
+  "EDM",
+  "Drum & Bass"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","ACT OUT","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","am:topia","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","BACKROOM","Barracuda Music","BARVY","Baseline","Bass Cave","BASS&BUNT","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","BUSY-ACTION","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOOSE RHYTHMS","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","Mutualism","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Night of the Dark Tales","Nightdelica","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","OFFBEAT","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Phase Vault Vienna","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Reflect","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schimmer Records","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","selektion","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verirrt","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","WAWA","Wien Modern","Wiener Mischung","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Nights","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","ZwoKollektiv","Zyklop Audio"];
@@ -7753,6 +7758,23 @@ const CI={
    "https://www.technoairlines.com/event/offbeat-vol-1-with-chris-eru-x-discounter-all-night-long-club-lucia-2027-01-29"
   ],
   "infoChk": "2026-12-26"
+ },
+ "ACT OUT": {
+  "de": "Wiener Rave-Crew, bekannt durch ihre McDonald’s Raves an ungewöhnlichen Orten; 2027 startet sie mit einem ersten 16+-Clubevent im O der Klub.",
+  "en": "Viennese rave crew known for its McDonald's raves in unusual locations; in 2027 it launches its first 16+ club event at O der Klub.",
+  "from": "Wien",
+  "noLogo": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "src": [
+   "https://o-klub.at/events/act-out/"
+  ]
+ },
+ "Reflect": {
+  "noLogo": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "src": [
+   "https://www.daswerk.org/program"
+  ]
  }
 };
 const VI={
@@ -9247,8 +9269,15 @@ const VI={
    "Indoor"
   ],
   "src": [
-   "https://rausgegangen.de/en/locations/culture-clubhouse/"
-  ]
+   "https://rausgegangen.de/en/locations/culture-clubhouse/",
+   "https://www.culture-clubhouse.com/"
+  ],
+  "de": "Unabhängiger Art Space in Neubau, getragen von einem Kulturverein: Ausstellungen, Performance, Konzerte und Clubnächte; der Raum fasst bis zu 250 Personen und wird auch für Raves vermietet.",
+  "en": "Independent art space in Neubau run by a cultural association: exhibitions, performance, concerts and club nights; the space holds up to 250 people and is also rented out for raves.",
+  "web": "https://www.culture-clubhouse.com/",
+  "logo": "https://www.culture-clubhouse.com/wp-content/themes/culture-clubhouse/assets/img/cch-logo.png",
+  "infoChk": "2026-12-27",
+  "accChk": "2026-12-27"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -10433,7 +10462,7 @@ const AR={
    "https://yoyaku.io/release/kormos-jesus-genius-uber-zyklop001/",
    "https://zyklopaudio.bandcamp.com/"
   ],
-  "setsChecked": "2026-10-27",
+  "setsChecked": "2026-12-27",
   "from": {
    "de": "Wien (geboren in der Türkei)",
    "en": "Vienna (born in Turkey)"
@@ -10602,7 +10631,7 @@ const AR={
    "https://www.vmi.at/post/interview-with-telicho",
    "https://soundcharts.com/fr/artist/8a9e2e53-3216-4125-b18d-c7239975b5e2"
   ],
-  "setsChecked": "2026-10-27",
+  "setsChecked": "2026-12-27",
   "from": {
    "de": "Wien",
    "en": "Vienna"
@@ -10734,7 +10763,7 @@ const AR={
    "https://trugbild.bandcamp.com",
    "https://es.ra.co/dj/trugbild"
   ],
-  "setsChecked": "2026-10-27",
+  "setsChecked": "2026-12-27",
   "img": "https://f4.bcbits.com/img/0032193901_21.jpg",
   "linksOk": "2026-10-29",
   "from": {
@@ -11624,7 +11653,7 @@ const AR={
   "src": [
    "https://de.ra.co/dj/felixrupprecht"
   ],
-  "setsChecked": "2026-10-27",
+  "setsChecked": "2026-12-27",
   "img": "https://static.ra.co/images/profiles/square/felixrupprecht.jpg?dateUpdated=1695895162000",
   "bio": {
    "de": "Felix Rupprecht ist ein in Deutschland geborener, in Österreich lebender DJ, der sich laut RA der Rettung der elektronischen Tanzmusik der 90er verschrieben hat und genreübergreifend Four-on-the-Floor spielt. Er legt vor allem in Wien auf, u. a. im PRST, in der Pratersauna, im SASS Music Club und in der Grelle Forelle, sowie im BLITZ München.",
@@ -11634,7 +11663,13 @@ const AR={
    "de": "Österreich",
    "en": "Austria"
   },
-  "infoChk": "2026-10-31"
+  "infoChk": "2026-10-31",
+  "sets": [
+   {
+    "t": "PRST+ w/ Felix Rupprecht (Live from Home) – Radio 80000",
+    "u": "https://www.mixcloud.com/Radio80K/prst-w-felix-rupprecht/"
+   }
+  ]
  },
  "Julani": {
   "links": {
@@ -11644,7 +11679,7 @@ const AR={
   "src": [
    "https://ra.co/dj/julani"
   ],
-  "setsChecked": "2026-10-27",
+  "setsChecked": "2026-12-27",
   "img": "https://static.ra.co/images/profiles/square/julani.jpg?dateUpdated=1756911615000",
   "linksOk": "2026-10-29",
   "from": {
@@ -12395,7 +12430,7 @@ const AR={
   "src": [
    "https://ra.co/dj/psmt/biography"
   ],
-  "setsChecked": "2026-10-27",
+  "setsChecked": "2026-12-27",
   "img": "https://static.ra.co/images/profiles/square/psmt.jpg?dateUpdated=1793047727933",
   "linksOk": "2026-10-29",
   "real": "Philipp Siegmeth",
@@ -39400,7 +39435,8 @@ const AR={
   "links": {
    "sc": "https://soundcloud.com/metaraph",
    "ra": "https://ra.co/dj/metaraph",
-   "ig": "https://www.instagram.com/metaraph_"
+   "ig": "https://www.instagram.com/metaraph_",
+   "sp": "https://open.spotify.com/artist/0fbOgh5QPLjHJ1VBonbJVk"
   },
   "bio": {
    "de": "Metaraph (Raffaello Donnaloia) ist ein in Großbritannien ansässiger Techno-DJ und Produzent. Releases bzw. Label-Verbindungen bestehen u. a. zu Objection, Acts Of Rebellion, Darkart, Gegen Records, SUBVERTED und Misguided Label. Mixe von ihm erschienen u. a. in der Concrete Mixing Series und bei Ismcast.",
@@ -39434,9 +39470,18 @@ const AR={
   "setsChecked": "2026-11-04",
   "src": [
    "https://ra.co/dj/metaraph",
-   "https://soundcloud.com/metaraph"
+   "https://soundcloud.com/metaraph",
+   "https://goout.net/en/metaraph/pzoyvig/"
   ],
-  "infoChk": "2026-11-04"
+  "infoChk": "2026-11-04",
+  "spChk": "2026-12-27",
+  "alias": [
+   "Métaraph"
+  ],
+  "from": {
+   "de": "Berlin",
+   "en": "Berlin"
+  }
  },
  "Traumtempo": {
   "sets": [
@@ -63585,6 +63630,170 @@ const AR={
   "noLinks": "2026-12-26",
   "infoChk": "2026-12-26",
   "spChk": "2026-12-26"
+ },
+ "Rudosa": {
+  "from": {
+   "de": "Manchester, Großbritannien",
+   "en": "Manchester, UK"
+  },
+  "genres": [
+   "Hard Techno",
+   "Techno",
+   "Schranz"
+  ],
+  "labels": [
+   "Moments In Time",
+   "Mood Supplier"
+  ],
+  "bio": {
+   "de": "Rudosa ist ein in Manchester geborener Techno-DJ und Produzent. 2019 gründete er das Label Moments In Time für Schranz und Hard Techno, dazu kommt das Schwesterlabel Mood Supplier für Hardgroove. Er spielte u. a. bei KNTXT in den Drumsheds und im Hi Ibiza.",
+   "en": "Rudosa is a Manchester-born techno DJ and producer. In 2019 he launched the label Moments In Time for schranz and hard techno, alongside its sister label Mood Supplier for hard groove. He has played KNTXT at the Drumsheds and Hi Ibiza, among others."
+  },
+  "links": {
+   "ra": "https://ra.co/dj/rudosa",
+   "sc": "https://soundcloud.com/rudosamusic",
+   "mc": "https://www.mixcloud.com/RudosaMusic/"
+  },
+  "sets": [
+   {
+    "t": "Rudosa @ Hi Ibiza – Opening & Closing Sets (01.09.2025)",
+    "u": "https://soundcloud.com/rudosamusic/rudosa-hi-ibiza-010925-opening-closing-sets"
+   },
+   {
+    "t": "Rudosa @ Room Z Drumsheds, KNTXT (09.12.2023)",
+    "u": "https://soundcloud.com/rudosamusic/rudosa-room-z-drumsheds-kntxt-91223"
+   }
+  ],
+  "setsChecked": "2026-12-27",
+  "spChk": "2026-12-27",
+  "noImg": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "src": [
+   "https://ra.co/dj/rudosa",
+   "https://momentsintime.bandcamp.com/",
+   "https://mb.videolan.org/artist/aa63fa47-0e59-46bf-b472-357a80a5f301/relationships"
+  ]
+ },
+ "Alcemist": {
+  "from": {
+   "de": "London, Großbritannien",
+   "en": "London, UK"
+  },
+  "genres": [
+   "Drum & Bass"
+  ],
+  "labels": [
+   "DnB Allstars",
+   "Born On Road",
+   "Dread Recordings",
+   "Atlantic Records"
+  ],
+  "tracks": [
+   "Stan Smith",
+   "Gone"
+  ],
+  "bio": {
+   "de": "Alcemist ist ein Drum-&-Bass-Produzent und DJ aus dem Südosten Londons, der UK Garage, House und euphorischen, vokal getragenen Drum & Bass verbindet. Releases erschienen u. a. auf DnB Allstars, Born On Road, Dread Recordings und Atlantic Records; Tracks wie „Stan Smith“ und „Gone“ wurden von Andy C, Wilkinson und BBC Radio 1 unterstützt.",
+   "en": "Alcemist is a drum & bass producer and DJ from South East London who blends UK garage, house and euphoric vocal-driven DnB. He has released on DnB Allstars, Born On Road, Dread Recordings and Atlantic Records; tracks such as 'Stan Smith' and 'Gone' were supported by Andy C, Wilkinson and BBC Radio 1."
+  },
+  "img": "https://zjenokhunppshsbitzpz.supabase.co/storage/v1/object/public/artist-images/artists/alcemist-1779973470407.jpeg",
+  "links": {
+   "ra": "https://ra.co/dj/alcemist",
+   "sc": "https://soundcloud.com/alcemistuk",
+   "sp": "https://open.spotify.com/artist/6WzWO3A5YAYxLVD224S9P0",
+   "ig": "https://www.instagram.com/alcemist.uk/"
+  },
+  "sets": [
+   {
+    "t": "Alcemist & Skibadee – DnB Allstars @ E1 2021 (DJ Set)",
+    "u": "https://soundcloud.com/dnballstars/alcemist-skibadee-dnb-allstars-e1"
+   },
+   {
+    "t": "Onyx Sessions 015 – Alcemist",
+    "u": "https://soundcloud.com/onyx-recordings/onyx-session-015-alcemist"
+   }
+  ],
+  "setsChecked": "2026-12-27",
+  "spChk": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "src": [
+   "https://www.mbartists.co.uk/artists/alcemist",
+   "https://ra.co/dj/alcemist"
+  ]
+ },
+ "Vagabund": {
+  "links": {
+   "ra": "https://ra.co/dj/vagabund"
+  },
+  "genres": [
+   "Techno"
+  ],
+  "noImg": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "spChk": "2026-12-27",
+  "src": [
+   "https://ra.co/dj/vagabund",
+   "https://ra.co/events/2616189"
+  ]
+ },
+ "Yunique.": {
+  "links": {
+   "sc": "https://soundcloud.com/yunique-734770999"
+  },
+  "genres": [
+   "EDM"
+  ],
+  "noImg": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "spChk": "2026-12-27",
+  "src": [
+   "https://soundcloud.com/yunique-734770999"
+  ]
+ },
+ "Korter": {
+  "genres": [
+   "Techno"
+  ],
+  "noImg": "2026-12-27",
+  "noLinks": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "spChk": "2026-12-27"
+ },
+ "Philthy": {
+  "genres": [
+   "Techno"
+  ],
+  "noImg": "2026-12-27",
+  "noLinks": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "spChk": "2026-12-27"
+ },
+ "Caban Lunar": {
+  "genres": [
+   "Psytrance"
+  ],
+  "noImg": "2026-12-27",
+  "noLinks": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "spChk": "2026-12-27"
+ },
+ "Djane Happiness": {
+  "genres": [
+   "Psytrance"
+  ],
+  "noImg": "2026-12-27",
+  "noLinks": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "spChk": "2026-12-27"
+ },
+ "Pixie Wings": {
+  "genres": [
+   "Psytrance"
+  ],
+  "noImg": "2026-12-27",
+  "noLinks": "2026-12-27",
+  "infoChk": "2026-12-27",
+  "spChk": "2026-12-27"
  }
 };
 

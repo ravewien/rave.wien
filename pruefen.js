@@ -3224,5 +3224,61 @@ window.PRUEF=[
    "https://ra.co/events/2614981"
   ],
   "karten": []
+ },
+ {
+  "id": "ort-ven-culture-clubhouse-addr",
+  "ts": "2026-12-27",
+  "lauf": "profil-lauf",
+  "typ": "ort",
+  "titel": "Culture Clubhouse: Burggasse 70 oder 72?",
+  "text": "Bei uns steht Burggasse 70 (wie bei Rausgegangen); die eigene Website und eine Luma-Eventseite nennen Burggasse 72, 1070 Wien.",
+  "links": [
+   "https://www.culture-clubhouse.com/",
+   "https://rausgegangen.de/en/locations/culture-clubhouse/",
+   "https://luma.com/ss9eqe9z"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ven",
+   "op": "edit",
+   "key": "Culture Clubhouse",
+   "title": "Adresse Burggasse 72",
+   "data": {
+    "addr": "Burggasse 72, 1070"
+   }
+  }
+ },
+ {
+  "id": "link-art-pixie-wings-links-sc",
+  "ts": "2026-12-27",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "Pixie Wings: SoundCloud-Kandidat",
+  "text": "Suchtreffer „Stream Pixie Wings music“ – unklar, ob das die Psytrance-DJ von Psytrance @ Werk (09.01.2027) ist.",
+  "links": [
+   "https://soundcloud.com/user-264671558"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Pixie Wings",
+   "title": "SoundCloud ergänzen",
+   "data": {
+    "links.sc": "https://soundcloud.com/user-264671558"
+   }
+  }
+ },
+ {
+  "id": "spotify-rudosa-spotify-profil-fehlt",
+  "ts": "2026-12-27",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Rudosa: Spotify-Profil fehlt",
+  "text": "Viele Spotify-Tracks von Rudosa (z. B. „Obsolescence“, „Reactor 4“), aber die Artist-Adresse war nicht abrufbar.",
+  "links": [
+   "https://open.spotify.com/album/0NhSJWyBkmgGsUGzwSFqoi"
+  ],
+  "karten": []
  }
 ];
