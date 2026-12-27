@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-16-reflect-pres-metaraph@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:Reflect pres. Metaraph
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Metaraph\nVeranstalter: Reflect\n\nhttps://rave.wien/e/2027-0
+ 1-16-reflect-pres-metaraph
+URL:https://rave.wien/e/2027-01-16-reflect-pres-metaraph
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-01-24-stay-acid-presents-54hz-with-metaraph@rave.wien
 DTSTAMP:20260124T000000Z
 DTSTART;VALUE=DATE:20260124

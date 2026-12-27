@@ -124,6 +124,20 @@ DESCRIPTION:Charlie Sparks\nVeranstalter: SIGNAL\nEintritt: 15–25 €\n
 URL:https://rave.wien/e/2027-01-29-charlie-sparks
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-04-act-out@rave.wien
+DTSTAMP:20270204T000000Z
+DTSTART;TZID=Europe/Vienna:20270204T220000
+DTEND;TZID=Europe/Vienna:20270205T050000
+SUMMARY:ACT OUT
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Korter\, Philthy\, Yunique.\nVeranstalter: ACT OUT\nEintritt:
+  10–13 €\n\nACT OUT\, bekannt durch die legendären McDonald’s Rav
+ es\, feiert sein erstes 16+ Club-Event: Von außergewöhnlichen Rave-Loc
+ ations geht es jetzt mitten ins Wiener Nachtleben. It’s time to go all
+  in.\n\nhttps://rave.wien/e/2027-02-04-act-out
+URL:https://rave.wien/e/2027-02-04-act-out
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-12-schrotthagen@rave.wien
 DTSTAMP:20270212T000000Z
 DTSTART;TZID=Europe/Vienna:20270212T230000

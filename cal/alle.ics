@@ -26,85 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-25-ar-gang-xmas-party-w-malice-sickmode-the-straiker@rave.wien
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Vienna:20261225T230000
-DTEND;TZID=Europe/Vienna:20261226T040000
-SUMMARY:AR GANG XMAS PARTY w/ Malice\, Sickmode\, The Straikerz & Levenkh
- an
-LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
-DESCRIPTION:Main Floor: Malice\, Sickmode\, The Straikerz\, Levenkhan\, O
- utlined\nClassics Floor: Dave Defender\nVeranstalter: AR Gang\nEintritt:
-  AK 30 €\n\n„In a scene where everything feels serious and standardi
- zed\, AR GANG is ready to bring some goofiness to Prater DOME“ – die
-  Hardstyle-Weihnachtsparty mit The Straikerz als Gast.\n\nhttps://rave.w
- ien/e/2026-12-25-ar-gang-xmas-party-w-malice-sickmode-the-straiker
-URL:https://rave.wien/e/2026-12-25-ar-gang-xmas-party-w-malice-sickmode-t
- he-straiker
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-rave-am-mittwoch-special@rave.wien
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Vienna:20261225T230000
-DTEND;TZID=Europe/Vienna:20261226T060000
-SUMMARY:Rave am Mittwoch Special
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Adam19\, Huebl\, Meril Fox\nVeranstalter: Rave am Mittwoch\, 
- Fifi\nEintritt: VVK 8–12 € (Limited Presale 8 €\, danach 12 €) /
-  AK 15 €\n\nWeihnachts-Special der Reihe Rave am Mittwoch – diesmal 
- ausnahmsweise an einem Freitag.\n\nhttps://rave.wien/e/2026-12-25-rave-a
- m-mittwoch-special
-URL:https://rave.wien/e/2026-12-25-rave-am-mittwoch-special
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-lampenfieber@rave.wien
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Vienna:20261225T230000
-DTEND;TZID=Europe/Vienna:20261226T060000
-SUMMARY:Lampenfieber
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Nunø\, Klamauk\, PAUNA\nEintritt: 10–15 €\n\nEin Tanzabe
- nd am Christtag für alle\, die nach den Feiertagen einfach tanzen wolle
- n. Klamauk legt seit 16 Jahren auf und lässt „genug Raum\, damit die 
- Nacht allen gehört“\; Nunø\, geboren in Lissabon\, verbindet elektro
- nische Musik mit experimenteller Ästhetik\; Pauna ist Teil von RAW SESS
- ION und Mitgründerin von ALERT[A].\n\nhttps://rave.wien/e/2026-12-25-la
- mpenfieber
-URL:https://rave.wien/e/2026-12-25-lampenfieber
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Vienna:20261225T230000
-DTEND;TZID=Europe/Vienna:20261226T060000
-SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Hi-T
- ech Night
-LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
-DESCRIPTION:Askeladd\, Ufonyca\, Cheddar Boyz\, Karam\nVeranstalter: Bass
- production\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome Shot)\n\n
- „TWO NIGHTS • TWO DIFFERENT WORLDS • ONE DANCEFLOOR“ – nach de
- r Psytrance-Nacht an Heiligabend gehört der Christtag dem Hi-Tech. Die 
- Deko kommt von Deeprog.\n\nhttps://rave.wien/e/2026-12-25-bassproduction
- -christmas-psytrance-hi-tech-experi
-URL:https://rave.wien/e/2026-12-25-bassproduction-christmas-psytrance-hi-
- tech-experi
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-forbidden-frequency-kramladen@rave.wien
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Vienna:20261225T233000
-DTEND;TZID=Europe/Vienna:20261226T060000
-SUMMARY:Forbidden Frequency @ Kramladen
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:Flip\, MARRE\, ARX\, PR0N0IA\nVeranstalter: Forbidden Frequen
- cy\n\n„Weihnachten ist vorbei. Die Nacht geht erst los.“ Keine Weihn
- achtsklassiker\, sondern hypnotische Rhythmen\, treibende Grooves und eu
- phorische Melodien – mit MARRE aus Berlin/Potsdam als Gast.\n\nhttps:/
- /rave.wien/e/2026-12-25-forbidden-frequency-kramladen
-URL:https://rave.wien/e/2026-12-25-forbidden-frequency-kramladen
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-salvation-disko@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T210000
@@ -501,15 +422,13 @@ DTEND;TZID=Europe/Vienna:20270101T140000
 SUMMARY:Mit Fortuna im Freudentaumel – New Years Eve & Day 14h
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
 DESCRIPTION:Wanne: Nya Nyx\, David Phoenix\, Esmaeili\, Eren Duman\nVeran
- stalter: Im Freudentaumel\nEintritt: Early Bird 14 €\n\n14-stündige S
- ilvesterparty von Im Freudentaumel im FLUCC: Um 0:01 Uhr öffnet die Wan
- ne (bis 8:59)\, im Laufe des Morgens zieht die Party zu „kuschligerem 
- Sound“ aufs Deck (5:59 bis 14 Uhr). Angekündigt sind Nya Nyx\, David 
- Phoenix\, Esmaeili\, Eren Duman\, das Kollektiv Sheesh „& many more“
- \; wie bei den Freudentaumel-Nächten gibt es Deko und „Missionen“ m
- it Secco. Motto: Come as you are – alle sind willkommen\, solange nett
-  und respektvoll. Early Bird 14 €.\n\nhttps://rave.wien/e/2026-12-31-m
- it-fortuna-im-freudentaumel-new-years-eve-day-14
+ stalter: Im Freudentaumel\nEintritt: VVK 15 € (Early Bird ausverkauft)
+ \n\nDer Countdown läuft: 14 Stunden Silvester im FLUCC – zuerst in de
+ r Wanne\, im Laufe des Morgens zieht die Party mit kuschligerem Sound au
+ fs Deck. Wie bei den Freudentaumel-Nächten gibt es Deko und „Missione
+ n“\; Motto: Come as you are – alle sind willkommen\, solange nett un
+ d respektvoll.\n\nhttps://rave.wien/e/2026-12-31-mit-fortuna-im-freudent
+ aumel-new-years-eve-day-14
 URL:https://rave.wien/e/2026-12-31-mit-fortuna-im-freudentaumel-new-years
  -eve-day-14
 END:VEVENT
@@ -732,6 +651,19 @@ DESCRIPTION:NooK\, wldfee\, Tonks\nVeranstalter: Morgengymnastik\, Klangg
 URL:https://rave.wien/e/2027-01-06-morgengymnastik-klanggerecht
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-06-rave-am-mittwoch@rave.wien
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=Europe/Vienna:20270106T230000
+DTEND;TZID=Europe/Vienna:20270107T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentliche Rave am M
+ ittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – jede
+  Woche harte Beats und lange Nächte.\n\nhttps://rave.wien/e/2027-01-06-
+ rave-am-mittwoch
+URL:https://rave.wien/e/2027-01-06-rave-am-mittwoch
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-07-donnerstag-nacht-fabiano-s-birthday-bash@rave.wien
 DTSTAMP:20270107T000000Z
 DTSTART;TZID=Europe/Vienna:20270107T230000
@@ -857,13 +789,14 @@ DTEND;TZID=Europe/Vienna:20270109T040000
 SUMMARY:George Radsport | Grelle Forelle Club Night
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Mainfloor: George Radsport\, Alexis Hera\, Suitside\nVeransta
- lter: PUSH\nEintritt: 13 €\n\nClub Night in der Grellen Forelle: Auf d
- em Mainfloor spielt George Radsport (früher GEORGE aka DR.RADSPORT)\, d
- er deutsche Produzent hinter Bounce-Techno-Hits wie „Sternzeichen Wass
- erwaage“ und „Krater“\, dazu die Wiener DJs Alexis Hera und Suitsi
- de. Die Kitchen gestaltet die FLINTA*-Initiative PUSH. Einlass ab 23 Uhr
- \, Tickets im Vorverkauf über Eventim Light und an der Abendkassa.\n\nh
- ttps://rave.wien/e/2027-01-08-george-radsport-grelle-forelle-club-night
+ lter: PUSH\nEintritt: VVK 15 € (Early Bird 13 € vergriffen)\n\nClub 
+ Night in der Grellen Forelle: Auf dem Mainfloor spielt George Radsport (
+ früher GEORGE aka DR.RADSPORT)\, der deutsche Produzent hinter Bounce-T
+ echno-Hits wie „Sternzeichen Wasserwaage“ und „Krater“\, dazu di
+ e Wiener DJs Alexis Hera und Suitside. Die Kitchen gestaltet die FLINTA*
+ -Initiative PUSH. Einlass ab 23 Uhr\, Tickets im Vorverkauf über Eventi
+ m Light und an der Abendkassa.\n\nhttps://rave.wien/e/2027-01-08-george-
+ radsport-grelle-forelle-club-night
 URL:https://rave.wien/e/2027-01-08-george-radsport-grelle-forelle-club-ni
  ght
 END:VEVENT
@@ -974,9 +907,11 @@ DTSTART;TZID=Europe/Vienna:20270109T230000
 DTEND;TZID=Europe/Vienna:20270110T060000
 SUMMARY:Psytrance @ Werk
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: FromDuskTillDawn\n\nMonatliche Psytrance-Nacht 
- von FromDuskTillDawn im Werk. Das Line-up ist noch nicht veröffentlicht
- .\n\nhttps://rave.wien/e/2027-01-09-psytrance-werk
+DESCRIPTION:Alezzaro\, Caban Lunar\, Djane Happiness\, Kayara\, Leeumash\
+ , Oblix\, Pixie Wings\nVeranstalter: FromDuskTillDawn\n\nMonatliche Psyt
+ rance-Nacht im Werk\; im Programm der Location heißt der Abend „Psytr
+ ance Portals Opening“.\n\nhttps://rave.wien/e/2027-01-09-psytrance-wer
+ k
 URL:https://rave.wien/e/2027-01-09-psytrance-werk
 END:VEVENT
 BEGIN:VEVENT
@@ -986,11 +921,11 @@ DTSTART;TZID=Europe/Vienna:20270109T230000
 DTEND;TZID=Europe/Vienna:20270110T040000
 SUMMARY:KLANG909 w/ Morgan Seatree
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Morgan Seatree\nEintritt: 22\,20 € (VVK inkl. Gebühr)\n\nD
- ie Reihe KLANG909 holt Morgan Seatree in die Grelle Forelle. Weitere Act
- s und die Floor-Aufteilung sind noch nicht bekannt. Beginn 23 Uhr\, Vorv
- erkauf über oeticket.\n\nhttps://rave.wien/e/2027-01-09-klang909-w-morg
- an-seatree
+DESCRIPTION:Morgan Seatree\, Vagabund\nEintritt: 22\,20 € (VVK inkl. Ge
+ bühr)\n\nDie Reihe KLANG909 holt Morgan Seatree in die Grelle Forelle. 
+ Weitere Acts und die Floor-Aufteilung sind noch nicht bekannt. Beginn 23
+  Uhr\, Vorverkauf über oeticket.\n\nhttps://rave.wien/e/2027-01-09-klan
+ g909-w-morgan-seatree
 URL:https://rave.wien/e/2027-01-09-klang909-w-morgan-seatree
 END:VEVENT
 BEGIN:VEVENT
@@ -1046,6 +981,19 @@ DESCRIPTION:Apua\, Felix Rupprecht\nVeranstalter: Morgengymnastik\nEintri
  S-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab
   18.\n\nhttps://rave.wien/e/2027-01-10-morgengymnastik
 URL:https://rave.wien/e/2027-01-10-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-13-rave-am-mittwoch@rave.wien
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=Europe/Vienna:20270113T230000
+DTEND;TZID=Europe/Vienna:20270114T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentliche Rave am M
+ ittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – jede
+  Woche harte Beats und lange Nächte.\n\nhttps://rave.wien/e/2027-01-13-
+ rave-am-mittwoch
+URL:https://rave.wien/e/2027-01-13-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-donnerstag-nacht-schimmer-records@rave.wien
@@ -1171,6 +1119,17 @@ DESCRIPTION:Mela Leone\, Chris Rhythm\, wanek\nVeranstalter: selektion\nE
  ness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-15-s
  elektion-004
 URL:https://rave.wien/e/2027-01-15-selektion-004
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-dyst-pia-rave@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T230000
+DTEND;TZID=Europe/Vienna:20270116T040000
+SUMMARY:DYSTØPIA RAVE
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Dystopia Rave\n\nhttps://rave.wien/e/2027-01-15
+ -dyst-pia-rave
+URL:https://rave.wien/e/2027-01-15-dyst-pia-rave
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-forbidden-frequency@rave.wien
@@ -1322,6 +1281,17 @@ DESCRIPTION:saschka\, Menal Batti\, Big Stein\nEintritt: 10–15 €\n\ns
 URL:https://rave.wien/e/2027-01-16-saschka-invites
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-16-reflect-pres-metaraph@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T230000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:Reflect pres. Metaraph
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Metaraph\nVeranstalter: Reflect\n\nhttps://rave.wien/e/2027-0
+ 1-16-reflect-pres-metaraph
+URL:https://rave.wien/e/2027-01-16-reflect-pres-metaraph
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-17-morgengymnastik@rave.wien
 DTSTAMP:20270117T000000Z
 DTSTART;TZID=Europe/Vienna:20270117T060000
@@ -1335,6 +1305,19 @@ DESCRIPTION:Coco Love\, Randalia\, DJ Sprudel\nVeranstalter: Morgengymnas
  ranstaltungen werden von einem Awareness-Team begleitet\; Einlass ab 18.
  \n\nhttps://rave.wien/e/2027-01-17-morgengymnastik
 URL:https://rave.wien/e/2027-01-17-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-20-rave-am-mittwoch@rave.wien
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=Europe/Vienna:20270120T230000
+DTEND;TZID=Europe/Vienna:20270121T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentliche Rave am M
+ ittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – jede
+  Woche harte Beats und lange Nächte.\n\nhttps://rave.wien/e/2027-01-20-
+ rave-am-mittwoch
+URL:https://rave.wien/e/2027-01-20-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-21-donnerstag-nacht-selektion-005@rave.wien
@@ -1554,6 +1537,17 @@ DESCRIPTION:Hainrich\, Navid\nVeranstalter: selektion\nEintritt: 10–15
 URL:https://rave.wien/e/2027-01-22-selektion-006
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-22-golpe-invites-w-rudosa@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:Golpe Invites w/ Rudosa
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Rudosa\, Golpe\n\nhttps://rave.wien/e/2027-01-22-golpe-invite
+ s-w-rudosa
+URL:https://rave.wien/e/2027-01-22-golpe-invites-w-rudosa
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-22-funkloch-charged-003@rave.wien
 DTSTAMP:20270122T000000Z
 DTSTART;TZID=Europe/Vienna:20270122T235900
@@ -1631,6 +1625,17 @@ DESCRIPTION:Foxloe\, Konman\, Rizmo\nVeranstalter: selektion\nEintritt: 1
 URL:https://rave.wien/e/2027-01-23-selektion-007
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-23-synergy@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T040000
+SUMMARY:Synergy
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Synergy\n\nhttps://rave.wien/e/2027-01-23-syner
+ gy
+URL:https://rave.wien/e/2027-01-23-synergy
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
 DTSTAMP:20270123T000000Z
 DTSTART;TZID=Europe/Vienna:20270123T233000
@@ -1687,6 +1692,19 @@ DESCRIPTION:Benwal\n\n„Klang909“ im Club Praterstraße mit Benwal\, B
   Preis und Ende sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
  2027-01-27-klang909-with-benwal
 URL:https://rave.wien/e/2027-01-27-klang909-with-benwal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-27-rave-am-mittwoch@rave.wien
+DTSTAMP:20270127T000000Z
+DTSTART;TZID=Europe/Vienna:20270127T230000
+DTEND;TZID=Europe/Vienna:20270128T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentliche Rave am M
+ ittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – jede
+  Woche harte Beats und lange Nächte.\n\nhttps://rave.wien/e/2027-01-27-
+ rave-am-mittwoch
+URL:https://rave.wien/e/2027-01-27-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-28-donnerstag-nacht@rave.wien
@@ -1884,16 +1902,16 @@ BEGIN:VEVENT
 UID:2027-01-30-zyklop-first-spin-with-gibs-jesus-genius-and-korm@rave.wien
 DTSTAMP:20270130T000000Z
 DTSTART;TZID=Europe/Vienna:20270130T230000
-DTEND;TZID=Europe/Vienna:20270131T040000
+DTEND;TZID=Europe/Vienna:20270131T050000
 SUMMARY:Zyklop: First Spin! with Gibs\, Jesus&Genius and Kormos
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Gibs\, Jesus&Genius\, Kormos\nVeranstalter: Zyklop Audio\n\nZ
- yklop Audio\, die Wiener Crew um Kormos\, eröffnet ihr Jahr im SASS mit
-  „First Spin!“. Gast ist Gibs aus Indonesien\, dazu spielen Jesus&Ge
- nius sowie Zyklop-Gründer Kormos\, der für hypnotischen Minimal und Mi
- crohouse bekannt ist. Beginn 23 Uhr\; Preis und Flyer sind noch nicht ve
- röffentlicht.\n\nhttps://rave.wien/e/2027-01-30-zyklop-first-spin-with-
- gibs-jesus-genius-and-korm
+DESCRIPTION:Gibs\, Jesus&Genius\, Kormos\nVeranstalter: Zyklop Audio\nEin
+ tritt: 10–15 €\n\nZyklop Audio\, die Wiener Crew um Kormos\, eröffn
+ et ihr Jahr im SASS mit „First Spin!“. Gast ist Gibs aus Indonesien\
+ , dazu spielen Jesus&Genius sowie Zyklop-Gründer Kormos\, der für hypn
+ otischen Minimal und Microhouse bekannt ist. Beginn 23 Uhr\; Preis und F
+ lyer sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2027-01-30-
+ zyklop-first-spin-with-gibs-jesus-genius-and-korm
 URL:https://rave.wien/e/2027-01-30-zyklop-first-spin-with-gibs-jesus-geni
  us-and-korm
 END:VEVENT
@@ -1960,6 +1978,20 @@ DESCRIPTION:Joro & Joabo\nVeranstalter: Morgengymnastik\, Flashback\nEint
  \; Einlass ab 18.\n\nhttps://rave.wien/e/2027-01-31-morgengymnastik-flas
  hback
 URL:https://rave.wien/e/2027-01-31-morgengymnastik-flashback
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-04-act-out@rave.wien
+DTSTAMP:20270204T000000Z
+DTSTART;TZID=Europe/Vienna:20270204T220000
+DTEND;TZID=Europe/Vienna:20270205T050000
+SUMMARY:ACT OUT
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Korter\, Philthy\, Yunique.\nVeranstalter: ACT OUT\nEintritt:
+  10–13 €\n\nACT OUT\, bekannt durch die legendären McDonald’s Rav
+ es\, feiert sein erstes 16+ Club-Event: Von außergewöhnlichen Rave-Loc
+ ations geht es jetzt mitten ins Wiener Nachtleben. It’s time to go all
+  in.\n\nhttps://rave.wien/e/2027-02-04-act-out
+URL:https://rave.wien/e/2027-02-04-act-out
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-empyreon-vol-v@rave.wien
@@ -2055,13 +2087,14 @@ DTSTART;TZID=Europe/Vienna:20270206T220000
 DTEND;TZID=Europe/Vienna:20270207T060000
 SUMMARY:COLLAPSE – Eatbrain Night: Vienna Edition
 LOCATION:Arena Wien\, Baumgasse 80\, 1030 Wien
-DESCRIPTION:Veranstalter: Collapse\nEintritt: VVK Phase 2 32 €\n\nDas N
- eurofunk-Label Eatbrain übernimmt mit Collapse die Arena Wien – laut 
- Veranstalter nach neun Jahren wieder zurück dort. Geplant ist ein Label
- -Showcase mit großteils exklusiven B2B-Sets\, darunter Kombinationen\, 
- die es so noch nicht gab. Der Ticketshop spricht von drei Stages und zeh
- n internationalen Headlinern\; Namen sind noch nicht bekannt.\n\nhttps:/
- /rave.wien/e/2027-02-06-collapse-eatbrain-night-vienna-edition
+DESCRIPTION:Veranstalter: Collapse\nEintritt: VVK Phase 3 36 € (Early B
+ ird 22 €\, Phase 1 28 €\, Phase 2 32 € ausverkauft)\n\nDas Neurofu
+ nk-Label Eatbrain übernimmt mit Collapse die Arena Wien – laut Verans
+ talter nach neun Jahren wieder zurück dort. Geplant ist ein Label-Showc
+ ase mit großteils exklusiven B2B-Sets\, darunter Kombinationen\, die es
+  so noch nicht gab. Der Ticketshop spricht von drei Stages und zehn inte
+ rnationalen Headlinern\; Namen sind noch nicht bekannt.\n\nhttps://rave.
+ wien/e/2027-02-06-collapse-eatbrain-night-vienna-edition
 URL:https://rave.wien/e/2027-02-06-collapse-eatbrain-night-vienna-edition
 END:VEVENT
 BEGIN:VEVENT
@@ -2128,6 +2161,18 @@ DESCRIPTION:Eintritt: 13–18 € / Trans\, Drags & Refugees frei\n\nWeit
  h tba. Eintritt 13/18 €\, frei für Trans-Personen\, Drags und Geflüc
  htete.\n\nhttps://rave.wien/e/2027-02-12-manner-im-loft
 URL:https://rave.wien/e/2027-02-12-manner-im-loft
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-13-locked-in-tour-with-alcemist@rave.wien
+DTSTAMP:20270213T000000Z
+DTSTART;TZID=Europe/Vienna:20270213T210000
+DTEND;TZID=Europe/Vienna:20270214T020000
+SUMMARY:LOCKED IN TOUR with Alcemist
+LOCATION:Culture Clubhouse\, Burggasse 70\, 1070 Wien
+DESCRIPTION:Alcemist\n\nWien-Stopp der „Locked In Tour“ des britische
+ n Drum-&-Bass-DJs Alcemist\, angekündigt als 360°-Rave (Hooked x Dilat
+ ion).\n\nhttps://rave.wien/e/2027-02-13-locked-in-tour-with-alcemist
+URL:https://rave.wien/e/2027-02-13-locked-in-tour-with-alcemist
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-13-traveling-without-moving@rave.wien
@@ -31313,5 +31358,84 @@ DESCRIPTION:Reinhard Zach\, Duplikate\nVeranstalter: Housetiere\nEintritt
  iertage zu starten!\n\nhttps://rave.wien/e/2026-12-24-donnerstag-nacht-h
  o-ho-housetiere
 URL:https://rave.wien/e/2026-12-24-donnerstag-nacht-ho-ho-housetiere
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-ar-gang-xmas-party-w-malice-sickmode-the-straiker@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T230000
+DTEND;TZID=Europe/Vienna:20261226T040000
+SUMMARY:AR GANG XMAS PARTY w/ Malice\, Sickmode\, The Straikerz & Levenkh
+ an
+LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
+DESCRIPTION:Malice\, Sickmode\, The Straikerz\, Levenkhan\, Outlined\, Da
+ ve Defender\nVeranstalter: AR Gang\nEintritt: AK 30 €\n\n„In a scene
+  where everything feels serious and standardized\, AR GANG is ready to b
+ ring some goofiness to Prater DOME“ – die Hardstyle-Weihnachtsparty 
+ mit The Straikerz als Gast.\n\nhttps://rave.wien/e/2026-12-25-ar-gang-xm
+ as-party-w-malice-sickmode-the-straiker
+URL:https://rave.wien/e/2026-12-25-ar-gang-xmas-party-w-malice-sickmode-t
+ he-straiker
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-rave-am-mittwoch-special@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T230000
+DTEND;TZID=Europe/Vienna:20261226T060000
+SUMMARY:Rave am Mittwoch Special
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Adam19\, Huebl\, Meril Fox\nVeranstalter: Rave am Mittwoch\, 
+ Fifi\nEintritt: VVK 8–12 € (Limited Presale 8 €\, danach 12 €) /
+  AK 15 €\n\nWeihnachts-Special der Reihe Rave am Mittwoch – diesmal 
+ ausnahmsweise an einem Freitag.\n\nhttps://rave.wien/e/2026-12-25-rave-a
+ m-mittwoch-special
+URL:https://rave.wien/e/2026-12-25-rave-am-mittwoch-special
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-lampenfieber@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T230000
+DTEND;TZID=Europe/Vienna:20261226T060000
+SUMMARY:Lampenfieber
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Nunø\, Klamauk\, PAUNA\nEintritt: 10–15 €\n\nEin Tanzabe
+ nd am Christtag für alle\, die nach den Feiertagen einfach tanzen wolle
+ n. Klamauk legt seit 16 Jahren auf und lässt „genug Raum\, damit die 
+ Nacht allen gehört“\; Nunø\, geboren in Lissabon\, verbindet elektro
+ nische Musik mit experimenteller Ästhetik\; Pauna ist Teil von RAW SESS
+ ION und Mitgründerin von ALERT[A].\n\nhttps://rave.wien/e/2026-12-25-la
+ mpenfieber
+URL:https://rave.wien/e/2026-12-25-lampenfieber
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-bassproduction-christmas-psytrance-hi-tech-experi@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T230000
+DTEND;TZID=Europe/Vienna:20261226T060000
+SUMMARY:Bassproduction – Christmas Psytrance & Hi-Tech Experience: Hi-T
+ ech Night
+LOCATION:Weberknecht\, Lerchenfelder Gürtel 47\, 1160 Wien
+DESCRIPTION:Askeladd\, Ufonyca\, Cheddar Boyz\, Karam\nVeranstalter: Bass
+ production\, Nasty Connexion\nEintritt: 10 € (inkl. Welcome Shot)\n\n
+ „TWO NIGHTS • TWO DIFFERENT WORLDS • ONE DANCEFLOOR“ – nach de
+ r Psytrance-Nacht an Heiligabend gehört der Christtag dem Hi-Tech. Die 
+ Deko kommt von Deeprog.\n\nhttps://rave.wien/e/2026-12-25-bassproduction
+ -christmas-psytrance-hi-tech-experi
+URL:https://rave.wien/e/2026-12-25-bassproduction-christmas-psytrance-hi-
+ tech-experi
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-forbidden-frequency-kramladen@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T233000
+DTEND;TZID=Europe/Vienna:20261226T060000
+SUMMARY:Forbidden Frequency @ Kramladen
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Flip\, MARRE\, ARX\, PR0N0IA\nVeranstalter: Forbidden Frequen
+ cy\n\n„Weihnachten ist vorbei. Die Nacht geht erst los.“ Keine Weihn
+ achtsklassiker\, sondern hypnotische Rhythmen\, treibende Grooves und eu
+ phorische Melodien – mit MARRE aus Berlin/Potsdam als Gast.\n\nhttps:/
+ /rave.wien/e/2026-12-25-forbidden-frequency-kramladen
+URL:https://rave.wien/e/2026-12-25-forbidden-frequency-kramladen
 END:VEVENT
 END:VCALENDAR

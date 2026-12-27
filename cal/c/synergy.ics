@@ -39,6 +39,17 @@ DESCRIPTION:presso\, DJ Böhm\nVeranstalter: Synergy\, KARTELL.FM\, HEKTI
 URL:https://rave.wien/e/2026-12-26-synergy
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-23-synergy@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T040000
+SUMMARY:Synergy
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Synergy\n\nhttps://rave.wien/e/2027-01-23-syner
+ gy
+URL:https://rave.wien/e/2027-01-23-synergy
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-07-05-synergy-rave-trance-hardtechno-on-2-floors@rave.wien
 DTSTAMP:20240705T000000Z
 DTSTART;VALUE=DATE:20240705

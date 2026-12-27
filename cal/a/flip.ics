@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-25-forbidden-frequency-kramladen@rave.wien
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Vienna:20261225T233000
-DTEND;TZID=Europe/Vienna:20261226T060000
-SUMMARY:Forbidden Frequency @ Kramladen
-LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
- ien
-DESCRIPTION:Flip\, MARRE\, ARX\, PR0N0IA\nVeranstalter: Forbidden Frequen
- cy\n\n„Weihnachten ist vorbei. Die Nacht geht erst los.“ Keine Weihn
- achtsklassiker\, sondern hypnotische Rhythmen\, treibende Grooves und eu
- phorische Melodien – mit MARRE aus Berlin/Potsdam als Gast.\n\nhttps:/
- /rave.wien/e/2026-12-25-forbidden-frequency-kramladen
-URL:https://rave.wien/e/2026-12-25-forbidden-frequency-kramladen
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-11-forbidden-frequency-am-wurstelstand@rave.wien
 DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Vienna:20261211T180000
@@ -57,5 +42,20 @@ DESCRIPTION:DJ Bügelbrett\, DJ Tabascoschnupfer69\, WO.IZZY\, Florian Li
  O CARO und Flip.\n\nhttps://rave.wien/e/2026-12-11-forbidden-frequency-a
  m-wurstelstand
 URL:https://rave.wien/e/2026-12-11-forbidden-frequency-am-wurstelstand
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-forbidden-frequency-kramladen@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T233000
+DTEND;TZID=Europe/Vienna:20261226T060000
+SUMMARY:Forbidden Frequency @ Kramladen
+LOCATION:Kramladen\, U-Bahnbogen 39–40\, Lerchenfelder Gürtel\, 1080 W
+ ien
+DESCRIPTION:Flip\, MARRE\, ARX\, PR0N0IA\nVeranstalter: Forbidden Frequen
+ cy\n\n„Weihnachten ist vorbei. Die Nacht geht erst los.“ Keine Weihn
+ achtsklassiker\, sondern hypnotische Rhythmen\, treibende Grooves und eu
+ phorische Melodien – mit MARRE aus Berlin/Potsdam als Gast.\n\nhttps:/
+ /rave.wien/e/2026-12-25-forbidden-frequency-kramladen
+URL:https://rave.wien/e/2026-12-25-forbidden-frequency-kramladen
 END:VEVENT
 END:VCALENDAR

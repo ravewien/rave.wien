@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-25-lampenfieber@rave.wien
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=Europe/Vienna:20261225T230000
-DTEND;TZID=Europe/Vienna:20261226T060000
-SUMMARY:Lampenfieber
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Nunø\, Klamauk\, PAUNA\nEintritt: 10–15 €\n\nEin Tanzabe
- nd am Christtag für alle\, die nach den Feiertagen einfach tanzen wolle
- n. Klamauk legt seit 16 Jahren auf und lässt „genug Raum\, damit die 
- Nacht allen gehört“\; Nunø\, geboren in Lissabon\, verbindet elektro
- nische Musik mit experimenteller Ästhetik\; Pauna ist Teil von RAW SESS
- ION und Mitgründerin von ALERT[A].\n\nhttps://rave.wien/e/2026-12-25-la
- mpenfieber
-URL:https://rave.wien/e/2026-12-25-lampenfieber
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-26-stefanie@rave.wien
 DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Vienna:20261226T230000
@@ -404,16 +388,16 @@ BEGIN:VEVENT
 UID:2027-01-30-zyklop-first-spin-with-gibs-jesus-genius-and-korm@rave.wien
 DTSTAMP:20270130T000000Z
 DTSTART;TZID=Europe/Vienna:20270130T230000
-DTEND;TZID=Europe/Vienna:20270131T040000
+DTEND;TZID=Europe/Vienna:20270131T050000
 SUMMARY:Zyklop: First Spin! with Gibs\, Jesus&Genius and Kormos
 LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Gibs\, Jesus&Genius\, Kormos\nVeranstalter: Zyklop Audio\n\nZ
- yklop Audio\, die Wiener Crew um Kormos\, eröffnet ihr Jahr im SASS mit
-  „First Spin!“. Gast ist Gibs aus Indonesien\, dazu spielen Jesus&Ge
- nius sowie Zyklop-Gründer Kormos\, der für hypnotischen Minimal und Mi
- crohouse bekannt ist. Beginn 23 Uhr\; Preis und Flyer sind noch nicht ve
- röffentlicht.\n\nhttps://rave.wien/e/2027-01-30-zyklop-first-spin-with-
- gibs-jesus-genius-and-korm
+DESCRIPTION:Gibs\, Jesus&Genius\, Kormos\nVeranstalter: Zyklop Audio\nEin
+ tritt: 10–15 €\n\nZyklop Audio\, die Wiener Crew um Kormos\, eröffn
+ et ihr Jahr im SASS mit „First Spin!“. Gast ist Gibs aus Indonesien\
+ , dazu spielen Jesus&Genius sowie Zyklop-Gründer Kormos\, der für hypn
+ otischen Minimal und Microhouse bekannt ist. Beginn 23 Uhr\; Preis und F
+ lyer sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2027-01-30-
+ zyklop-first-spin-with-gibs-jesus-genius-and-korm
 URL:https://rave.wien/e/2027-01-30-zyklop-first-spin-with-gibs-jesus-geni
  us-and-korm
 END:VEVENT
@@ -4180,5 +4164,21 @@ DESCRIPTION:Reinhard Zach\, Duplikate\nVeranstalter: Housetiere\nEintritt
  iertage zu starten!\n\nhttps://rave.wien/e/2026-12-24-donnerstag-nacht-h
  o-ho-housetiere
 URL:https://rave.wien/e/2026-12-24-donnerstag-nacht-ho-ho-housetiere
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-lampenfieber@rave.wien
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Vienna:20261225T230000
+DTEND;TZID=Europe/Vienna:20261226T060000
+SUMMARY:Lampenfieber
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Nunø\, Klamauk\, PAUNA\nEintritt: 10–15 €\n\nEin Tanzabe
+ nd am Christtag für alle\, die nach den Feiertagen einfach tanzen wolle
+ n. Klamauk legt seit 16 Jahren auf und lässt „genug Raum\, damit die 
+ Nacht allen gehört“\; Nunø\, geboren in Lissabon\, verbindet elektro
+ nische Musik mit experimenteller Ästhetik\; Pauna ist Teil von RAW SESS
+ ION und Mitgründerin von ALERT[A].\n\nhttps://rave.wien/e/2026-12-25-la
+ mpenfieber
+URL:https://rave.wien/e/2026-12-25-lampenfieber
 END:VEVENT
 END:VCALENDAR
