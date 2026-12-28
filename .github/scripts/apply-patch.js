@@ -156,6 +156,13 @@ function replaceConst(name, val, oneLine, text) {
 }
 const oneLine = n => { const m = new RegExp("^const " + n + "=(.*)$", "m").exec(src); return m && /;\s*$/.test(m[1]); };
 for (const n of names) if (D[n] !== undefined) replaceConst(n, D[n], oneLine(n));
+// Locations, bei denen die Aufteilung auf die Floors unklar ist (Vorgabe Marco 28.12.2026: TMNL hat nur 3 Floors, genannt werden aber mehr Hosts):
+// Line-up immer als EIN Floor ohne Namen, bis die Aufteilung wirklich feststeht. Dann hier und in validate.js austragen.
+const OHNE_FLOORS = ["TMNL Vienna"];
+if (hasEV) for (const e of D.RAW) if (OHNE_FLOORS.includes(e.venue) && (e.floors || []).length > 1) {
+  const all = [...new Set(e.floors.flatMap(f => f.a || []))]; const echt = all.filter(x => x !== "TBA");
+  e.floors = [{ f: "", a: echt.length ? echt : ["TBA"] }]; log.push(`Floors zusammengelegt: ${e.d} ${e.venue}`);
+}
 if (hasEV) replaceConst("RAW", D.RAW, false, "[\n" + D.RAW.map(e => JSON.stringify(e)).join(",\n") + "\n]"); // ein Event pro Zeile
 fs.writeFileSync(evF, src);
 console.log(`Änderungen: ${changed}` + (log.length ? `\n` + log.join("\n") : ""));

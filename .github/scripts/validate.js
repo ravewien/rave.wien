@@ -64,6 +64,7 @@ if (c.PAST !== undefined) {
   (c.RAW || []).forEach((e, i) => {
     const w = `RAW[${i}] ${e.d} ${e.title}`;
     for (const x of e.coll || []) { const ck = ciF.get(fold(x)) || x; if (fold(x) === fold(e.venue || "") && !(CI[ck] && CI[ck].eigeneLocation)) note("Location als Veranstalter in coll (entfernen)", w, x); }
+    if (e.venue === "TMNL Vienna" && (e.floors || []).length > 1) note("TMNL Vienna: Floor-Aufteilung ist unklar – Line-up als EIN Floor ohne Namen eintragen", w, e.floors.length + " Floors");
     for (const f of e.floors || []) for (const a0 of f.a || []) { const a = String(a0).split("|").pop().trim(); const ck = ciF.get(fold(a)); if (ck && !act(a)) note("Kollektiv als Artist im Lineup (in coll eintragen, Floor z. B. „Floorname – " + ck + "“ mit a:[\"TBA\"] bzw. die genannten DJs)", w, a); if (venF.has(fold(a)) && !act(a)) note("Location als Artist im Lineup", w, a); }
   });
 }
