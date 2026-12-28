@@ -1,3 +1,46 @@
 {
- "posts": []
+ "posts": [
+  {
+   "datum": "2026-12-31",
+   "posten_ab": "2026-12-28T15:00:00+01:00",
+   "story_ab": "2026-12-30T16:00:00+01:00",
+   "bilder": [
+    "ig/extra/silvester/1.mp4",
+    "ig/extra/anim-2026-12-31/1.mp4",
+    "ig/extra/anim-2026-12-31/2.mp4",
+    "ig/extra/anim-2026-12-31/3.mp4",
+    "ig/extra/anim-2026-12-31/4.mp4",
+    "ig/extra/space/1.mp4"
+   ],
+   "story_mit": [
+    "ig/extra/silvester/1.jpg",
+    "ig/extra/anim-2026-12-31/1.jpg",
+    "ig/extra/anim-2026-12-31/2.jpg",
+    "ig/extra/anim-2026-12-31/3.jpg",
+    "ig/extra/anim-2026-12-31/4.jpg"
+   ],
+   "text": "Guten Rutsch! 🎆🖤 Du suchst noch dein Event für Silvester? Hier sind alle Raves in Wien:\n\nDONNERSTAG 31.12. – 19 Events in Wien 🖤\n\n18:00 SATURNALIA 2027 – MAGIKA NYE\n📍 Motorenwerk · Magika\n\n20:00 AWSM. NYE Skyline Edition\n📍 Oktogon am Himmel · @awsmevent\n\n20:00 The Grand NYE\n📍 Schloss Cobenzl · KSOT\n\n22:00 PsyJungle New Year's Eve\n📍 @loopwien · NachtAktiv\n\n22:00 Addicted to Pressure 30h NYE Rave\n📍 @club_exil · Addicted to Pressure\n\n22:00 NYE2027 | Grelle Forelle\n📍 @grelle_forelle\n\n22:00 INFRACT\n📍 @lucia.vienna\n\n22:00 Ausländer Haus New Year's Party\n📍 @celeste_wien · @auslander_haus\n\n22:00 VVAX\n📍 @loopwien · @vvax.collective\n\n23:00 New Year's Eve\n📍 @o_der_klub\n\n23:00 NYE Gala\n📍 @sassmusicclub\n\n23:00 Zirkus Neujahr\n📍 WUK\n\n23:00 THE HIVE New Year's Special 2027\n📍 @flexvienna_official · The Hive\n\n23:00 Cosmic New Year – Secret Rave Marathon\n📍 Secret Location · Fader Friends\n\n23:00 Donau Rave – New Year Special\n📍 @tagada.club · @donaurave.wien\n\n23:59 New Years Eve at PRST Club\n📍 @prst.club\n\n23:59 Ashida Park x Underworld NYE 2027\n📍 Opera Club\n\n23:59 Mit Fortuna im Freudentaumel – New Years Eve & Day 14h\n📍 @fluccvienna · @im.freudentaumel\n\n23:59 Funkhaus' very last New Year's Boogie\n📍 @funkhaus_official · @yolo.taxi\n\nAlle Lineups, Preise & Tickets auf rave.wien 🔗 Link in Bio\n\n#ravewien #techno #wien #vienna #rave #viennanightlife #clubbing",
+   "erwaehnt": [
+    "@awsmevent",
+    "@loopwien",
+    "@club_exil",
+    "@grelle_forelle",
+    "@lucia.vienna",
+    "@celeste_wien",
+    "@auslander_haus",
+    "@vvax.collective",
+    "@o_der_klub",
+    "@sassmusicclub",
+    "@flexvienna_official",
+    "@tagada.club",
+    "@donaurave.wien",
+    "@prst.club",
+    "@fluccvienna",
+    "@im.freudentaumel",
+    "@funkhaus_official",
+    "@yolo.taxi"
+   ],
+   "events": 19
+  }
+ ]
 }
