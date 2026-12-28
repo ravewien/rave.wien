@@ -1,0 +1,7 @@
+{
+ "_info": "Titelbild(er) VOR den Event-Bildern eines Tagesposts. Schlüssel = Eventtag (JJJJ-MM-TT). bilder: Pfade unter ig/extra/<name>/N.jpg (höchstens 3), werden als erste Bilder in den Tagespost kopiert und erscheinen damit auch in der Story. text (optional): kommt vor den normalen Post-Text.",
+ "2026-12-31": {
+  "bilder": ["ig/extra/silvester/1.jpg"],
+  "text": "Guten Rutsch! 🎆🖤 Auf diesen Partys rutscht ihr ins 2027:"
+ }
+}

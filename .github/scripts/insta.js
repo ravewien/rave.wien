@@ -142,7 +142,14 @@ function caption(EVS,label,dd,mm,wd){
     if(!fit){ok=false;break}
     await page.evaluate(SCHNEE_FREI);shots.push(await page.screenshot({type:'jpeg',quality:92}))}
    if(ok||NP===10){files=shots.map((buf,i)=>{const n=`${i+1}.jpg`;fs.writeFileSync(dir+'/'+n,buf);return n});break}}
+  // Titelbild(er) vorne: ig/titel.json {"JJJJ-MM-TT":{"bilder":["ig/extra/<name>/1.jpg"],"text":"…"}} – wird als 1.jpg in den Tagesordner kopiert,
+  // damit es auch in der Story vorne steht (Bilder unter ig/extra/ lässt der Pi in der Story weg); "text" kommt vor den normalen Post-Text
+  let TIT={};try{TIT=(JSON.parse(fs.readFileSync(OUT+'/titel.json','utf8'))[d])||{}}catch(_){}
+  const tb=(TIT.bilder||[]).filter(b=>/^ig\/extra\/[a-z0-9-]{1,40}\/\d{1,2}\.jpg$/.test(b)&&fs.existsSync(R+'/'+b)).slice(0,3);
+  if(tb.length){for(let i=files.length-1;i>=0;i--)fs.renameSync(dir+'/'+files[i],dir+'/'+(i+1+tb.length)+'.jpg');
+   files=[...tb.map((b,i)=>{const n=(i+1)+'.jpg';fs.copyFileSync(R+'/'+b,dir+'/'+n);return n}),...files.map((_,i)=>(i+1+tb.length)+'.jpg')]}
   const cap=caption(EVS,label,dd,mm,wd);
+  if(typeof TIT.text==='string'&&TIT.text.trim()){cap.text=TIT.text.trim()+'\n\n'+cap.text;if(cap.text.length>2200)cap.text=cap.text.slice(0,2150).replace(/\n[^\n]*$/,'')+'\n\n… mehr auf rave.wien'}
   // Zusatzbilder ans Ende eines Tagesposts hängen: ig/anhang.json {"JJJJ-MM-TT":["ig/extra/<name>/1.jpg",…]}
   let anh=[];try{anh=((A=>A[d]||A['*']||[])(JSON.parse(fs.readFileSync(OUT+'/anhang.json','utf8')))).filter(b=>/^ig\/extra\/[a-z0-9-]{1,40}\/\d{1,2}\.(jpg|mp4)$/.test(b)&&fs.existsSync(R+'/'+b)&&(!b.endsWith('.mp4')||fs.existsSync(R+'/'+b.slice(0,-4)+'.jpg')))}catch(e){}
   // Feiertags-Zusatzbild (z. B. 20. April) als letztes Bild; liegt unter ig/extra/, damit es nicht in die Story-Serie kommt
