@@ -3292,5 +3292,54 @@ window.PRUEF=[
    "https://www.daswerk.org/"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-genres-fehlen-offbeat-vol-1-29-01-2027-club-lucia",
+  "ts": "2026-12-28",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres fehlen: OFFBEAT Vol. 1 (29.01.2027, Club Lucia)",
+  "text": "Keine Quelle nennt Genres für diesen Abend (Chris Eru, Paul Mile/DISCOUNTER); auch die Ableitung aus Artist-Profilen ergab nichts.",
+  "links": [
+   "https://www.technoairlines.com/event/offbeat-vol-1-with-chris-eru-x-discounter-all-night-long-club-lucia-2027-01-29"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-genres-fehlen-aos-x-votiv90-26-03-2027-prst",
+  "ts": "2026-12-28",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genres fehlen: AOS X votiv90 (26.03.2027, PRST)",
+  "text": "Keine Quelle nennt Genres; Lineup Penglord, PAU, Talia Dorr, EliaHaze.",
+  "links": [
+   "https://www.technoairlines.com/event/aos-x-votiv90-w-pau-penglord-many-more-prst-2027-03-26"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-lesben-wrestlen-arm-x-occupy-the-gaze-09-01-2027-funkhaus-passt-das-event",
+  "ts": "2026-12-28",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "LESBEN WRESTLEN ARM X OCCUPY THE GAZE (09.01.2027, Funkhaus) – passt das Event?",
+  "text": "Armdrück-Abend mit DJs (DJ Lucy Bakanal, anxxxious_t, Malounadou); keine Genres in den Quellen. Bitte entscheiden, ob es als Clubevent drin bleiben soll.",
+  "links": [
+   "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-wiener-wetter-pres-sturmwarnung-2-0-09-01-2027-roter-bogen-nicht-eingetragen",
+  "ts": "2026-12-28",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Wiener Wetter pres. STURMWARNUNG 2.0 (09.01.2027, Roter Bogen) nicht eingetragen",
+  "text": "Auf Techno Airlines/RA gelistet (20–02 Uhr), aber ohne Lineup, Genres und ohne bekannte Location-Adresse „Roter Bogen“. Bei Bedarf manuell aufnehmen.",
+  "links": [
+   "https://www.technoairlines.com/event/wiener-wetter-pres-sturmwarnung-2-0-roter-bogen-2027-01-09",
+   "https://ra.co/events/2614981"
+  ],
+  "karten": []
  }
 ];
