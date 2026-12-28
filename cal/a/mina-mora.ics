@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mina Mora · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-01-new-beginnings@rave.wien
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Vienna:20270101T003000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:New Beginnings
+LOCATION:Coco Bar\, Lerchenfelder Gürtel Stadtbahnbogen 34–35\, 1080 W
+ ien
+DESCRIPTION:Madjunga\, Gawdesque\, মm.\, Mina Mora\nEintritt: 11 € (S
+ olidarity Ticket 16 €)\n\nNeujahrsnacht in der Coco Bar in den Gürtel
+ bögen: Madjunga\, Gawdesque\, মm. und Mina Mora legen von 00:30 bis 0
+ 6:00 auf. Das Line-up wurde gemeinsam mit মm. zusammengestellt. Ticket
+ s kosten online und an der Abendkasse 11 €\, dazu gibt es ein Solidari
+ ty Ticket um 16 €.\n\nhttps://rave.wien/e/2027-01-01-new-beginnings
+URL:https://rave.wien/e/2027-01-01-new-beginnings
+END:VEVENT
+END:VCALENDAR

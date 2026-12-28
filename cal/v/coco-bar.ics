@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-01-new-beginnings@rave.wien
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Vienna:20270101T003000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:New Beginnings
+LOCATION:Coco Bar\, Lerchenfelder Gürtel Stadtbahnbogen 34–35\, 1080 W
+ ien
+DESCRIPTION:Madjunga\, Gawdesque\, মm.\, Mina Mora\nEintritt: 11 € (S
+ olidarity Ticket 16 €)\n\nNeujahrsnacht in der Coco Bar in den Gürtel
+ bögen: Madjunga\, Gawdesque\, মm. und Mina Mora legen von 00:30 bis 0
+ 6:00 auf. Das Line-up wurde gemeinsam mit মm. zusammengestellt. Ticket
+ s kosten online und an der Abendkasse 11 €\, dazu gibt es ein Solidari
+ ty Ticket um 16 €.\n\nhttps://rave.wien/e/2027-01-01-new-beginnings
+URL:https://rave.wien/e/2027-01-01-new-beginnings
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-19-heavy-listening-with-tanja-turner-mert-seger-heap@rave.wien
 DTSTAMP:20261119T000000Z
 DTSTART;TZID=Europe/Vienna:20261119T200000
