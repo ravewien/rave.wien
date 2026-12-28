@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-03-12-herzfrequenz-x-devoted@rave.wien
+DTSTAMP:20270312T000000Z
+DTSTART;TZID=Europe/Vienna:20270312T230000
+DTEND;TZID=Europe/Vienna:20270313T050000
+SUMMARY:HERZFREQUENZ x DEVOTED
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, Kø:lab\, Crystal O\nVeranstalter: Herzfrequenz\n\nhtt
+ ps://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
+URL:https://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-18-herzfrequenz-weekender-day-1@rave.wien
 DTSTAMP:20261218T000000Z
 DTSTART;TZID=Europe/Vienna:20261218T230000

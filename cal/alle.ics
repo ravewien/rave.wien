@@ -26,83 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-salvation-disko@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T210000
-DTEND;TZID=Europe/Vienna:20261227T040000
-SUMMARY:Salvation Disko
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:Derrick F.\, Raw Plu69\n\nDer Nebel schluckt das Weihnachtsli
- ed\, ein tiefer Ton\, der heilend bebt. Wir treiben fort\, wohins versch
- ied\, bis nur die Nacht allein noch lebt …\n\nhttps://rave.wien/e/2026
- -12-26-salvation-disko
-URL:https://rave.wien/e/2026-12-26-salvation-disko
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-patches@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T220000
-DTEND;TZID=Europe/Vienna:20261227T050000
-SUMMARY:Patches
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:DJ Soup\, Laebn\, dj ayran\, Meander\, Peter Spielmann\, Turs
- a\nVeranstalter: Patches\nEintritt: 10–12 € (Sliding Scale)\n\nDie P
- arty nach Weihnachten\, um der Feiertagsroutine zu entkommen: DJ Soup & 
- Laebn spielen B2B\, dazu das Patches-Kollektiv mit Bass\, Breaks\, Jungl
- e und Dub. „A party is only fun when it’s fun for everyone“.\n\nht
- tps://rave.wien/e/2026-12-26-patches
-URL:https://rave.wien/e/2026-12-26-patches
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T220000
-DTEND;TZID=Europe/Vienna:20261227T040000
-SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Anna Ullrich\, TAUSEND2Ø\, Krawallbarbie\, DJ Shady MF\, Diz
- zyDray\, MARØ\nEintritt: 10 €\n\nhttps://rave.wien/e/2026-12-26-anna-
- ullrich-pres-achterbahn-allstars
-URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-synergy@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T230000
-DTEND;TZID=Europe/Vienna:20261227T060000
-SUMMARY:Synergy
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:presso\, DJ Böhm\nVeranstalter: Synergy\, KARTELL.FM\, HEKTI
- SCH\nEintritt: VVK 10\,50–18 € (Early Bird 10\,50 €\, danach Phase
-  1–3 13/15/18 €) / AK 15 € (bis 00:00)\, danach 18 €\n\nhttps://
- rave.wien/e/2026-12-26-synergy
-URL:https://rave.wien/e/2026-12-26-synergy
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-stefanie@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T230000
-DTEND;TZID=Europe/Vienna:20261227T050000
-SUMMARY:stefanie
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:CJ Bambi\, Franjazzco\, Harry Knaypp\nVeranstalter: Wohnzimme
- r\nEintritt: 10–15 €\n\nhttps://rave.wien/e/2026-12-26-stefanie
-URL:https://rave.wien/e/2026-12-26-stefanie
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-rave-on-x-mess@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T230000
-DTEND;TZID=Europe/Vienna:20261227T040000
-SUMMARY:Rave On X-MESS
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Veranstalter: Rave On Vienna\nEintritt: AK 15 €\n\n„This 
- surely won’t be a Silent Night!“ – die Rave-On-Zeitmaschine fährt
-  diesmal quer durchs Rave-Spektrum statt nur in die 90er.\n\nhttps://rav
- e.wien/e/2026-12-26-rave-on-x-mess
-URL:https://rave.wien/e/2026-12-26-rave-on-x-mess
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-27-morgengymnastik@rave.wien
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Vienna:20261227T060000
@@ -124,13 +47,9 @@ DTSTART;TZID=Europe/Vienna:20261230T230000
 DTEND;TZID=Europe/Vienna:20261231T040000
 SUMMARY:Rave am Mittwoch
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am 
- Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – lau
- t Veranstalter jede Woche harte Beats und lange Nächte\, Beginn 23 Uhr.
-  Frühere Ausgaben liefen mit Hardgroove und Techno\, Eintritt gegen fre
- iwillige Spende\, ohne Dresscode und mit Awareness-Team. Das Line-up die
- ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
- 12-30-rave-am-mittwoch
+DESCRIPTION:Veranstalter: Rave am Mittwoch\n\n„Recharge Wednesdays“ 
+ – jede Woche harte Beats und lange Nächte im Werk\, Eintritt gegen fr
+ eiwillige Spende.\n\nhttps://rave.wien/e/2026-12-30-rave-am-mittwoch
 URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
@@ -153,16 +72,11 @@ DTSTART;TZID=Europe/Vienna:20261231T200000
 DTEND;TZID=Europe/Vienna:20270101T040000
 SUMMARY:AWSM. NYE Skyline Edition
 LOCATION:Oktogon am Himmel\, Himmelstraße 125\, 1190 Wien
-DESCRIPTION:MAWU\nVeranstalter: AWSM\nEintritt: ab 40 € zzgl. Gebühr\n
- \nSilvesterausgabe der Wiener House-Reihe AWSM. im verglasten Oktogon am
-  Himmel oberhalb von Grinzing\, mit Rundumblick über Wien und das Mitte
- rnachtsfeuerwerk. Von 20:00 bis 04:00 laufen Afro House und Melodic Hous
- e auf zwei Floors. Bestätigt ist bisher MAWU\, weitere Acts folgen. Tic
- kets gibt es nur über Tickethead in mehreren Preisstufen (die Stufen vo
- n 15 bis 35 € sind ausverkauft\, verfügbar sind Tickets ab 40 €). E
- inlass ab 19 Jahren mit Ausweispflicht\, Dresscode classy/schick\; der B
- us 38A fährt in der Nacht nicht.\n\nhttps://rave.wien/e/2026-12-31-awsm
- -nye-skyline-edition
+DESCRIPTION:MAWU\nVeranstalter: AWSM\nEintritt: ab 45 € zzgl. Gebühr (
+ günstigere Stufen ausverkauft)\n\nAWSM. feiert Silvester im verglasten 
+ Oktogon am Himmel mit Rundumblick über Wien und das Mitternachtsfeuerwe
+ rk. Dresscode classy\; der Bus 38A fährt in der Nacht nicht.\n\nhttps:/
+ /rave.wien/e/2026-12-31-awsm-nye-skyline-edition
 URL:https://rave.wien/e/2026-12-31-awsm-nye-skyline-edition
 END:VEVENT
 BEGIN:VEVENT
@@ -246,11 +160,7 @@ DTSTART;TZID=Europe/Vienna:20261231T220000
 DTEND;TZID=Europe/Vienna:20270101T060000
 SUMMARY:INFRACT
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Sequent\n\nSilvesternacht „INFRACT“ im Club Lucia in Rudo
- lfsheim-Fünfhaus\, Beginn 22 Uhr. Bisher angekündigt ist Sequent\, ein
-  Wiener Drum-&-Bass-DJ\; weitere Acts\, Preise und Details sind laut Tec
- hno Airlines bzw. RA noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
- 2026-12-31-infract
+DESCRIPTION:Sequent\, MEIOSISS\n\nhttps://rave.wien/e/2026-12-31-infract
 URL:https://rave.wien/e/2026-12-31-infract
 END:VEVENT
 BEGIN:VEVENT
@@ -406,12 +316,8 @@ DTEND;TZID=Europe/Vienna:20270101T070000
 SUMMARY:Ashida Park x Underworld NYE 2027
 LOCATION:Opera Club\, Mittersteig 30\, 1040 Wien
 DESCRIPTION:acideplastique\, Amblio\, Antonia XM\, Xavior™\, CHAYA\, es
- ti\, zey\n\nSilvesternacht im Opera Club: Ashida Park und Underworld fei
- ern gemeinsam den Jahreswechsel\, Beginn kurz vor Mitternacht. Laut Tech
- no Airlines spielen acideplastique\, Amblio\, Antonia XM\, Xavior™\, C
- HAYA\, esti und zey. Tickets laufen über RA\; Preis und Flyer sind noch
-  nicht bekannt.\n\nhttps://rave.wien/e/2026-12-31-ashida-park-x-underwor
- ld-nye-2027
+ ti\, zey\n\nhttps://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-
+ 2027
 URL:https://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-2027
 END:VEVENT
 BEGIN:VEVENT
@@ -754,13 +660,9 @@ DTSTART;TZID=Europe/Vienna:20270108T230000
 DTEND;TZID=Europe/Vienna:20270109T040000
 SUMMARY:HERZFREQUENZ: Resident FLINTA* Showcase
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Crystal O\, Joey\nVeranstalter: Herzfrequenz\n\nDer Wiener Dr
- ag-Rave HERZFREQUENZ\, bekannt für Hard Techno\, Hard Bounce und Drag-K
- unst\, startet ins neue Jahr mit einem Showcase seiner FLINTA*-Residents
-  im Werk an der Spittelauer Lände\, ab 23:00. Angekündigt sind bisher 
- Crystal O und Joey\, weitere Namen dürften folgen. Preise und Flyer war
- en bei der Prüfung noch nicht veröffentlicht\; Tickets und Details üb
- er Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
+DESCRIPTION:Crystal O\, DJ Wolle\, DORAH\, keha\, Joey\nVeranstalter: Her
+ zfrequenz\n\nHERZFREQUENZ startet ins neue Jahr mit einem Showcase seine
+ r FLINTA*-Residents.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
  dent-flinta-showcase
 URL:https://rave.wien/e/2027-01-08-herzfrequenz-resident-flinta-showcase
 END:VEVENT
@@ -2163,6 +2065,18 @@ DESCRIPTION:Eintritt: 13–18 € / Trans\, Drags & Refugees frei\n\nWeit
 URL:https://rave.wien/e/2027-02-12-manner-im-loft
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-12-herz33-herzfrequenz-x-haus-33@rave.wien
+DTSTAMP:20270212T000000Z
+DTSTART;TZID=Europe/Vienna:20270212T230000
+DTEND;TZID=Europe/Vienna:20270213T050000
+SUMMARY:HERZ33 – HERZFREQUENZ x HAUS 33
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, Kat Ze\, Dominique Lamee\, HNAS\, EDNA\, Crystal O\nVe
+ ranstalter: Herzfrequenz\n\nhttps://rave.wien/e/2027-02-12-herz33-herzfr
+ equenz-x-haus-33
+URL:https://rave.wien/e/2027-02-12-herz33-herzfrequenz-x-haus-33
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-13-locked-in-tour-with-alcemist@rave.wien
 DTSTAMP:20270213T000000Z
 DTSTART;TZID=Europe/Vienna:20270213T210000
@@ -2438,6 +2352,17 @@ DESCRIPTION:Kobosil\nVeranstalter: SIGNAL\nEintritt: ab 19 € (Vorverkau
 URL:https://rave.wien/e/2027-03-12-signal-presents-kobosil
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-03-12-herzfrequenz-x-devoted@rave.wien
+DTSTAMP:20270312T000000Z
+DTSTART;TZID=Europe/Vienna:20270312T230000
+DTEND;TZID=Europe/Vienna:20270313T050000
+SUMMARY:HERZFREQUENZ x DEVOTED
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, Kø:lab\, Crystal O\nVeranstalter: Herzfrequenz\n\nhtt
+ ps://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
+URL:https://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-13-twocolors-under-my-skin-live-2027@rave.wien
 DTSTAMP:20270313T000000Z
 DTSTART;TZID=Europe/Vienna:20270313T200000
@@ -2614,6 +2539,17 @@ DESCRIPTION:Alarico\, Kenji Hina\nEintritt: VVK 27 € (Phase Four\; Earl
 URL:https://rave.wien/e/2027-04-02-alarico-b2b-kenji-hina-all-night-long
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-04-09-herzfrequenz@rave.wien
+DTSTAMP:20270409T000000Z
+DTSTART;TZID=Europe/Vienna:20270409T230000
+DTEND;TZID=Europe/Vienna:20270410T050000
+SUMMARY:HERZFREQUENZ
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Herzfrequenz\n\nhttps://rave.wien/e/2027-04-09-
+ herzfrequenz
+URL:https://rave.wien/e/2027-04-09-herzfrequenz
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-04-10-endless-insanity-psycore-edition@rave.wien
 DTSTAMP:20270410T000000Z
 DTSTART;TZID=Europe/Vienna:20270410T220000
@@ -2644,6 +2580,31 @@ DESCRIPTION:Veranstalter: created-on-earth\n\nWeitere Ausgabe der Clubnac
  t angekündigt\; Tickets und Details laufen über RA.\n\nhttps://rave.wi
  en/e/2027-04-24-traveling-without-moving
 URL:https://rave.wien/e/2027-04-24-traveling-without-moving
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-14-herzfrequenz-4-year-anniversary-day@rave.wien
+DTSTAMP:20270514T000000Z
+DTSTART;TZID=Europe/Vienna:20270514T170000
+DTEND;TZID=Europe/Vienna:20270514T230000
+SUMMARY:HERZFREQUENZ: 4 Year Anniversary (Day)
+LOCATION:Gleis 19\, Gunoldstraße 12\, 1190 Wien
+DESCRIPTION:Veranstalter: Herzfrequenz\n\nVier Jahre HERZFREQUENZ: Der Ge
+ burtstag beginnt tagsüber im Gleis 19 und geht in der Nacht im Werk wei
+ ter.\n\nhttps://rave.wien/e/2027-05-14-herzfrequenz-4-year-anniversary-d
+ ay
+URL:https://rave.wien/e/2027-05-14-herzfrequenz-4-year-anniversary-day
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-14-herzfrequenz-4-year-anniversary-night@rave.wien
+DTSTAMP:20270514T000000Z
+DTSTART;TZID=Europe/Vienna:20270514T230000
+DTEND;TZID=Europe/Vienna:20270515T050000
+SUMMARY:HERZFREQUENZ: 4 Year Anniversary (Night)
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Herzfrequenz\n\nVier Jahre HERZFREQUENZ: Nach d
+ em Day-Rave im Gleis 19 geht der Geburtstag in der Nacht im Werk weiter.
+ \n\nhttps://rave.wien/e/2027-05-14-herzfrequenz-4-year-anniversary-night
+URL:https://rave.wien/e/2027-05-14-herzfrequenz-4-year-anniversary-night
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-05-15-mahlwerk-gleis19@rave.wien
@@ -2752,6 +2713,16 @@ DESCRIPTION:Veranstalter: Mahlwerk\n\nDas Wiener DJ-Kollektiv Mahlwerk k
   nicht veröffentlicht.\n\nhttps://rave.wien/e/2027-10-09-mahlwerk-grell
  e-forelle
 URL:https://rave.wien/e/2027-10-09-mahlwerk-grelle-forelle
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-10-15-paul-van-dyk@rave.wien
+DTSTAMP:20271015T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Paul van Dyk
+LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
+DESCRIPTION:Paul van Dyk\n\nhttps://rave.wien/e/2027-10-15-paul-van-dyk
+URL:https://rave.wien/e/2027-10-15-paul-van-dyk
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-10-31-halloween-rave-ottakringer-brauerei@rave.wien
@@ -31437,5 +31408,82 @@ DESCRIPTION:Flip\, MARRE\, ARX\, PR0N0IA\nVeranstalter: Forbidden Frequen
  phorische Melodien – mit MARRE aus Berlin/Potsdam als Gast.\n\nhttps:/
  /rave.wien/e/2026-12-25-forbidden-frequency-kramladen
 URL:https://rave.wien/e/2026-12-25-forbidden-frequency-kramladen
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-salvation-disko@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T210000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Salvation Disko
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Derrick F.\, Raw Plu69\n\nDer Nebel schluckt das Weihnachtsli
+ ed\, ein tiefer Ton\, der heilend bebt. Wir treiben fort\, wohins versch
+ ied\, bis nur die Nacht allein noch lebt …\n\nhttps://rave.wien/e/2026
+ -12-26-salvation-disko
+URL:https://rave.wien/e/2026-12-26-salvation-disko
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-patches@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T050000
+SUMMARY:Patches
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:DJ Soup\, Laebn\, dj ayran\, Meander\, Peter Spielmann\, Turs
+ a\nVeranstalter: Patches\nEintritt: 10–12 € (Sliding Scale)\n\nDie P
+ arty nach Weihnachten\, um der Feiertagsroutine zu entkommen: DJ Soup & 
+ Laebn spielen B2B\, dazu das Patches-Kollektiv mit Bass\, Breaks\, Jungl
+ e und Dub. „A party is only fun when it’s fun for everyone“.\n\nht
+ tps://rave.wien/e/2026-12-26-patches
+URL:https://rave.wien/e/2026-12-26-patches
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Anna Ullrich\, TAUSEND2Ø\, Krawallbarbie\, DJ Shady MF\, Diz
+ zyDray\, MARØ\nEintritt: 10 €\n\nhttps://rave.wien/e/2026-12-26-anna-
+ ullrich-pres-achterbahn-allstars
+URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-synergy@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T230000
+DTEND;TZID=Europe/Vienna:20261227T060000
+SUMMARY:Synergy
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:presso\, DJ Böhm\nVeranstalter: Synergy\, KARTELL.FM\, HEKTI
+ SCH\nEintritt: VVK 10\,50–18 € (Early Bird 10\,50 €\, danach Phase
+  1–3 13/15/18 €) / AK 15 € (bis 00:00)\, danach 18 €\n\nhttps://
+ rave.wien/e/2026-12-26-synergy
+URL:https://rave.wien/e/2026-12-26-synergy
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-stefanie@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T230000
+DTEND;TZID=Europe/Vienna:20261227T050000
+SUMMARY:stefanie
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:CJ Bambi\, Franjazzco\, Harry Knaypp\nVeranstalter: Wohnzimme
+ r\nEintritt: 10–15 €\n\nhttps://rave.wien/e/2026-12-26-stefanie
+URL:https://rave.wien/e/2026-12-26-stefanie
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-rave-on-x-mess@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T230000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Rave On X-MESS
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: Rave On Vienna\nEintritt: AK 15 €\n\n„This 
+ surely won’t be a Silent Night!“ – die Rave-On-Zeitmaschine fährt
+  diesmal quer durchs Rave-Spektrum statt nur in die 90er.\n\nhttps://rav
+ e.wien/e/2026-12-26-rave-on-x-mess
+URL:https://rave.wien/e/2026-12-26-rave-on-x-mess
 END:VEVENT
 END:VCALENDAR

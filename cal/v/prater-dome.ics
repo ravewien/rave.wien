@@ -50,6 +50,16 @@ URL:https://rave.wien/e/2027-01-22-access-another-atmosphere-w-andrew-ray
  el-ben-gold
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-10-15-paul-van-dyk@rave.wien
+DTSTAMP:20271015T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Paul van Dyk
+LOCATION:Prater Dome\, Riesenradplatz 7\, 1020 Wien
+DESCRIPTION:Paul van Dyk\n\nhttps://rave.wien/e/2027-10-15-paul-van-dyk
+URL:https://rave.wien/e/2027-10-15-paul-van-dyk
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-11-27-access-another-atmosphere-w-cosmic-gate-ruben-de@rave.wien
 DTSTAMP:20261127T000000Z
 DTSTART;TZID=Europe/Vienna:20261127T220000

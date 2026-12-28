@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-05-14-herzfrequenz-4-year-anniversary-day@rave.wien
+DTSTAMP:20270514T000000Z
+DTSTART;TZID=Europe/Vienna:20270514T170000
+DTEND;TZID=Europe/Vienna:20270514T230000
+SUMMARY:HERZFREQUENZ: 4 Year Anniversary (Day)
+LOCATION:Gleis 19\, Gunoldstraße 12\, 1190 Wien
+DESCRIPTION:Veranstalter: Herzfrequenz\n\nVier Jahre HERZFREQUENZ: Der Ge
+ burtstag beginnt tagsüber im Gleis 19 und geht in der Nacht im Werk wei
+ ter.\n\nhttps://rave.wien/e/2027-05-14-herzfrequenz-4-year-anniversary-d
+ ay
+URL:https://rave.wien/e/2027-05-14-herzfrequenz-4-year-anniversary-day
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-05-15-mahlwerk-gleis19@rave.wien
 DTSTAMP:20270515T000000Z
 DTSTART;VALUE=DATE:20270515

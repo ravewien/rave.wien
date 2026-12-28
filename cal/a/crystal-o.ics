@@ -32,13 +32,9 @@ DTSTART;TZID=Europe/Vienna:20270108T230000
 DTEND;TZID=Europe/Vienna:20270109T040000
 SUMMARY:HERZFREQUENZ: Resident FLINTA* Showcase
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Crystal O\, Joey\nVeranstalter: Herzfrequenz\n\nDer Wiener Dr
- ag-Rave HERZFREQUENZ\, bekannt für Hard Techno\, Hard Bounce und Drag-K
- unst\, startet ins neue Jahr mit einem Showcase seiner FLINTA*-Residents
-  im Werk an der Spittelauer Lände\, ab 23:00. Angekündigt sind bisher 
- Crystal O und Joey\, weitere Namen dürften folgen. Preise und Flyer war
- en bei der Prüfung noch nicht veröffentlicht\; Tickets und Details üb
- er Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
+DESCRIPTION:Crystal O\, DJ Wolle\, DORAH\, keha\, Joey\nVeranstalter: Her
+ zfrequenz\n\nHERZFREQUENZ startet ins neue Jahr mit einem Showcase seine
+ r FLINTA*-Residents.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
  dent-flinta-showcase
 URL:https://rave.wien/e/2027-01-08-herzfrequenz-resident-flinta-showcase
 END:VEVENT
@@ -59,6 +55,29 @@ DESCRIPTION:Mainfloor: Supergloss\, DJ Hyperdrive\, MARØ\, Max Wagner\,
  al O\, Joey\, DJ Wolle\, YØNDER). Ab 21.\n\nhttps://rave.wien/e/2027-01
  -29-mahlwerk-supergloss-dj-hyperdrive
 URL:https://rave.wien/e/2027-01-29-mahlwerk-supergloss-dj-hyperdrive
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-12-herz33-herzfrequenz-x-haus-33@rave.wien
+DTSTAMP:20270212T000000Z
+DTSTART;TZID=Europe/Vienna:20270212T230000
+DTEND;TZID=Europe/Vienna:20270213T050000
+SUMMARY:HERZ33 – HERZFREQUENZ x HAUS 33
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, Kat Ze\, Dominique Lamee\, HNAS\, EDNA\, Crystal O\nVe
+ ranstalter: Herzfrequenz\n\nhttps://rave.wien/e/2027-02-12-herz33-herzfr
+ equenz-x-haus-33
+URL:https://rave.wien/e/2027-02-12-herz33-herzfrequenz-x-haus-33
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-03-12-herzfrequenz-x-devoted@rave.wien
+DTSTAMP:20270312T000000Z
+DTSTART;TZID=Europe/Vienna:20270312T230000
+DTEND;TZID=Europe/Vienna:20270313T050000
+SUMMARY:HERZFREQUENZ x DEVOTED
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, Kø:lab\, Crystal O\nVeranstalter: Herzfrequenz\n\nhtt
+ ps://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
+URL:https://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-halloween-special@rave.wien

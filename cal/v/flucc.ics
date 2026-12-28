@@ -26,34 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-patches@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T220000
-DTEND;TZID=Europe/Vienna:20261227T050000
-SUMMARY:Patches
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:DJ Soup\, Laebn\, dj ayran\, Meander\, Peter Spielmann\, Turs
- a\nVeranstalter: Patches\nEintritt: 10–12 € (Sliding Scale)\n\nDie P
- arty nach Weihnachten\, um der Feiertagsroutine zu entkommen: DJ Soup & 
- Laebn spielen B2B\, dazu das Patches-Kollektiv mit Bass\, Breaks\, Jungl
- e und Dub. „A party is only fun when it’s fun for everyone“.\n\nht
- tps://rave.wien/e/2026-12-26-patches
-URL:https://rave.wien/e/2026-12-26-patches
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-rave-on-x-mess@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T230000
-DTEND;TZID=Europe/Vienna:20261227T040000
-SUMMARY:Rave On X-MESS
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Veranstalter: Rave On Vienna\nEintritt: AK 15 €\n\n„This 
- surely won’t be a Silent Night!“ – die Rave-On-Zeitmaschine fährt
-  diesmal quer durchs Rave-Spektrum statt nur in die 90er.\n\nhttps://rav
- e.wien/e/2026-12-26-rave-on-x-mess
-URL:https://rave.wien/e/2026-12-26-rave-on-x-mess
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-mit-fortuna-im-freudentaumel-new-years-eve-day-14@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T235900
@@ -4191,5 +4163,33 @@ DESCRIPTION:popsch\, Drehli Robnik\nEintritt: Freie Spende\n\nLetzte Ausg
  istellige) Spende.\n\nhttps://rave.wien/e/2026-12-20-sonntag-sdisco-vol-
  30
 URL:https://rave.wien/e/2026-12-20-sonntag-sdisco-vol-30
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-patches@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T050000
+SUMMARY:Patches
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:DJ Soup\, Laebn\, dj ayran\, Meander\, Peter Spielmann\, Turs
+ a\nVeranstalter: Patches\nEintritt: 10–12 € (Sliding Scale)\n\nDie P
+ arty nach Weihnachten\, um der Feiertagsroutine zu entkommen: DJ Soup & 
+ Laebn spielen B2B\, dazu das Patches-Kollektiv mit Bass\, Breaks\, Jungl
+ e und Dub. „A party is only fun when it’s fun for everyone“.\n\nht
+ tps://rave.wien/e/2026-12-26-patches
+URL:https://rave.wien/e/2026-12-26-patches
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-rave-on-x-mess@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T230000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Rave On X-MESS
+LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
+DESCRIPTION:Veranstalter: Rave On Vienna\nEintritt: AK 15 €\n\n„This 
+ surely won’t be a Silent Night!“ – die Rave-On-Zeitmaschine fährt
+  diesmal quer durchs Rave-Spektrum statt nur in die 90er.\n\nhttps://rav
+ e.wien/e/2026-12-26-rave-on-x-mess
+URL:https://rave.wien/e/2026-12-26-rave-on-x-mess
 END:VEVENT
 END:VCALENDAR

@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T220000
-DTEND;TZID=Europe/Vienna:20261227T040000
-SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Anna Ullrich\, TAUSEND2Ø\, Krawallbarbie\, DJ Shady MF\, Diz
- zyDray\, MARØ\nEintritt: 10 €\n\nhttps://rave.wien/e/2026-12-26-anna-
- ullrich-pres-achterbahn-allstars
-URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-06-13-fluffig-open-air@rave.wien
 DTSTAMP:20260613T000000Z
 DTSTART;TZID=Europe/Vienna:20260613T170000
@@ -65,5 +53,17 @@ DESCRIPTION:DizzyDray\, Anna Ullrich\, Rosa Rosen\, TAUSEND2Ø\nVeranstal
  PRST weiter. Eintritt und Mindestalter sind weder auf RA noch auf Freyta
  g angegeben.\n\nhttps://rave.wien/e/2026-11-20-fluffig-punschabend
 URL:https://rave.wien/e/2026-11-20-fluffig-punschabend
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-anna-ullrich-pres-achterbahn-allstars@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T220000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Anna Ullrich pres. ACHTERBAHN ALLSTARS
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Anna Ullrich\, TAUSEND2Ø\, Krawallbarbie\, DJ Shady MF\, Diz
+ zyDray\, MARØ\nEintritt: 10 €\n\nhttps://rave.wien/e/2026-12-26-anna-
+ ullrich-pres-achterbahn-allstars
+URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
 END:VEVENT
 END:VCALENDAR

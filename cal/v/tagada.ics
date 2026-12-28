@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-salvation-disko@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T210000
-DTEND;TZID=Europe/Vienna:20261227T040000
-SUMMARY:Salvation Disko
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:Derrick F.\, Raw Plu69\n\nDer Nebel schluckt das Weihnachtsli
- ed\, ein tiefer Ton\, der heilend bebt. Wir treiben fort\, wohins versch
- ied\, bis nur die Nacht allein noch lebt …\n\nhttps://rave.wien/e/2026
- -12-26-salvation-disko
-URL:https://rave.wien/e/2026-12-26-salvation-disko
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-donau-rave-new-year-special@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T230000
@@ -1208,5 +1195,18 @@ DESCRIPTION:D:Enigma\, Yunis\, Azaleh\, Echo Map\, Succubus\nVeranstalter
  igma-yunis-azale
 URL:https://rave.wien/e/2026-12-19-blvze-pres-anti-space-tour-w-d-enigma-
  yunis-azale
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-salvation-disko@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T210000
+DTEND;TZID=Europe/Vienna:20261227T040000
+SUMMARY:Salvation Disko
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Derrick F.\, Raw Plu69\n\nDer Nebel schluckt das Weihnachtsli
+ ed\, ein tiefer Ton\, der heilend bebt. Wir treiben fort\, wohins versch
+ ied\, bis nur die Nacht allein noch lebt …\n\nhttps://rave.wien/e/2026
+ -12-26-salvation-disko
+URL:https://rave.wien/e/2026-12-26-salvation-disko
 END:VEVENT
 END:VCALENDAR

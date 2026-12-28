@@ -26,17 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-stefanie@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T230000
-DTEND;TZID=Europe/Vienna:20261227T050000
-SUMMARY:stefanie
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:CJ Bambi\, Franjazzco\, Harry Knaypp\nVeranstalter: Wohnzimme
- r\nEintritt: 10–15 €\n\nhttps://rave.wien/e/2026-12-26-stefanie
-URL:https://rave.wien/e/2026-12-26-stefanie
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-27-morgengymnastik@rave.wien
 DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Vienna:20261227T060000
@@ -4180,5 +4169,16 @@ DESCRIPTION:Nunø\, Klamauk\, PAUNA\nEintritt: 10–15 €\n\nEin Tanzabe
  ION und Mitgründerin von ALERT[A].\n\nhttps://rave.wien/e/2026-12-25-la
  mpenfieber
 URL:https://rave.wien/e/2026-12-25-lampenfieber
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-stefanie@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T230000
+DTEND;TZID=Europe/Vienna:20261227T050000
+SUMMARY:stefanie
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:CJ Bambi\, Franjazzco\, Harry Knaypp\nVeranstalter: Wohnzimme
+ r\nEintritt: 10–15 €\n\nhttps://rave.wien/e/2026-12-26-stefanie
+URL:https://rave.wien/e/2026-12-26-stefanie
 END:VEVENT
 END:VCALENDAR

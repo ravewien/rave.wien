@@ -26,32 +26,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-26-synergy@rave.wien
-DTSTAMP:20261226T000000Z
-DTSTART;TZID=Europe/Vienna:20261226T230000
-DTEND;TZID=Europe/Vienna:20261227T060000
-SUMMARY:Synergy
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:presso\, DJ Böhm\nVeranstalter: Synergy\, KARTELL.FM\, HEKTI
- SCH\nEintritt: VVK 10\,50–18 € (Early Bird 10\,50 €\, danach Phase
-  1–3 13/15/18 €) / AK 15 € (bis 00:00)\, danach 18 €\n\nhttps://
- rave.wien/e/2026-12-26-synergy
-URL:https://rave.wien/e/2026-12-26-synergy
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-30-rave-am-mittwoch@rave.wien
 DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Vienna:20261230T230000
 DTEND;TZID=Europe/Vienna:20261231T040000
 SUMMARY:Rave am Mittwoch
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentlichen Rave am 
- Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – lau
- t Veranstalter jede Woche harte Beats und lange Nächte\, Beginn 23 Uhr.
-  Frühere Ausgaben liefen mit Hardgroove und Techno\, Eintritt gegen fre
- iwillige Spende\, ohne Dresscode und mit Awareness-Team. Das Line-up die
- ser Ausgabe ist noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-
- 12-30-rave-am-mittwoch
+DESCRIPTION:Veranstalter: Rave am Mittwoch\n\n„Recharge Wednesdays“ 
+ – jede Woche harte Beats und lange Nächte im Werk\, Eintritt gegen fr
+ eiwillige Spende.\n\nhttps://rave.wien/e/2026-12-30-rave-am-mittwoch
 URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
@@ -116,13 +99,9 @@ DTSTART;TZID=Europe/Vienna:20270108T230000
 DTEND;TZID=Europe/Vienna:20270109T040000
 SUMMARY:HERZFREQUENZ: Resident FLINTA* Showcase
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Crystal O\, Joey\nVeranstalter: Herzfrequenz\n\nDer Wiener Dr
- ag-Rave HERZFREQUENZ\, bekannt für Hard Techno\, Hard Bounce und Drag-K
- unst\, startet ins neue Jahr mit einem Showcase seiner FLINTA*-Residents
-  im Werk an der Spittelauer Lände\, ab 23:00. Angekündigt sind bisher 
- Crystal O und Joey\, weitere Namen dürften folgen. Preise und Flyer war
- en bei der Prüfung noch nicht veröffentlicht\; Tickets und Details üb
- er Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
+DESCRIPTION:Crystal O\, DJ Wolle\, DORAH\, keha\, Joey\nVeranstalter: Her
+ zfrequenz\n\nHERZFREQUENZ startet ins neue Jahr mit einem Showcase seine
+ r FLINTA*-Residents.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
  dent-flinta-showcase
 URL:https://rave.wien/e/2027-01-08-herzfrequenz-resident-flinta-showcase
 END:VEVENT
@@ -224,6 +203,18 @@ DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentliche Rave am M
 URL:https://rave.wien/e/2027-01-27-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-02-12-herz33-herzfrequenz-x-haus-33@rave.wien
+DTSTAMP:20270212T000000Z
+DTSTART;TZID=Europe/Vienna:20270212T230000
+DTEND;TZID=Europe/Vienna:20270213T050000
+SUMMARY:HERZ33 – HERZFREQUENZ x HAUS 33
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, Kat Ze\, Dominique Lamee\, HNAS\, EDNA\, Crystal O\nVe
+ ranstalter: Herzfrequenz\n\nhttps://rave.wien/e/2027-02-12-herz33-herzfr
+ equenz-x-haus-33
+URL:https://rave.wien/e/2027-02-12-herz33-herzfrequenz-x-haus-33
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-13-psytrance-werk@rave.wien
 DTSTAMP:20270213T000000Z
 DTSTART;TZID=Europe/Vienna:20270213T230000
@@ -236,6 +227,17 @@ DESCRIPTION:Veranstalter: FromDuskTillDawn\n\nMonatliche Psytrance-Nacht
 URL:https://rave.wien/e/2027-02-13-psytrance-werk
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-03-12-herzfrequenz-x-devoted@rave.wien
+DTSTAMP:20270312T000000Z
+DTSTART;TZID=Europe/Vienna:20270312T230000
+DTEND;TZID=Europe/Vienna:20270313T050000
+SUMMARY:HERZFREQUENZ x DEVOTED
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Joey\, Kø:lab\, Crystal O\nVeranstalter: Herzfrequenz\n\nhtt
+ ps://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
+URL:https://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-03-13-psytrance-werk@rave.wien
 DTSTAMP:20270313T000000Z
 DTSTART;TZID=Europe/Vienna:20270313T230000
@@ -246,6 +248,29 @@ DESCRIPTION:Veranstalter: FromDuskTillDawn\n\nMonatliche Psytrance-Nacht
  von FromDuskTillDawn im Werk. Das Line-up ist noch nicht veröffentlicht
  .\n\nhttps://rave.wien/e/2027-03-13-psytrance-werk
 URL:https://rave.wien/e/2027-03-13-psytrance-werk
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-04-09-herzfrequenz@rave.wien
+DTSTAMP:20270409T000000Z
+DTSTART;TZID=Europe/Vienna:20270409T230000
+DTEND;TZID=Europe/Vienna:20270410T050000
+SUMMARY:HERZFREQUENZ
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Herzfrequenz\n\nhttps://rave.wien/e/2027-04-09-
+ herzfrequenz
+URL:https://rave.wien/e/2027-04-09-herzfrequenz
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-05-14-herzfrequenz-4-year-anniversary-night@rave.wien
+DTSTAMP:20270514T000000Z
+DTSTART;TZID=Europe/Vienna:20270514T230000
+DTEND;TZID=Europe/Vienna:20270515T050000
+SUMMARY:HERZFREQUENZ: 4 Year Anniversary (Night)
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Herzfrequenz\n\nVier Jahre HERZFREQUENZ: Nach d
+ em Day-Rave im Gleis 19 geht der Geburtstag in der Nacht im Werk weiter.
+ \n\nhttps://rave.wien/e/2027-05-14-herzfrequenz-4-year-anniversary-night
+URL:https://rave.wien/e/2027-05-14-herzfrequenz-4-year-anniversary-night
 END:VEVENT
 BEGIN:VEVENT
 UID:2024-01-05-steptotek-xl-the-comeback-w-rocketcat-live-mushro@rave.wien
@@ -3673,5 +3698,18 @@ DESCRIPTION:Adam19\, Huebl\, Meril Fox\nVeranstalter: Rave am Mittwoch\,
  ausnahmsweise an einem Freitag.\n\nhttps://rave.wien/e/2026-12-25-rave-a
  m-mittwoch-special
 URL:https://rave.wien/e/2026-12-25-rave-am-mittwoch-special
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-synergy@rave.wien
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Vienna:20261226T230000
+DTEND;TZID=Europe/Vienna:20261227T060000
+SUMMARY:Synergy
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:presso\, DJ Böhm\nVeranstalter: Synergy\, KARTELL.FM\, HEKTI
+ SCH\nEintritt: VVK 10\,50–18 € (Early Bird 10\,50 €\, danach Phase
+  1–3 13/15/18 €) / AK 15 € (bis 00:00)\, danach 18 €\n\nhttps://
+ rave.wien/e/2026-12-26-synergy
+URL:https://rave.wien/e/2026-12-26-synergy
 END:VEVENT
 END:VCALENDAR
