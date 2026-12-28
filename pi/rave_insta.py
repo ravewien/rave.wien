@@ -48,7 +48,7 @@ import json, os, sys, time, random, logging, urllib.request, urllib.error, hashl
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-VERSION = "2026-12-21.3"
+VERSION = "2026-12-28.1"
 BASE = os.environ.get("RW_BASE", "https://rave.wien/")
 SELF = Path(__file__).resolve()
 UPDATE_ALLE = timedelta(hours=1)
@@ -313,11 +313,13 @@ def publish(post, cl=None, state=None):
         due = story_zeit(post["datum"], datetime.now(timezone.utc), post.get("story_nach_min"), post.get("story_ab"))
         # Tagesposts: alle Event-Bilder (ohne angehängte Extra-Bilder), Zwischenposts: nur das erste Bild
         paths = [pa.with_suffix(".jpg") for pa in paths]; bilder_rel = [r[:-4] + ".jpg" if r.endswith(".mp4") else r for r in post["bilder"]]   # Story nur mit Standbildern
-        paare = [(str(pa), rel) for pa, rel in zip(paths, bilder_rel) if "/extra/" not in rel] or [(str(paths[0]), bilder_rel[0])]
+        # "story_mit": Bilder aus ig/extra/, die trotzdem in die Story gehören (animierte Tagesposts wie Silvester: Titel + Event-Seiten)
+        mit = set(r for r in (post.get("story_mit") or []) if isinstance(r, str))
+        paare = [(str(pa), rel) for pa, rel in zip(paths, bilder_rel) if "/extra/" not in rel or rel in mit] or [(str(paths[0]), bilder_rel[0])]
         if post["datum"].startswith("extra-"):
             # Zwischenpost: nur das erste Bild – außer "story_alle": true (dann alle Bilder des Posts)
             paare = [(str(pa), rel) for pa, rel in zip(paths, bilder_rel)] if post.get("story_alle") is True else paare[:1]
-        paare = paare[:STORY_MAX_BILDER]
+        paare = paare[:STORY_MAX_BILDER + (2 if mit else 0)]
         state.setdefault("stories", {})[post["datum"]] = {"pk": str(media.pk), "bild": paare[0][0], "bilder": [a for a, _ in paare],
                                                          "rel": [b for _, b in paare], "fertig": 0, "url": url,
                                                          "faellig": due.isoformat(), "status": "offen", "story_ab": post.get("story_ab")}

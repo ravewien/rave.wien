@@ -1,7 +1,11 @@
 {
- "_info": "Titelbild(er) VOR den Event-Bildern eines Tagesposts. Schlüssel = Eventtag (JJJJ-MM-TT). bilder: Pfade unter ig/extra/<name>/N.jpg (höchstens 3), werden als erste Bilder in den Tagespost kopiert und erscheinen damit auch in der Story. text (optional): kommt vor den normalen Post-Text.",
+ "_info": "Titelbild(er) VOR den Event-Bildern eines Tagesposts. Schlüssel = Eventtag (JJJJ-MM-TT). bilder: Pfade unter ig/extra/<name>/N.jpg (höchstens 3), werden als erste Bilder in den Tagespost kopiert und erscheinen damit auch in der Story. text (optional): kommt vor den normalen Post-Text. animiert:true = jede Event-Seite wird ein 8-Sekunden-Video (Feuerwerk, tanzender Nauti); video = Titelvideo (ig/extra/<name>/N.mp4 mit gleichnamigem .jpg) statt des Titelbilds.",
  "2026-12-31": {
-  "bilder": ["ig/extra/silvester/1.jpg"],
-  "text": "Guten Rutsch! 🎆🖤 Auf diesen Partys rutscht ihr ins 2027:"
+  "bilder": [
+   "ig/extra/silvester/1.jpg"
+  ],
+  "video": "ig/extra/silvester/1.mp4",
+  "animiert": true,
+  "text": "Guten Rutsch! 🎆🖤 Du suchst noch dein Event für Silvester? Hier sind alle Raves in Wien:"
  }
 }

@@ -78,5 +78,5 @@ function zusatz(d,CSS,astro){const f=process.env.IG_THEMA;if(!(f==='420'||(!f&&d
  ${svg(131,150,`<rect x="116" y="6" width="5" height="18" fill="#f4f1e6"/><rect x="116" y="2" width="5" height="4" fill="#ff7a1a"/><rect x="116" y="24" width="5" height="3" fill="#d8c9a0"/><g fill="#c9ced6"><rect x="114" y="-7" width="4" height="4" opacity=".9"/><rect x="119" y="-15" width="4" height="4" opacity=".7"/><rect x="113" y="-23" width="4" height="4" opacity=".5"/><rect x="118" y="-32" width="5" height="5" opacity=".35"/><rect x="111" y="-42" width="5" height="5" opacity=".2"/></g>`,'position:absolute;inset:0;width:100%;height:100%;overflow:visible')}</div>
  <div class="wrap" style="justify-content:flex-end"><div class="foot"><span>Lineups, Tickets &amp; mehr auf <b>rave<i></i>wien</b></span></div></div></body>`;
  return {name:'happy420',html}}
-module.exports={deko,themen,paradeTag,zusatz};
+module.exports={FWS,deko,themen,paradeTag,zusatz};
 

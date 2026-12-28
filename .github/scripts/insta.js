@@ -85,7 +85,7 @@ const PIN='<svg viewBox="0 0 24 24"><path fill="#2fd145" d="M12 2a7 7 0 0 0-7 7c
 // Schneeflocken, die auf Text oder Bildern liegen würden, entfernen – damit alles lesbar bleibt
 const SCHNEE_FREI=()=>{const fl=document.querySelectorAll('.th-schnee i');if(!fl.length)return;const R=[];const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
  while(n=w.nextNode()){if(!n.textContent.trim()||n.parentElement.closest('.th-schnee'))continue;const r=document.createRange();r.selectNodeContents(n);for(const b of r.getClientRects())R.push(b)}
- document.querySelectorAll('img,svg').forEach(e=>{if(!e.closest('.th-schnee'))R.push(e.getBoundingClientRect())});
+ document.querySelectorAll('img,svg,.dancer').forEach(e=>{if(!e.closest('.th-schnee'))R.push(e.getBoundingClientRect())});
  fl.forEach(i=>{const b=i.getBoundingClientRect();if(R.some(r=>b.right>r.left-14&&b.left<r.right+14&&b.bottom>r.top-10&&b.top<r.bottom+10))i.remove()})};
 let curD='';const THEMEN=require('./ig-themen.js');
 const slide=(EVS,pg,i,n,label,dd,mm,lc)=>{let h=slide0(EVS,pg,i,n,label,dd,mm,lc);if(!POSES.length)return h;const P=POSES[(+dd+ +mm+i)%POSES.length];const k=135/P.h;
@@ -133,15 +133,15 @@ function caption(EVS,label,dd,mm,wd){
   fs.mkdirSync(dir,{recursive:true});
   curD=d;const wd=wdOf(d);const label=WD[wd][0].toUpperCase()+WD[wd].slice(1);const [,mm,dd]=d.split('-');
   const split=NP=>{const ps=[];let i=0;for(let k=0;k<NP;k++){const n=Math.ceil((EVS.length-i)/(NP-k));ps.push(EVS.slice(i,i+n));i+=n}return ps};
-  let files=[];
-  for(let NP=Math.max(1,Math.ceil(EVS.length/6));NP<=10;NP++){const pages=split(NP);const shots=[];let ok=true;
+  let files=[],htmls=[];
+  for(let NP=Math.max(1,Math.ceil(EVS.length/6));NP<=10;NP++){const pages=split(NP);const shots=[],hs=[];let ok=true;
    for(let i=0;i<pages.length;i++){
     // Titel so vollständig wie möglich: erst bis zu 4 Zeilen, nur wenn der Platz nicht reicht auf 3 bzw. 2 Zeilen kürzen
     let fit=false;for(const lc of [4,3,2]){await page.setContent(slide(EVS,pages[i],i,pages.length,label,dd,mm,lc));await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);
      if(!(await page.evaluate(()=>{const l=document.querySelector('.list');return l.scrollHeight>l.clientHeight+2}))){fit=true;break}}
     if(!fit){ok=false;break}
-    await page.evaluate(SCHNEE_FREI);shots.push(await page.screenshot({type:'jpeg',quality:92}))}
-   if(ok||NP===10){files=shots.map((buf,i)=>{const n=`${i+1}.jpg`;fs.writeFileSync(dir+'/'+n,buf);return n});break}}
+    await page.evaluate(SCHNEE_FREI);shots.push(await page.screenshot({type:'jpeg',quality:92}));hs.push(await page.content())}
+   if(ok||NP===10){htmls=hs;files=shots.map((buf,i)=>{const n=`${i+1}.jpg`;fs.writeFileSync(dir+'/'+n,buf);return n});break}}
   // Titelbild(er) vorne: ig/titel.json {"JJJJ-MM-TT":{"bilder":["ig/extra/<name>/1.jpg"],"text":"…"}} – wird als 1.jpg in den Tagesordner kopiert,
   // damit es auch in der Story vorne steht (Bilder unter ig/extra/ lässt der Pi in der Story weg); "text" kommt vor den normalen Post-Text
   let TIT={};try{TIT=(JSON.parse(fs.readFileSync(OUT+'/titel.json','utf8'))[d])||{}}catch(_){}
@@ -155,7 +155,15 @@ function caption(EVS,label,dd,mm,wd){
   // Feiertags-Zusatzbild (z. B. 20. April) als letztes Bild; liegt unter ig/extra/, damit es nicht in die Story-Serie kommt
   try{const Z=THEMEN.zusatz(d,CSS,POSES.length?POSES[0].u:ASTRO);if(Z){const zd=OUT+'/extra/'+Z.name;fs.mkdirSync(zd,{recursive:true});await page.setContent(Z.html);await page.evaluate(()=>document.fonts.ready);await page.waitForTimeout(150);await page.evaluate(SCHNEE_FREI);
    fs.writeFileSync(zd+'/1.jpg',await page.screenshot({type:'jpeg',quality:92}));anh.push(`ig/extra/${Z.name}/1.jpg`)}}catch(e){console.error('Zusatzbild:',e)}
-  const post={datum:d,posten_ab:iso(at),...(sAt?{story_ab:iso(sAt)}:{}),...(only?{manuell:true}:{}),bilder:[...files.map(f=>`ig/${d}/${f}`),...anh].slice(0,10),text:cap.text,erwaehnt:cap.inText,events:EVS.length};
+  // Animierte Fassung: ig/titel.json "animiert":true macht aus jeder Event-Seite ein Video, "video" ersetzt das Titelbild. Der Pi nimmt Videos nur aus ig/extra/
+  // (mit gleichnamigem .jpg als Ersatz); "story_mit" sagt ihm, welche davon trotzdem als Standbild in die Story gehören. Geht etwas schief, bleiben die Bilder.
+  let bilder=files.map(f=>`ig/${d}/${f}`),storyMit=[];
+  if(TIT.animiert===true){const an='ig/extra/anim-'+d;try{const ev=files.slice(tb.length);fs.rmSync(R+'/'+an,{recursive:true,force:true});fs.mkdirSync(R+'/'+an,{recursive:true});
+   for(let i=0;i<ev.length;i++){await require('./ig-anim.js').video(page,htmls[i],`${R}/${an}/${i+1}.mp4`,20261231+i*977);fs.copyFileSync(dir+'/'+ev[i],`${R}/${an}/${i+1}.jpg`)}
+   const tv=/^ig\/extra\/[a-z0-9-]{1,40}\/\d{1,2}\.mp4$/.test(TIT.video||'')&&fs.existsSync(R+'/'+TIT.video)&&fs.existsSync(R+'/'+TIT.video.slice(0,-4)+'.jpg')?[TIT.video]:tb;
+   bilder=[...tv,...ev.map((_,i)=>`${an}/${i+1}.mp4`)];storyMit=bilder.map(b=>b.replace(/\.mp4$/,'.jpg'));console.log(d,'animiert:',ev.length,'Event-Videos')}
+   catch(e){console.error('Animation:',e);fs.rmSync(R+'/'+an,{recursive:true,force:true})}}
+  const post={datum:d,posten_ab:iso(at),...(sAt?{story_ab:iso(sAt)}:{}),...(only?{manuell:true}:{}),bilder:[...bilder,...anh].slice(0,10),...(storyMit.length?{story_mit:storyMit}:{}),text:cap.text,erwaehnt:cap.inText,events:EVS.length};
   fs.writeFileSync(dir+'/post.json',JSON.stringify(post,null,1));fs.writeFileSync(dir+'/text.txt',cap.text);
   queue.push(post);console.log(d,'→',files.length,'Bild(er), posten ab',post.posten_ab)}
  // Geburtstag (28. Oktober): ab 25. Oktober Bild mit der Zahl der Events des Jahres erzeugen
@@ -171,6 +179,8 @@ function caption(EVS,label,dd,mm,wd){
  const planAt=d=>{const r=plan[WD[wdOf(d)]];if(r&&r.aktiv!==false&&(plan.ausnahmen||{})[d])return iso(new Date(plan.ausnahmen[d]));return r&&r.aktiv!==false?iso(vienna(addDays(d,-(+r.tage_vorher||0)),r.uhrzeit||'19:00')):null};
  const keep=old.filter(p=>!queue.find(q=>q.datum===p.datum)&&fs.existsSync(OUT+'/'+p.datum)&&new Date(p.posten_ab).getTime()>now.getTime()-24*3600e3&&(p.manuell||planAt(p.datum)===p.posten_ab));
  for(const p of old)if(!keep.includes(p)&&!queue.find(q=>q.datum===p.datum))fs.rmSync(OUT+'/'+p.datum,{recursive:true,force:true});
+ // Event-Videos von Tagen, die nicht mehr in der Warteschlange stehen, aufräumen
+ for(const f of fs.readdirSync(OUT+'/extra'))if(/^anim-\d/.test(f)&&![...keep,...queue].some(p=>'anim-'+p.datum===f))fs.rmSync(OUT+'/extra/'+f,{recursive:true,force:true});
  // Zwischenposts aus ig/extras.json: ab 3 Tage vorher bis 24 h nachher in der Warteschlange
  let extras=[];try{extras=(JSON.parse(fs.readFileSync(OUT+'/extras.json','utf8')).posts||[]).filter(p=>/^extra-[a-z0-9-]{1,40}$/.test(p.datum)&&(p.bilder||[]).every(b=>fs.existsSync(R+'/'+b)))}catch(_){}
  extras=extras.filter(p=>{const t=new Date(p.posten_ab).getTime();return t>now.getTime()-24*3600e3&&t<now.getTime()+72*3600e3});
