@@ -7767,6 +7767,9 @@ const CI={
   "infoChk": "2026-12-27",
   "src": [
    "https://o-klub.at/events/act-out/"
+  ],
+  "type": [
+   "Kollektiv"
   ]
  },
  "Reflect": {
@@ -7810,7 +7813,8 @@ const VI={
   ],
   "ig": "https://www.instagram.com/semmelweisklinik/",
   "logo": "https://imgproxy.ra.co/_/quality:66/h:180/w:180/extend:1/rt:fill/enlarge:1/aHR0cHM6Ly9zdGF0aWMucmEuY28vaW1hZ2VzL2NsdWJzL3NlbW1lbHdlaXNrbGluaWsuanBnP2RhdGVVcGRhdGVkPTE3MjYwODc4Mzc0MzM=",
-  "man": 1
+  "man": 1,
+  "accChk": "2026-12-28"
  },
  "Arena Wien": {
   "de": "Kulturzentrum im ehemaligen Schlachthof St. Marx, vor allem Konzerte; elektronische Events v. a. Drum-&-Bass-Nächte (z. B. ELEMNT).",
@@ -8035,7 +8039,8 @@ const VI={
    "Fluc Wanne"
   ],
   "ig": "https://www.instagram.com/fluccvienna/",
-  "soundChk": "2026-12-15"
+  "soundChk": "2026-12-15",
+  "accChk": "2026-12-28"
  },
  "SASS Music Club": {
   "web": "https://sassvienna.com/",
@@ -8660,7 +8665,8 @@ const VI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://rave.wien/logos/v/metastadt.png"
+  "logo": "https://rave.wien/logos/v/metastadt.png",
+  "accChk": "2026-12-28"
  },
  "Prater (Calafatiplatz)": {
   "io": [
@@ -8935,7 +8941,8 @@ const VI={
    "https://luma.com/intouch-summer-club"
   ],
   "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "noLogo": "2026-11-15",
+  "accChk": "2026-12-28"
  },
  "Das Lot": {
   "de": "Veranstaltungsraum, Produktionsstudio und Forschungslabor in der Absberggasse in Favoriten mit abendlichen Events, Konzerten, Tanz, Gasttheater und Ausstellungen.",
@@ -11314,7 +11321,8 @@ const AR={
    "de": "In Wien ansässige DJ und Produzentin, die Hard Bounce und Hard Techno mit melodischen Elementen verbindet. Ihre eigenen Produktionen prägen ihre energiegeladenen Sets; verwurzelt ist sie in Wiens queerer Underground-Szene.",
    "en": "Vienna-based DJ and producer blending hard bounce and hard techno with melodic elements. Her own productions shape her high-energy sets, and she is rooted in Vienna's queer underground scene."
   },
-  "infoChk": "2026-10-31"
+  "infoChk": "2026-10-31",
+  "spChk": "2026-12-28"
  },
  "k means": {
   "links": {
@@ -14102,15 +14110,16 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "Luca": {
-  "noImg": "2026-12-13",
+  "noImg": "2026-12-28",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-12-13",
-  "spChk": "2026-12-13",
+  "infoChk": "2026-12-28",
+  "spChk": "2026-12-28",
   "links": {
    "ra": "https://ra.co/dj/luca."
   },
   "src": [
-   "https://ra.co/dj/luca."
+   "https://ra.co/dj/luca.",
+   "https://ra.co/events/2605397"
   ],
   "genres": [
    "Bounce",
@@ -49516,16 +49525,16 @@ const AR={
    "sp": "https://open.spotify.com/artist/18F3j10NWRggq0MTOcXKkx"
   },
   "from": {
-   "de": "Berlin",
-   "en": "Berlin"
+   "de": "Berlin, Deutschland",
+   "en": "Berlin, Germany"
   },
   "genres": [
    "Hard Techno",
    "Hard Trance"
   ],
   "bio": {
-   "de": "A.N.I. ist eine in Berlin geborene und lebende DJ und Produzentin, deren Sound Hard Techno, Hard Trance und Genre-Mischungen verbindet. Sie spielte u. a. bei Teletech, World Club Dome, Verknipt und PollerWiesen und ist durch ihre „Transition Tuesday“-Mixing-Clips bekannt.",
-   "en": "A.N.I. is a Berlin-born and based DJ and producer whose sound blends hard techno, hard trance and genre-crossing. She has played Teletech, World Club Dome, Verknipt and PollerWiesen and is known for her “Transition Tuesday” mixing clips."
+   "de": "In Berlin geborene und lebende DJ und Produzentin, die Hard Techno, Hard Trance und rhythmische Genre-Wechsel verbindet. Sie spielte u. a. bei Teletech, World Club Dome, Verknipt, PollerWiesen und HIVE Festival und ist durch ihre „Transition Tuesday“-Videos bekannt.",
+   "en": "Berlin-born and based DJ and producer blending hard techno, hard trance and rhythmic genre switches. She has played Teletech, World Club Dome, Verknipt, PollerWiesen and HIVE Festival and is known for her “Transition Tuesday” videos."
   },
   "src": [
    "https://ra.co/dj/ani",
@@ -49535,22 +49544,19 @@ const AR={
    "https://www.technoairlines.com/artist/a-n-i/",
    "https://boomtownfair.co.uk/artist/a-n-i"
   ],
-  "infoChk": "2026-12-13",
+  "infoChk": "2026-12-28",
   "sets": [
    {
-    "t": "A.N.I. @HÖR BERLIN / SPECIAL SET / XONE 92 MK2 MIXER RELEASE / 09.10.2024",
-    "u": "https://soundcloud.com/a_n_i_dj/ani-hor-berlin-special-set-xone-92-mk2-mixer-release-09102024"
-   },
-   {
-    "t": "A.N.I. @ANOMALIE ART CLUB / ANDACCHT / 22.03.2024",
-    "u": "https://soundcloud.com/a_n_i_dj/ani-anomalie-art-club-andaccht-22032024"
+    "t": "A.N.I. @ Symbiotikka / KitKat Club (20.09.2023)",
+    "u": "https://soundcloud.com/a_n_i_dj/ani-symbiotikka-kitkat-club-20092023"
    }
   ],
-  "setsChecked": "2026-11-15",
-  "spChk": "2026-12-13",
+  "setsChecked": "2026-12-28",
+  "spChk": "2026-12-28",
   "alias": [
    "A.N.I"
-  ]
+  ],
+  "noImg": "2026-12-28"
  },
  "Laurine": {
   "img": "https://static.ra.co/images/profiles/laurine.jpg?dateUpdated=1787144435867",
@@ -53308,10 +53314,16 @@ const AR={
   ]
  },
  "Lee U Mash": {
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
-  "infoChk": "2026-11-15",
-  "spChk": "2026-11-15"
+  "noImg": "2026-12-28",
+  "noLinks": "2026-12-28",
+  "infoChk": "2026-12-28",
+  "spChk": "2026-12-28",
+  "genres": [
+   "Psytrance"
+  ],
+  "src": [
+   "https://www.goabase.net/de/party/psytrance-werk/118294"
+  ]
  },
  "Opthix": {
   "img": "https://i.scdn.co/image/ab6761610000e5eb45d8a2a1acdc61d7556688bb",
@@ -63748,7 +63760,8 @@ const AR={
   "spChk": "2026-12-27",
   "src": [
    "https://soundcloud.com/yunique-734770999"
-  ]
+  ],
+  "setsChecked": "2026-12-28"
  },
  "Korter": {
   "genres": [
@@ -63794,10 +63807,99 @@ const AR={
   "noLinks": "2026-12-27",
   "infoChk": "2026-12-27",
   "spChk": "2026-12-27"
+ },
+ "Paul van Dyk": {
+  "from": {
+   "de": "Berlin, Deutschland",
+   "en": "Berlin, Germany"
+  },
+  "genres": [
+   "Trance"
+  ],
+  "bio": {
+   "de": "Grammy-nominierter Trance-Pionier aus Berlin und einer der einflussreichsten Künstler des Genres. Er betreibt das Label VANDIT Records, die Radiosendung VONYC Sessions und die Partyreihe SHINE Ibiza.",
+   "en": "Grammy-nominated trance pioneer from Berlin and one of the genre's most influential figures. He runs the label VANDIT Records, the radio show VONYC Sessions and the party series SHINE Ibiza."
+  },
+  "labels": [
+   "VANDIT Records"
+  ],
+  "links": {
+   "web": "https://www.paulvandyk.com/",
+   "sp": "https://open.spotify.com/artist/7wU1naftD3lNq7rNsiDvOR",
+   "sc": "https://soundcloud.com/paulvandykofficial",
+   "ig": "https://www.instagram.com/paulvandyk/",
+   "ra": "https://ra.co/dj/pvd"
+  },
+  "sets": [
+   {
+    "t": "Paul van Dyk – SHINE Ibiza 2019 Closing Set",
+    "u": "https://soundcloud.com/paulvandykofficial/pvd-shineibiza-2019closing"
+   }
+  ],
+  "setsChecked": "2026-12-28",
+  "spChk": "2026-12-28",
+  "infoChk": "2026-12-28",
+  "noImg": "2026-12-28",
+  "src": [
+   "https://www.paulvandyk.com/",
+   "https://ra.co/dj/pvd"
+  ]
+ },
+ "Dominique Lamee": {
+  "genres": [
+   "Hard Techno",
+   "Techno"
+  ],
+  "bio": {
+   "de": "DJ und Produzentin aus dem Umfeld des Nürnberger Clubs Haus 33, mit Releases u. a. auf H33 Records, NAKT Records und Galactic Harmony. Ihre Tracks und Podcasts bewegen sich im schnellen, harten Techno.",
+   "en": "DJ and producer from the circle of Nuremberg club Haus 33, with releases on H33 Records, NAKT Records and Galactic Harmony among others. Her tracks and podcasts sit in fast, hard techno."
+  },
+  "labels": [
+   "H33 Records",
+   "NAKT Records",
+   "Galactic Harmony"
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/dominiquelamee",
+   "sc": "https://soundcloud.com/dominique-lamee",
+   "ig": "https://www.instagram.com/dominiquelamee/"
+  },
+  "sets": [
+   {
+    "t": "H33 Agency Cast No.4 x Dominique Lamee",
+    "u": "https://soundcloud.com/dominique-lamee/h33agencycast"
+   },
+   {
+    "t": "NAKT 012 – Dominique Lamee",
+    "u": "https://soundcloud.com/nakt_records/nakt-012-dominique-lamee"
+   }
+  ],
+  "setsChecked": "2026-12-28",
+  "spChk": "2026-12-28",
+  "infoChk": "2026-12-28",
+  "noImg": "2026-12-28",
+  "src": [
+   "https://ra.co/dj/dominiquelamee",
+   "https://soundcloud.com/dominique-lamee",
+   "https://ra.co/events/967942"
+  ]
+ },
+ "EDNA": {
+  "genres": [
+   "Hard Techno",
+   "Techno"
+  ],
+  "infoChk": "2026-12-28",
+  "noImg": "2026-12-28",
+  "noLinks": "2026-12-28",
+  "spChk": "2026-12-28",
+  "src": [
+   "https://ra.co/events/2617852"
+  ]
  }
 };
 
-const VG={"Donauinsel":[48.24933,16.38695],"Culture Clubhouse":[48.20310,16.34720],
+const VG={"G5 Live Music Bar":[48.23586,16.35638],"Donauinsel":[48.24933,16.38695],"Culture Clubhouse":[48.20310,16.34720],
 "Dam Dam":[48.20655,16.38420],
 "Rote Bar – Volkstheater":[48.20555,16.35858],
 "Dönermeister":[48.20165,16.33868],

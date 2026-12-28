@@ -3341,5 +3341,74 @@ window.PRUEF=[
    "https://ra.co/events/2614981"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-dorah-links-sp",
+  "ts": "2026-12-28",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "DORAH – Spotify-Kandidat",
+  "text": "Spotify-Artist „DORAH“ erschien als Top-Treffer bei der Suche „DORAH hard bounce“; Releases/Label ließen sich nicht prüfen (Spotify-Seite nicht abrufbar).",
+  "links": [
+   "https://open.spotify.com/artist/3DGbcsiVBKRAGdiJUupLnv",
+   "https://ra.co/dj/dorah"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "DORAH",
+   "title": "Spotify-Link für DORAH",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/3DGbcsiVBKRAGdiJUupLnv"
+   }
+  }
+ },
+ {
+  "id": "doppelt-art-lee-u-mash-alias",
+  "ts": "2026-12-28",
+  "lauf": "profil-lauf",
+  "typ": "doppelt",
+  "titel": "Leeumash = Lee U Mash?",
+  "text": "„Leeumash“ (Psytrance @ Werk, 09.01.2027) und „Lee U Mash“ (PsyJungle NYE, Loop) sind vermutlich dieselbe Psytrance-Person; kein Beleg gefunden, daher nicht zusammengeführt.",
+  "links": [
+   "https://www.goabase.net/de/party/psytrance-werk/118294",
+   "https://www.goabase.net/party/psyjungle-new-years-eve-loop-vienna/118726"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Lee U Mash",
+   "title": "Alias Leeumash für Lee U Mash",
+   "data": {
+    "alias": [
+     "Leeumash"
+    ]
+   }
+  }
+ },
+ {
+  "id": "link-art-edna-links-ra-links-sc",
+  "ts": "2026-12-28",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "EDNA (HERZ33, 12.02.2027) – mögliche Profile",
+  "text": "RA-Profil ra.co/dj/edna und SoundCloud „ednatechno“ (Set bei Hard Bock Drauf) gefunden, Zuordnung zum Herzfrequenz-Lineup aber nicht belegt.",
+  "links": [
+   "https://ra.co/dj/edna",
+   "https://soundcloud.com/ednatechno"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "EDNA",
+   "title": "Links für EDNA",
+   "data": {
+    "links.ra": "https://ra.co/dj/edna",
+    "links.sc": "https://soundcloud.com/ednatechno"
+   }
+  }
  }
 ];
