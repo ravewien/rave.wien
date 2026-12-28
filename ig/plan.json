@@ -38,7 +38,9 @@
  },
  "schnee_ab": "2026-11-26",
  "_ausnahmen_info": "Einmalige Abweichungen: Eventtag JJJJ-MM-TT → genaue Postzeit (ISO mit Zeitzone). Gilt nur für diesen einen Tag.",
- "ausnahmen": {},
+ "ausnahmen": {
+  "2026-12-31": "2026-12-28T15:00:00+01:00"
+ },
  "story_uhrzeit": "16:00",
  "_story_info": "Die Story zum Tagespost erscheint am Tag des Posts um 'story_uhrzeit' (Wiener Zeit, der Pi streut bis zu 10 Minuten). story_ausnahmen: Eventtag → genaue Story-Zeit (ISO), z. B. für 'sofort'.",
  "story_ausnahmen": {

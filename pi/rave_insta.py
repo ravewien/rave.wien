@@ -48,7 +48,7 @@ import json, os, sys, time, random, logging, urllib.request, urllib.error, hashl
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-VERSION = "2026-12-28.1"
+VERSION = "2026-12-28.2"
 BASE = os.environ.get("RW_BASE", "https://rave.wien/")
 SELF = Path(__file__).resolve()
 UPDATE_ALLE = timedelta(hours=1)
@@ -987,6 +987,14 @@ def main():
                  f"Das Programm auf dem Raspberry Pi wurde automatisch auf Version {VERSION} aktualisiert (vorher {state['version']}).\n"
                  f"Die vorige Version liegt als Sicherung in {SELF.with_name('rave_insta.bak.py')}.")
         state["version"] = VERSION; save_state(state)
+    # Silvester 2026: Wurde der animierte Post noch von der Vorversion veröffentlicht, steht nur das Titelbild in der Story-Liste – Event-Seiten ergänzen
+    sto = state.get("stories", {}).get("2026-12-31")
+    if sto and sto.get("status") == "offen" and not sto.get("fertig") and len(sto.get("bilder") or []) == 1:
+        mehr = [DL / "2026-12-31" / f"anhang-{i}.jpg" for i in range(1, 6)]
+        if all(m.exists() for m in mehr):
+            sto["bilder"] = [str(m) for m in mehr]
+            sto["rel"] = ["ig/extra/silvester/1.jpg"] + [f"ig/extra/anim-2026-12-31/{i}.jpg" for i in range(1, 5)]
+            save_state(state)
     if cmd in ("lauf", "update"):
         try:
             if self_update(state, force=(cmd == "update")):
