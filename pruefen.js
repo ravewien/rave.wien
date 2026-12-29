@@ -3470,5 +3470,18 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/red-groove-social-club-with-soltmann-adrian-tronic-manu-script-re-prst-2027-01-09"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-01-01-2027-new-beginnings-coco-bar-genres-fehlen",
+  "ts": "2026-12-29",
+  "lauf": "luecken-e94",
+  "typ": "genre",
+  "titel": "01.01.2027 · New Beginnings (Coco Bar): Genres fehlen",
+  "text": "Weder Ticketseite noch Suche nennen Genres für Madjunga, Gawdesque, মm. und Mina Mora; keine Profil-Genres vorhanden. Bitte Genres festlegen.",
+  "links": [
+   "https://kupfticket.com/events/new-beginnings-nye-26-27",
+   "https://soundcloud.com/gawdesque"
+  ],
+  "karten": []
  }
 ];
