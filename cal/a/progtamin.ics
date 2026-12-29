@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-psyjungle-new-year-s-eve@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T060000
-SUMMARY:PsyJungle New Year's Eve
-LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Ananda\, Lee U Mash\, Petronik\, Progtamin\nVeranstalter: Nac
- htAktiv\nEintritt: 0–5 €\n\nSilvesternacht der Reihe PsyJungle von N
- achtAktiv im Loop in den Stadtbahnbögen am Gürtel\, von 22:00 bis 06:0
- 0. Laut Loop und goabase gibt es Psytrance\, Progressive und Psyprog von
-  Ananda\, Lee U Mash\, Petronik und Progtamin\, dazu spielt der Gewinner
-  bzw. die Gewinnerin eines DJ-Contests. Eintritt laut Loop 0–5 €\; e
- inen Vorverkauf gibt es nicht.\n\nhttps://rave.wien/e/2026-12-31-psyjung
- le-new-year-s-eve
-URL:https://rave.wien/e/2026-12-31-psyjungle-new-year-s-eve
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-29-paradise-winter-festival-2027-nacht-1@rave.wien
 DTSTAMP:20270129T000000Z
 DTSTART;TZID=Europe/Vienna:20270129T210000

@@ -81,23 +81,6 @@ DESCRIPTION:Veranstalter: KSOT\nEintritt: 35–50 € (VVK Phase 3 bis La
 URL:https://rave.wien/e/2026-12-31-the-grand-nye
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-31-psyjungle-new-year-s-eve@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T060000
-SUMMARY:PsyJungle New Year's Eve
-LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Ananda\, Lee U Mash\, Petronik\, Progtamin\nVeranstalter: Nac
- htAktiv\nEintritt: 0–5 €\n\nSilvesternacht der Reihe PsyJungle von N
- achtAktiv im Loop in den Stadtbahnbögen am Gürtel\, von 22:00 bis 06:0
- 0. Laut Loop und goabase gibt es Psytrance\, Progressive und Psyprog von
-  Ananda\, Lee U Mash\, Petronik und Progtamin\, dazu spielt der Gewinner
-  bzw. die Gewinnerin eines DJ-Contests. Eintritt laut Loop 0–5 €\; e
- inen Vorverkauf gibt es nicht.\n\nhttps://rave.wien/e/2026-12-31-psyjung
- le-new-year-s-eve
-URL:https://rave.wien/e/2026-12-31-psyjungle-new-year-s-eve
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-addicted-to-pressure-30h-nye-rave@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T220000
@@ -173,8 +156,13 @@ DTSTART;TZID=Europe/Vienna:20261231T220000
 DTEND;TZID=Europe/Vienna:20270101T060000
 SUMMARY:VVAX
 LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
-DESCRIPTION:Veranstalter: VVAX\nEintritt frei (freie Spende)\n\nhttps://r
- ave.wien/e/2026-12-31-vvax
+DESCRIPTION:AMOVV\, CPR0\, Dcascallana\nVeranstalter: VVAX\nEintritt frei
+  (freie Spende)\n\nSilvester im Loop in den Stadtbahnbögen am Gürtel m
+ it dem Wiener Kollektiv VVAX: Die Residents AMOVV\, CPR0 und Dcascallana
+  legen die ganze Nacht Techno auf\, ausschließlich von Vinyl\, zum Absc
+ hluss kommen Techno-Klassiker der 2000er. Eintritt frei\, freie Spende. 
+ VVAX übernimmt den Abend anstelle der abgesagten PsyJungle-Party.\n\nht
+ tps://rave.wien/e/2026-12-31-vvax
 URL:https://rave.wien/e/2026-12-31-vvax
 END:VEVENT
 BEGIN:VEVENT
