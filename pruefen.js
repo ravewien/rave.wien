@@ -3483,5 +3483,17 @@ window.PRUEF=[
    "https://soundcloud.com/gawdesque"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-09-01-2027-lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-genres-fehlen",
+  "ts": "2026-12-29",
+  "lauf": "luecken-e95",
+  "typ": "genre",
+  "titel": "09.01.2027 · Lesben wrestlen Arm x Occupy the Gaze (Funkhaus): Genres fehlen",
+  "text": "Keine Quelle nennt Genres; Profile von DJ Lucy Bakanal, anxxxious_t und Malounadou haben keine Genres, Suche ergebnislos. Bitte Genres festlegen.",
+  "links": [
+   "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
+  ],
+  "karten": []
  }
 ];
