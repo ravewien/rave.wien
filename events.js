@@ -63896,6 +63896,67 @@ const AR={
   "src": [
    "https://ra.co/events/2617852"
   ]
+ },
+ "Mina Mora": {
+  "links": {
+   "sc": "https://soundcloud.com/minaxmora",
+   "ig": "https://www.instagram.com/minaxmora/"
+  },
+  "setsChecked": "2026-12-29",
+  "spChk": "2026-12-29",
+  "infoChk": "2026-12-29",
+  "noImg": "2026-12-29",
+  "src": [
+   "https://kupfticket.com/events/new-beginnings-nye-26-27"
+  ]
+ },
+ "Madjunga": {
+  "links": {
+   "ig": "https://www.instagram.com/djmadjunga/"
+  },
+  "noLinks": "2026-12-29",
+  "spChk": "2026-12-29",
+  "infoChk": "2026-12-29",
+  "noImg": "2026-12-29",
+  "src": [
+   "https://kupfticket.com/events/new-beginnings-nye-26-27"
+  ]
+ },
+ "মm.": {
+  "links": {
+   "ig": "https://www.instagram.com/m_read_mwo/"
+  },
+  "noLinks": "2026-12-29",
+  "spChk": "2026-12-29",
+  "infoChk": "2026-12-29",
+  "noImg": "2026-12-29",
+  "src": [
+   "https://kupfticket.com/events/new-beginnings-nye-26-27"
+  ]
+ },
+ "Söltmann": {
+  "genres": [
+   "House",
+   "Disco"
+  ],
+  "noLinks": "2026-12-29",
+  "spChk": "2026-12-29",
+  "infoChk": "2026-12-29",
+  "noImg": "2026-12-29"
+ },
+ "konvolut": {
+  "genres": [
+   "Techno"
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/konvolut"
+  },
+  "spChk": "2026-12-29",
+  "infoChk": "2026-12-29",
+  "noImg": "2026-12-29",
+  "src": [
+   "https://ra.co/dj/konvolut"
+  ]
  }
 };
 
