@@ -62,6 +62,20 @@ DESCRIPTION:Skalah\, COBRA\, Cherches\, Keeo.fm\, Paul Mile\nVeranstalter
 URL:https://rave.wien/e/2027-01-08-park-it-here-w-skalah-uk
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-09-red-groove-social-club-with-soltmann-adrian-troni@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T040000
+SUMMARY:RED GROOVE (Social Club) with Söltmann\, Adrian Tronic\, Manu Sc
+ ript & RED GROOVE SYSTEM
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Söltmann\, Adrian Tronic\, Manu Script\, Red Groove System\,
+  Techno Ganoven\nVeranstalter: Red Groove Social Club\n\nhttps://rave.wi
+ en/e/2027-01-09-red-groove-social-club-with-soltmann-adrian-troni
+URL:https://rave.wien/e/2027-01-09-red-groove-social-club-with-soltmann-a
+ drian-troni
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-15-paradies-garten-with-james-creed-the-ghost@rave.wien
 DTSTAMP:20270115T000000Z
 DTSTART;TZID=Europe/Vienna:20270115T230000

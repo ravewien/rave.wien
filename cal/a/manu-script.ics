@@ -48,6 +48,20 @@ DESCRIPTION:Tsodor\, Frau Hofmann\, Manu Script\nVeranstalter: selektion\
 URL:https://rave.wien/e/2027-01-02-selektion-001
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-09-red-groove-social-club-with-soltmann-adrian-troni@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T230000
+DTEND;TZID=Europe/Vienna:20270110T040000
+SUMMARY:RED GROOVE (Social Club) with Söltmann\, Adrian Tronic\, Manu Sc
+ ript & RED GROOVE SYSTEM
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Söltmann\, Adrian Tronic\, Manu Script\, Red Groove System\,
+  Techno Ganoven\nVeranstalter: Red Groove Social Club\n\nhttps://rave.wi
+ en/e/2027-01-09-red-groove-social-club-with-soltmann-adrian-troni
+URL:https://rave.wien/e/2027-01-09-red-groove-social-club-with-soltmann-a
+ drian-troni
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-03-01-techno-entgleist-bussis-aus-berlin@rave.wien
 DTSTAMP:20240301T000000Z
 DTSTART;TZID=Europe/Vienna:20240301T230000
