@@ -83,6 +83,7 @@ for (const [n0, add] of Object.entries(patch.VR || {})) {
   mergeEntry(D.VR[n], add, true, false); // Hausregeln/Sound: nur Leeres ergänzen, nie überschreiben if (isEmpty(D.VR[n])) delete D.VR[n];
 }
 // Events (RAW)
+const ABGESAGT = [["2026-12-31", "Loop", /psy ?jungle/i]]; // Hinweis von VVAX auf Instagram, 29.12.2026
 if (hasEV) {
   const slug = t => String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const evKey = e => (e.d + "-" + slug(e.title)).slice(0, 60).replace(/-$/, "");
@@ -136,6 +137,8 @@ if (hasEV) {
       const e = JSON.parse(JSON.stringify(ev)); delete e.man; delete e._delete; e.title = e.title.trim(); e.venue = vCanon(e.venue.trim());
       if (!/^(TBA|Secret Location)$/.test(e.venue) && !(D.V && D.V[e.venue]) && !(patch.V && patch.V[e.venue])) { log.push(`NEU übersprungen (Location nicht in V): ${e.d} ${e.venue} – ${e.title}`); continue; }
       if (!Array.isArray(e.floors) || !e.floors.length) e.floors = [{ f: "", a: ["TBA"] }];
+      // Abgesagte Events, die auf den Quellseiten noch stehen: nicht wieder eintragen
+      if (ABGESAGT.some(([d, v, re]) => d === e.d && v === e.venue && re.test(e.title))) { log.push(`NEU übersprungen (abgesagt): ${e.d} ${e.venue} – ${e.title}`); continue; }
       const dup = D.RAW.find(o => o.d === e.d && vCanon(o.venue) === e.venue && similar(o, e)) || D.RAW.find(o => o.d === e.d && norm(o.title) === norm(e.title));
       if (dup) { const add = Object.assign({}, e); delete add.d; delete add.title; delete add.venue; mergeEv(dup, add, true); log.push(`NEU gibt es schon (nur ergänzt): ${e.d} ${e.venue} – ${e.title}  ≙  ${dup.title}`); continue; }
       D.RAW.push(e); changed++; log.push(`NEU: ${e.d} ${e.venue} – ${e.title}`);
