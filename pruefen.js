@@ -3410,5 +3410,65 @@ window.PRUEF=[
     "links.sc": "https://soundcloud.com/ednatechno"
    }
   }
+ },
+ {
+  "id": "genre-ev-2027-01-01-new-beginnings-genres",
+  "ts": "2026-12-29",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "Genre fehlt: New Beginnings (2027-01-01)",
+  "text": "Lineup Madjunga, Gawdesque, মm., Mina Mora; Quellen (KUPFticket) nennen kein Genre. Vermutung, bitte prüfen.",
+  "links": [],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-01-new-beginnings",
+   "title": "New Beginnings",
+   "data": {
+    "genres": [
+     "Afro House",
+     "Amapiano"
+    ]
+   }
+  }
+ },
+ {
+  "id": "hinweis-moglicher-neuzugang-wiener-wetter-pres-sturmwarnung-2-0-09-01-2027-roter-bogen",
+  "ts": "2026-12-29",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Möglicher Neuzugang: Wiener Wetter pres. STURMWARNUNG 2.0 (09.01.2027, Roter Bogen)",
+  "text": "Bei Techno Airlines und RA gelistet (ab 20:00), Location „Roter Bogen“ ist nicht in V und ohne Adresse, kein Lineup – deshalb nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/wiener-wetter-pres-sturmwarnung-2-0-roter-bogen-2027-01-09",
+   "https://ra.co/events/2614981"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-moglicher-neuzugang-silvester-am-badeschiff-31-12-2026",
+  "ts": "2026-12-29",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Möglicher Neuzugang: Silvester am Badeschiff (31.12.2026)",
+  "text": "Bei Techno Airlines/RA gelistet (ab 18:30), aber kein Lineup und kein Hinweis auf elektronische Clubnacht – nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/silvester-am-badeschiff-badeschiff-2026-12-31",
+   "https://ra.co/events/2607785"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-it-s-george-als-veranstalter-ci-statt-als-artist-gefuhrt",
+  "ts": "2026-12-29",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "It's George: als Veranstalter (CI) statt als Artist geführt",
+  "text": "CI[\"It's George\"] beschreibt einen Wiener House-DJ (Resident bei RED GROOVE). Der Wächter lässt ihn deshalb nicht ins Lineup von RED GROOVE am 09.01.2027 (PRST) – dort fehlt er jetzt. Vorschlag: CI-Eintrag zu AR verschieben und im Lineup ergänzen.",
+  "links": [
+   "https://www.technoairlines.com/event/red-groove-social-club-with-soltmann-adrian-tronic-manu-script-re-prst-2027-01-09"
+  ],
+  "karten": []
  }
 ];
