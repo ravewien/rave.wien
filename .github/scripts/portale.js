@@ -9,7 +9,7 @@ const tok = s => [...new Set(norm(s).split(" ").filter(w => w.length > 1 && !LEE
 const aehnlich = (a, b) => { const x = tok(a), y = tok(b); if (!x.length || !y.length) return 0; return x.filter(w => y.includes(w)).length / Math.min(x.length, y.length); };
 const raIds = e => [e.tickets, ...(e.src || []).map(s => s && s[1])].map(u => (String(u || "").match(/ra\.co\/events\/(\d+)/) || [])[1]).filter(Boolean);
 const ort = s => norm(s).replace(/\b(wien|vienna|club|music|der|the)\b/g, " ").replace(/\s+/g, "");
-const fehlt = e => !e.flyer || !e.price;
+const fehlt = e => !e.flyer || !e.price || /^https:\/\/www\.eventim-light\.com\//.test(e.flyer) || (e.floors || []).every(f => (f.a || []).every(a => /^TBA$/i.test(a)));
 const wienTag = iso => new Date(iso).toLocaleDateString("sv-SE", { timeZone: "Europe/Vienna" });
 
 async function adressen(RAW, heute) {

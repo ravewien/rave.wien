@@ -30,16 +30,20 @@ for (const [u, f] of Object.entries(datei)) if (/^https:\/\/viebe\.at\/(en\/)?ev
 const namen = {}; portal.forEach(p => (namen[p.bild] = namen[p.bild] || new Set()).add(P.norm(p.x.name))); // gleiches Bild bei verschiedenen Titeln = Platzhalter
 const vomPortal = e => portal.map(p => [P.passt(p.x, e), p]).filter(a => a[0]).sort((a, b) => b[0] - a[0]).map(a => a[1]);
 const F = path.join(R, "events.js"); const preise = []; let s = fs.readFileSync(F, "utf8"); const neu = [];
-s = s.replace(/^\{"[^\n]*"d":"(\d{4}-\d\d-\d\d)"[^\n]*$/gm, (l, d) => {
+const lineups = [], WACKLIG = /^https:\/\/www\.eventim-light\.com\//; // Eventim-Bildlinks landen oft in der Warteschlange/403 → durch anderen Flyer ersetzen
+// Achtung: "d" steht meist ganz vorne in der Zeile – das Muster muss auch {"d":… treffen (Fehler bis 30.12.2026: fast alle Events wurden übersprungen)
+s = s.replace(/^\{(?:"[^\n]*,)?"d":"(\d{4}-\d\d-\d\d)"[^\n]*$/gm, (l, d) => {
   if (d < heute) return l; const c = l.endsWith(",") ? "," : ""; let e; try { e = JSON.parse(c ? l.slice(0, -1) : l); } catch (_) { return l; }
+  if ((e.floors || []).every(f => (f.a || []).every(a => /^TBA$/i.test(a)))) { const p = vomPortal(e).find(p => [].concat(p.x.performer || []).length); if (p) lineups.push(`${e.d} ${e.title}: ${[].concat(p.x.performer).map(a => a.name).join(" | ")}${p.x.endDate ? "  (Ende " + new Date(p.x.endDate).toLocaleTimeString("de-AT", { timeZone: "Europe/Vienna", hour: "2-digit", minute: "2-digit" }) + ")" : ""} ← ${p.u}`); }
   if (!e.price) { const p = vomPortal(e).find(p => p.preis); if (p) { e.price = p.preis; if (e.na) { e.na = e.na.filter(x => x !== "price"); if (!e.na.length) delete e.na; } l = JSON.stringify(e) + c; preise.push(`${e.d} ${e.title}: ${p.preis}`); } }
-  if (e.flyer) return l;
+  const alt = WACKLIG.test(e.flyer || "") && e.man !== 1; if (e.flyer && !alt) return l;
   const urls = [...(e.src || []).map(x => x[1]), e.tickets].filter(Boolean);
-  for (const u of urls) { const k = kandidat(u, e); if (k) { e.flyer = k; if (e.na) { e.na = e.na.filter(x => x !== "flyer"); if (!e.na.length) delete e.na; } neu.push(`${e.d} ${e.title} ← ${u}`); return JSON.stringify(e) + c; } }
+  for (const u of urls) { const k = kandidat(u, e); if (k && !(alt && WACKLIG.test(k))) { e.flyer = k; if (e.na) { e.na = e.na.filter(x => x !== "flyer"); if (!e.na.length) delete e.na; } neu.push(`${e.d} ${e.title} ← ${u}`); return JSON.stringify(e) + c; } }
   const p = vomPortal(e).find(p => /^https:\/\//.test(p.bild) && !schlecht(p.bild) && namen[p.bild].size === 1);
   if (p) { e.flyer = p.bild; if (e.na) { e.na = e.na.filter(x => x !== "flyer"); if (!e.na.length) delete e.na; } neu.push(`${e.d} ${e.title} ← ${p.u}`); return JSON.stringify(e) + c; }
   return l;
 });
 if (!DRY && (neu.length || preise.length)) fs.writeFileSync(F, s);
 console.log(`flyer-auto: ${neu.length} Flyer ${DRY ? "gefunden (Probelauf)" : "eingetragen"}`); neu.forEach(x => console.log("  " + x));
+if (lineups.length) { console.log(`LINEUP-VORSCHLÄGE (nicht eingetragen; Lineup im Event ist TBA): ${lineups.length}`); lineups.forEach(x => console.log("  " + x)); }
 if (preise.length) { console.log(`Preise: ${preise.length}`); preise.forEach(x => console.log("  " + x)); }

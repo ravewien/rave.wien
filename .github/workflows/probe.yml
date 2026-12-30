@@ -11,8 +11,9 @@ jobs:
         with: {node-version: 20}
       - run: |
           node .github/scripts/portale.js > /tmp/l.txt; wc -l /tmp/l.txt
-          T=$(node -e 'const s=require("fs").readFileSync("events.js","utf8").split("\n").filter(l=>/^\{"d":/.test(l)).map(l=>JSON.parse(l.replace(/,$/,""))).filter(e=>e.d>="2026-12-30"&&!e.flyer);console.log([...new Set(s.flatMap(e=>(e.src||[]).map(x=>x[1])))].filter(u=>!/ra\.co|viebe/.test(u)).join(" "))')
+          T=$(node -e 'const s=require("fs").readFileSync("events.js","utf8").split("\n").filter(l=>/^\{"d":/.test(l)).map(l=>JSON.parse(l.replace(/,$/,""))).filter(e=>e.d>="2026-12-30"&&!e.flyer);console.log(["https://www.grelleforelle.com/programm/",...new Set(s.flatMap(e=>(e.src||[]).map(x=>x[1])))].filter(u=>!/ra\.co|viebe/.test(u)).join(" "))')
           URLS="$(cat /tmp/l.txt | tr '\n' ' ') $T" node .github/scripts/abruf.js /tmp/abruf | tail -2
+          cat /tmp/l.txt
           node .github/scripts/flyer-auto.js /tmp/abruf
           mkdir -p /tmp/s && (cd /tmp/s && npm init -y >/dev/null && npm i sharp >/dev/null 2>&1)
           NODE_PATH=/tmp/s/node_modules node .github/scripts/flyer-lokal.js
