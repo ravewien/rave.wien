@@ -12914,7 +12914,7 @@ const AR={
    }
   ],
   "setsChecked": "2026-11-02",
-  "noImg": "2026-11-15",
+  "noImg": "2026-12-30",
   "genres": [
    "Techno"
   ],
@@ -12929,7 +12929,7 @@ const AR={
    "https://soundcloud.com/joro_und_joabo/peaktimetechno0722",
    "https://www.instagram.com/joro.und.joabo/"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "spChk": "2026-11-15"
  },
  "Atomik": {
@@ -16150,21 +16150,21 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Hanneken": {
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "src": [
    "https://ra.co/events/1986880"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "spChk": "2026-11-15"
  },
  "PA_olo": {
-  "noImg": "2026-11-15",
+  "noImg": "2026-12-30",
   "src": [
    "https://ra.co/events/1986880",
    "https://soundcloud.com/pa_olo"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "links": {
    "sc": "https://soundcloud.com/pa_olo"
   },
@@ -16172,14 +16172,14 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Romen Est Omen": {
-  "noImg": "2026-11-15",
+  "noImg": "2026-12-30",
   "links": {
    "sc": "https://soundcloud.com/romen_est_omen"
   },
   "src": [
    "https://soundcloud.com/romen_est_omen"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "setsChecked": "2026-11-02",
   "spChk": "2026-11-15"
  },
@@ -17950,7 +17950,7 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Xavior": {
-  "infoChk": "2026-12-13",
+  "infoChk": "2026-12-30",
   "img": "https://static.ra.co/images/profiles/square/ephemer-4.jpg?dateUpdated=1769514906763",
   "links": {
    "ra": "https://ra.co/dj/xavior%E2%84%A2",
@@ -17988,8 +17988,8 @@ const AR={
     "u": "https://soundcloud.com/ephemer95/dj-konami-recorded-set-at"
    }
   ],
-  "spChk": "2026-12-13",
-  "noImg": "2026-12-13"
+  "spChk": "2026-12-30",
+  "noImg": "2026-12-30"
  },
  "PartyPauli": {
   "noImg": "2026-11-15",
@@ -21383,9 +21383,9 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Kayara": {
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "bio": {
    "de": "Kayara ist ein Psytrance-DJ-Act auf dem Lineup von „Tribal Vibes meets Exil“, der Old-School-Psytrance-Nacht der Reihe Tribal Vibes im Club Exil.",
    "en": "Kayara is a psytrance DJ act on the line-up of 'Tribal Vibes meets Exil', the old-school psytrance night of the Tribal Vibes series at Club Exil."
@@ -43456,14 +43456,15 @@ const AR={
   "src": [
    "https://ra.co/dj/chaya-at"
   ],
-  "infoChk": "2026-11-04",
-  "spChk": "2026-12-13",
+  "infoChk": "2026-12-30",
+  "spChk": "2026-12-30",
   "sets": [
    {
     "t": "CHAYA @ Radio Rudina",
     "u": "https://soundcloud.com/radiorudina/chaya-radio-rudina"
    }
-  ]
+  ],
+  "noImg": "2026-12-30"
  },
  "Saytek": {
   "img": "https://static.ra.co/images/profiles/square/saytek.jpg?dateUpdated=1789147174903",
@@ -46390,7 +46391,8 @@ const AR={
   "img": "https://static.ra.co/images/profiles/square/djguestlist.jpg?dateUpdated=1726485479000",
   "links": {
    "ra": "https://ra.co/dj/djguestlist",
-   "sp": "https://open.spotify.com/artist/2n7VLaVMlGpxqmt05OiMCB"
+   "sp": "https://open.spotify.com/artist/2n7VLaVMlGpxqmt05OiMCB",
+   "sc": "https://soundcloud.com/dj_guestlist"
   },
   "genres": [
    "Trance",
@@ -46401,10 +46403,18 @@ const AR={
    "en": "DJ GUESTLIST is a DJ and producer with over a decade of experience in electronic music, known for high-energy sets. His releases \"Bring It Back\" and \"Tokyo Drift\" (2023) are staples in many DJ sets; his sound blends trance elements with groovy rhythms, vocals and deep sub-bass. He has played REACTŌR, Artheater Cologne and 2Much in Berlin."
   },
   "src": [
-   "https://ra.co/dj/djguestlist/biography"
+   "https://ra.co/dj/djguestlist/biography",
+   "https://soundcloud.com/dj_guestlist"
   ],
-  "infoChk": "2026-11-04",
-  "spChk": "2026-12-11"
+  "infoChk": "2026-12-30",
+  "spChk": "2026-12-11",
+  "sets": [
+   {
+    "t": "FLIP015: DJ GUESTLIST @ candyflip",
+    "u": "https://soundcloud.com/candyflip030/dj-guestlist-gf-0805"
+   }
+  ],
+  "setsChecked": "2026-12-30"
  },
  "RiVid": {
   "img": "https://static.ra.co/images/profiles/square/rivid.jpg?dateUpdated=1677062147000",
@@ -49074,9 +49084,9 @@ const AR={
   "genres": [
    "Psytrance"
   ],
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "spChk": "2026-11-15"
  },
  "Serex": {
@@ -51829,9 +51839,9 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Tonks": {
-  "noImg": "2026-12-10",
+  "noImg": "2026-12-30",
   "noLinks": "2026-12-10",
-  "infoChk": "2026-12-10",
+  "infoChk": "2026-12-30",
   "spChk": "2026-12-10",
   "genres": [
    "House"
@@ -51883,7 +51893,7 @@ const AR={
  "NooK": {
   "noImg": "2026-11-08",
   "noLinks": "2026-11-08",
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "spChk": "2026-11-15",
   "img": "https://static.ra.co/images/profiles/square/nook-2.jpg?dateUpdated=1778629364000",
   "links": {
@@ -53911,7 +53921,8 @@ const AR={
   "img": "https://static.ra.co/images/profiles/square/ueberrest.jpg?dateUpdated=1756985771000",
   "links": {
    "ra": "https://ra.co/dj/ueberrest",
-   "sp": "https://open.spotify.com/artist/7JipAMuZSlPJtbRVbi5vnS"
+   "sp": "https://open.spotify.com/artist/7JipAMuZSlPJtbRVbi5vnS",
+   "sc": "https://soundcloud.com/ueberrest"
   },
   "from": {
    "de": "Schweiz",
@@ -53925,10 +53936,18 @@ const AR={
    "44 LABEL GROUP"
   ],
   "src": [
-   "https://ra.co/dj/ueberrest"
+   "https://ra.co/dj/ueberrest",
+   "https://soundcloud.com/ueberrest"
   ],
-  "infoChk": "2026-11-12",
-  "spChk": "2026-11-15"
+  "infoChk": "2026-12-30",
+  "spChk": "2026-11-15",
+  "sets": [
+   {
+    "t": "UEBERREST @ DOOM BOGOTÁ (DJ SET)",
+    "u": "https://soundcloud.com/ueberrest/ueberrest-doom-bogota-dj-set"
+   }
+  ],
+  "setsChecked": "2026-12-30"
  },
  "Charlie Sparks": {
   "img": "https://static.ra.co/images/profiles/square/charliesparks.jpg?dateUpdated=1741962613283",
@@ -60437,9 +60456,9 @@ const AR={
   ]
  },
  "Esmaeili": {
-  "infoChk": "2026-12-06",
-  "noImg": "2026-12-06",
-  "noLinks": "2026-12-06",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "spChk": "2026-12-06"
  },
  "Gibs": {
@@ -60566,27 +60585,27 @@ const AR={
   "spChk": "2026-12-10"
  },
  "Buzz": {
-  "infoChk": "2026-12-10",
-  "noImg": "2026-12-10",
-  "noLinks": "2026-12-10",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "spChk": "2026-12-10",
   "genres": [
    "Drum & Bass"
   ]
  },
  "2FOUR2FIVE": {
-  "infoChk": "2026-12-10",
-  "noImg": "2026-12-10",
-  "noLinks": "2026-12-10",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "spChk": "2026-12-10",
   "genres": [
    "Drum & Bass"
   ]
  },
  "unkn_wn": {
-  "infoChk": "2026-12-10",
-  "noImg": "2026-12-10",
-  "noLinks": "2026-12-10",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "spChk": "2026-12-10",
   "genres": [
    "Hard Techno"
@@ -61078,7 +61097,8 @@ const AR={
   "links": {
    "ra": "https://ra.co/dj/oscarmulero",
    "sc": "https://soundcloud.com/oscarmulero",
-   "sp": "https://open.spotify.com/artist/3jisZjR3TBVb9tIfTbRHTS"
+   "sp": "https://open.spotify.com/artist/3jisZjR3TBVb9tIfTbRHTS",
+   "bc": "https://oscarmulero-oficial.bandcamp.com"
   },
   "sets": [
    {
@@ -61092,12 +61112,14 @@ const AR={
   ],
   "src": [
    "https://ra.co/dj/oscarmulero",
-   "https://ra.co/news/40793"
+   "https://ra.co/news/40793",
+   "https://oscarmulero-oficial.bandcamp.com/"
   ],
   "noImg": "2026-12-11",
-  "infoChk": "2026-12-11",
+  "infoChk": "2026-12-30",
   "setsChecked": "2026-12-11",
-  "spChk": "2026-12-11"
+  "spChk": "2026-12-11",
+  "img": "https://f4.bcbits.com/img/0048777664_23.jpg"
  },
  "James Creed": {
   "from": {
@@ -61126,8 +61148,8 @@ const AR={
    "https://ra.co/events/1010848",
    "https://ra.co/news/77713"
   ],
-  "noImg": "2026-12-11",
-  "infoChk": "2026-12-11",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "setsChecked": "2026-12-11",
   "spChk": "2026-12-11"
  },
@@ -61184,8 +61206,8 @@ const AR={
    "https://ra.co/dj/tzena",
    "https://soundcloud.com/voicelessrecords/vls08-tzena-loose-ends-ep"
   ],
-  "noImg": "2026-12-11",
-  "infoChk": "2026-12-11",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "setsChecked": "2026-12-11",
   "spChk": "2026-12-11"
  },
@@ -61926,8 +61948,8 @@ const AR={
   ],
   "setsChecked": "2026-12-13",
   "spChk": "2026-12-13",
-  "noImg": "2026-12-13",
-  "infoChk": "2026-12-13",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "src": [
    "https://ra.co/events/1521635",
    "https://ra.co/events/2140488",
@@ -61955,8 +61977,8 @@ const AR={
   ],
   "setsChecked": "2026-12-13",
   "spChk": "2026-12-13",
-  "noImg": "2026-12-13",
-  "infoChk": "2026-12-13",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "src": [
    "https://ra.co/dj/amblio",
    "https://ra.co/events/1538511",
@@ -62011,8 +62033,8 @@ const AR={
    "ra": "https://ra.co/dj/esti"
   },
   "spChk": "2026-12-13",
-  "noImg": "2026-12-13",
-  "infoChk": "2026-12-13",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "src": [
    "https://ra.co/dj/esti"
   ]
@@ -62030,9 +62052,9 @@ const AR={
    "en": "Austria"
   },
   "spChk": "2026-12-13",
-  "noImg": "2026-12-13",
-  "noLinks": "2026-12-13",
-  "infoChk": "2026-12-13",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "infoChk": "2026-12-30",
   "src": [
    "https://www.clublucia.at/event/fuelized-friends-3/"
   ]
@@ -62325,9 +62347,9 @@ const AR={
   "genres": [
    "Techno"
   ],
-  "noImg": "2026-12-14",
-  "noLinks": "2026-12-14",
-  "infoChk": "2026-12-14",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "infoChk": "2026-12-30",
   "spChk": "2026-12-14",
   "src": [
    "https://www.daswerk.org/program"
@@ -62337,9 +62359,9 @@ const AR={
   "genres": [
    "Techno"
   ],
-  "noImg": "2026-12-14",
-  "noLinks": "2026-12-14",
-  "infoChk": "2026-12-14",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "infoChk": "2026-12-30",
   "spChk": "2026-12-14",
   "src": [
    "https://www.daswerk.org/program"

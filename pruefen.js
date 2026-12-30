@@ -3763,5 +3763,19 @@ window.PRUEF=[
     "links.ig": "https://www.instagram.com/schonhofer_/"
    }
   }
+ },
+ {
+  "id": "link-dj-wifi-nikilist-mogliche-profile",
+  "ts": "2026-12-30",
+  "lauf": "luecken-b19",
+  "typ": "link",
+  "titel": "DJ WiFi Nikilist – mögliche Profile",
+  "text": "Treffer zu „DJ WIFI“ (Bandcamp-Fanprofil dj_wifi_, SoundCloud djwifi161, RA-Event „DJ WIFI presents HOTSPOT“ am Wiener Würstelstand); unklar, ob identisch mit DJ WiFi Nikilist.",
+  "links": [
+   "https://bandcamp.com/dj_wifi_",
+   "https://soundcloud.com/djwifi161",
+   "https://ra.co/events/2593057"
+  ],
+  "karten": []
  }
 ];
