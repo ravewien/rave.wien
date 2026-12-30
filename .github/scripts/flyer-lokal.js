@@ -2,11 +2,11 @@
 //   NODE_PATH=<ordner mit sharp> node flyer-lokal.js     → lädt Bilder, passt events.js an; räumt Flyer vergangener, nicht mehr verwendeter Events weg
 const fs = require("fs"), path = require("path"), sharp = require("sharp");
 const R = path.resolve(__dirname, "..", ".."), F = path.join(R, "events.js"), Z = path.join(R, "flyers/auto");
-const FREMD = /^https:\/\/shldpbulrrfliedvduzh\.supabase\.co\//;
+const FREMD = /^https:\/\/(shldpbulrrfliedvduzh\.supabase\.co|technobeatscloud\.com)\//;
 const slug = t => String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60).replace(/-$/, "");
 (async () => {
   fs.mkdirSync(Z, { recursive: true }); const L = fs.readFileSync(F, "utf8").split("\n"); let n = 0, weg = 0;
-  for (let i = 0; i < L.length; i++) { if (!/^\{"d":"/.test(L[i]) && !/^\{"[^\n]*"d":"/.test(L[i])) continue; if (!L[i].includes("shldpbulrrfliedvduzh")) continue;
+  for (let i = 0; i < L.length; i++) { if (!/^\{"d":"/.test(L[i]) && !/^\{"[^\n]*"d":"/.test(L[i])) continue; if (!/shldpbulrrfliedvduzh|technobeatscloud\.com\/media/.test(L[i])) continue;
     const c = L[i].endsWith(",") ? "," : ""; let e; try { e = JSON.parse(c ? L[i].slice(0, -1) : L[i]); } catch (_) { continue; } if (!FREMD.test(e.flyer || "")) continue;
     let ok = false, zu = false;
     try { const r = await fetch(e.flyer, { signal: AbortSignal.timeout(30000) }); if (!r.ok) { zu = r.status === 404 || r.status === 400; throw new Error("HTTP " + r.status); }

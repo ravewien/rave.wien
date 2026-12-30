@@ -13,16 +13,19 @@ if (!DIR || !fs.existsSync(path.join(DIR, "index.tsv"))) { console.log("flyer-au
 const heute = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Vienna" });
 const datei = {}; for (const l of fs.readFileSync(path.join(DIR, "index.tsv"), "utf8").split("\n").slice(1)) { const c = l.split("\t"); if (c[3] && c[1] === "200") datei[c[0]] = path.join(DIR, "seiten", c[3]); }
 const norm = s => String(s || "").toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
-const schlecht = u => !/^https:\/\//.test(u) || /fbcdn|cdninstagram|scontent|data:|logo|favicon|icon|ta-share|ta-clubs|placeholder|default|avatar|sk-static|og-image|share-?image/i.test(u) || !/\.(jpe?g|png|webp|avif)(\?|$)|images\.ra\.co|wixstatic\.com\/media|imgproxy/i.test(u);
+const schlecht = u => !/^https:\/\//.test(u) || /fbcdn|cdninstagram|scontent|data:|logo|favicon|icon|ta-share|ta-clubs|placeholder|default|avatar|sk-static|og[-_]image|\/og\/|share-?image/i.test(u) || !/\.(jpe?g|png|webp|avif)(\?|$)|images\.ra\.co|wixstatic\.com\/media|imgproxy/i.test(u);
 const startOg = {}; // og:image der Startseiten – gleiches Bild auf der Eventseite = kein Flyer
 for (const [u, f] of Object.entries(datei)) { try { const p = new URL(u); if (p.pathname === "/" || p.pathname === "") { const m = fs.readFileSync(f, "utf8").match(/^OG:IMAGE: (\S+)/m); if (m) startOg[p.host] = m[1]; } } catch (_) {} }
+// Übersichtsseiten (Programm, Kalender, Kategorie …): Adresse steht bei mehreren verschiedenen Events als Quelle → nur Bilder nehmen, die im JSON-LD beim passenden Titel stehen
+const beiTiteln = {}; for (const m of fs.readFileSync(path.join(R, "events.js"), "utf8").matchAll(/^\{(?:"[^\n]*,)?"d":"[^\n]*$/gm)) { try { const e = JSON.parse(m[0].replace(/,$/, "")); for (const u of new Set([...(e.src || []).map(x => x[1]), e.tickets])) if (u) (beiTiteln[u] = beiTiteln[u] || new Set()).add(norm(e.title)); } catch (_) {} }
+const uebersicht = u => { if ((beiTiteln[u] || new Set()).size > 1) return true; try { return /^(events?|programm?e?|program|kalender|calendar|kategorie|club|clubs|wien|vienna|locations?|venue|shop|party|veranstaltungen|\d{4}-\d\d)?$/i.test(new URL(u).pathname.split("/").filter(Boolean).pop() || ""); } catch (_) { return true; } };
 function kandidat(u, e) {
   const f = datei[u]; if (!f) return null; const t = fs.readFileSync(f, "utf8"); let host = ""; try { host = new URL(u).host; } catch (_) { return null; }
-  const m1 = t.match(/\[Bild: [^\]]*\bflyer\b[^\]]*?(https:\/\/[^\s\]]+)\]/i); if (m1 && !schlecht(m1[1])) return m1[1];
+  const liste = uebersicht(u); const m1 = !liste && t.match(/\[Bild: [^\]]*\bflyer\b[^\]]*?(https:\/\/[^\s\]]+)\]/i); if (m1 && !schlecht(m1[1])) return m1[1];
   const ti = norm(e.title).split(" ").filter(w => w.length > 3);
-  for (const m of t.matchAll(/"@type"\s*:\s*"(?:Music|Dance|Social)?Event"[^{}]*?"name"\s*:\s*"([^"]+)"[\s\S]{0,1500}?"image"\s*:\s*(?:\[\s*)?"([^"]+)"/g)) {
+  for (const m of t.matchAll(/"@type"\s*:\s*"(?:Music|Dance|Social)?Event"[^{}]*?"name"\s*:\s*"([^"]+)"(?:(?!"@type"\s*:\s*"(?:Music|Dance|Social)?Event")[\s\S]){0,1500}?"image"\s*:\s*(?:\[\s*)?"([^"]+)"/g)) {
     const n = norm(m[1]); const img = m[2].replace(/\\\//g, "/"); if (ti.length && ti.filter(w => n.includes(w)).length >= Math.min(2, ti.length) && !schlecht(img) && img !== startOg[host]) return img; }
-  try { const p = new URL(u); if (p.pathname.split("/").filter(Boolean).length >= 2 || /event|veranstaltung|programm/i.test(p.pathname)) { const og = (t.match(/^OG:IMAGE: (\S+)/m) || [])[1]; if (og && !schlecht(og) && og !== startOg[host]) return og; } } catch (_) {}
+  if (!liste) try { const p = new URL(u); if (p.pathname.split("/").filter(Boolean).length >= 2 || /event|veranstaltung|programm/i.test(p.pathname)) { const og = (t.match(/^OG:IMAGE: (\S+)/m) || [])[1]; if (og && !schlecht(og) && og !== startOg[host]) return og; } } catch (_) {}
   return null;
 }
 const P = require("./portale.js"), portal = []; // gespeicherte viebe-Eventseiten
