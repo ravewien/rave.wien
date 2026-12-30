@@ -3508,5 +3508,44 @@ window.PRUEF=[
    "https://ra.co/events/2607785"
   ],
   "karten": []
+ },
+ {
+  "id": "ort-dominik-eulberg-live-12-03-2027-location-jetzt-simm-city-festsaal",
+  "ts": "2026-12-30",
+  "lauf": "tiefensuche",
+  "typ": "ort",
+  "titel": "Dominik Eulberg live 12.03.2027 – Location jetzt Simm City Festsaal?",
+  "text": "Songkick (Adresse jetzt …-at-simm-city-festsaal-zentrum-simmering) und regioactive nennen für den 12.03.2027 den Simm City Festsaal statt Szene Wien. Simm City ist noch nicht in V/VI angelegt.",
+  "links": [
+   "https://app.songkick.com/concerts/43172074-dominik-eulberg-at-simm-city-festsaal-zentrum-simmering",
+   "https://www.regioactive.de/show/dominik-eulberg-simm-city-festsaal-wien-2027-03-12-tickets-9dr894086C"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-quelle-aufnehmen-technobeatscloud-com-wien-listen",
+  "ts": "2026-12-30",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "Quelle aufnehmen: technobeatscloud.com Wien-Listen",
+  "text": "Die Tiefensuche fand STURMWARNUNG 2.0 (09.01., Roter Bogen) vollständig nur auf technobeatscloud (Lineup, Zeiten, Flyer). Vorschlag: https://technobeatscloud.com/en/events/austria/vienna und /en/events/genres/techno/austria/vienna als feste Abrufe in quellen.json.",
+  "links": [
+   "https://technobeatscloud.com/en/events/austria/vienna",
+   "https://technobeatscloud.com/en/events/genres/techno/austria/vienna"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-anna-ullrich-pres-achterbahn-allstars-prst-datum-unbekannt",
+  "ts": "2026-12-30",
+  "lauf": "tiefensuche",
+  "typ": "hinweis",
+  "titel": "Anna Ullrich pres. ACHTERBAHN ALLSTARS (PRST) – Datum unbekannt",
+  "text": "RA-Event 2611153 und oazis.app führen „Anna Ullrich PRES. ACHTERBAHN ALLSTARS“ im PRST; Datum war über Suchtreffer nicht feststellbar (RA gesperrt, oazis 403), daher nicht eingetragen.",
+  "links": [
+   "https://ra.co/events/2611153",
+   "https://oazis.app/en/event/anna-ullrich-pres-achterbahn-allstars"
+  ],
+  "karten": []
  }
 ];
