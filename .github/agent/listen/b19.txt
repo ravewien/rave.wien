@@ -1,0 +1,26 @@
+# Sonderlauf 2 Profile – Liste b19 (25). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Links<TAB>Auftritte bei uns (Kontext zur Identifizierung)
+Buzz	img,links,bio,from	2026-12-10	Genres: Drum & Bass		2026-12-31 Flex (The Hive) – THE HIVE New Year's Special 2027
+2FOUR2FIVE	img,links,bio,from	2026-12-10	Genres: Drum & Bass		2026-12-31 Flex (The Hive) – THE HIVE New Year's Special 2027
+Tzena	img,sc,from	2026-12-11	Genres: Techno	https://ra.co/dj/tzena	2026-12-31 PRST – New Years Eve at PRST Club
+acideplastique	img,from	2026-12-13	alias: Acide Plastique	https://soundcloud.com/acideplastique	2026-12-31 Opera Club – Ashida Park x Underworld NYE 2027
+Amblio	img,from	2026-12-13		https://ra.co/dj/amblio https://soundcloud.com/amblio	2026-12-31 Opera Club – Ashida Park x Underworld NYE 2027
+Xavior™	neu				2026-12-31 Opera Club – Ashida Park x Underworld NYE 2027
+CHAYA	neu				2026-12-31 Opera Club – Ashida Park x Underworld NYE 2027
+esti	img,sc,bio,from	2026-12-13		https://ra.co/dj/esti	2026-12-31 Opera Club – Ashida Park x Underworld NYE 2027
+Esmaeili	img,links,bio,from	2026-12-06			2026-12-31 FLUCC (Im Freudentaumel) – Mit Fortuna im Freudentaumel – New Years Eve & Day 14h
+Discosoda	img,links,bio,from	2026-12-14	Genres: Techno		2027-01-01 Das Werk – Silvester im Werk
+DJ WiFi Nikilist	img,links,bio,from	2026-12-14	Genres: Techno		2027-01-01 Das Werk – Silvester im Werk
+unkn_wn	img,links,bio,from	2026-12-10	Genres: Hard Techno		2027-01-02 Loop (Tiefklang Sound System) – Tiefklang Sound System – Rebrand Reveal
+Invasive	img,links	2026-12-13	Herkunft: Österreich; Genres: Drum & Bass		2027-01-02 Club Lucia (Fuelized) – FUELIZED & FRIENDS – First Strike 2027
+Tonks	img,sc,bio,from	2026-12-10	Genres: House	https://www.instagram.com/tonks.dj/	2027-01-06 SASS Music Club (Morgengymnastik, Klanggerecht) – Morgengymnastik – Klanggerecht | 2027-02-05 Grelle Forelle (PUSH) – PUSH w/ GiGi FM
+Romen Est Omen	img,bio,from	2026-11-15		https://soundcloud.com/romen_est_omen	2027-01-29 BC Vienna Arena (FromDuskTillDawn) – Paradise Winter Festival 2027 – Nacht 1 | 2027-01-30 BC Vienna Arena (FromDuskTillDawn) – Paradise Winter Festival 2027 – Nacht 2
+NooK	sc	2026-11-15	Herkunft: Österreich	https://ra.co/dj/nook-2	2027-01-06 SASS Music Club (Morgengymnastik, Klanggerecht) – Morgengymnastik – Klanggerecht | 2027-01-23 Club Lucia (Klanggerecht) – Tanzinstanz – RAW Edition
+Oblix	img,links,bio,from	2026-11-15	Genres: Psytrance		2027-01-09 Das Werk (FromDuskTillDawn) – Psytrance @ Werk | 2027-01-29 BC Vienna Arena (FromDuskTillDawn) – Paradise Winter Festival 2027 – Nacht 1
+PA_olo	img,bio,from	2026-11-15		https://soundcloud.com/pa_olo	2027-01-29 BC Vienna Arena (FromDuskTillDawn) – Paradise Winter Festival 2027 – Nacht 1 | 2027-01-30 BC Vienna Arena (FromDuskTillDawn) – Paradise Winter Festival 2027 – Nacht 2
+DJ Guestlist	sc,from	2026-11-04	Genres: Trance, Hardgroove	https://ra.co/dj/djguestlist https://open.spotify.com/artist/2n7VLaVMlGpxqmt05OiMCB	2027-01-22 Grelle Forelle (Mixed) – MIXED w/ DJ Guestlist
+Hanneken	img,links,bio,from	2026-11-15			2027-01-29 BC Vienna Arena (FromDuskTillDawn) – Paradise Winter Festival 2027 – Nacht 1 | 2027-01-30 BC Vienna Arena (FromDuskTillDawn) – Paradise Winter Festival 2027 – Nacht 2
+Joro & Joabo	img,from	2026-11-15	Genres: Techno	https://soundcloud.com/joro_und_joabo https://www.instagram.com/joro.und.joabo/	2027-01-31 SASS Music Club (Morgengymnastik, Flashback) – Morgengymnastik – Flashback
+Kayara	img,links,from	2026-11-15	Genres: Psytrance		2027-01-09 Das Werk (FromDuskTillDawn) – Psytrance @ Werk | 2027-01-29 BC Vienna Arena (FromDuskTillDawn) – Paradise Winter Festival 2027 – Nacht 1
+James Creed	img	2026-12-11	Herkunft: Berlin; Genres: House	https://soundcloud.com/jamescreed https://open.spotify.com/artist/66cdLkvQDGYBBPgFTvftw6	2027-01-15 PRST (Paradies Garten) – Paradies Garten with James Creed (The Ghost)
+Oscar Mulero	img	2026-12-11	Herkunft: Madrid, Spanien; Genres: Techno	https://ra.co/dj/oscarmulero https://soundcloud.com/oscarmulero https://open.spotify.com/artist/3jisZjR3TBVb9tIfTbRHTS	2027-01-15 Grelle Forelle (Fish Market) – FISH MARKET w/ Oscar Mulero
+Ueberrest	sc	2026-11-12	Herkunft: Schweiz	https://ra.co/dj/ueberrest https://open.spotify.com/artist/7JipAMuZSlPJtbRVbi5vnS	2027-01-22 O der Klub (SIGNAL) – Ueberrest

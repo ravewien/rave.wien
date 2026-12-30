@@ -1,0 +1,16 @@
+# Sonderlauf Veranstalter – Liste c14 (15). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Events bei uns
+Morgengymnastik	links,ig,logo	2026-11-15		2027-01-03 SASS Music Club – Morgengymnastik | 2027-01-06 SASS Music Club – Morgengymnastik – Klanggerecht
+FromDuskTillDawn	text,links,ig,logo	2026-11-15		2027-01-09 Das Werk – Psytrance @ Werk | 2027-01-29 BC Vienna Arena – Paradise Winter Festival 2027 – Nacht 1
+created-on-earth	text,links,ig,logo	2026-11-15		2027-01-16 Funkhaus – traveling without moving | 2027-02-13 Funkhaus – traveling without moving
+Contrast	links,ig,logo	2026-11-15		2027-01-16 Grelle Forelle – Contrast pres. The Return Of Noisia | 2027-02-20 Grelle Forelle – Contrast 12th Anniversary: Hybrid Minds + Tempza
+KSOT	ig	2026-11-04	sc: https://soundcloud.com/keinsonntagohnetechno	2026-12-31 Schloss Cobenzl – The Grand NYE | 2027-10-31 Ottakringer Brauerei – Halloween Rave | Ottakringer Brauerei
+Klanggerecht	links,ig,logo	2026-11-15		2027-01-06 SASS Music Club – Morgengymnastik – Klanggerecht | 2027-01-23 Club Lucia – Tanzinstanz – RAW Edition
+Empyreon	links,ig,logo	2026-11-15		2027-02-05 The Loft – Empyreon – Vol. V | 2027-03-05 The Loft – Empyreon – Vol. VI
+Magika	links,ig	2026-11-15		2026-12-31 Motorenwerk – SATURNALIA 2027 – MAGIKA NYE
+Addicted to Pressure	links,ig,logo	2026-11-15		2026-12-31 Club Exil – Addicted to Pressure 30h NYE Rave
+The Hive	links,ig,logo	2026-11-15		2026-12-31 Flex – THE HIVE New Year's Special 2027
+Fader Friends	links,ig,logo	2026-11-15		2026-12-31 Secret Location – Cosmic New Year – Secret Rave Marathon
+Tiefklang Sound System	links,ig,logo	2026-12-10		2027-01-02 Loop – Tiefklang Sound System – Rebrand Reveal
+Techno Obscene	links,ig,logo	2026-11-15		2027-01-02 Das Werk – TECHNO OBSCENE #37 – NINE O NINE x LSH
+High Voltage Fairies	text,links,ig,logo	2026-11-15		2027-01-08 Flex – High Voltage Fairies in the Pit
+Park It Here	ig	2026-11-15	sc: https://soundcloud.com/ukgvienna	2027-01-08 PRST – PARK IT HERE w/ Skalah (UK)

@@ -1,0 +1,26 @@
+# Sonderlauf 2 Profile – Liste b18 (25). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Links<TAB>Auftritte bei uns (Kontext zur Identifizierung)
+Escapism	img	2026-11-15	Herkunft: Wien; Genres: Drum & Bass	https://soundcloud.com/escapismdnb	2027-01-02 Club Lucia (Fuelized) – FUELIZED & FRIENDS – First Strike 2027
+Shaxoron	img,links,bio,from	2026-11-15			2027-01-02 Club Lucia (Fuelized) – FUELIZED & FRIENDS – First Strike 2027
+Wolfram	sc	2026-11-03	Herkunft: Österreich; Genres: Disco, Electro; alias: Diskokaine, marfloW	https://ra.co/dj/wolfram	2027-01-22 TMNL Vienna (Kollektiv Ost:West, Radio Rudina, Techno Entgleist, Du Tanzt Mich Mal) – TMNL Opening Festival | 2027-01-22 PRST – Disco Ball w/ Wolfram
+Marcel Fengler	from	2026-11-04	Genres: Techno; alias: AZUR	https://ra.co/dj/marcelfengler https://soundcloud.com/marcel-fengler https://open.spotify.com/artist/3mHW156q5j1Zh0rEgIijxG	2026-12-31 Grelle Forelle – NYE2027 | Grelle Forelle
+Bambalan	sc	2026-11-06	Herkunft: Wien	https://ra.co/dj/bambalan https://www.instagram.com/bamba_lan	2026-12-31 Grelle Forelle – NYE2027 | Grelle Forelle
+Verleger	img,links,bio,from	2026-11-03			2026-12-31 Grelle Forelle – NYE2027 | Grelle Forelle
+DJ Zidi	img,links,bio	2026-11-03	Herkunft: Ägypten		2026-12-31 Celeste (Ausländer Haus) – Ausländer Haus New Year's Party
+Lucy Bakanal	img,links,bio,from	2026-11-03			2026-12-31 Celeste (Ausländer Haus) – Ausländer Haus New Year's Party
+AMOVV	sc	2026-11-17	Herkunft: Wien; alias: Sammy	https://ra.co/dj/amovv	2026-12-31 Loop (VVAX) – VVAX
+Migu	img,links,bio,from	2026-11-27			2026-12-31 SASS Music Club – NYE Gala
+Drum Dad & Bass Boy	from	2026-11-03		https://open.spotify.com/artist/3UyclZxeiOyCtZyiWmUbBm https://soundcloud.com/drumdadbassboy https://www.instagram.com/drumdadbassboy/	2026-12-31 Flex (The Hive) – THE HIVE New Year's Special 2027
+Luminoise	img,links,bio,from	2026-11-03			2026-12-31 Secret Location (Fader Friends) – Cosmic New Year – Secret Rave Marathon
+ICY.DJ	img,links,bio,from	2026-11-03			2027-01-02 Club Lucia (Fuelized) – FUELIZED & FRIENDS – First Strike 2027
+Aquagen	img,sc,from	2026-12-10	Genres: Hands Up, Trance	https://open.spotify.com/artist/7ulta4AVH43iWAIh2rhWve	2027-01-08 O der Klub – Nachtschicht Revival – Deluxe Edition
+EmZee	img	2026-12-10	Herkunft: Tschechien; Genres: Drum & Bass, Neurofunk	https://soundcloud.com/emzeednb	2027-01-08 Flex (High Voltage Fairies) – High Voltage Fairies in the Pit
+Bass	neu				2026-12-31 Motorenwerk (Magika) – SATURNALIA 2027 – MAGIKA NYE
+kolobok	neu				2026-12-31 Motorenwerk (Magika) – SATURNALIA 2027 – MAGIKA NYE
+Schoenhofer	img,links,bio,from	2026-11-30			2026-12-31 Grelle Forelle – NYE2027 | Grelle Forelle
+DJ Scarf	img	2026-11-03	Herkunft: Uganda, lebt in Wien; Genres: Afro House, House; alias: Scarf DJ	https://www.mixcloud.com/Djscarf256/ https://www.instagram.com/man_with_the_scarf	2026-12-31 Celeste (Ausländer Haus) – Ausländer Haus New Year's Party
+Vanessa	img,links,bio,from	2026-11-27			2026-12-31 SASS Music Club – NYE Gala
+Fritello Tonat	img,links,bio,from	2026-11-27			2026-12-31 SASS Music Club – NYE Gala
+fivesixsevenkate	neu				2026-12-31 WUK – Zirkus Neujahr
+winterladie	img,sc,bio,from	2026-12-06		https://www.instagram.com/winterladie/	2026-12-31 WUK – Zirkus Neujahr
+Ina Viola	img,bio,from	2026-12-06		https://soundcloud.com/inaviola https://ra.co/dj/inaviola	2026-12-31 WUK – Zirkus Neujahr
+DNBreak	neu				2026-12-31 Flex (The Hive) – THE HIVE New Year's Special 2027

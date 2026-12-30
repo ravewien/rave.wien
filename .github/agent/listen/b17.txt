@@ -1,0 +1,26 @@
+# Sonderlauf 2 Profile – Liste b17 (25). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Links<TAB>Auftritte bei uns (Kontext zur Identifizierung)
+Document One	img,from	2026-12-10	Genres: Drum & Bass	https://ra.co/dj/documentone https://soundcloud.com/documentone https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu	2026-12-31 Flex (The Hive) – THE HIVE New Year's Special 2027
+DJ Wolle	img,links,bio,from	2026-11-15			2027-01-01 Das Werk – Silvester im Werk | 2027-01-08 Das Werk (Herzfrequenz) – HERZFREQUENZ: Resident FLINTA* Showcase
+Malounadou	img,sc,from	2026-11-15		https://www.instagram.com/malounadou/	2026-12-31 Funkhaus (Yolo Taxi) – Funkhaus' very last New Year's Boogie | 2027-01-09 Funkhaus – LESBEN WRESTLEN ARM X OCCUPY THE GAZE
+Manu:ra	img,sc	2026-11-03	Herkunft: Wien	https://www.instagram.com/manuel_manu_ra	2026-12-31 Grelle Forelle – NYE2027 | Grelle Forelle
+Manu Script	img,from	2026-11-15	Genres: Techno	https://soundcloud.com/manu_script	2027-01-02 SASS Music Club (selektion) – selektion 001 | 2027-01-09 PRST (Red Groove Social Club) – RED GROOVE (Social Club) with Söltmann, Adrian Tronic, Manu Script & RED GROOVE SYSTEM
+Rantom	img,from	2026-11-15		https://soundcloud.com/rantom_official	2027-01-01 Das Werk – Silvester im Werk
+Djane Stone	img,links,bio,from	2026-11-03			2026-12-31 Motorenwerk (Magika) – SATURNALIA 2027 – MAGIKA NYE | 2026-12-31 Celeste (Ausländer Haus) – Ausländer Haus New Year's Party
+Foxloe	img,links,bio,from	2026-12-10			2026-12-31 Grelle Forelle – NYE2027 | Grelle Forelle | 2027-01-23 SASS Music Club (selektion) – selektion 007
+Sequent	img	2026-11-26	Herkunft: Wien; Genres: Drum & Bass	https://soundcloud.com/sequentdnb https://www.instagram.com/sequent_dnb/	2026-12-31 Club Lucia – INFRACT
+MEIOSISS	img,links,bio,from	2026-11-03			2026-12-31 Club Lucia – INFRACT | 2027-01-22 Club Lucia – Funkloch Charged 003
+Incognito	img,links,bio,from	2026-11-03			2027-01-02 Club Lucia (Fuelized) – FUELIZED & FRIENDS – First Strike 2027 | 2027-01-15 Loop (Forbidden Frequency) – Forbidden Frequency
+M4YB3	img,links,bio,from	2026-11-03			2027-01-02 Club Lucia (Fuelized) – FUELIZED & FRIENDS – First Strike 2027 | 2027-01-15 Loop (Forbidden Frequency) – Forbidden Frequency
+Alex Maurer	img,links,bio,from	2026-11-03			2026-12-31 Grelle Forelle – NYE2027 | Grelle Forelle
+Antonia XM	img	2026-12-13	Herkunft: Wien; Genres: Gabber, Techno, Trance, Ambient	https://soundcloud.com/antoniaxm https://www.instagram.com/antoniaxmxm/ https://open.spotify.com/artist/1p9ojSgsFItNwrG18I910T	2026-12-31 Opera Club – Ashida Park x Underworld NYE 2027 | 2027-01-16 Rote Bar – Volkstheater (Hypertrash) – HYPERTRASH x Rosarote Bar pres. GFOTY
+Feli Nightingale	sc	2026-11-27	Herkunft: Wien	https://ra.co/dj/felinightingale https://www.instagram.com/Felinightingale	2027-01-01 Das Werk – Silvester im Werk
+Pinklotion	img,from	2026-11-15	Genres: Hard Techno, Schranz	https://soundcloud.com/mrpinklotion https://open.spotify.com/artist/4Q0un5ERRURM3xJyzAwdHF	2027-01-01 Das Werk – Silvester im Werk
+Lim Banda	img,from	2026-11-15		https://soundcloud.com/lim_banda	2026-12-31 Motorenwerk (Magika) – SATURNALIA 2027 – MAGIKA NYE
+MAWU	img,links,bio,from	2026-11-15			2026-12-31 Oktogon am Himmel (AWSM) – AWSM. NYE Skyline Edition
+Veronika Amie	from	2026-11-03		https://ra.co/dj/veronikaamie https://soundcloud.com/veronika-amie	2026-12-31 PRST – New Years Eve at PRST Club
+Kristus	img,links,bio,from	2026-11-26	alias: KRISTUS		2027-01-01 Das Werk – Silvester im Werk
+CPR0	img,from	2026-11-04	Genres: Techno; alias: CPRO	https://soundcloud.com/cpro909	2026-12-31 Loop (VVAX) – VVAX
+5HA5H	img,from	2026-11-27	Genres: Drum & Bass, Neurofunk	https://soundcloud.com/5ha5h	2026-12-31 Flex (The Hive) – THE HIVE New Year's Special 2027
+Eren Duman	img,from	2026-11-26	Genres: Downtempo, Psy Techno	https://soundcloud.com/erenduman	2026-12-31 FLUCC (Im Freudentaumel) – Mit Fortuna im Freudentaumel – New Years Eve & Day 14h
+Kandy	img,links,bio,from	2026-11-03			2027-01-01 Das Werk – Silvester im Werk
+Ulfersson	img	2026-11-03	Herkunft: Wien; Genres: House, Deep House, Tech House	https://soundcloud.com/ulfersson https://www.mixcloud.com/ulfersson_dkm/	2027-01-01 TBA (Auf der Lauer) – Auf der Lauer – The Greatest of All Time Silvester

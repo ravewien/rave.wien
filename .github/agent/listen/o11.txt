@@ -1,0 +1,13 @@
+# Sonderlauf Locations – Liste o11 (12). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Events bei uns
+SASS Music Club	opened	2026-11-02	Adresse: Karlsplatz 1, 1010 · web: https://sassvienna.com/	2026-12-31 NYE Gala | 2027-01-02 selektion 001
+O der Klub	sound	2026-10-31	Adresse: Opernring/Operngasse, 1010 · web: https://o-klub.at/	2026-12-31 New Year's Eve | 2027-01-01 2027-Transmission
+Club Lucia	sound	2026-12-15	Adresse: U-Bahnbogen 24–25, 1080 · web: https://www.clublucia.at/	2026-12-31 INFRACT | 2027-01-02 FUELIZED & FRIENDS – First Strike 2027
+Loop	opened,sound	2026-12-15	Adresse: Lerchenfelder Gürtel, Stadtbahnbogen 27, 1080 · web: https://loop.co.at	2026-12-31 VVAX | 2027-01-02 Tiefklang Sound System – Rebrand Reveal
+FLUCC	sound	2026-10-31	Adresse: Praterstern 5, 1020 · web: https://flucc.at/	2026-12-31 Mit Fortuna im Freudentaumel – New Years Eve & Day 14h | 2027-01-09 DISSONANCE
+Funkhaus	logo,opened,sound	2026-11-02	Adresse: Argentinierstraße 30a, 1040 · web: https://www.funkhaus.wien	2026-12-31 Funkhaus' very last New Year's Boogie | 2027-01-08 LOOSE RHYTHMS
+Tagada	opened,sound	2026-12-15	Adresse: Brunnengasse 76, 1160 · web: https://www.instagram.com/tagada.club	2026-12-31 Donau Rave – New Year Special | 2027-01-16 am:topia
+Kramladen	web,sound	2026-11-02	Adresse: U-Bahnbogen 39–40, Lerchenfelder Gürtel, 1080	2027-01-21 Flotte Karotte #2 | 2027-02-06 Progressive Madness
+Celeste	sound	2026-12-15	Adresse: Hamburgerstraße 18, 1050 · web: https://www.celeste.co.at/	2026-12-31 Ausländer Haus New Year's Party | 2027-01-24 Between us x EMDB
+WUK	sound	2026-11-15	Adresse: Währinger Straße 59, 1090 · web: https://www.wuk.at	2026-12-31 Zirkus Neujahr | 2027-03-05 Max Cooper
+TMNL Vienna	sound	2026-12-12	Adresse: Brunner Straße 83, 1230 · web: https://tmnl.live/	2027-01-22 TMNL Opening Festival | 2027-05-26 Tiësto
+BC Vienna Arena	logo,sound	2026-11-15	Adresse: Gutheil-Schoder-Gasse 9, 1100 · web: https://www.hallmann-dome.at/	2027-01-29 Paradise Winter Festival 2027 – Nacht 1 | 2027-01-30 Paradise Winter Festival 2027 – Nacht 2

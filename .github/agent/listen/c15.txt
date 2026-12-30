@@ -1,0 +1,16 @@
+# Sonderlauf Veranstalter – Liste c15 (15). Format: Name<TAB>fehlt<TAB>zuletzt gesucht<TAB>bekannt<TAB>Events bei uns
+303	links,ig,logo	2026-11-15		2027-01-09 Flex – 303 presents LET IT ROLL WINTER WARM UP 2027
+Panzerschokolade	ig,logo	2026-11-23	web: https://panzerschokolade.klingt.org/	2027-01-15 FLUCC – Panzerschokolade
+Fish Market	links,ig,logo	2026-11-15		2027-01-15 Grelle Forelle – FISH MARKET w/ Oscar Mulero
+BACKROOM	links,ig,logo	2026-12-15		2027-01-16 PRST – BACKROOM invites Vitess (Paris)
+Triple A Events	ig,logo	2026-11-15	web: https://www.aaa-events.at/	2027-01-22 Prater Dome – Access Another Atmosphere w/ Andrew Rayel, Ben Gold, Modeā & Olly James
+ALERT[A] Vienna	links,ig,logo	2026-11-17		2027-01-22 FLUCC – ALERT[A]
+TURBO	links,ig,logo	2026-11-15		2027-01-23 Grelle Forelle – Fjaak | TURBO
+Synergy	links,ig,logo	2026-11-15		2027-01-23 Das Werk – Synergy
+EMDB	text,links,ig,logo	2026-11-20		2027-01-24 Celeste – Between us x EMDB
+Dubgarden	links,ig,logo			2027-01-30 Loop – Dubgarden pres. Dub Techno Special
+Verknallt	logo	2026-11-15	ig: https://www.instagram.com/verknallt.perplex/	2027-02-05 Club Exil – VERKNALLT w/ Clara Cuvé & Kander
+Collapse	ig	2026-11-15	web: https://www.collapse-recordings.com	2027-02-06 Arena Wien – COLLAPSE – Eatbrain Night: Vienna Edition
+Barracuda Music	ig	2026-11-20	web: https://www.barracudamusic.at	2027-03-13 FLUCC – twocolors – Under My Skin – Live 2027
+Kinky Galore	ig	2026-11-15	web: https://www.kinkygalore.net/	2027-03-13 Club Exil – KINKY GALORE Wien
+Modulate	text,links,ig,logo	2026-11-20		2027-03-19 The Loft – Modulate x March of the Machines pres. Dubstation Interchange
