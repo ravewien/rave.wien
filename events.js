@@ -8162,7 +8162,7 @@ const VI={
    "https://weberknecht.at/",
    "https://www.vienna.at/der-groe-grtel-check/1671483"
   ],
-  "logo": "https://weberknecht.at/wp-content/uploads/2018/06/cropped-grunge-plus-1-270x270.png",
+  "logo": "https://rave.wien/logos/lokal/v-weberknecht.png",
   "io": [
    "Indoor"
   ],
@@ -8238,7 +8238,7 @@ const VI={
    "https://goodnight.at/locations/984-club-o",
    "https://o-klub.at/"
   ],
-  "logo": "https://o-klub.at/wp-content/uploads/2022/09/Logo_w.svg",
+  "logo": "https://rave.wien/logos/lokal/v-o-der-klub.png",
   "io": [
    "Indoor"
   ],
