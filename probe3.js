@@ -1,0 +1,7 @@
+const fs=require('fs');const UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/130.0 Safari/537.36";
+const g=async u=>{try{const r=await fetch(u,{headers:{"User-Agent":UA},signal:AbortSignal.timeout(40000)});return[r.status,r.headers.get('content-type')||'',Buffer.from(await r.arrayBuffer()),r.url]}catch(e){return[0,'',Buffer.from(String(e))]}};
+(async()=>{fs.mkdirSync('fh',{recursive:true});let n=0;
+ for(const u of ['https://web.archive.org/web/2026id_/https://www.funkhaus.wien/images/site/logo_white.svg','https://web.archive.org/web/2026id_/https://www.funkhaus.wien/funkhaus_website/static/src/img/logo_white.svg','https://web.archive.org/web/2026id_/https://www.funkhaus.wien/web/image/website/1/logo']){const [s,t,b,f]=await g(u);console.log('A',s,t,b.length,f);if(s===200&&/image/.test(t))fs.writeFileSync('fh/'+(++n)+(/svg/.test(t)?'.svg':'.png'),b)}
+ const [s0,,b0]=await g('https://web.archive.org/cdx/search/cdx?url=funkhaus.wien*&output=txt&filter=mimetype:image.*&limit=60&fl=timestamp,original,mimetype,statuscode');console.log('CDX',s0,b0.toString().slice(0,5000));
+ for(const u of ['https://funkhaus.wien/','https://www.funkhaus.wien/','https://www.funkhaus.wien/de','https://www.funkhaus.wien/en','https://viebe.at/en/venue/funkhaus','https://web.archive.org/web/2026/https://www.funkhaus.wien/']){const [s,t,b,f]=await g(u);const h=b.toString();console.log('W',u,s,b.length,f,[...new Set([...h.matchAll(/["'(]([^"'()\s]*(?:logo|icon)[^"'()\s]*)["')]/gi)].map(m=>m[1]))].slice(0,12).join(' | '))}
+})();
