@@ -9279,12 +9279,15 @@ const VI={
   ],
   "src": [
    "https://tickets.isleofsummer.at/events/isle-of-summer-festival-vienna-2027-lybaal",
-   "https://rausgegangen.de/en/events/isle-of-summer-vienna-0/"
+   "https://rausgegangen.de/en/events/isle-of-summer-vienna-0/",
+   "https://www.wien.gv.at/spezial/eu-projekt-life-dicca/geschichte-der-donauinsel/bau-der-donauinsel/"
   ],
   "web": "https://www.wien.gv.at/en/environment/danube-island",
-  "noLogo": "2026-12-13",
-  "infoChk": "2026-12-13",
-  "accChk": "2026-12-13"
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
+  "accChk": "2026-12-30",
+  "opened": "1988",
+  "soundChk": "2026-12-30"
  },
  "Dönermeister": {
   "de": "Dönerlokal am Neubaugürtel im 7. Bezirk, in dem gelegentlich kleine Partys mit DJs stattfinden.",
