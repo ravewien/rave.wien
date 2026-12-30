@@ -1303,6 +1303,17 @@ const CG={
   "Techno",
   "EDM",
   "Drum & Bass"
+ ],
+ "FromDuskTillDawn": [
+  "Psytrance"
+ ],
+ "High Voltage Fairies": [
+  "Drum & Bass",
+  "Neurofunk",
+  "Metal"
+ ],
+ "Techno Obscene": [
+  "Techno"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","ACT OUT","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","am:topia","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","BACKROOM","Barracuda Music","BARVY","Baseline","Bass Cave","BASS&BUNT","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","BUSY-ACTION","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Devoted","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dubgarden","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","Haus 33","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOOSE RHYTHMS","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","Mutualism","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Night of the Dark Tales","Nightdelica","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","OFFBEAT","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Phase Vault Vienna","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Reflect","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schimmer Records","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","selektion","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verirrt","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","WAWA","Wien Modern","Wiener Mischung","Wiener Wetter","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Nights","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","ZwoKollektiv","Zyklop Audio"];
@@ -1617,8 +1628,8 @@ const CI={
    "https://ra.co/events/1789556",
    "https://ra.co/events/993998"
   ],
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "de": "Drum-&-Bass-Reihe, die seit 2015 ausschließlich in der Grellen Forelle stattfindet und von Markus Szabo veranstaltet wird. Laut Veranstalter war sie eine der ersten Wiener D&B-Veranstaltungen ab 18 Jahren; gebucht werden regelmäßig internationale Gäste, u. a. aus Großbritannien, sowie Labelnächte.",
   "en": "Drum & bass series held exclusively at Grelle Forelle since 2015, hosted by Markus Szabo. According to the organiser it was one of the first 18+ d&b events in Vienna; it regularly books international guests, including from the UK, as well as label nights.",
   "type": [
@@ -1738,8 +1749,8 @@ const CI={
   "type": [
    "Reihe"
   ],
-  "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
   "by": [
    "Nine O Nine",
    "LSH"
@@ -2479,8 +2490,8 @@ const CI={
   ]
  },
  "The Hive": {
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "de": "Drum-&-Bass-Veranstaltung im Wiener Flex, die internationale Acts wie Ed Rush, Millbrook oder Tantron mit lokalen DJs präsentiert; Ausgaben sind mindestens seit 2024 belegt, 2026 gemeinsam mit Collapse.",
   "en": "Drum & bass event at Vienna's Flex presenting international acts such as Ed Rush, Millbrook or Tantron alongside local DJs; editions are documented since at least 2024, in 2026 together with Collapse.",
   "src": [
@@ -2829,11 +2840,11 @@ const CI={
    "Reihe"
   ],
   "from": "Wien",
-  "noLogo": "2026-11-15",
+  "noLogo": "2026-12-30",
   "src": [
    "https://www.theloft.at/empyreon-progressive-house-2/"
   ],
-  "infoChk": "2026-11-15"
+  "infoChk": "2026-12-30"
  },
  "Kollektiv Birdhouse": {
   "de": "Wiener Kollektiv („Birdhouse Collective“) hinter einer der langlebigsten alternativen Clubnächte Wiens, mit Electroclash, Indie Dance und Underground-Beats.",
@@ -2983,8 +2994,14 @@ const CI={
   }
  },
  "created-on-earth": {
-  "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
+  "de": "Wiener Veranstalter, auf Resident Advisor als Promoter in Wien geführt. Richtet die Clubnacht „traveling without moving“ im Funkhaus Wien aus, die 2027 mehrfach angesetzt ist.",
+  "en": "Viennese organiser listed on Resident Advisor as a promoter in Vienna. Hosts the club night 'traveling without moving' at Funkhaus Wien, with several dates scheduled for 2027.",
+  "from": "Wien",
+  "src": [
+   "https://ra.co/promoters/193999"
+  ]
  },
  "Nine O Nine": {
   "de": "Techno-Crew (Instagram 909techno), die gemeinsam mit LSH (Les Suspects Habituels) seit 2023 die Reihe TECHNO OBSCENE im Das Werk veranstaltet – mit zwei Floors für Rave-Techno (Detroit, Hardtechno) und Groove (Dub, Hypnotic, Hardgroove).",
@@ -3167,8 +3184,8 @@ const CI={
   ]
  },
  "Fader Friends": {
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "type": [
    "Kollektiv"
   ],
@@ -3958,10 +3975,17 @@ const CI={
   "lt": "https://linktr.ee/friedenundliebe"
  },
  "High Voltage Fairies": {
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "type": [
    "Reihe"
+  ],
+  "de": "Partyreihe, die sich selbst als Wiens einzige Metal-&-Drum-&-Bass-Party bezeichnet: Metal-DnB-Bootlegs und Neurofunk im „Fairy Pit“, regelmäßig im Flex, 2026 auch als Nu- & Alt-Metal-Special im Viper Room.",
+  "en": "Party series that calls itself Vienna's only metal & drum & bass party: metal DnB bootlegs and neurofunk in the 'Fairy Pit', regularly at Flex, and in 2026 also as a nu & alt metal special at Viper Room.",
+  "from": "Wien",
+  "src": [
+   "https://flex.at/event/high-voltage-fairies-in-the-pit-2/",
+   "https://www.falter.at/event/1068457/high-voltage-fairies-in-the-pit"
   ]
  },
  "Ninecircles": {
@@ -4271,8 +4295,8 @@ const CI={
    "https://ra.co/events/2523418",
    "https://ra.co/events/671409"
   ],
-  "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30"
  },
  "Red Groove Social Club": {
   "de": "Clubreihe im PRST (Praterstraße) für „Quality House Music & Disco“, mit Residents wie It's George und Techno Ganoven sowie internationalen House-Gästen wie Nick Curly, Marco Lys oder Dan Ghenacia.",
@@ -4931,7 +4955,7 @@ const CI={
    "https://de.ra.co/events/2169288",
    "https://ra.co/events/1161042"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "logo": "https://rave.wien/logos/lokal/c-magika.jpg",
   "tix": "https://ntry.at/events/173485"
  },
@@ -5069,10 +5093,11 @@ const CI={
    "https://ra.co/events/2175349",
    "https://ra.co/events/2421009"
   ],
-  "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
   "sc": "https://soundcloud.com/ukgvienna",
-  "logo": "https://rave.wien/logos/lokal/c-park-it-here.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-park-it-here.jpg",
+  "ig": "https://www.instagram.com/ukgarage.vie/"
  },
  "Straat 264": {
   "de": "Wiener Reihe mit Events in der Grelle Forelle und im PRST, u. a. in Kooperation mit VNV.",
@@ -5682,8 +5707,8 @@ const CI={
   "src": [
    "https://de.ra.co/events/2067244"
   ],
-  "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30"
  },
  "Acid Lambada": {
   "de": "Wiener Kollektiv und Partyreihe, seit 2019 mit Abenden im Rhiz, später u. a. im Usus am Wasser, FLUCC und SASS Music Club. Zu Gast waren etwa Damnitsdisco, Masha Dabelka oder Patrick Pulsinger & Sam Irl (live); zum Umfeld gehören Peletronic, Lnkmn und Dzc.",
@@ -5810,8 +5835,8 @@ const CI={
    "https://ntry.at/events/383891?l=en",
    "https://de.ra.co/events/2563337"
   ],
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "alias": [
    "Kollektiv Klanggerecht"
   ]
@@ -6902,8 +6927,15 @@ const CI={
   ]
  },
  "FromDuskTillDawn": {
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15"
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
+  "de": "Wiener Psytrance-Veranstalter, der auf goabase als Organisator der regelmäßigen Clubnacht „Psytrance @ Werk“ im Werk geführt wird. Dazu kommen größere Abende wie das „Paradise Winter Festival“ in der BC Vienna Arena (zwei Stages, Psytrance und Progressive) und „20 Yrs Cosmic Space Disco“.",
+  "en": "Viennese psytrance organiser listed on goabase as the host of the regular club night 'Psytrance @ Werk' at Das Werk. It also runs larger nights such as the 'Paradise Winter Festival' at BC Vienna Arena (two stages, psytrance and progressive) and '20 Yrs Cosmic Space Disco'.",
+  "src": [
+   "https://www.goabase.net/de/party/psytrance-werk/118295",
+   "https://www.goabase.net/party/paradise-winter-festival-2027/118070",
+   "https://shamanz.online/party/336/paradise-winter-festival-2027"
+  ]
  },
  "Nasty Connexion": {
   "de": "Veranstalter der Techno-/Psy-Tekno-Reihe TEKNOTEKA im Weberknecht (Lerchenfelder Gürtel) in Wien: Vol. 3 am 19.11.2026, Vol. 4 am 11.12.2026 (u. a. mit Kork, Gurkal²³, Nasty, Tekno Nixe), Vol. 5 am 02.04.2027.",
@@ -7624,8 +7656,8 @@ const CI={
   "src": [
    "https://loop.co.at/event/tiefklang-sound-system-rebrand-reveal_2_1_26/"
   ],
-  "infoChk": "2026-12-10",
-  "noLogo": "2026-12-10",
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
   "type": [
    "Kollektiv"
   ]
