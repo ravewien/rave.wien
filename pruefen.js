@@ -3700,5 +3700,68 @@ window.PRUEF=[
     "img": "https://f4.bcbits.com/img/0034031575_20.jpg"
    }
   }
+ },
+ {
+  "id": "link-art-kolobok-links-sc",
+  "ts": "2026-12-30",
+  "lauf": "luecken-b18",
+  "typ": "link",
+  "titel": "kolobok – SoundCloud-Profil?",
+  "text": "SoundCloud-Konto kolobokmusic mit Sets (Sisyphos Dampfer 2025, Stadtflucht 2024) gefunden; ob es derselbe kolobok ist, der bei Magika NYE im Motorenwerk spielt, ist unklar.",
+  "links": [
+   "https://soundcloud.com/kolobokmusic"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "kolobok",
+   "title": "kolobok",
+   "data": {
+    "links.sc": "https://soundcloud.com/kolobokmusic"
+   }
+  }
+ },
+ {
+  "id": "link-art-wolfram-links-bc",
+  "ts": "2026-12-30",
+  "lauf": "luecken-b18",
+  "typ": "link",
+  "titel": "Wolfram – Bandcamp?",
+  "text": "Suchtreffer wolfram.bandcamp.com (Merch-Seite) erscheint neben RA und Permanent-Vacation-Releases; nicht abgerufen, daher nicht sicher bestätigt.",
+  "links": [
+   "https://wolfram.bandcamp.com/merch"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Wolfram",
+   "title": "Wolfram",
+   "data": {
+    "links.bc": "https://wolfram.bandcamp.com"
+   }
+  }
+ },
+ {
+  "id": "link-art-schoenhofer-links-ig",
+  "ts": "2026-12-30",
+  "lauf": "luecken-b18",
+  "typ": "link",
+  "titel": "Schoenhofer – Instagram @schonhofer_?",
+  "text": "Im SASS-Programm spielt am 07.01. „Florian [@schonhofer_]“; ob das der Schoenhofer vom Grelle-Forelle-NYE ist, ist nicht belegt.",
+  "links": [
+   "https://sassvienna.com/de/programm"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Schoenhofer",
+   "title": "Schoenhofer",
+   "data": {
+    "links.ig": "https://www.instagram.com/schonhofer_/"
+   }
+  }
  }
 ];

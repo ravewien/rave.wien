@@ -13763,7 +13763,7 @@ const AR={
   "setsChecked": "2026-11-03"
  },
  "DNBREAK": {
-  "noImg": "2026-12-10",
+  "noImg": "2026-12-30",
   "links": {
    "sc": "https://soundcloud.com/fabiiam"
   },
@@ -13774,20 +13774,16 @@ const AR={
    "https://soundcloud.com/fabiiam",
    "https://soundcloud.com/gorilla-cave/dnbreak-b2b-scarnox-mastered?in=luke-anmacht/sets/dnb"
   ],
-  "infoChk": "2026-12-10",
+  "infoChk": "2026-12-30",
   "noLinks": "2026-12-10",
-  "spChk": "2026-12-10",
+  "spChk": "2026-12-30",
   "sets": [
    {
-    "t": "Hightronix b2b DnBreak – OVERDOSE Contest Winning Set",
+    "t": "Hightronix b2b DnBreak // :OVERDOSE - Contest Winning Set",
     "u": "https://soundcloud.com/werner-vesely/hightronix-b2b-dnbreak-overdose-contest-mix"
-   },
-   {
-    "t": "DNBREAK b2b Scarnox",
-    "u": "https://soundcloud.com/gorilla-cave/dnbreak-b2b-scarnox-mastered"
    }
   ],
-  "setsChecked": "2026-12-11"
+  "setsChecked": "2026-12-30"
  },
  "Scapula": {
   "noImg": "2026-11-03",
@@ -14144,20 +14140,25 @@ const AR={
    "https://open.spotify.com/album/3uw1Wkfi360BvKH0ZjJ0pW",
    "https://open.spotify.com/album/43IhxxqKfS2NLiSg3t0gSH",
    "https://open.spotify.com/album/5ESMgKEUZzOJLfCG7c13vN",
-   "https://www.mbartists.co.uk/artists/drumdadbassboy"
+   "https://www.mbartists.co.uk/artists/drumdadbassboy",
+   "https://origin.dropthebass.co/artists/drum-dad-bass-boy"
   ],
   "bio": {
    "de": "Drum-&-Bass-Act mit Singles wie „Feeling Good“ (2026), „Walzer“ und „BOMBOCLAT DUB“.",
    "en": "Drum & bass act with singles such as \"Feeling Good\" (2026), \"Walzer\" and \"BOMBOCLAT DUB\"."
   },
-  "infoChk": "2026-11-03",
+  "infoChk": "2026-12-30",
   "sets": [
    {
     "t": "Exert Records Takeover – Rinse FM – Drum Dad & Bass Boy",
     "u": "https://soundcloud.com/exertrecords/exert-records-takeover-rinse-2"
    }
   ],
-  "setsChecked": "2026-12-10"
+  "setsChecked": "2026-12-10",
+  "from": {
+   "de": "Österreich",
+   "en": "Austria"
+  }
  },
  "lexyz0 & DJ Lotto": {
   "noImg": "2026-11-03",
@@ -16287,12 +16288,12 @@ const AR={
   "setsChecked": "2026-11-02"
  },
  "ICY.DJ": {
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "src": [
    "https://ra.co/events/2250635"
   ],
-  "infoChk": "2026-11-03",
+  "infoChk": "2026-12-30",
   "spChk": "2026-12-13"
  },
  "Incognito": {
@@ -16339,12 +16340,12 @@ const AR={
   }
  },
  "Shaxoron": {
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "src": [
    "https://ra.co/events/2250635"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "spChk": "2026-11-15"
  },
  "Snowtek": {
@@ -17011,9 +17012,9 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Luminoise": {
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "infoChk": "2026-12-30",
   "spChk": "2026-12-21"
  },
  "Nikø Nøx": {
@@ -18450,8 +18451,8 @@ const AR={
   ]
  },
  "Escapism": {
-  "noImg": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "links": {
    "sc": "https://soundcloud.com/escapismdnb"
   },
@@ -21181,9 +21182,9 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Lucy Bakanal": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30"
  },
  "LCA": {
   "infoChk": "2026-11-15",
@@ -21494,8 +21495,8 @@ const AR={
   "lt": "https://linktr.ee/dualdriveofficial"
  },
  "DJ Scarf": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "noLinks": null,
   "links": {
    "mc": "https://www.mixcloud.com/Djscarf256/",
@@ -21542,9 +21543,9 @@ const AR={
   "spChk": "2026-12-30"
  },
  "DJ Zidi": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "from": {
    "de": "Ägypten",
    "en": "Egypt"
@@ -24521,7 +24522,7 @@ const AR={
   "src": [
    "https://ra.co/dj/wolfram"
   ],
-  "infoChk": "2026-11-03",
+  "infoChk": "2026-12-30",
   "spChk": "2026-12-02"
  },
  "Johannes Schuster": {
@@ -33765,10 +33766,10 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "FIVESIXSEVENKATE": {
-  "infoChk": "2026-12-10",
-  "noImg": "2026-12-10",
-  "noLinks": "2026-12-10",
-  "spChk": "2026-12-10",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30",
   "genres": [
    "Techno",
    "Electronica"
@@ -34193,10 +34194,19 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "Verleger": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-03",
-  "spChk": "2026-11-30"
+  "spChk": "2026-11-30",
+  "links": {
+   "ra": "https://ra.co/dj/verleger"
+  },
+  "labels": [
+   "VIE.W Records"
+  ],
+  "src": [
+   "https://soundcloud.com/view-records/viewd002-alice-apua-conztee-manuel-correa-nizar-sarakbi-verleger"
+  ]
  },
  "wanek": {
   "infoChk": "2026-11-03",
@@ -48229,7 +48239,7 @@ const AR={
    "https://ra.co/dj/marcelfengler/biography",
    "https://soundcloud.com/marcel-fengler"
   ],
-  "infoChk": "2026-11-04",
+  "infoChk": "2026-12-30",
   "sets": [
    {
     "t": "Marcel Fengler b2b STEYA – Live at RE/FORM Spring 2025",
@@ -51421,7 +51431,7 @@ const AR={
    "Porto Pollo",
    "Flex"
   ],
-  "infoChk": "2026-11-06",
+  "infoChk": "2026-12-30",
   "src": [
    "https://ra.co/dj/bambalan"
   ],
@@ -55173,7 +55183,7 @@ const AR={
    "https://ra.co/events/2471396",
    "https://ra.co/events/2586705"
   ],
-  "infoChk": "2026-11-17",
+  "infoChk": "2026-12-30",
   "spChk": "2026-11-17"
  },
  "A.Fruit": {
@@ -59309,22 +59319,43 @@ const AR={
   }
  },
  "Migu": {
-  "noImg": "2026-11-27",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-27",
-  "infoChk": "2026-11-27",
-  "spChk": "2026-11-27"
+  "infoChk": "2026-12-30",
+  "spChk": "2026-11-27",
+  "links": {
+   "ig": "https://www.instagram.com/miguel_kretschmann/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
  },
  "Vanessa": {
-  "noImg": "2026-11-27",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-27",
-  "infoChk": "2026-11-27",
-  "spChk": "2026-11-27"
+  "infoChk": "2026-12-30",
+  "spChk": "2026-11-27",
+  "links": {
+   "ig": "https://www.instagram.com/__einfach_vanessa__/"
+  },
+  "alias": [
+   "Vaπessa"
+  ],
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
  },
  "Fritello Tonat": {
-  "noImg": "2026-11-27",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-27",
-  "infoChk": "2026-11-27",
-  "spChk": "2026-11-27"
+  "infoChk": "2026-12-30",
+  "spChk": "2026-11-27",
+  "links": {
+   "ig": "https://www.instagram.com/fritellotonato/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm"
+  ]
  },
  "Beruska": {
   "noImg": "2026-11-27",
@@ -59437,9 +59468,9 @@ const AR={
   "spChk": "2026-11-30"
  },
  "Schoenhofer": {
-  "noImg": "2026-11-30",
-  "noLinks": "2026-11-30",
-  "infoChk": "2026-11-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "infoChk": "2026-12-30",
   "spChk": "2026-11-30"
  },
  "Mayla.": {
@@ -60383,8 +60414,8 @@ const AR={
   "links": {
    "ig": "https://www.instagram.com/winterladie/"
   },
-  "infoChk": "2026-12-06",
-  "noImg": "2026-12-06",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "spChk": "2026-12-06",
   "src": [
    "https://www.wuk.at/programm/zirkus-neujahr/"
@@ -60396,8 +60427,8 @@ const AR={
    "sc": "https://soundcloud.com/inaviola",
    "ra": "https://ra.co/dj/inaviola"
   },
-  "infoChk": "2026-12-06",
-  "noImg": "2026-12-06",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "setsChecked": "2026-12-06",
   "spChk": "2026-12-06",
   "src": [
@@ -60938,8 +60969,8 @@ const AR={
   "src": [
    "https://flex.at/event/high-voltage-fairies-in-the-pit-2/"
   ],
-  "infoChk": "2026-12-10",
-  "noImg": "2026-12-10",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "setsChecked": "2026-12-10",
   "spChk": "2026-12-10"
  },
@@ -60949,18 +60980,27 @@ const AR={
    "Trance"
   ],
   "links": {
-   "sp": "https://open.spotify.com/artist/7ulta4AVH43iWAIh2rhWve"
+   "sp": "https://open.spotify.com/artist/7ulta4AVH43iWAIh2rhWve",
+   "sc": "https://soundcloud.com/aquagen",
+   "ig": "https://www.instagram.com/aquagen_music/"
   },
   "bio": {
    "de": "Aquagen ist ein Dance-Act, bekannt durch Hands-Up- und Trance-Hits wie „Hard to Say I'm Sorry“, „Ihr seid so leise!“ und „The Summer Is Calling“; Kollaborationen u. a. mit Fragma und den Warp Brothers.",
    "en": "Aquagen is a dance act known for hands up and trance hits such as 'Hard to Say I'm Sorry', 'Ihr seid so leise!' and 'The Summer Is Calling'; collaborations include Fragma and the Warp Brothers."
   },
   "src": [
-   "https://o-klub.at/events/nachtschicht-revival-6/"
+   "https://o-klub.at/events/nachtschicht-revival-6/",
+   "https://aquagen.de/en/?p=341"
   ],
-  "infoChk": "2026-12-10",
+  "infoChk": "2026-12-30",
   "noImg": "2026-12-10",
-  "spChk": "2026-12-10"
+  "spChk": "2026-12-10",
+  "img": "https://aquagen.de/wp-content/uploads/2024/07/Aquagen_2024_1.jpg",
+  "from": {
+   "de": "Deutschland",
+   "en": "Germany"
+  },
+  "setsChecked": "2026-12-30"
  },
  "The Chemical Brothers": {
   "real": "Tom Rowlands, Ed Simons",
@@ -63426,12 +63466,12 @@ const AR={
   ]
  },
  "Kolobok": {
-  "infoChk": "2026-12-24",
-  "spChk": "2026-12-24",
+  "infoChk": "2026-12-30",
+  "spChk": "2026-12-30",
   "coll": [
    "Gassen aus Zucker"
   ],
-  "noImg": "2026-12-24",
+  "noImg": "2026-12-30",
   "links": {
    "sc": "https://soundcloud.com/kolobokmusic",
    "ig": "https://www.instagram.com/kolobok_ufg/"
@@ -63446,7 +63486,8 @@ const AR={
   "src": [
    "https://gassenauszucker.at/",
    "https://sassvienna.com/de/programm"
-  ]
+  ],
+  "noLinks": "2026-12-30"
  },
  "Big Stein": {
   "infoChk": "2026-12-24",
@@ -64108,6 +64149,12 @@ const AR={
   "src": [
    "https://ra.co/dj/konvolut"
   ]
+ },
+ "Bass": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30"
  }
 };
 
