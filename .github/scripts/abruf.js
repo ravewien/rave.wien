@@ -26,6 +26,8 @@ else {
   // Spuren der Profil-Läufe (Termine/Programmseiten, die das Event-Update prüfen soll)
   try { fs.readFileSync(path.join(root, ".github/agent/spuren.tsv"), "utf8").split("\n").slice(1).forEach(l => { const u = l.split("\t")[5]; if (/^https:\/\//.test(u || "")) urls.push(u.trim()); }); } catch (_) {}
 }
+// viebe.at-Eventseiten zu Events ohne Flyer/Preis (enthalten u. a. die RA-Flyer); landen auch in der Adressliste des Raspberry Pi
+if (!process.env.URLS) try { const l = require("child_process").execFileSync("node", [path.join(__dirname, "portale.js")], { encoding: "utf8", timeout: 60000 }).split("\n").filter(u => /^https:/.test(u)); urls.push(...l); console.log(l.length + " Portalseiten für fehlende Flyer/Preise"); } catch (e) { console.log("Portalseiten:", e.message); }
 const norm = u => { try { const x = new URL(u); x.hash = ""; return x.toString(); } catch (_) { return ""; } };
 urls = [...new Set(urls.map(norm).filter(Boolean))].filter(u => !/(instagram\.com|facebook\.com|fb\.me|soundcloud\.com|spotify\.com|youtube\.com|tiktok\.com)/.test(u));
 console.log(`${urls.length} Adressen`);

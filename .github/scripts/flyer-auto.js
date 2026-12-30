@@ -5,6 +5,7 @@
 //   1. ausdrücklich als Flyer beschriftetes Bild ([Bild: … flyer https://…], z. B. Techno Airlines → images.ra.co)
 //   2. "image" aus dem JSON-LD eines Events auf der Seite, dessen Name zum Titel passt
 //   3. og:image einer Event-Detailseite (nicht der Startseite), wenn es kein Logo/Platzhalter ist
+//   4. Portalseiten (viebe.at, siehe portale.js): RA-Flyer über die RA-Eventnummer bzw. Tag + Location + Titel; dort auch fehlende Preise
 // Nie: fbcdn/cdninstagram/scontent (verfallen), Logos, Favicons, Teilen-Standardbilder, data:-Adressen.
 const fs = require("fs"), path = require("path");
 const R = path.resolve(__dirname, "..", ".."), DIR = process.argv[2], DRY = process.argv.includes("--dry");
@@ -24,13 +25,21 @@ function kandidat(u, e) {
   try { const p = new URL(u); if (p.pathname.split("/").filter(Boolean).length >= 2 || /event|veranstaltung|programm/i.test(p.pathname)) { const og = (t.match(/^OG:IMAGE: (\S+)/m) || [])[1]; if (og && !schlecht(og) && og !== startOg[host]) return og; } } catch (_) {}
   return null;
 }
-const F = path.join(R, "events.js"); let s = fs.readFileSync(F, "utf8"); const neu = [];
+const P = require("./portale.js"), portal = []; // gespeicherte viebe-Eventseiten
+for (const [u, f] of Object.entries(datei)) if (/^https:\/\/viebe\.at\/(en\/)?event\//.test(u)) { const x = P.lesen(fs.readFileSync(f, "utf8")); if (x) portal.push({ u, x, bild: String([].concat(x.image || [])[0] || ""), preis: P.preis(x) }); }
+const namen = {}; portal.forEach(p => (namen[p.bild] = namen[p.bild] || new Set()).add(P.norm(p.x.name))); // gleiches Bild bei verschiedenen Titeln = Platzhalter
+const vomPortal = e => portal.map(p => [P.passt(p.x, e), p]).filter(a => a[0]).sort((a, b) => b[0] - a[0]).map(a => a[1]);
+const F = path.join(R, "events.js"); const preise = []; let s = fs.readFileSync(F, "utf8"); const neu = [];
 s = s.replace(/^\{"[^\n]*"d":"(\d{4}-\d\d-\d\d)"[^\n]*$/gm, (l, d) => {
   if (d < heute) return l; const c = l.endsWith(",") ? "," : ""; let e; try { e = JSON.parse(c ? l.slice(0, -1) : l); } catch (_) { return l; }
+  if (!e.price) { const p = vomPortal(e).find(p => p.preis); if (p) { e.price = p.preis; if (e.na) { e.na = e.na.filter(x => x !== "price"); if (!e.na.length) delete e.na; } l = JSON.stringify(e) + c; preise.push(`${e.d} ${e.title}: ${p.preis}`); } }
   if (e.flyer) return l;
   const urls = [...(e.src || []).map(x => x[1]), e.tickets].filter(Boolean);
   for (const u of urls) { const k = kandidat(u, e); if (k) { e.flyer = k; if (e.na) { e.na = e.na.filter(x => x !== "flyer"); if (!e.na.length) delete e.na; } neu.push(`${e.d} ${e.title} ← ${u}`); return JSON.stringify(e) + c; } }
+  const p = vomPortal(e).find(p => /^https:\/\//.test(p.bild) && !schlecht(p.bild) && namen[p.bild].size === 1);
+  if (p) { e.flyer = p.bild; if (e.na) { e.na = e.na.filter(x => x !== "flyer"); if (!e.na.length) delete e.na; } neu.push(`${e.d} ${e.title} ← ${p.u}`); return JSON.stringify(e) + c; }
   return l;
 });
-if (!DRY && neu.length) fs.writeFileSync(F, s);
+if (!DRY && (neu.length || preise.length)) fs.writeFileSync(F, s);
 console.log(`flyer-auto: ${neu.length} Flyer ${DRY ? "gefunden (Probelauf)" : "eingetragen"}`); neu.forEach(x => console.log("  " + x));
+if (preise.length) { console.log(`Preise: ${preise.length}`); preise.forEach(x => console.log("  " + x)); }
