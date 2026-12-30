@@ -1361,7 +1361,7 @@ const CI={
    "https://de.ra.co/events/2417966",
    "https://warda.at/?p=97694"
   ],
-  "logo": "https://www.technovienna.com/wp-content/uploads/2021/06/Logo_nl_2.png",
+  "logo": "https://rave.wien/logos/lokal/c-techno-vienna.png",
   "de": "Wiener Techno-Veranstalter, über dessen Ticketshop u. a. die Open-Air-Reihe „Techno am Wasser“ im USUS am Wasser an der Neuen Donau läuft – tagsüber beginnend mit House und später mit Techno, 2026 auch mit FLUCC-Aftershow.",
   "en": "Vienna techno promoter whose ticket shop handles the open-air series 'Techno am Wasser' at USUS am Wasser on the Neue Donau – starting with house in the daytime and moving into techno, in 2026 also with a FLUCC aftershow.",
   "infoChk": "2026-11-15",
@@ -1447,7 +1447,7 @@ const CI={
   "founded": "2015",
   "ig": "https://www.instagram.com/heimlichcrew/",
   "membersSrc": "https://heimlich.online/artists",
-  "logo": "https://images.squarespace-cdn.com/content/v1/584c26392e69cf97b9090b2b/1611049853178-TGV1HYVMOKWBB22MBJGQ/Heimlich-Vienna-Downtempo-Musik-Music-Label-Slow-House-Electronica-Rave.png?format=1500w",
+  "logo": "https://rave.wien/logos/lokal/c-heimlich.png",
   "type": [
    "Kollektiv"
   ]
@@ -1509,7 +1509,7 @@ const CI={
    "Kollektiv"
   ],
   "man": 1,
-  "logo": "https://www.backbeat.at/wp-content/uploads/2022/01/Download.png",
+  "logo": "https://rave.wien/logos/lokal/c-hausgemacht.jpg",
   "infoChk": "2026-11-11",
   "ig": "https://www.instagram.com/hausgemachtinwien/"
  },
@@ -1531,7 +1531,7 @@ const CI={
    "Tarablantis",
    "Heimlich ins Tarab"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-000545622270-yfcydf-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-journey-to-tarab.jpg",
   "sc": "https://soundcloud.com/journeytotarab",
   "man": 1,
   "ig": "https://www.instagram.com/journeytotarab/",
@@ -1554,7 +1554,7 @@ const CI={
   "noLogo": "2026-10-28",
   "infoChk": "2026-10-31",
   "ig": "https://www.instagram.com/im.freudentaumel",
-  "logo": "https://assets-flucc-at.fra1.digitaloceanspaces.com/flucc-at-uploads/images/im-freudentaumel_KxbXHnR.max-2560x1440.png",
+  "logo": "https://rave.wien/logos/lokal/c-im-freudentaumel.jpg",
   "man": 1,
   "type": [
    "Reihe"
@@ -1599,7 +1599,7 @@ const CI={
   "alias": [
    "Herzfrequenz Techno"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-em5BoupVXCSqpqft-huNbtg-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-herzfrequenz.jpg",
   "lt": "https://linktr.ee/herzfrequenz.techno",
   "rules": {
    "lgbtq": 1
@@ -1642,7 +1642,7 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
   "ig": "https://www.instagram.com/technoentgleist/",
-  "logo": "https://ugc.production.linktr.ee/9e8efb7e-abd1-400f-98a5-b447dee2c266_AIdro-mqKbxxe7J6EKhsnOUMKrNo2bSiM-TW1S43yB5f0svMlJ4-s800-c-k-c0x00ffffff-no-rj.jpeg",
+  "logo": "https://rave.wien/logos/lokal/c-techno-entgleist.jpg",
   "lt": "https://linktr.ee/technoentgleist"
  },
  "Rhythm Science": {
@@ -1678,7 +1678,7 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-03",
   "bc": "https://merkwrdigrecords.bandcamp.com/",
-  "logo": "https://f4.bcbits.com/img/0024118710_2.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-merkwurdig.jpg",
   "type": [
    "Promoter"
   ]
@@ -1722,7 +1722,7 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-03",
   "ig": "https://www.instagram.com/amore___ag/",
-  "logo": "https://ugc.production.linktr.ee/272026d9-ae0e-4f72-8693-2bdf93f7db5b_logo---blur-klein.png?io=true&size=avatar-v3_0"
+  "logo": "https://rave.wien/logos/lokal/c-amore-ag.jpg"
  },
  "Techno Obscene": {
   "founded": "2023",
@@ -1788,7 +1788,7 @@ const CI={
   "noLogo": "2026-11-15",
   "ig": "https://www.instagram.com/euphoria.wien/",
   "sc": "https://soundcloud.com/user-878016587",
-  "logo": "https://i1.sndcdn.com/avatars-zNY47EczAqYJxA3J-O6RbVw-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-euphoria.jpg",
   "lt": "https://linktr.ee/euphoria.wien"
  },
  "Reverse": {
@@ -1809,7 +1809,7 @@ const CI={
   "tix": "https://reverse.ticket.io",
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-03",
-  "logo": "https://ugc.production.linktr.ee/faf47ee7-a8ab-45d8-9ae6-5c4930fe9f7b_Kopie-von-Logo-REVERSE.jpeg?io=true&size=avatar-v3_0",
+  "logo": "https://rave.wien/logos/lokal/c-reverse.jpg",
   "sc": "https://soundcloud.com/reverse-dnb"
  },
  "deep cut": {
@@ -1833,7 +1833,7 @@ const CI={
   "ig": "https://www.instagram.com/deepcut.event",
   "sc": "https://soundcloud.com/deepcut-event",
   "infoChk": "2026-11-02",
-  "logo": "https://deepcut.at/wp-content/uploads/2026/02/deep-cut-Logo-white-300w.png"
+  "logo": "https://rave.wien/logos/lokal/c-deep-cut.png"
  },
  "Bassbussi": {
   "founded": "2023",
@@ -1929,7 +1929,7 @@ const CI={
   "sc": "https://soundcloud.com/basstrace",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/basstrace/",
-  "logo": "https://ugc.production.linktr.ee/5gV8zWFMS7m9pDHeZALq_FrPg6e5rH085pT60?io=true&size=avatar-v3_0",
+  "logo": "https://rave.wien/logos/lokal/c-basstrace.jpg",
   "logoBg": "#ffffff",
   "man": 1,
   "tix": "https://basstrace.kupfticket.at/",
@@ -1956,7 +1956,7 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "sc": "https://soundcloud.com/misguidedlabel",
-  "logo": "https://i1.sndcdn.com/avatars-ckXIziyWyIAh1fPo-NQHN3g-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-misguided.jpg"
  },
  "Vienna Worldwide": {
   "founded": "2021",
@@ -2036,7 +2036,7 @@ const CI={
   "from": "Wien",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/fuelized_events",
-  "logo": "https://i1.sndcdn.com/avatars-3fcCHUnqIPizzusm-s33czQ-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-fuelized.jpg",
   "sc": "https://soundcloud.com/fuelized_events"
  },
  "Drum & Bassick": {
@@ -2076,7 +2076,7 @@ const CI={
   "ig": "https://www.instagram.com/acidtechnotechnoclub/",
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-04",
-  "logo": "https://f4.bcbits.com/img/0020666093_10.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-acid-techno-techno-club.jpg",
   "bc": "https://acidtechnotechnoclub.bandcamp.com/",
   "sc": "https://soundcloud.com/acidtechnotechnoclub"
  },
@@ -2197,7 +2197,7 @@ const CI={
    "SORRY MOM x USUS",
    "SORRY MOM herbstrascheln"
   ],
-  "logo": "https://ugc.production.linktr.ee/56ada16d-b647-4532-93c3-350fbac3c672_sorry-mom-logo-1080x1080-sw-kreis.png",
+  "logo": "https://rave.wien/logos/lokal/c-sorry-mom.png",
   "infoChk": "2026-11-02",
   "lt": "https://linktr.ee/sorrymom.vienna",
   "type": [
@@ -2247,7 +2247,7 @@ const CI={
    "https://ra.co/events/2415115",
    "https://ra.co/promoters/158928"
   ],
-  "logo": "https://f4.bcbits.com/img/0047803878_100.png",
+  "logo": "https://rave.wien/logos/lokal/c-zyklop-audio.jpg",
   "type": [
    "Label"
   ],
@@ -2276,11 +2276,11 @@ const CI={
   "type": [
    "Kollektiv"
   ],
-  "logo": "https://f4.bcbits.com/img/0048506676_10.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-mahlwerk.jpg",
   "lt": "https://linktr.ee/mahlwerk"
  },
  "Wien Modern": {
-  "logo": "https://www.wienmodern.at/images/Logo.png",
+  "logo": "https://rave.wien/logos/lokal/c-wien-modern.jpg",
   "web": "https://www.wienmodern.at/",
   "src": [
    "https://www.wienmodern.at/",
@@ -2323,7 +2323,7 @@ const CI={
   "man": 1,
   "infoChk": "2026-11-02",
   "noLogo": "2026-11-02",
-  "logo": "https://ugc.production.linktr.ee/ffc08de2-038a-4e56-91ca-0d0b17452d2b_IMG-7091.png?io=true&size=avatar-v3_0",
+  "logo": "https://rave.wien/logos/lokal/c-slutlabs.jpg",
   "web": "https://linktr.ee/slutlabsvienna",
   "ig": "https://www.instagram.com/slutlabsvienna/",
   "alias": [
@@ -2412,7 +2412,7 @@ const CI={
    "Kein Sonntag ohne Techno"
   ],
   "man": 1,
-  "logo": "https://i1.sndcdn.com/avatars-000092680529-2xi74k-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-ksot.jpg",
   "type": [
    "Promoter"
   ]
@@ -2502,7 +2502,7 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/tasteless.vie/",
-  "logo": "https://i1.sndcdn.com/avatars-k1yXg6b9alUyMHMU-nVFfJQ-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-tasteless.jpg",
   "sc": "https://soundcloud.com/tasteless-583660871",
   "lt": "https://linktr.ee/tasteless.vie",
   "type": [
@@ -2630,7 +2630,7 @@ const CI={
   "infoChk": "2026-11-15",
   "sc": "https://soundcloud.com/callshopradio",
   "noLogo": "2026-11-02",
-  "logo": "https://f4.bcbits.com/img/0020688082_10.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-callshop-radio.jpg"
  },
  "Wreck": {
   "de": "Veranstaltungsreihe im Wiener SASS Music Club, bei der LaLa und Æ-X Extended Sets spielen – Motto: „In einer Welt, in der alle immer schneller werden, nehmen wir uns Zeit.“",
@@ -2694,7 +2694,7 @@ const CI={
    "https://linktr.ee/pinkmayhem"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://ugc.production.linktr.ee/be03bec7-919d-4b6b-86ce-ecee50b84a67_pm-logo-b-w.jpeg?io=true&size=avatar-v3_0",
+  "logo": "https://rave.wien/logos/lokal/c-pink-mayhem.jpg",
   "sc": "https://soundcloud.com/pinkmayhem"
  },
  "Collapse": {
@@ -2739,7 +2739,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-04",
-  "logo": "https://ugc.production.linktr.ee/4790d964-74ae-437f-8d36-5fb65c70698a_Sticker-Anibal-final-media-logo-png.png?io=true&size=avatar-v3_0",
+  "logo": "https://rave.wien/logos/lokal/c-spumante-records.jpg",
   "sc": "https://soundcloud.com/spumanterecords",
   "type": [
    "Kollektiv"
@@ -2862,7 +2862,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "sc": "https://soundcloud.com/fadercult",
-  "logo": "https://i1.sndcdn.com/avatars-pZfqBV6X6TRQCeB8-SlzqKA-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-fadercult.jpg"
  },
  "WOS Soundsystem": {
   "noLogo": "2026-11-15",
@@ -2897,7 +2897,7 @@ const CI={
    "Gesindel der Nacht",
    "GDN Records"
   ],
-  "logo": "https://f4.bcbits.com/img/0037885999_10.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-gdn.jpg",
   "bc": "https://gesindeldernacht.bandcamp.com"
  },
  "Kollektiv Ost:West": {
@@ -2932,7 +2932,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://i1.sndcdn.com/avatars-vlQR7tLuDQNBTsxC-4bLxmA-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-soularium.jpg",
   "sc": "https://soundcloud.com/soularium-club",
   "type": [
    "Reihe"
@@ -2975,7 +2975,7 @@ const CI={
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/littlebeatmore/",
   "sc": "https://soundcloud.com/littlebeatmore",
-  "logo": "https://f4.bcbits.com/img/0022677354_10.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-little-beat-more.jpg",
   "lt": "https://linktr.ee/littlebeatmore",
   "links": {
    "mc": "https://www.mixcloud.com/littlebeatmore/"
@@ -2996,7 +2996,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://ugc.production.linktr.ee/6u12ZCSSu6VxBmEvmMKs_7kw75N9zD1cEgCDa?f=.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-nine-o-nine.jpg",
   "lt": "https://linktr.ee/nineoninetechno",
   "alias": [
    "909techno"
@@ -3026,7 +3026,7 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "sc": "https://soundcloud.com/lessuspectshabituels",
-  "logo": "https://i1.sndcdn.com/avatars-8zh9H1UeNGPvfTo1-X8jpqA-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-lsh.jpg",
   "lt": "https://linktr.ee/lessuspectshabituels"
  },
  "served": {
@@ -3071,7 +3071,7 @@ const CI={
    "https://ra.co/labels/17299"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://static.ra.co/images/labels/harmonyrec..jpg?dateUpdated=1673297740967"
+  "logo": "https://rave.wien/logos/lokal/c-harmony-rec.jpg"
  },
  "hereandthere": {
   "de": "Label und Eventreihe mit Wurzeln in Prag, die laut Selbstbeschreibung Zusammenkünfte rund um Sound, Licht und Raum kuratiert und auf Bandcamp Compilations und EPs (HNT001–HNT004) veröffentlicht.",
@@ -3090,7 +3090,7 @@ const CI={
   "ig": "https://www.instagram.com/hereandthe.re/",
   "sc": "https://soundcloud.com/hereandthere_etc",
   "bc": "https://herenthere.bandcamp.com",
-  "logo": "https://f4.bcbits.com/img/0041298298_21.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-hereandthere.jpg"
  },
  "technolog": {
   "infoChk": "2026-11-15",
@@ -3116,7 +3116,7 @@ const CI={
    "https://ra.co/events/2557226"
   ],
   "noLogo": "2026-11-15",
-  "logo": "https://i1.sndcdn.com/avatars-000307685432-i1cx09-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-technolog.jpg"
  },
  "Hanzom": {
   "de": "Hanzom Music ist ein deutsches Drum-&-Bass-Label mit eigenen Events, 2018 gegründet, mit Fokus auf deep, dark Drum & Bass.",
@@ -3134,12 +3134,12 @@ const CI={
    "https://ukf.com/read/get-to-know-the-deep-dark-futuristic-sound-of-hanzom-music/"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://static.ra.co/images/labels/hanzommusic.jpg?dateUpdated=1611151996300"
+  "logo": "https://rave.wien/logos/lokal/c-hanzom.jpg"
  },
  "Gassen aus Zucker": {
   "de": "DJ- and Event-Collective based in Vienna (AUT)",
   "en": "DJ- and Event-Collective based in Vienna (AUT)",
-  "logo": "https://i1.sndcdn.com/avatars-000048192524-zbrypt-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-gassen-aus-zucker.jpg",
   "sc": "https://soundcloud.com/gassen-aus-zucker",
   "web": "https://gassenauszucker.at/",
   "man": 1,
@@ -3149,7 +3149,7 @@ const CI={
   ]
  },
  "Paradies Garten": {
-  "logo": "https://www.paradiesgartenfestival.at/assets/website/images/logo/paradies-garten.d1836a4e.svg",
+  "logo": "https://rave.wien/logos/lokal/c-paradies-garten.png",
   "web": "https://www.paradiesgartenfestival.at",
   "man": 1,
   "logoBg": "#ffffff",
@@ -3190,7 +3190,7 @@ const CI={
   ],
   "from": "Wien",
   "ig": "https://www.instagram.com/cyclic_existence",
-  "logo": "https://i1.sndcdn.com/avatars-NWM8W0Ztc4wLy4Jv-i5CZVw-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-cyclic-existence.jpg",
   "logoBg": "#ffffff",
   "sc": "https://soundcloud.com/cyclicexistence?ref=clipboard&p=i&c=0&si=FD0ECAA9167D4ACB8E8DBCBECAB6C823",
   "man": 1,
@@ -3250,7 +3250,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "sc": "https://soundcloud.com/koestlich-kollektiv",
-  "logo": "https://i1.sndcdn.com/avatars-Urq1E8jI8yOLF5M9-xLztQw-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-kostlich.jpg"
  },
  "Gürtelgroove": {
   "ig": "https://www.instagram.com/guertelgroove/",
@@ -3259,7 +3259,7 @@ const CI={
    "https://www.clublucia.at/event/kostlich-x-gurtelgroove/"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://i1.sndcdn.com/avatars-D2FBOF2qcqijUZOp-wrvsHw-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-gurtelgroove.jpg",
   "sc": "https://soundcloud.com/guertelgroove"
  },
  "sama recordings": {
@@ -3280,7 +3280,7 @@ const CI={
    "https://ra.co/events/2261057"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://f4.bcbits.com/img/0002466762_10.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-sama-recordings.jpg"
  },
  "Green Light Collective": {
   "noLogo": "2026-11-15",
@@ -3335,7 +3335,7 @@ const CI={
   "founded": "2015",
   "foundedNote": 1,
   "sc": "https://soundcloud.com/comejointhetribe",
-  "logo": "https://i1.sndcdn.com/avatars-TXd6jVMzOWGZV7ji-dyvOkA-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-cybertribe.jpg"
  },
  "Dark Pressure": {
   "de": "Techno-Label mit eigener Eventreihe in Wien (Deep, Raw, Hypnotic und Industrial Techno); erstes Label-Event „Chapter 1“ im November 2025 im Kramladen.",
@@ -3425,7 +3425,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "sc": "https://soundcloud.com/luvaffair_vienna",
-  "logo": "https://media.kupfservices.com/a4b50fc5-8156-4a56-a00c-a90b1d4c5ea4-1600.jpeg",
+  "logo": "https://rave.wien/logos/lokal/c-luv-affair.jpg",
   "man": 1
  },
  "Café Mondo": {
@@ -3448,7 +3448,7 @@ const CI={
   "foundedNote": 1,
   "ig": "https://www.instagram.com/cafe_mondo_/",
   "sc": "https://soundcloud.com/cafe-mondo",
-  "logo": "https://i1.sndcdn.com/avatars-ZFsZGodnB47XWOxy-nPU6Gw-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-cafe-mondo.jpg",
   "lt": "https://linktr.ee/cafe.mondo",
   "type": [
    "Reihe"
@@ -3554,7 +3554,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "founded": "2020",
-  "logo": "https://i1.sndcdn.com/avatars-ACDxS4XVfdmuiK1R-v6EJpA-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-vlan.jpg",
   "lt": "https://linktr.ee/vlan.radio"
  },
  "Fifi": {
@@ -3588,7 +3588,7 @@ const CI={
   "type": [
    "Kollektiv"
   ],
-  "logo": "https://images.squarespace-cdn.com/content/v1/6847ea8642e80a7c5234842b/3f2e1a87-f2d6-48f5-ae0a-3fe153e5b704/Radio+Rudina+Logo+wei%C3%9F+og1.png?format=1500w",
+  "logo": "https://rave.wien/logos/lokal/c-radio-rudina.png",
   "src": [
    "https://www.radiorudina.com",
    "https://de.ra.co/promoters/146609",
@@ -3631,7 +3631,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/raqsouna/",
-  "logo": "https://i1.sndcdn.com/avatars-Wl2vAfCPa7xpMbGo-xIYfuw-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-raqsouna.jpg",
   "sc": "https://soundcloud.com/raqsouna"
  },
  "MEIOSISS": {
@@ -3682,7 +3682,7 @@ const CI={
    "https://jericho.orf.at/soundpark/n/nickhanzo/main",
    "https://bellydanceservices.bandcamp.com/music"
   ],
-  "logo": "https://f4.bcbits.com/img/0033112042_10.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-belly-dance-services.jpg",
   "ig": "https://www.instagram.com/bellydanceservices/",
   "sc": "https://soundcloud.com/bellydanceservices"
  },
@@ -3745,7 +3745,7 @@ const CI={
   "web": "https://visionserpentrecords.com",
   "ig": "https://www.instagram.com/visionserpentrecords",
   "bc": "https://visionserpentrecords.bandcamp.com",
-  "logo": "https://ugc.production.linktr.ee/c93e2304-592a-41c3-80c5-fd1e533ca7e4_VS-LOGO-4000-centered-b.png?io=true&size=avatar-v3_0",
+  "logo": "https://rave.wien/logos/lokal/c-vision-serpent.jpg",
   "src": [
    "https://de.ra.co/labels/22834",
    "https://linktr.ee/visionserpentrecords"
@@ -3790,7 +3790,7 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "sc": "https://soundcloud.com/kartellfm",
-  "logo": "https://i1.sndcdn.com/avatars-PWlqojGyDVj36LQN-F0zLAQ-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-kartell-fm.jpg",
   "type": [
    "Promoter"
   ]
@@ -3857,7 +3857,7 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://i1.sndcdn.com/avatars-000616618893-wl8kq9-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-art-attech.jpg",
   "sc": "https://soundcloud.com/artattechwien"
  },
  "54Hz": {
@@ -3953,7 +3953,7 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://ugc.production.linktr.ee/ZkiI5fvNR6WDumF00HvG_SscBmE0QnpAY4Gyf?f=.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-frieden-liebe.jpg",
   "lt": "https://linktr.ee/friedenundliebe"
  },
  "High Voltage Fairies": {
@@ -3992,7 +3992,7 @@ const CI={
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/switchrecordings/",
   "sc": "https://soundcloud.com/switchrecordings",
-  "logo": "https://i1.sndcdn.com/avatars-000220212937-flyzig-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-switch.jpg",
   "lt": "https://linktr.ee/switchrecordings",
   "type": [
    "Promoter"
@@ -4045,7 +4045,7 @@ const CI={
   ],
   "web": "https://www.soul-events.at/",
   "ig": "https://www.instagram.com/s.o.u.l.events/",
-  "logo": "https://www.soul-events.at/wp-content/uploads/2023/02/cropped-Logo_regenbogenkreis-min.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-s-o-u-l.jpg",
   "src": [
    "https://www.soul-events.at/",
    "https://sexpositives.com/en/events/soul-utopia-wild-things-wien-2026-11-13/"
@@ -4066,7 +4066,7 @@ const CI={
   ],
   "noLogo": "2026-11-02",
   "infoChk": "2026-11-15",
-  "logo": "https://ugc.production.linktr.ee/0f35a1e4-0f3e-4ef0-9025-290e93f95cb4_Screenshot-2025-06-03-131432.png?io=true&size=avatar-v3_0",
+  "logo": "https://rave.wien/logos/lokal/c-tanz-oder-gar-nicht.jpg",
   "type": [
    "Reihe"
   ]
@@ -4083,7 +4083,7 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://i1.sndcdn.com/avatars-D3wiKz4ytUg7Zza1-c21Oqg-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-vg.jpg",
   "sc": "https://soundcloud.com/very-good-plus"
  },
  "Tribal Vibes": {
@@ -4121,7 +4121,7 @@ const CI={
   "type": [
    "Kollektiv"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-ZiMyPLeP3fzvBnnC-LhoO3g-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-tropical-thunder.jpg"
  },
  "Untz Baby Untz": {
   "ig": "https://www.instagram.com/untz.baby.untz/",
@@ -4165,7 +4165,7 @@ const CI={
   ],
   "web": "https://www.ttbb.at/",
   "ig": "https://www.instagram.com/tittitittibangbang/",
-  "logo": "https://www.ttbb.at/wp-content/uploads/2026/03/Schriftzug-weiss.svg",
+  "logo": "https://rave.wien/logos/lokal/c-titti-queer-club.png",
   "src": [
    "https://www.ttbb.at/",
    "https://www.theloft.at/titti-titti-bang-bang-14/",
@@ -4212,7 +4212,7 @@ const CI={
   ],
   "founded": "2014",
   "from": "Chile",
-  "logo": "https://static.ra.co/images/labels/pirotecnia.jpg?dateUpdated=1645610083473",
+  "logo": "https://rave.wien/logos/lokal/c-pirotecnia.jpg",
   "src": [
    "https://es.ra.co/labels/19952",
    "https://pirotecnia.bandcamp.com/"
@@ -4380,7 +4380,7 @@ const CI={
   "founded": "2018",
   "ig": "https://www.instagram.com/wienermischung.ofc/",
   "sc": "https://soundcloud.com/wienermischung",
-  "logo": "https://i1.sndcdn.com/avatars-WzjNsz91i4lyUJNY-T8w1JQ-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-wiener-mischung.jpg"
  },
  "Löwenzahn": {
   "de": "Wiener Techno-Crew („Löwenzahn Wien“, #LWZwien) mit Clubbings, Open Airs und Livestreams unter dem Motto „General Techno De-Restoration“, u. a. im Kramladen und bei Gratis-Open-Airs am Himmel und Wasser (Deep, Melodic, Rave, Techno); queer-friendly und konsensorientiert.",
@@ -4517,7 +4517,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "sc": "https://soundcloud.com/purradox-634335544",
-  "logo": "https://i1.sndcdn.com/avatars-ZtRnESW1XDEpdqL5-zrfjMA-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-purradox.jpg"
  },
  "Toy Tonics": {
   "de": "Toy Tonics ist ein Berliner House- und Disco-Label, das seit 2013 Vinyl und Digital veröffentlicht und von Kapote betrieben wird. In Wien richtet das Label regelmäßig die Labelnacht „Toy Tonics JAM“ im PRST aus.",
@@ -4538,7 +4538,7 @@ const CI={
    "https://ra.co/labels/8763"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://static.ra.co/images/labels/toytonics.jpg?dateUpdated=1682061699653",
+  "logo": "https://rave.wien/logos/lokal/c-toy-tonics.jpg",
   "sc": "https://soundcloud.com/toytonics"
  },
  "YN Collective": {
@@ -4562,7 +4562,7 @@ const CI={
   ],
   "infoChk": "2026-11-03",
   "man": 1,
-  "logo": "https://i1.sndcdn.com/avatars-tI6579ZhFiA8pAKI-UgHJMQ-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-yn-collective.jpg",
   "sc": "https://soundcloud.com/yn_collective",
   "rules": {
    "aw": 1,
@@ -4931,7 +4931,7 @@ const CI={
    "https://ra.co/events/1161042"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://fra1.digitaloceanspaces.com/ntry2prod/org_images/173485/small/Magika_Logo.jpg?1699448477",
+  "logo": "https://rave.wien/logos/lokal/c-magika.jpg",
   "tix": "https://ntry.at/events/173485"
  },
  "Halli Galli": {
@@ -5071,7 +5071,7 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
   "sc": "https://soundcloud.com/ukgvienna",
-  "logo": "https://i1.sndcdn.com/avatars-e1S3ZddxCOnbf7SI-Jy6h4A-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-park-it-here.jpg"
  },
  "Straat 264": {
   "de": "Wiener Reihe mit Events in der Grelle Forelle und im PRST, u. a. in Kooperation mit VNV.",
@@ -5087,7 +5087,7 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
   "sc": "https://soundcloud.com/straat264",
-  "logo": "https://i1.sndcdn.com/avatars-B6FcoQZgXtn2zmgf-F8s7NA-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-straat-264.jpg"
  },
  "F*cken Plus": {
   "de": "Queere Partyreihe für LGBTQs und Freunde in der Grelle Forelle (früher auch im Werk): auf einem Floor Techno, auf dem anderen Pop, Trash, R'n'B und Remixes. Ausgaben u. a. als „Megerparty“, zum Pride Closing und gemeinsam mit Mayday.",
@@ -5229,7 +5229,7 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-03",
   "founded": "2024",
-  "logo": "https://static.ra.co/images/labels/galapagrooves.jpg?dateUpdated=1760437498280"
+  "logo": "https://rave.wien/logos/lokal/c-galapa.jpg"
  },
  "Hart Lab": {
   "de": "Wiener Projekt mit Fokus auf die experimentellere und alternative Seite von Techno, mit eigenem Bandcamp-Label. Partys u. a. im Tagada, FLUCC und Das Werk, mit Techno und Acid.",
@@ -5248,7 +5248,7 @@ const CI={
   "from": "Wien",
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-03",
-  "logo": "https://f4.bcbits.com/img/0034374240_10.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-hart-lab.jpg",
   "sc": "https://soundcloud.com/hartlabvienna"
  },
  "Rave On Society": {
@@ -5311,7 +5311,7 @@ const CI={
   "noLogo": "2026-11-03",
   "ig": "https://www.instagram.com/push_network/",
   "founded": "2021",
-  "logo": "https://static.ra.co/images/labels/push-femaledjnetwork.jpg?dateUpdated=1701858494917",
+  "logo": "https://rave.wien/logos/lokal/c-push.jpg",
   "alias": [
    "PUSH - Female DJ Network",
    "Push Network"
@@ -5381,7 +5381,7 @@ const CI={
   "web": "https://tohuwabohu.wien/",
   "ig": "https://www.instagram.com/tohuwabohu.vienna/",
   "sc": "https://soundcloud.com/tohuwabohu-vienna",
-  "logo": "https://ugc.production.linktr.ee/5f755d78-da81-47a4-ad4a-725f4471ff88_logo-open-graph.png?io=true&size=avatar-v3_0"
+  "logo": "https://rave.wien/logos/lokal/c-tohuwabohu.jpg"
  },
  "Der Radio": {
   "de": "Veranstalter von Clubnächten und Open Airs mit House und Garage, u. a. in der Grelle Forelle, im SASS Music Club, auf der Terrasse des Club U (mit Subwaves) und im Celeste.",
@@ -5401,7 +5401,7 @@ const CI={
   "alias": [
    "DerRadio"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-ZTTRz6NBHg17Oz37-2JHjVA-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-der-radio.jpg"
  },
  "Garten von Eben": {
   "de": "Reihe im FLUCC mit den „Traumtempo“-Nächten, teils tagsüber und mit Workshops wie Connected Breathwork.",
@@ -5413,7 +5413,7 @@ const CI={
   "noLogo": "2026-11-15",
   "ig": "https://www.instagram.com/gartenvoneben/",
   "man": 1,
-  "logo": "https://i1.sndcdn.com/avatars-4v7JbrreSMHy6m9N-Janguw-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-garten-von-eben.jpg",
   "sc": "https://soundcloud.com/gartenvoneben",
   "type": [
    "Reihe"
@@ -5455,7 +5455,7 @@ const CI={
    "Richard Steinschlag"
   ],
   "membersSrc": "https://mindentertainment.org/kuenstler",
-  "logo": "https://mindentertainment.org/files/bilder/MindER_Logo.png",
+  "logo": "https://rave.wien/logos/lokal/c-mind-entertainment.png",
   "type": [
    "Promoter",
    "Label"
@@ -5504,7 +5504,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-04",
-  "logo": "https://dv7zfk0hwmxgu.cloudfront.net/sites/default/files/styles/logo_200_200/public/promoter-images/139686/logo-1691685252.png",
+  "logo": "https://rave.wien/logos/lokal/c-symbiotikka.jpg",
   "rules": {
    "sexpos": 1
   },
@@ -5617,7 +5617,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-04",
-  "logo": "https://ugc.production.linktr.ee/bbd6dd85-4f1a-4f92-9182-ebc553890467_3AE45E65-0ACD-4485-8541-426DAFBB44EF.png",
+  "logo": "https://rave.wien/logos/lokal/c-dualism.jpg",
   "sc": "https://soundcloud.com/dualismberlin"
  },
  "Unframed": {
@@ -5634,7 +5634,7 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
   "sc": "https://soundcloud.com/unframed_wav",
-  "logo": "https://i1.sndcdn.com/avatars-R7EMszptiu6NpITM-tBc9yw-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-unframed.jpg"
  },
  "Opération": {
   "de": "Österreichisches Eventformat, gegründet 2025, mit House- und Progressive-House-Nächten im SASS Music Club am Karlsplatz.",
@@ -5701,7 +5701,7 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/acidlambada/",
-  "logo": "https://i1.sndcdn.com/avatars-PV56EgJSDvunheRl-vbXv7A-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-acid-lambada.jpg",
   "sc": "https://soundcloud.com/acidlambada"
  },
  "Festklub": {
@@ -5794,7 +5794,7 @@ const CI={
   ],
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
-  "logo": "https://i1.sndcdn.com/avatars-000088381980-vygg09-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-club-fatale.jpg",
   "sc": "https://soundcloud.com/club-fatale"
  },
  "Klanggerecht": {
@@ -6024,7 +6024,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-04",
-  "logo": "https://f4.bcbits.com/img/0037847998_21.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-polyamor.jpg",
   "bc": "https://polyamorrecords.bandcamp.com/",
   "sc": "https://soundcloud.com/polyamor-berlin",
   "web": "https://polyamorberlin.com/"
@@ -6086,7 +6086,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-04",
-  "logo": "https://f4.bcbits.com/img/0039578214_10.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-analogique.jpg",
   "web": "https://analogique.at",
   "ig": "https://www.instagram.com/analogique.label/",
   "sc": "https://soundcloud.com/analogiquemusic",
@@ -6187,7 +6187,7 @@ const CI={
    "https://ra.co/events/2248917",
    "https://ra.co/events/2433008"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-K9PT8S3Sx0nnG2s7-qSlB5A-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-techno-kult.jpg",
   "sc": "https://soundcloud.com/techno-kult-official",
   "type": [
    "Promoter"
@@ -6223,7 +6223,7 @@ const CI={
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
   "sc": "https://soundcloud.com/wyldhearts",
-  "logo": "https://i1.sndcdn.com/avatars-szhmHjs32fcVEHlc-wxv31w-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-wyldhearts.jpg"
  },
  "Unkwn": {
   "infoChk": "2026-11-15",
@@ -6456,7 +6456,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://i1.sndcdn.com/avatars-5tEDU5BaTMOyyHdm-ZHbb1Q-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-subwaves.jpg",
   "sc": "https://soundcloud.com/subwaves-vie"
  },
  "nomind.": {
@@ -6469,7 +6469,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-04",
-  "logo": "https://static.ra.co/images/labels/nomind..jpg?dateUpdated=1779731854570",
+  "logo": "https://rave.wien/logos/lokal/c-nomind.jpg",
   "founded": "2025",
   "type": [
    "Promoter"
@@ -6494,7 +6494,7 @@ const CI={
   "web": "https://lighthouse.plus/",
   "ig": "https://www.instagram.com/lhfofficial/",
   "sc": "https://soundcloud.com/lighthousefestival",
-  "logo": "https://ugc.production.linktr.ee/d296d187-bf19-4dfc-b582-46a080438a1c_Komp-5-1.gif?io=true&size=avatar-v3_0",
+  "logo": "https://rave.wien/logos/lokal/c-lighthouse.jpg",
   "founded": "2013",
   "type": [
    "Promoter"
@@ -6558,7 +6558,7 @@ const CI={
   "noLogo": "2026-11-15",
   "infoChk": "2026-11-15",
   "ig": "https://www.instagram.com/citruscue/",
-  "logo": "https://i1.sndcdn.com/avatars-t4bY1nDm7VD91uaR-2MAsIA-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-citruscue.jpg",
   "type": [
    "Promoter"
   ]
@@ -6666,7 +6666,7 @@ const CI={
    "https://de.ra.co/promoters/135485",
    "https://www.1000thingsmagazine.com/de/a/2176002/apartment-acht-kehrt-zurueck-wien-1150/"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-MH8GgjhYJYTXvRny-3zl8sw-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-apartment-acht.jpg"
  },
  "Restless": {
   "noLogo": "2026-11-15",
@@ -6735,7 +6735,7 @@ const CI={
    "https://www.esel.at/de/event/eardrum--02xgY75yWgbIT0j7somKQc",
    "https://termine.orf.at/fm4/veranstaltung/10-years-ventil-records-105772"
   ],
-  "logo": "https://f4.bcbits.com/img/0024915830_10.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-ventil-records.jpg",
   "founded": "2015"
  },
  "Captive Soul": {
@@ -6784,7 +6784,7 @@ const CI={
    "https://warda.at/?p=110196"
   ],
   "sc": "https://soundcloud.com/bass-cave",
-  "logo": "https://i1.sndcdn.com/avatars-000453643305-ky7683-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-bass-cave.jpg"
  },
  "LOVEDANCIN'": {
   "de": "Partyreihe aus Deutschland (u. a. Berlin und Köln), verbunden mit dem Label kickin up dust; in Wien mit einer Ausgabe im Funkhaus.",
@@ -6809,7 +6809,7 @@ const CI={
   "src": [
    "https://ra.co/events/2311188"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-AAgmOTeL5LQnMiAw-WYSVMg-t500x500.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-kann-will.jpg",
   "sc": "https://soundcloud.com/kann_und_will",
   "rules": {
    "aw": 1
@@ -6882,7 +6882,7 @@ const CI={
   ],
   "noLogo": "2026-11-11",
   "infoChk": "2026-11-15",
-  "logo": "https://f4.bcbits.com/img/0040074789_10.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-palazzo-recordings.jpg"
  },
  "Uniquely Journeys": {
   "de": "Neue Psytrance-Veranstaltung aus Wien, die mit „Maiden Voyage“ am 07.12.2026 in The Chamber (Hernalser Gürtel) ihre „Jungfernfahrt“ feiert.",
@@ -6942,7 +6942,7 @@ const CI={
   "founded": "2018",
   "from": "Österreich",
   "ig": "https://www.instagram.com/xperimentrecords/",
-  "logo": "https://static.ra.co/images/labels/xperimentrecords.jpg?dateUpdated=1743628603820",
+  "logo": "https://rave.wien/logos/lokal/c-xperiment-records.jpg",
   "src": [
    "https://de.ra.co/labels/25498",
    "https://ra.co/events/2584082",
@@ -6982,7 +6982,7 @@ const CI={
   "src": [
    "https://ra.co/dj/audio303"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-dQZEKFS50ypELVwU-w7LypA-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-audio303.jpg"
  },
  "It's George": {
   "alias": [
@@ -6997,7 +6997,7 @@ const CI={
   "src": [
    "https://ra.co/dj/itsgeorge!"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-x5BvyP28PzAxPtyE-NyGXxg-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-it-s-george.jpg"
  },
  "Vangardist": {
   "de": "Veranstalter der Party „Männer im Loft“ im The Loft in Wien (Tickets über Eventjet).",
@@ -7190,7 +7190,7 @@ const CI={
   "ig": "https://www.instagram.com/letitrollfestival/",
   "infoChk": "2026-11-20",
   "noLogo": "2026-11-20",
-  "logo": "https://letitroll.eu/wp-content/uploads/2026/09/lir27_logo-hybrid-768x213.png",
+  "logo": "https://rave.wien/logos/lokal/c-let-it-roll.png",
   "src": [
    "https://letitroll.eu/"
   ]
@@ -7243,7 +7243,7 @@ const CI={
   "en": "Vienna brand and party series with its own club nights between euro club and electro house; the first edition took place at Enzo in October 2026, followed in December 2026 by 'Good Girl Gone Bad' together with BARVY at Cupra City Garage.",
   "web": "https://shpilki.com/",
   "ig": "https://www.instagram.com/shpilki.official/",
-  "logo": "https://images.lumacdn.com/uploads/w8/2b77b2d6-2dc3-45e4-a1ad-aa90a8195546.png",
+  "logo": "https://rave.wien/logos/lokal/c-shpilki.jpg",
   "src": [
    "https://shpilki.com/",
    "https://luma.com/user/shpilki",
@@ -7262,7 +7262,7 @@ const CI={
    "Promoter"
   ],
   "ig": "https://www.instagram.com/barvyy/",
-  "logo": "https://images.lumacdn.com/avatars/rz/0f615621-3849-4472-9944-2524d67c661b.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-barvy.jpg",
   "src": [
    "https://luma.com/user/usr-nfQkCPBrYUfbv97",
    "https://luma.com/o9t4l05s",
@@ -7298,7 +7298,7 @@ const CI={
   "src": [
    "https://flucc.at/events/iGHALN-unlockme-garten-von-eben/"
   ],
-  "logo": "https://i1.sndcdn.com/avatars-FaV4gRRegp64iWSV-Dp6Yvg-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-unlock-me.jpg"
  },
  "Forbidden Frequency": {
   "de": "Junges, progressives DJ-Kollektiv aus Wien mit Fokus auf Nachwuchskünstler:innen; Partys mit Techno, Trance, House, Drum & Bass und Garage an wechselnden Orten wie Club Lucia, Loop und Kramladen.",
@@ -7389,7 +7389,7 @@ const CI={
   ],
   "from": "Wien",
   "web": "https://www.barracudamusic.at",
-  "logo": "https://www.barracudamusic.at/wp-content/themes/barracudamusic-theme/assets/logo_footer.png",
+  "logo": "https://rave.wien/logos/lokal/c-barracuda-music.png",
   "infoChk": "2026-11-20",
   "src": [
    "https://www.barracudamusic.at/barracuda-music/"
@@ -7427,7 +7427,7 @@ const CI={
   ],
   "noLogo": "2026-11-23",
   "infoChk": "2026-11-23",
-  "logo": "https://i1.sndcdn.com/avatars-000708163477-xxqys5-t500x500.jpg"
+  "logo": "https://rave.wien/logos/lokal/c-off-the-grid.jpg"
  },
  "RaveCon": {
   "de": "Partyreihe des Wiener Kunst- und Kulturvereins Mind Entertainment (Label Mind Entertainment Records) mit Techno und Hard Techno, zuletzt im Weberknecht und im Werk.",
@@ -7454,7 +7454,7 @@ const CI={
   "foundedNote": 1,
   "from": "Wien",
   "web": "https://verumgaudium.at/",
-  "logo": "https://verumgaudium.at/wp-content/uploads/2023/06/logo.png",
+  "logo": "https://rave.wien/logos/lokal/c-verum-gaudium.jpg",
   "src": [
    "https://verumgaudium.at/",
    "https://www.findxrave.at/"
@@ -7516,7 +7516,7 @@ const CI={
   "web": "https://sachsentrance.com/",
   "sc": "https://soundcloud.com/sachsentrance",
   "bc": "https://sachsentrance.bandcamp.com/",
-  "logo": "https://sachsentrance.com/_assets/e56114cb371acd52da0e63ec0e2dd39e/Images/Logos/Logo.svg",
+  "logo": "https://rave.wien/logos/lokal/c-sachsentrance.png",
   "members": [
    "RaverPik",
    "Atreo",
@@ -7698,7 +7698,7 @@ const CI={
    "Label"
   ],
   "bc": "https://schimmerstuttgart.bandcamp.com/",
-  "logo": "https://f4.bcbits.com/img/0034182722_10.jpg",
+  "logo": "https://rave.wien/logos/lokal/c-schimmer-records.jpg",
   "infoChk": "2026-12-24",
   "src": [
    "https://schimmerstuttgart.bandcamp.com/",
@@ -7819,7 +7819,7 @@ const VI={
    "Outdoor"
   ],
   "ig": "https://www.instagram.com/semmelweisklinik/",
-  "logo": "https://imgproxy.ra.co/_/quality:66/h:180/w:180/extend:1/rt:fill/enlarge:1/aHR0cHM6Ly9zdGF0aWMucmEuY28vaW1hZ2VzL2NsdWJzL3NlbW1lbHdlaXNrbGluaWsuanBnP2RhdGVVcGRhdGVkPTE3MjYwODc4Mzc0MzM=",
+  "logo": "https://rave.wien/logos/lokal/v-semmelweisklinik.jpg",
   "man": 1,
   "accChk": "2026-12-28"
  },
@@ -7844,7 +7844,7 @@ const VI={
   ],
   "noLogo": "2026-11-03",
   "infoChk": "2026-11-15",
-  "logo": "https://arena.wien/Portals/_default/Skins/ArenaWien/media/logo.png",
+  "logo": "https://rave.wien/logos/lokal/v-arena-wien.jpg",
   "opened": "1977",
   "floors": [
    "Große Halle",
@@ -7861,7 +7861,7 @@ const VI={
   "io": [
    "Outdoor"
   ],
-  "logo": "https://www.himmelundwasser.at/wp-content/uploads/2024/04/LOGO-COLOR-NO-STARS-No-Background-300x300.png",
+  "logo": "https://rave.wien/logos/lokal/v-himmel-und-wasser.png",
   "src": [
    "https://www.himmelundwasser.at/",
    "https://www.1000thingsmagazine.com/info/himmel-und-wasser/",
@@ -7888,7 +7888,7 @@ const VI={
   ],
   "noLogo": "2026-11-03",
   "infoChk": "2026-11-03",
-  "logo": "https://club-u.at/wp-content/uploads/2022/07/LOGO_big_n22-1024x579.jpg",
+  "logo": "https://rave.wien/logos/lokal/v-club-u.jpg",
   "man": 1,
   "accChk": "2026-11-23",
   "soundChk": "2026-12-15"
@@ -7929,7 +7929,7 @@ const VI={
   "infoChk": "2026-11-02",
   "web": "https://www.wienerwue.at/",
   "ig": "https://www.instagram.com/wienerwuerstelstand",
-  "logo": "https://ugc.production.linktr.ee/8f565329-36a3-464a-be52-218c9b2e5bee_Vergrunisierung-Pfeilgasse-Wurstelstand-credit-stefan-olah--1-.jpeg?io=true&size=thumbnail-feature-v1_0",
+  "logo": "https://rave.wien/logos/lokal/v-wiener-wurstelstand.jpg",
   "accChk": "2026-11-27"
  },
  "Hofburg Vienna": {
@@ -7946,7 +7946,7 @@ const VI={
   ],
   "web": "https://www.hofburg.com/en",
   "infoChk": "2026-11-15",
-  "logo": "https://hofburg.com/jart/prj3/hofburg/resources/images/hofburg-white.png",
+  "logo": "https://rave.wien/logos/lokal/v-hofburg-vienna.jpg",
   "floors": [
    "Festsaal",
    "Zeremoniensaal",
@@ -7975,7 +7975,7 @@ const VI={
    "https://ohschonhell.at/orte/grelle+forelle/3",
    "https://www.grelleforelle.com/"
   ],
-  "logo": "https://www.grelleforelle.com/wp-content/uploads/2016/08/cropped-favicon-270x270.png",
+  "logo": "https://rave.wien/logos/lokal/v-grelle-forelle.png",
   "io": [
    "Indoor"
   ],
@@ -8015,7 +8015,7 @@ const VI={
   ],
   "opened": "2006",
   "infoChk": "2026-10-31",
-  "logo": "https://imgproxy.ra.co/_/quality:66/h:180/w:180/extend:1/rt:fill/enlarge:1/aHR0cHM6Ly9zdGF0aWMucmEuY28vaW1hZ2VzL2NsdWJzL2F0LXdlcmsuanBnP2RhdGVVcGRhdGVkPTE2NTY5NDc0NzkyOTc=",
+  "logo": "https://rave.wien/logos/lokal/v-das-werk.jpg",
   "man": 1,
   "ig": "https://www.instagram.com/daswerk_wien/",
   "accChk": "2026-11-23"
@@ -8038,7 +8038,7 @@ const VI={
   ],
   "man": 1,
   "infoChk": "2026-10-31",
-  "logo": "https://imgproxy.ra.co/_/quality:66/h:180/w:180/extend:1/rt:fill/enlarge:1/aHR0cHM6Ly9zdGF0aWMucmEuY28vaW1hZ2VzL2NsdWJzL2ZsdWNjLnBuZz9kYXRlVXBkYXRlZD0xNzIyODY4Mzk5NDMz",
+  "logo": "https://rave.wien/logos/lokal/v-flucc.jpg",
   "alias": [
    "FLUCC Wanne",
    "FLUCC Deck",
@@ -8062,7 +8062,7 @@ const VI={
    "Indoor"
   ],
   "infoChk": "2026-11-02",
-  "logo": "https://vorteilsclub.wien.at/file/vorteilsclub/partner/logo-image/logo-image_sass-music-club.5d005c62855e8d0243bdb2c27012cc61.jpeg",
+  "logo": "https://rave.wien/logos/lokal/v-sass-music-club.jpg",
   "logoBg": "#ffffff",
   "man": 1,
   "ig": "https://www.instagram.com/sassmusicclub/",
@@ -8088,7 +8088,7 @@ const VI={
   ],
   "web": "https://www.praterstrasse.wien/",
   "infoChk": "2026-11-02",
-  "logo": "https://imgproxy.ra.co/_/quality:66/h:180/w:180/extend:1/rt:fill/enlarge:1/aHR0cHM6Ly9zdGF0aWMucmEuY28vaW1hZ2VzL2NsdWJzL3Byc3RfcmFfbG9nb196ZWljaGVuZmxhLWNoZS0xLnBuZz9kYXRlVXBkYXRlZD0xNzc0NTM1MzAzNTkw",
+  "logo": "https://rave.wien/logos/lokal/v-prst.jpg",
   "man": 1,
   "ig": "https://www.instagram.com/prst.club/",
   "accChk": "2026-11-23"
@@ -8102,7 +8102,7 @@ const VI={
    "https://ohschonhell.at/orte/exil/914",
    "https://www.club-exil.at/en"
   ],
-  "logo": "https://www.club-exil.at/logo.svg",
+  "logo": "https://rave.wien/logos/lokal/v-club-exil.png",
   "io": [
    "Indoor"
   ],
@@ -8130,7 +8130,7 @@ const VI={
    "Indoor"
   ],
   "infoChk": "2026-11-02",
-  "logo": "https://static.ra.co/images/clubs/kramladen.jpeg?dateUpdated=1716563846587",
+  "logo": "https://rave.wien/logos/lokal/v-kramladen.jpg",
   "man": 1,
   "accChk": "2026-11-23",
   "soundChk": "2026-12-15"
@@ -8150,7 +8150,7 @@ const VI={
   ],
   "infoChk": "2026-12-15",
   "web": "https://www.celeste.co.at/",
-  "logo": "https://www.celeste.co.at/img/logosmall.png",
+  "logo": "https://rave.wien/logos/lokal/v-celeste.png",
   "ig": "https://www.instagram.com/celeste_wien/",
   "accChk": "2026-11-23",
   "soundChk": "2026-12-15"
@@ -8197,7 +8197,7 @@ const VI={
    "Indoor"
   ],
   "infoChk": "2026-12-15",
-  "logo": "https://fra1.digitaloceanspaces.com/ntry2prod/org_images/290816/small/tagada_logo.png?1701099871",
+  "logo": "https://rave.wien/logos/lokal/v-tagada.png",
   "accChk": "2026-11-23",
   "ig": "https://www.instagram.com/tagada.club/",
   "soundChk": "2026-12-15"
@@ -8211,7 +8211,7 @@ const VI={
    "https://www.1000thingsmagazine.com/de/a/2153427/wien-hat-einen-neuen-club-in-den-stadtbahnboegen/",
    "https://www.technoairlines.com/club/club-lucia-vienna"
   ],
-  "logo": "https://www.clublucia.at/wp-content/uploads/2025/05/LUCIA-FINAL-white-1-1024x968.png",
+  "logo": "https://rave.wien/logos/lokal/v-club-lucia.png",
   "io": [
    "Indoor"
   ],
@@ -8256,7 +8256,7 @@ const VI={
  },
  "Libelle": {
   "web": "https://www.libelle.at/",
-  "logo": "https://www.libelle.at/wp-content/uploads/2024/03/cropped-Libelle_Logo-270x270.png",
+  "logo": "https://rave.wien/logos/lokal/v-libelle.jpg",
   "src": [
    "https://www.libelle.at/",
    "https://www.1000thingsmagazine.com/de/a/2045907/sex-positive-partys-wien/",
@@ -8304,7 +8304,7 @@ const VI={
    "Salon",
    "Sonnendecks"
   ],
-  "logo": "https://assets-s3.welocally.at/shrine/store/fdb7dbe8a7bf036d6f0ac22885b8b3d2.png",
+  "logo": "https://rave.wien/logos/lokal/v-usus-am-wasser.jpg",
   "web": "https://amwasser.wien",
   "man": 1,
   "infoChk": "2026-11-02"
@@ -8408,7 +8408,7 @@ const VI={
    "Flex Café"
   ],
   "infoChk": "2026-10-31",
-  "logo": "https://flex.at/wp-content/uploads/2022/05/Flex-Logo-weiss.svg",
+  "logo": "https://rave.wien/logos/lokal/v-flex.png",
   "man": 1,
   "ig": "https://www.instagram.com/flexvienna_official/",
   "accChk": "2026-11-23"
@@ -8434,7 +8434,7 @@ const VI={
   "web": "https://www.ottakringerbrauerei.at",
   "infoChk": "2026-11-02",
   "opened": "1837",
-  "logo": "https://schoenborngasse.vbs.ac.at/wp-content/uploads/sites/14/2022/11/ottakringer-brauerei-logo-768x768.jpg",
+  "logo": "https://rave.wien/logos/lokal/v-ottakringer-brauerei.jpg",
   "man": 1,
   "soundChk": "2026-12-17",
   "accChk": "2026-12-17"
@@ -8475,7 +8475,7 @@ const VI={
   ],
   "infoChk": "2026-11-02",
   "opened": "1980",
-  "logo": "https://falco.net/wp-content/uploads/2017/01/u4logo-1-678x381.jpg",
+  "logo": "https://rave.wien/logos/lokal/v-u4.jpg",
   "man": 1
  },
  "Funkhaus": {
@@ -8515,7 +8515,7 @@ const VI={
    "https://www.wien.info/de/essen-trinken/bars-clubs/live-locations/rhiz-356666",
    "https://wien.info/en/dine-drink/bars-clubs/nightlife-under-subway-354334"
   ],
-  "logo": "https://rhiz.wien/wp-content/uploads/2026/01/cropped-favicon-270x270.png",
+  "logo": "https://rave.wien/logos/lokal/v-rhiz.png",
   "io": [
    "Indoor"
   ],
@@ -8579,7 +8579,7 @@ const VI={
   "en": "Large nightclub in Vienna's Prater at Riesenradplatz – according to Vienna Tourism Austria's largest disco, with two levels, three floors and twelve bars; musically broad, from techno, house, EDM, drum & bass and trance to hip-hop and 90s/2000s.",
   "web": "https://www.praterdome.at",
   "opened": "2008",
-  "logo": "https://praterdome.at/media/default/_targets/override/images/praterdome-logo.png?v=1793200157",
+  "logo": "https://rave.wien/logos/lokal/v-prater-dome.png",
   "floors": [
    "Main Floor"
   ],
@@ -8717,7 +8717,7 @@ const VI={
   "io": [
    "Indoor"
   ],
-  "logo": "https://loop.co.at/wp-content/uploads/2022/02/copy-loop-logo_white.jpg",
+  "logo": "https://rave.wien/logos/lokal/v-loop.jpg",
   "infoChk": "2026-12-15",
   "ig": "https://www.instagram.com/loopwien/",
   "accChk": "2026-11-23",
@@ -8804,7 +8804,7 @@ const VI={
    "chris deeper"
   ],
   "resSrc": "https://ra.co/events/2306531",
-  "logo": "https://theinnercircle.at/circlelogo.svg",
+  "logo": "https://rave.wien/logos/lokal/v-the-inner-circle.png",
   "man": 1,
   "web": "https://theinnercircle.at/",
   "floors": [
@@ -8912,7 +8912,7 @@ const VI={
    "Initiativenraum"
   ],
   "infoChk": "2026-11-15",
-  "logo": "https://www.wuk.at/_assets/328332009003ebcdcb057b608a3f893a/Images/logo.svg",
+  "logo": "https://rave.wien/logos/lokal/v-wuk.png",
   "src": [
    "https://www.wuk.at/en/offers/renting-spaces/"
   ],
@@ -8988,7 +8988,7 @@ const VI={
   "en": "Nightclub on Krugerstraße in Vienna's 1st district, a short walk from Stephansplatz and Karlsplatz. Open Fridays and Saturdays from 11 pm to 4 am; the programme mostly features themed nights with hip-hop and reggaeton, afrobeats, dancehall, R&B and old school.",
   "web": "https://www.krugerclub.at/",
   "ig": "https://www.instagram.com/kruger.club/",
-  "logo": "https://www.krugerclub.at/wp-content/uploads/2026/06/KrugerClub_Site_Logo.png",
+  "logo": "https://rave.wien/logos/lokal/v-kruger-club.png",
   "src": [
    "https://www.krugerclub.at/"
   ],
@@ -9007,7 +9007,7 @@ const VI={
   ],
   "infoChk": "2026-11-20",
   "noLogo": "2026-11-20",
-  "logo": "https://www.cupraofficial.com/etc.clientlibs/cupra-website/components/clientlibs/resources/icons/logos/logo-cupra.svg",
+  "logo": "https://rave.wien/logos/lokal/v-cupra-city-garage.png",
   "accChk": "2026-11-23"
  },
  "Schloss Cobenzl": {
@@ -9020,7 +9020,7 @@ const VI={
   "floors": [
    "Kuppelsaal"
   ],
-  "logo": "https://weitsichtcobenzl.at/wp-content/uploads/2022/02/weitsichtcobenzl_logo_01.svg",
+  "logo": "https://rave.wien/logos/lokal/v-schloss-cobenzl.png",
   "infoChk": "2026-11-20",
   "src": [
    "https://www.weitsicht-cobenzl.at/"
@@ -9036,7 +9036,7 @@ const VI={
   "en": "Club in a former pedestrian underpass beneath the Ringstraße between the Kunsthistorisches Museum and the Hofburg, open since 2003 with a futuristic interior; disco, hip-hop, RnB and house, minimum age 21.",
   "web": "https://www.club-passage.at/",
   "opened": "2003",
-  "logo": "https://static.wixstatic.com/media/b563df_d6fbd0c1a9b642ab9783a57b6d91b0ff~mv2.png",
+  "logo": "https://rave.wien/logos/lokal/v-babenberger-passage.png",
   "src": [
    "https://www.club-passage.at/",
    "https://www.wien.info/de/essen-trinken/bars-clubs/clubs-discos/passage-355196"
@@ -9130,7 +9130,7 @@ const VI={
   "de": "Kleine Bar in der Heumühlgasse im 4. Bezirk, nahe Naschmarkt – „das Wohnzimmer des Universums“. Geöffnet Do–Sa ab 18 Uhr.",
   "en": "Small bar on Heumühlgasse in Vienna’s 4th district near the Naschmarkt – ‘the living room of the universe’. Open Thu–Sat from 6pm.",
   "web": "https://weltraumbar.at/",
-  "logo": "https://weltraumbar.at/assets/logo.png",
+  "logo": "https://rave.wien/logos/lokal/v-weltraum.png",
   "io": [
    "Indoor"
   ],
@@ -9181,7 +9181,7 @@ const VI={
   "src": [
    "https://tmnl.live/event/opening-festival/"
   ],
-  "logo": "https://tmnl.live/img/logo-tmnl.png",
+  "logo": "https://rave.wien/logos/lokal/v-tmnl-vienna.png",
   "ig": "https://www.instagram.com/tmnl.vienna/",
   "infoChk": "2026-12-12",
   "accChk": "2026-12-12"
@@ -9288,7 +9288,7 @@ const VI={
   "de": "Unabhängiger Art Space in Neubau, getragen von einem Kulturverein: Ausstellungen, Performance, Konzerte und Clubnächte; der Raum fasst bis zu 250 Personen und wird auch für Raves vermietet.",
   "en": "Independent art space in Neubau run by a cultural association: exhibitions, performance, concerts and club nights; the space holds up to 250 people and is also rented out for raves.",
   "web": "https://www.culture-clubhouse.com/",
-  "logo": "https://www.culture-clubhouse.com/wp-content/themes/culture-clubhouse/assets/img/cch-logo.png",
+  "logo": "https://rave.wien/logos/lokal/v-culture-clubhouse.png",
   "infoChk": "2026-12-27",
   "accChk": "2026-12-27"
  }
