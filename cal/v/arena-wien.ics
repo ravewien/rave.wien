@@ -66,9 +66,10 @@ DTSTART;TZID=Europe/Vienna:20270902T200000
 DTEND;TZID=Europe/Vienna:20270903T010000
 SUMMARY:Kruder & Dorfmeister
 LOCATION:Arena Wien\, Baumgasse 80\, 1030 Wien
-DESCRIPTION:Kruder & Dorfmeister\n\nDas Wiener Downtempo-Duo Kruder & Dor
- fmeister\, Wegbereiter des Vienna Sound der 1990er\, spielt in der Arena
-  Wien.\n\nhttps://rave.wien/e/2027-09-02-kruder-dorfmeister
+DESCRIPTION:Kruder & Dorfmeister\nEintritt: ab 69 €\n\nDas Wiener Downt
+ empo-Duo Kruder & Dorfmeister\, Wegbereiter des Vienna Sound der 1990er\
+ , spielt in der Arena Wien.\n\nhttps://rave.wien/e/2027-09-02-kruder-dor
+ fmeister
 URL:https://rave.wien/e/2027-09-02-kruder-dorfmeister
 END:VEVENT
 BEGIN:VEVENT

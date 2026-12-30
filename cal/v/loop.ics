@@ -154,6 +154,19 @@ DESCRIPTION:N.D.\, SKIMA\, Mücke\nVeranstalter: Phase Vault Vienna\nEint
 URL:https://rave.wien/e/2027-01-29-phase-01
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-30-dubgarden-pres-dub-techno-special@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T200000
+DTEND;TZID=Europe/Vienna:20270131T040000
+SUMMARY:Dubgarden pres. Dub Techno Special
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Pulsinger & IRL\, Mantsche & Hindz\, Morten B.\, Dj Odd\, Hyk
+ o Dubz\nVeranstalter: Dubgarden\nEintritt: Freie Spende\n\nDub-Techno-Ab
+ end im Loop\; Pulsinger & IRL spielen live.\n\nhttps://rave.wien/e/2027-
+ 01-30-dubgarden-pres-dub-techno-special
+URL:https://rave.wien/e/2027-01-30-dubgarden-pres-dub-techno-special
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-10-31-black-signal@rave.wien
 DTSTAMP:20261031T000000Z
 DTSTART;TZID=Europe/Vienna:20261031T233000

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Kolobok · rave.wien
+X-WR-CALNAME:kolobok · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,20 +26,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-01-21-donnerstag-nacht-selektion-005@rave.wien
-DTSTAMP:20270121T000000Z
-DTSTART;TZID=Europe/Vienna:20270121T230000
-DTEND;TZID=Europe/Vienna:20270122T060000
-SUMMARY:Donnerstag Nacht – selektion 005
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Mariephi\, Moff & Tarkin\, Kolobok\nVeranstalter: selektion\n
- Eintritt: 10–15 € / Studierende 0–5 €\n\nDonnerstag Nacht im SAS
- S Music Club als fünfte Ausgabe der Reihe „selektion“\, von 23 bis 
- 6 Uhr mit Mariephi\, dem Duo Moff & Tarkin und Kolobok\; weitere Details
-  folgen laut Club. Eintritt 10–15 €\, für Studierende 0–5 €\, i
- nklusive Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem
-  Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2027-0
- 1-21-donnerstag-nacht-selektion-005
-URL:https://rave.wien/e/2027-01-21-donnerstag-nacht-selektion-005
+UID:2026-12-31-saturnalia-2027-magika-nye@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T180000
+DTEND;TZID=Europe/Vienna:20270101T130000
+SUMMARY:SATURNALIA 2027 – MAGIKA NYE
+LOCATION:Motorenwerk\, Altmannsdorfer Straße 144\, 1230 Wien
+DESCRIPTION:Djane Stone\, Bass\, kolobok\, Patrik Pagan\, Vanessa Sa\, Li
+ m Banda\nVeranstalter: Magika\n\nDas Kollektiv Magika feiert Silvester u
+ nter dem Motto „Saturnalia – Welcome to Circtopia“: 19 Stunden bis
+  in den Neujahrstag. Techno Airlines und RA führen zwei Einträge (31.1
+ 2. ab 19 Uhr und 1.1. ab 0 Uhr) mit demselben Line-up.\n\nhttps://rave.w
+ ien/e/2026-12-31-saturnalia-2027-magika-nye
+URL:https://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
 END:VEVENT
 END:VCALENDAR

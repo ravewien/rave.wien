@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:DJ Odd · rave.wien
+X-WR-CALNAME:Dj Odd · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,52 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2027-02-06-sama-recordings-pres-schweben@rave.wien
-DTSTAMP:20270206T000000Z
-DTSTART;TZID=Europe/Vienna:20270206T210000
-DTEND;TZID=Europe/Vienna:20270207T050000
-SUMMARY:sama recordings pres. schweben
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Chewlie\, Jan Loup\, nastynancy\, Moosiqunt\, DJ Odd\, yarx\n
- Veranstalter: sama recordings\nEintritt: 16\,95–22\,60 €\n\nDas Wien
- er Label sama recordings bringt seine Reihe s c h w e b e n in den Club 
- Lucia – eine Nacht mit Live- und DJ-Sets zwischen Footwork und Drum & 
- Bass. Live spielt Chewlie\, dazu DJ-Sets von Jan Loup\, nastynancy\, Moo
- siqunt\, DJ Odd und yarx. Tickets gibt es als Supporter- und Regular-Stu
- fe\; es gilt ein Code of Conduct. Gefördert von Stadt Wien Kultur.\n\nh
- ttps://rave.wien/e/2027-02-06-sama-recordings-pres-schweben
-URL:https://rave.wien/e/2027-02-06-sama-recordings-pres-schweben
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-07-hallraum@rave.wien
-DTSTAMP:20261107T000000Z
-DTSTART;TZID=Europe/Vienna:20261107T220000
-DTEND;TZID=Europe/Vienna:20261108T030000
-SUMMARY:Hallraum
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:Observer\, Hiff\, Shyborg\, DJ Odd\nVeranstalter: Hallraum\n\
- n„Eine Nacht endet. Eine andere nimmt Gestalt an.“ – die Techno-Re
- ihe Hallraum ist zurück im Tagada am Yppenplatz. Es spielen Observer\, 
- Hiff\, Shyborg und DJ Odd\; weitere Infos zu den Acts nennt die Ankündi
- gung nicht. Beginn 22:00\, Preis und Ende sind nicht angegeben.\n\nhttps
- ://rave.wien/e/2026-11-07-hallraum
-URL:https://rave.wien/e/2026-11-07-hallraum
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-04-off-the-grid-x-acid-lambada@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T220000
-DTEND;TZID=Europe/Vienna:20261205T040000
-SUMMARY:Off The Grid x Acid Lambada
-LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
-DESCRIPTION:B.Ranks\, Claromor\, DJ Odd\, LNKMN\, Peletronic\, Rapha Read
- y\nVeranstalter: Off The Grid\, Acid Lambada\n\nDie Crews Off The Grid u
- nd Acid Lambada führen ihre gemeinsame Party-Tradition im Tagada fort. 
- Beide teilen laut Ankündigung die Liebe zu House\, UK Garage\, Breaks u
- nd Electro und haben noch viele andere Sounds in den Plattenkisten. Es s
- pielen B.Ranks\, Claromor\, DJ Odd\, LNKMN\, Peletronic und Rapha Ready\
- , von 22 bis 4 Uhr. Eintritt nicht angegeben.\n\nhttps://rave.wien/e/202
- 6-12-04-off-the-grid-x-acid-lambada
-URL:https://rave.wien/e/2026-12-04-off-the-grid-x-acid-lambada
+UID:2027-01-30-dubgarden-pres-dub-techno-special@rave.wien
+DTSTAMP:20270130T000000Z
+DTSTART;TZID=Europe/Vienna:20270130T200000
+DTEND;TZID=Europe/Vienna:20270131T040000
+SUMMARY:Dubgarden pres. Dub Techno Special
+LOCATION:Loop\, Lerchenfelder Gürtel\, Stadtbahnbogen 27\, 1080 Wien
+DESCRIPTION:Pulsinger & IRL\, Mantsche & Hindz\, Morten B.\, Dj Odd\, Hyk
+ o Dubz\nVeranstalter: Dubgarden\nEintritt: Freie Spende\n\nDub-Techno-Ab
+ end im Loop\; Pulsinger & IRL spielen live.\n\nhttps://rave.wien/e/2027-
+ 01-30-dubgarden-pres-dub-techno-special
+URL:https://rave.wien/e/2027-01-30-dubgarden-pres-dub-techno-special
 END:VEVENT
 END:VCALENDAR
