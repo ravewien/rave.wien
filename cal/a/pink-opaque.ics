@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-16-am-topia@rave.wien
+DTSTAMP:20270116T000000Z
+DTSTART;TZID=Europe/Vienna:20270116T220000
+DTEND;TZID=Europe/Vienna:20270117T040000
+SUMMARY:am:topia
+LOCATION:Tagada\, Brunnengasse 76\, 1160 Wien
+DESCRIPTION:Kat.lysa\, Nilya\, Pink Opaque\, RENIA\nVeranstalter: am:topi
+ a\nEintritt: 8 €\n\nNeue Ausgabe der Reihe am:topia\, diesmal im Tagad
+ a in Ottakring ab 22 Uhr (die letzte Ausgabe fand im August 2026 im Cele
+ ste statt). Es spielen Kat.lysa\, Nilya und RENIA.\n\nhttps://rave.wien/
+ e/2027-01-16-am-topia
+URL:https://rave.wien/e/2027-01-16-am-topia
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-02-05-push-w-gigi-fm@rave.wien
 DTSTAMP:20270205T000000Z
 DTSTART;TZID=Europe/Vienna:20270205T230000

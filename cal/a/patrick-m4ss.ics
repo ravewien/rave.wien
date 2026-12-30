@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-08-demolition-de-la-blithe@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T235900
+DTEND;TZID=Europe/Vienna:20270109T050000
+SUMMARY:Démolition de la Blithe
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Zlatko\, Dj Goldblume\, Ethical:damage\, Patrick M4SS\, Eduar
+ d von Edlingen\nEintritt frei\n\nClubnacht „Démolition de la Blithe
+ “ im Club Lucia in den Gürtelbögen\, ab Mitternacht.\n\nhttps://rave
+ .wien/e/2027-01-08-demolition-de-la-blithe
+URL:https://rave.wien/e/2027-01-08-demolition-de-la-blithe
+END:VEVENT
+BEGIN:VEVENT
 UID:2025-09-06-impulse-and-friends-vol-2@rave.wien
 DTSTAMP:20250906T000000Z
 DTSTART;VALUE=DATE:20250906

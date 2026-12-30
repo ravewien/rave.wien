@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:mister bellini · rave.wien
+X-WR-CALNAME:Mister Bellini · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,20 +26,18 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-05-panzerschokolade@rave.wien
-DTSTAMP:20261205T000000Z
-DTSTART;TZID=Europe/Vienna:20261205T220000
-DTEND;TZID=Europe/Vienna:20261206T030000
+UID:2027-01-15-panzerschokolade@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T220000
+DTEND;TZID=Europe/Vienna:20270116T060000
 SUMMARY:Panzerschokolade
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Bibi & Tina\, emr miranda\, faz og\, mister bellini\, pazzo\,
-  Abraham wurstkessel\nVeranstalter: Panzerschokolade\nEintritt: Freie Sp
- ende\n\nPanzerschokolade im FLUCC Deck ab 22:00 Uhr. Laut FLUCC reicht d
- ie Bandbreite der Nacht von Electro\, Ghetto\, Hard House und Juke über
-  Jungle und Gabber bis zu Hardcore\, Speedcore und Noise. Im Lineup steh
- en Bibi & Tina\, emr miranda\, faz og\, mister bellini\, pazzo und Abrah
- am wurstkessel. Preis und Ende sind noch nicht veröffentlicht.\n\nhttps
- ://rave.wien/e/2026-12-05-panzerschokolade
-URL:https://rave.wien/e/2026-12-05-panzerschokolade
+DESCRIPTION:dj blackout\, cave people\, edith tiaf\, evren da concecao\, 
+ faz og\, Mister Bellini\nVeranstalter: Panzerschokolade\nEintritt: Freie
+  Spende\n\nNeue Ausgabe der Wiener Partyreihe Panzerschokolade\, seit 20
+ 10 Treffpunkt für Breakcore\, Jungle\, Gabber und experimentelle Clubmu
+ sik\, diesmal im FLUCC Deck ab 22:00.\n\nhttps://rave.wien/e/2027-01-15-
+ panzerschokolade
+URL:https://rave.wien/e/2027-01-15-panzerschokolade
 END:VEVENT
 END:VCALENDAR

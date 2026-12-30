@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:PartyPauli · rave.wien
+X-WR-CALNAME:PARTYPAULI · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,74 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2025-10-03-fm4-unlimited-im-prater@rave.wien
-DTSTAMP:20251003T000000Z
-DTSTART;TZID=Europe/Vienna:20251003T180000
-DTEND;TZID=Europe/Vienna:20251003T230000
-SUMMARY:FM4 Unlimited im Prater
-LOCATION:Prater (Calafatiplatz)\, Calafatiplatz\, 1020 Wien
-DESCRIPTION:Anna Ullrich\, Oberst & Buchner\, PartyPauli\nVeranstalter: F
- M4 Unlimited\nEintritt: Gratis\n\nVier DJ-Stages am Calafatiplatz\, Afte
- rshow in der Pratersauna. Lineup unvollständig.\n\nhttps://rave.wien/e/
- 2025-10-03-fm4-unlimited-im-prater
-URL:https://rave.wien/e/2025-10-03-fm4-unlimited-im-prater
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-13-zuckerwatt-w-mija@rave.wien
-DTSTAMP:20261113T000000Z
-DTSTART;TZID=Europe/Vienna:20261113T230000
-DTEND;TZID=Europe/Vienna:20261114T060000
-SUMMARY:Zuckerwatt w/ MIJA
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:MIJA\, PartyPauli\, Who is Ela¿\, DJ Backstage\, ENJA\, Spud
-  Bencer\, Voltmarie\nVeranstalter: Zuckerwatt\, Cybertribe\nEintritt: VV
- K 16 - 20€ + Abendkasse\n\nZuckerwatt holt MIJA in die Grelle Forelle\
- ; die US-Künstlerin („Born to chill\, forced to DJ“) ist eine viels
- eitige Multidisziplin-Artist und betreibt das DIY-Label Never B Alone\, 
- dessen Releases die Artists gemeinsam auswählen. Ihre EPs „Summer Gro
- ove“ und „Soft Groove“ verbinden Hardgroove mit House\, Techno und
-  Funk. Am Mainfloor spielen außerdem PartyPauli und Who is Ela¿. Die K
- itchen wird von Cybertribe gehostet mit DJ Backstage\, ENJA\, Spud Bence
- r und Voltmarie. Einlass und Abendkassa ab 23:00\, Vorverkauf über tick
- et.io.\n\nhttps://rave.wien/e/2026-11-13-zuckerwatt-w-mija
-URL:https://rave.wien/e/2026-11-13-zuckerwatt-w-mija
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-11-27-bassbussi-allstars-3-years-anniversary@rave.wien
-DTSTAMP:20261127T000000Z
-DTSTART;TZID=Europe/Vienna:20261127T230000
-DTEND;TZID=Europe/Vienna:20261128T060000
-SUMMARY:Bassbussi Allstars – 3 Years Anniversary
-LOCATION:The Loft\, Lerchenfelder Gürtel 37\, 1160 Wien
-DESCRIPTION:Andrew Ahmed\, Sluzy\, PartyPauli\, maro\, Arman Shadow\, Lea
- nne\, Ave Maria\, Christella\, WO.IZZY\, DJ Parkverbot\, Aschenbrenner\,
-  Zeq\, Anatol\, Pinklotion\nVeranstalter: Bassbussi\nEintritt: 11 €\n\
- nBassbussi feiert den dritten Geburtstag im The Loft mit einem „BB-All
- stars B2B Special“: drei Jahre Bass\, Nächte am Dancefloor und gemein
- same Erinnerungen. Oben spielen Andrew Ahmed b2b Sluzy\, PartyPauli b2b 
- Maro und Arman Shadow b2b Leanne\, unten Ave Maria b2b Christella\, WO.I
- ZZY b2b DJ Parkverbot\, Aschenbrenner b2b Zeq und Anatol b2b Pinklotion 
- – alle Sets als B2B. Start 23:00\, Eintritt 15 €. Set-Zeiten\, Ende 
- und Mindestalter nennt die Location nicht.\n\nhttps://rave.wien/e/2026-1
- 1-27-bassbussi-allstars-3-years-anniversary
-URL:https://rave.wien/e/2026-11-27-bassbussi-allstars-3-years-anniversary
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-11-klang-with-909-racing-team@rave.wien
-DTSTAMP:20261211T000000Z
-DTSTART;TZID=Europe/Vienna:20261211T230000
-DTEND;TZID=Europe/Vienna:20261212T050000
-SUMMARY:Klang with 909 Racing Team
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:909 Racing Team\, Leonardo\, PartyPauli\nVeranstalter: ZwoKol
- lektiv\n\nAchtung\, neues Datum: „Klang“ findet am Freitag\, 11.12. 
- statt – nicht wie zuerst auf Resident Advisor angegeben am 10.12. Im C
- lub Praterstraße spielt das 909 Racing Team aus Köln\, das Duo aus Mik
- e Momburg und Domenik Deckert\, mit einer treibenden Mischung aus hartem
-  und progressivem House für die Peak-Time. Dazu spielen Leonardo b2b Pa
- rtyPauli vom ZwoKollektiv. Beginn 23 Uhr\; Preis und Ende sind noch nich
- t veröffentlicht.\n\nhttps://rave.wien/e/2026-12-11-klang-with-909-raci
- ng-team
-URL:https://rave.wien/e/2026-12-11-klang-with-909-racing-team
+UID:2027-01-08-loose-rhythms@rave.wien
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=Europe/Vienna:20270108T220000
+DTEND;TZID=Europe/Vienna:20270109T060000
+SUMMARY:LOOSE RHYTHMS
+LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
+DESCRIPTION:OLERO\, PARTYPAULI\, KENJI\nEintritt: 10–15 €\n\nLOOSE RH
+ YTHMS startet im Funkhaus in der Argentinierstraße ins neue Jahr. OLERO
+ \, PARTYPAULI und KENJI spielen nacheinander eine Mischung aus Disco\, F
+ unk und House.\n\nhttps://rave.wien/e/2027-01-08-loose-rhythms
+URL:https://rave.wien/e/2027-01-08-loose-rhythms
 END:VEVENT
 END:VCALENDAR

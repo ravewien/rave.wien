@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//rave.wien//Kalender//DE
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wiener Wetter · rave.wien
+X-WR-TIMEZONE:Europe/Vienna
+X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Vienna
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2027-01-09-wiener-wetter-pres-sturmwarnung-2-0@rave.wien
+DTSTAMP:20270109T000000Z
+DTSTART;TZID=Europe/Vienna:20270109T200000
+DTEND;TZID=Europe/Vienna:20270110T033000
+SUMMARY:Wiener Wetter pres. STURMWARNUNG 2.0
+LOCATION:Roter Bogen\, Lerchenfelder Gürtel\, U-Bahnbogen 36\, 1080 Wien
+DESCRIPTION:Puffzack\, P.tah\, Saint A\, Moodlift\, XOXO CARO\, LeeuwY\nV
+ eranstalter: Wiener Wetter\nEintritt frei\n\nZweite Ausgabe von Sturmwar
+ nung. Freier Eintritt nur mit verpflichtender Voranmeldung über die Web
+ site von Wiener Wetter\; zum Auftakt (20:00–21:30) gibt es ein Beer-Po
+ ng-Turnier.\n\nhttps://rave.wien/e/2027-01-09-wiener-wetter-pres-sturmwa
+ rnung-2-0
+URL:https://rave.wien/e/2027-01-09-wiener-wetter-pres-sturmwarnung-2-0
+END:VEVENT
+END:VCALENDAR

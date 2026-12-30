@@ -32,10 +32,10 @@ DTSTART;TZID=Europe/Vienna:20270226T230000
 DTEND;TZID=Europe/Vienna:20270227T040000
 SUMMARY:SIGNAL presents HI-LO
 LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:HI-LO\nVeranstalter: SIGNAL\n\nDie Reihe SIGNAL holt HI-LO in
-  den O der Klub – das Techno-Projekt des niederländischen Produzenten
-  Oliver Heldens. Beginn 23 Uhr\; Preis noch nicht bekannt.\n\nhttps://ra
- ve.wien/e/2027-02-26-signal-presents-hi-lo
+DESCRIPTION:HI-LO\nVeranstalter: SIGNAL\nEintritt: 15 €\n\nDie Reihe SI
+ GNAL holt HI-LO in den O der Klub – das Techno-Projekt des niederländ
+ ischen Produzenten Oliver Heldens.\n\nhttps://rave.wien/e/2027-02-26-sig
+ nal-presents-hi-lo
 URL:https://rave.wien/e/2027-02-26-signal-presents-hi-lo
 END:VEVENT
 END:VCALENDAR
