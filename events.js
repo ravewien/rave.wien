@@ -13096,9 +13096,9 @@ const AR={
   ]
  },
  "Alex Maurer": {
-  "noLinks": "2026-11-03",
-  "noImg": "2026-11-03",
-  "infoChk": "2026-11-03",
+  "noLinks": "2026-12-30",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "spChk": "2026-11-30"
  },
  "DJ Bottleghost": {
@@ -13375,10 +13375,16 @@ const AR={
   "spChk": "2026-11-23"
  },
  "Foxloe": {
-  "noImg": "2026-12-10",
+  "noImg": "2026-12-30",
   "noLinks": "2026-12-10",
-  "infoChk": "2026-12-10",
-  "spChk": "2026-12-10"
+  "infoChk": "2026-12-30",
+  "spChk": "2026-12-10",
+  "links": {
+   "ig": "https://www.instagram.com/foxloe__/"
+  },
+  "src": [
+   "https://sassvienna.com/de/programm/event/selektion_007"
+  ]
  },
  "Reinhard Zach": {
   "noImg": "2026-10-28",
@@ -13533,7 +13539,7 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "Pinklotion": {
-  "noImg": "2026-11-15",
+  "noImg": "2026-12-30",
   "links": {
    "sc": "https://soundcloud.com/mrpinklotion",
    "sp": "https://open.spotify.com/artist/4Q0un5ERRURM3xJyzAwdHF"
@@ -13554,7 +13560,7 @@ const AR={
    "https://soundcloud.com/radiorudina/almost-pinkcast-mel-b2b-pinklotion-b2b-bludhound",
    "https://soundcloud.com/radiorudina/pinklotion"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "sets": [
    {
     "t": "Pinklotion – Radio Rudina",
@@ -13605,12 +13611,18 @@ const AR={
   ]
  },
  "Kristus": {
-  "noImg": "2026-11-26",
-  "infoChk": "2026-11-26",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "noLinks": "2026-11-26",
   "spChk": "2026-11-26",
   "alias": [
    "KRISTUS"
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/kristus"
+  },
+  "genres": [
+   "Techno"
   ]
  },
  "Pitch Madattak": {
@@ -15232,13 +15244,15 @@ const AR={
    "https://soundcloud.com/herzfrequenz_techno/rantom-impulse-021124",
    "https://soundcloud.com/technowereld/premiere-rantom-crowd-control-gdnva01",
    "https://ra.co/events/2382527",
-   "https://ra.co/events/2143849"
+   "https://ra.co/events/2143849",
+   "https://www.daswerk.org/"
   ],
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "noLinks": "2026-10-31",
   "links": {
-   "sc": "https://soundcloud.com/rantom_official"
+   "sc": "https://soundcloud.com/rantom_official",
+   "ig": "https://www.instagram.com/rantom.official/"
   },
   "sets": [
    {
@@ -15285,7 +15299,7 @@ const AR={
    "https://ra.co/events/2323484",
    "https://ra.co/dj/felinightingale"
   ],
-  "infoChk": "2026-11-27",
+  "infoChk": "2026-12-30",
   "spChk": "2026-11-15"
  },
  "Techflex": {
@@ -16279,23 +16293,47 @@ const AR={
   "spChk": "2026-12-13"
  },
  "Incognito": {
-  "noImg": "2026-11-03",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-03",
   "src": [
    "https://ra.co/events/1873343",
-   "https://ra.co/events/2250635"
+   "https://ra.co/events/2250635",
+   "https://loop.co.at/event/forbidden-frequency_15_1_27/",
+   "https://www.clublucia.at/event/fuelized-friends-3/"
   ],
-  "infoChk": "2026-11-03",
-  "spChk": "2026-11-21"
+  "infoChk": "2026-12-30",
+  "spChk": "2026-11-21",
+  "links": {
+   "ig": "https://www.instagram.com/incognito.dnb/"
+  },
+  "genres": [
+   "Drum & Bass"
+  ],
+  "bio": {
+   "de": "INCOGNITO ist ein Drum-&-Bass-Act aus dem Umfeld des Wiener Fuelized-Kollektivs. Im Jänner 2027 spielt INCOGNITO bei Forbidden Frequency im Loop B2B mit M4YB3; die Nacht reicht laut Veranstalter von UK Garage und Breakbeat bis zu Deep Drum & Bass und Neurofunk.",
+   "en": "INCOGNITO is a drum & bass act from the circle of the Viennese Fuelized collective. In January 2027 INCOGNITO plays B2B with M4YB3 at Forbidden Frequency in Loop; according to the organisers the night ranges from UK garage and breakbeat to deep drum & bass and neurofunk."
+  }
  },
  "M4YB3": {
-  "noImg": "2026-11-03",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-03",
   "src": [
-   "https://ra.co/events/2250635"
+   "https://ra.co/events/2250635",
+   "https://loop.co.at/event/forbidden-frequency_15_1_27/",
+   "https://www.clublucia.at/event/fuelized-friends-3/"
   ],
-  "infoChk": "2026-11-03",
-  "spChk": "2026-11-21"
+  "infoChk": "2026-12-30",
+  "spChk": "2026-11-21",
+  "links": {
+   "ig": "https://www.instagram.com/m4yb3_music/"
+  },
+  "genres": [
+   "Drum & Bass"
+  ],
+  "bio": {
+   "de": "M4YB3 ist ein Drum-&-Bass-Act aus dem Umfeld des Wiener Fuelized-Kollektivs. Im Jänner 2027 spielt M4YB3 bei Forbidden Frequency im Loop B2B mit INCOGNITO, davor beim Fuelized-Jahresauftakt „First Strike 2027“ im Club Lucia.",
+   "en": "M4YB3 is a drum & bass act from the circle of the Viennese Fuelized collective. In January 2027 M4YB3 plays B2B with INCOGNITO at Forbidden Frequency in Loop, after Fuelized's season opener \"First Strike 2027\" at Club Lucia."
+  }
  },
  "Shaxoron": {
   "noImg": "2026-11-15",
@@ -17204,8 +17242,8 @@ const AR={
    "https://www.mixcloud.com/ulfersson_dkm/subscribe/",
    "https://sassvienna.com/en/events/event/morgengymnastik-172"
   ],
-  "noImg": "2026-11-03",
-  "infoChk": "2026-11-03",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "from": {
    "de": "Wien",
    "en": "Vienna"
@@ -18760,10 +18798,13 @@ const AR={
   "infoChk": "2026-11-02"
  },
  "Kandy": {
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03",
-  "spChk": "2026-12-14"
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "infoChk": "2026-12-30",
+  "spChk": "2026-12-14",
+  "genres": [
+   "Techno"
+  ]
  },
  "Mariephi": {
   "infoChk": "2026-11-27",
@@ -21146,8 +21187,8 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Lim Banda": {
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-02",
   "links": {
    "sc": "https://soundcloud.com/lim_banda"
@@ -21487,9 +21528,13 @@ const AR={
   ]
  },
  "Djane Stone": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "genres": [
+   "Techno"
+  ],
+  "spChk": "2026-12-30"
  },
  "DJ Zidi": {
   "infoChk": "2026-11-03",
@@ -22865,8 +22910,8 @@ const AR={
    "https://soundcloud.com/5ha5h/history-of-eatbrain-contest-mix",
    "https://soundcloud.com/eatbrain/eatbrain-radio-s03e08-hosted-by-5ha5h"
   ],
-  "infoChk": "2026-11-27",
-  "noImg": "2026-11-27",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "spChk": "2026-11-20"
  },
  "Valentin Zelz": {
@@ -22929,7 +22974,7 @@ const AR={
    "https://ra.co/events/2022013",
    "https://soundcloud.com/veronika-amie"
   ],
-  "infoChk": "2026-11-03",
+  "infoChk": "2026-12-30",
   "spChk": "2026-12-11"
  },
  "Tanja Turner": {
@@ -23591,9 +23636,9 @@ const AR={
   "infoChk": "2026-11-02"
  },
  "MEIOSISS": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
   "act": 1,
   "spChk": "2026-12-18"
  },
@@ -23603,11 +23648,12 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "Malounadou": {
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-02",
   "links": {
-   "ig": "https://www.instagram.com/malounadou/"
+   "ig": "https://www.instagram.com/malounadou/",
+   "sc": "https://soundcloud.com/malounadou"
   },
   "bio": {
    "de": "Malounadou hat regelmäßige Sendungen bei vlan.radio und spielte 2025 mit der Motion Blur Crew beim Free Tree Open Air Festival. In Wien war Malounadou u. a. bei GAZE im PRST, bei der Soundbüglerei im Tagada und bei Das Syndikat zu hören.",
@@ -23627,7 +23673,7 @@ const AR={
     "u": "https://soundcloud.com/vlanradio/malounadou-150324"
    }
   ],
-  "setsChecked": "2026-11-03",
+  "setsChecked": "2026-12-30",
   "src": [
    "https://www.instagram.com/malounadou/",
    "https://soundcloud.com/vlanradio/malounadou-251024",
@@ -23702,10 +23748,20 @@ const AR={
   "spChk": "2026-11-15"
  },
  "MAWU": {
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-15",
-  "spChk": "2026-11-15"
+  "spChk": "2026-11-15",
+  "links": {
+   "ig": "https://www.instagram.com/mawu_music_/"
+  },
+  "genres": [
+   "Afro House",
+   "Melodic House"
+  ],
+  "src": [
+   "https://awsmevent.com/awsm-nye-skyline-edition/"
+  ]
  },
  "Mr. Highfi": {
   "infoChk": "2026-11-15",
@@ -24833,10 +24889,11 @@ const AR={
    "en": "Vienna"
   },
   "src": [
-   "https://warda.at/?p=109456"
+   "https://warda.at/?p=109456",
+   "https://www.volume.at/1040281"
   ],
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "setsChecked": "2026-11-03",
   "spChk": "2026-11-30",
   "noLinks": "2026-11-30"
@@ -25576,8 +25633,8 @@ const AR={
    "https://www.ticketfairy.com/word/2024/05/09/tfword-in-conversation-with-sequent",
    "https://ra.co/events/1824378"
   ],
-  "infoChk": "2026-11-26",
-  "noImg": "2026-11-26",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "setsChecked": "2026-11-03",
   "spChk": "2026-11-17"
  },
@@ -27178,7 +27235,8 @@ const AR={
  },
  "Manu Script": {
   "links": {
-   "sc": "https://soundcloud.com/manu_script"
+   "sc": "https://soundcloud.com/manu_script",
+   "ig": "https://www.instagram.com/manu_script_/"
   },
   "genres": [
    "Techno"
@@ -27205,10 +27263,11 @@ const AR={
   "src": [
    "https://soundcloud.com/manu_script/summer-mix-2025",
    "https://soundcloud.com/adriantronic/adrian-tronic-b2b-manu-script-grelle-forelle-vienna",
-   "https://soundcloud.com/berlinhousemusic/premiere-manu-script-nasty-gregory-at-remix-endless-music"
+   "https://soundcloud.com/berlinhousemusic/premiere-manu-script-nasty-gregory-at-remix-endless-music",
+   "https://sassvienna.com/de/programm/event/selektion"
   ],
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "spChk": "2026-11-15"
  },
  "Van der Wiese": {
@@ -33242,8 +33301,8 @@ const AR={
    "https://ra.co/events/1569130",
    "https://ra.co/events/2037397"
   ],
-  "infoChk": "2026-11-26",
-  "noImg": "2026-11-26",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "spChk": "2026-11-20",
   "genres": [
    "Downtempo",
@@ -46732,10 +46791,19 @@ const AR={
   "noLinks": "2026-11-04"
  },
  "DJ Wolle": {
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "noLinks": "2026-11-15",
-  "spChk": "2026-11-15"
+  "spChk": "2026-11-15",
+  "links": {
+   "ig": "https://www.instagram.com/dj_wolle1/"
+  },
+  "genres": [
+   "Techno"
+  ],
+  "src": [
+   "https://www.daswerk.org/"
+  ]
  },
  "Wurstsalon": {
   "infoChk": "2026-11-04",
@@ -50779,8 +50847,8 @@ const AR={
    "https://soundcloud.com/cpro909",
    "https://soundcloud.com/resradio/iteration-40"
   ],
-  "infoChk": "2026-11-04",
-  "noImg": "2026-11-04",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "setsChecked": "2026-11-04",
   "spChk": "2026-11-17"
  },
@@ -60760,8 +60828,8 @@ const AR={
    "https://ra.co/dj/documentone",
    "https://flex.at/event/the-hive-special/"
   ],
-  "infoChk": "2026-12-10",
-  "noImg": "2026-12-10",
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
   "setsChecked": "2026-12-10",
   "spChk": "2026-12-10"
  },
@@ -61875,8 +61943,8 @@ const AR={
   ],
   "setsChecked": "2026-12-13",
   "spChk": "2026-12-13",
-  "noImg": "2026-12-13",
-  "infoChk": "2026-12-13",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "src": [
    "https://strumandiodine.com/artist/antonia-xm",
    "https://hoer.live/artist/antonia-xm",
