@@ -3495,5 +3495,18 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/lesben-wrestlen-arm-x-occupy-the-gaze-funkhaus-wien-2027-01-09"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-31-12-silvester-am-badeschiff",
+  "ts": "2026-12-30",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "31.12. Silvester am Badeschiff",
+  "text": "Techno Airlines/RA führen „Silvester am Badeschiff“ (18:30–00:30) ohne Line-up und Genre; Badeschiff ist nicht als Location angelegt. Nicht eingetragen – bei Interesse manuell ergänzen.",
+  "links": [
+   "https://www.technoairlines.com/event/silvester-am-badeschiff-badeschiff-2026-12-31",
+   "https://ra.co/events/2607785"
+  ],
+  "karten": []
  }
 ];
