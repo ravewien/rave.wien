@@ -32,9 +32,10 @@ DTSTART;TZID=Europe/Vienna:20261230T230000
 DTEND;TZID=Europe/Vienna:20261231T040000
 SUMMARY:Rave am Mittwoch
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\n\n„Recharge Wednesdays“ 
- – jede Woche harte Beats und lange Nächte im Werk\, Eintritt gegen fr
- eiwillige Spende.\n\nhttps://rave.wien/e/2026-12-30-rave-am-mittwoch
+DESCRIPTION:Veranstalter: Rave am Mittwoch\nEintritt: Freie Spende\n\n„
+ Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte im W
+ erk\, Eintritt gegen freiwillige Spende.\n\nhttps://rave.wien/e/2026-12-
+ 30-rave-am-mittwoch
 URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
@@ -108,9 +109,9 @@ DTEND;TZID=Europe/Vienna:20270109T040000
 SUMMARY:HERZFREQUENZ: Resident FLINTA* Showcase
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Crystal O\, DJ Wolle\, DORAH\, keha\, Joey\nVeranstalter: Her
- zfrequenz\n\nHERZFREQUENZ startet ins neue Jahr mit einem Showcase seine
- r FLINTA*-Residents.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
- dent-flinta-showcase
+ zfrequenz\nEintritt: 20 €\n\nHERZFREQUENZ startet ins neue Jahr mit ei
+ nem Showcase seiner FLINTA*-Residents.\n\nhttps://rave.wien/e/2027-01-08
+ -herzfrequenz-resident-flinta-showcase
 URL:https://rave.wien/e/2027-01-08-herzfrequenz-resident-flinta-showcase
 END:VEVENT
 BEGIN:VEVENT
@@ -121,10 +122,10 @@ DTEND;TZID=Europe/Vienna:20270110T060000
 SUMMARY:Psytrance @ Werk
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Alezzaro\, Caban Lunar\, Djane Happiness\, Kayara\, Leeumash\
- , Oblix\, Pixie Wings\nVeranstalter: FromDuskTillDawn\n\nMonatliche Psyt
- rance-Nacht im Werk\; im Programm der Location heißt der Abend „Psytr
- ance Portals Opening“.\n\nhttps://rave.wien/e/2027-01-09-psytrance-wer
- k
+ , Oblix\, Pixie Wings\nVeranstalter: FromDuskTillDawn\nEintritt: VVK 12 
+ € (Early Bird)\n\nMonatliche Psytrance-Nacht im Werk\; im Programm der
+  Location heißt der Abend „Psytrance Portals Opening“.\n\nhttps://r
+ ave.wien/e/2027-01-09-psytrance-werk
 URL:https://rave.wien/e/2027-01-09-psytrance-werk
 END:VEVENT
 BEGIN:VEVENT
@@ -218,8 +219,8 @@ DTEND;TZID=Europe/Vienna:20270213T050000
 SUMMARY:HERZ33 – HERZFREQUENZ x HAUS 33
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Joey\, Kat Ze\, Dominique Lamee\, HNAS\, EDNA\, Crystal O\nVe
- ranstalter: Herzfrequenz\n\nhttps://rave.wien/e/2027-02-12-herz33-herzfr
- equenz-x-haus-33
+ ranstalter: Herzfrequenz\nEintritt: 20 €\n\nhttps://rave.wien/e/2027-0
+ 2-12-herz33-herzfrequenz-x-haus-33
 URL:https://rave.wien/e/2027-02-12-herz33-herzfrequenz-x-haus-33
 END:VEVENT
 BEGIN:VEVENT
@@ -241,8 +242,8 @@ DTSTART;TZID=Europe/Vienna:20270312T230000
 DTEND;TZID=Europe/Vienna:20270313T050000
 SUMMARY:HERZFREQUENZ x DEVOTED
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Joey\, Kø:lab\, Crystal O\nVeranstalter: Herzfrequenz\n\nhtt
- ps://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
+DESCRIPTION:Joey\, Kø:lab\, Crystal O\nVeranstalter: Herzfrequenz\nEintr
+ itt: 20 €\n\nhttps://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
 URL:https://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
 END:VEVENT
 BEGIN:VEVENT
@@ -264,8 +265,8 @@ DTSTART;TZID=Europe/Vienna:20270409T230000
 DTEND;TZID=Europe/Vienna:20270410T050000
 SUMMARY:HERZFREQUENZ
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Herzfrequenz\n\nhttps://rave.wien/e/2027-04-09-
- herzfrequenz
+DESCRIPTION:Veranstalter: Herzfrequenz\nEintritt: 20 €\n\nhttps://rave.
+ wien/e/2027-04-09-herzfrequenz
 URL:https://rave.wien/e/2027-04-09-herzfrequenz
 END:VEVENT
 BEGIN:VEVENT

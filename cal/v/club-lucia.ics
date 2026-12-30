@@ -32,7 +32,8 @@ DTSTART;TZID=Europe/Vienna:20261231T220000
 DTEND;TZID=Europe/Vienna:20270101T060000
 SUMMARY:INFRACT
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Sequent\, MEIOSISS\n\nhttps://rave.wien/e/2026-12-31-infract
+DESCRIPTION:Sequent\, MEIOSISS\nEintritt: 10 €\n\nhttps://rave.wien/e/2
+ 026-12-31-infract
 URL:https://rave.wien/e/2026-12-31-infract
 END:VEVENT
 BEGIN:VEVENT
@@ -60,10 +61,11 @@ DTSTART;TZID=Europe/Vienna:20270108T235900
 DTEND;TZID=Europe/Vienna:20270109T050000
 SUMMARY:Démolition de la Blithe
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:\nClubnacht „Démolition de la Blithe“ im Club Lucia in d
- en Gürtelbögen\, ab Mitternacht. Lineup\, Eintritt und Flyer waren bei
-  der Prüfung noch nicht veröffentlicht\; Details über Resident Adviso
- r.\n\nhttps://rave.wien/e/2027-01-08-demolition-de-la-blithe
+DESCRIPTION:Eintritt frei\n\nClubnacht „Démolition de la Blithe“ im 
+ Club Lucia in den Gürtelbögen\, ab Mitternacht. Lineup\, Eintritt und 
+ Flyer waren bei der Prüfung noch nicht veröffentlicht\; Details über 
+ Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-demolition-de-la-bli
+ the
 URL:https://rave.wien/e/2027-01-08-demolition-de-la-blithe
 END:VEVENT
 BEGIN:VEVENT
@@ -73,9 +75,9 @@ DTSTART;TZID=Europe/Vienna:20270116T230000
 DTEND;TZID=Europe/Vienna:20270117T040000
 SUMMARY:BLACK SIGNAL
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\n\nTechno-Nacht im Club Luc
- ia mit MIKE MYSTIK\, Techflex und Reika_Dj.\n\nhttps://rave.wien/e/2027-
- 01-16-black-signal
+DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\nEintritt: 5 €\n\nTechno-
+ Nacht im Club Lucia mit MIKE MYSTIK\, Techflex und Reika_Dj.\n\nhttps://
+ rave.wien/e/2027-01-16-black-signal
 URL:https://rave.wien/e/2027-01-16-black-signal
 END:VEVENT
 BEGIN:VEVENT
@@ -85,12 +87,12 @@ DTSTART;TZID=Europe/Vienna:20270122T235900
 DTEND;TZID=Europe/Vienna:20270123T060000
 SUMMARY:Funkloch Charged 003
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:MEIOSISS\, konvolut\n\nDritte Ausgabe der Reihe „Funkloch C
- harged“ im Club Lucia in den Gürtelbögen bei der Thaliastraße\, Beg
- inn kurz vor Mitternacht und laut Techno Airlines bis etwa 6 Uhr. Bisher
-  ist MEIOSISS als Act angekündigt\; weitere Namen\, Preis und Flyer sta
- nden noch aus. Tickets gibt es über Resident Advisor.\n\nhttps://rave.w
- ien/e/2027-01-22-funkloch-charged-003
+DESCRIPTION:MEIOSISS\, konvolut\nEintritt: Freie Spende\n\nDritte Ausgabe
+  der Reihe „Funkloch Charged“ im Club Lucia in den Gürtelbögen bei
+  der Thaliastraße\, Beginn kurz vor Mitternacht und laut Techno Airline
+ s bis etwa 6 Uhr. Bisher ist MEIOSISS als Act angekündigt\; weitere Nam
+ en\, Preis und Flyer standen noch aus. Tickets gibt es über Resident Ad
+ visor.\n\nhttps://rave.wien/e/2027-01-22-funkloch-charged-003
 URL:https://rave.wien/e/2027-01-22-funkloch-charged-003
 END:VEVENT
 BEGIN:VEVENT
@@ -100,12 +102,13 @@ DTSTART;TZID=Europe/Vienna:20270123T233000
 DTEND;TZID=Europe/Vienna:20270124T043000
 SUMMARY:Tanzinstanz – RAW Edition
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:NooK\, TONKS\nVeranstalter: Klanggerecht\n\n„RAW Edition“
-  der Reihe Tanzinstanz des Wiener Kollektivs Klanggerecht\, das sonst Ab
- ende zwischen Tech House\, Minimal\, Progressive House und Hardgroove ve
- ranstaltet – diesmal im Club Lucia. Angekündigt sind NooK und TONKS. 
- Beginn 23:30\; Preis\, Ende und Flyer sind noch nicht veröffentlicht.\n
- \nhttps://rave.wien/e/2027-01-23-tanzinstanz-raw-edition
+DESCRIPTION:NooK\, TONKS\nVeranstalter: Klanggerecht\nEintritt: 5 €\n\n
+ „RAW Edition“ der Reihe Tanzinstanz des Wiener Kollektivs Klanggerec
+ ht\, das sonst Abende zwischen Tech House\, Minimal\, Progressive House 
+ und Hardgroove veranstaltet – diesmal im Club Lucia. Angekündigt sind
+  NooK und TONKS. Beginn 23:30\; Preis\, Ende und Flyer sind noch nicht v
+ eröffentlicht.\n\nhttps://rave.wien/e/2027-01-23-tanzinstanz-raw-editio
+ n
 URL:https://rave.wien/e/2027-01-23-tanzinstanz-raw-edition
 END:VEVENT
 BEGIN:VEVENT
@@ -115,11 +118,11 @@ DTSTART;TZID=Europe/Vienna:20270129T230000
 DTEND;TZID=Europe/Vienna:20270130T040000
 SUMMARY:OFFBEAT / Vol. 1 with Chris Eru x DISCOUNTER All Night Long
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Chris Eru\, DISCOUNTER\nVeranstalter: OFFBEAT\n\nAuftakt der 
- neuen Reihe OFFBEAT: Chris Eru und DISCOUNTER spielen gemeinsam die ganz
- e Nacht (All Night Long). Techno Airlines nennt im Lineup zusätzlich Pa
- ul Mile.\n\nhttps://rave.wien/e/2027-01-29-offbeat-vol-1-with-chris-eru-
- x-discounter-all-nig
+DESCRIPTION:Chris Eru\, DISCOUNTER\nVeranstalter: OFFBEAT\nEintritt: ab 5
+  €\n\nAuftakt der neuen Reihe OFFBEAT: Chris Eru und DISCOUNTER spiele
+ n gemeinsam die ganze Nacht (All Night Long). Techno Airlines nennt im L
+ ineup zusätzlich Paul Mile.\n\nhttps://rave.wien/e/2027-01-29-offbeat-v
+ ol-1-with-chris-eru-x-discounter-all-nig
 URL:https://rave.wien/e/2027-01-29-offbeat-vol-1-with-chris-eru-x-discoun
  ter-all-nig
 END:VEVENT

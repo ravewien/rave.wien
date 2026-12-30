@@ -32,9 +32,10 @@ DTSTART;TZID=Europe/Vienna:20261230T230000
 DTEND;TZID=Europe/Vienna:20261231T040000
 SUMMARY:Rave am Mittwoch
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\n\n„Recharge Wednesdays“ 
- – jede Woche harte Beats und lange Nächte im Werk\, Eintritt gegen fr
- eiwillige Spende.\n\nhttps://rave.wien/e/2026-12-30-rave-am-mittwoch
+DESCRIPTION:Veranstalter: Rave am Mittwoch\nEintritt: Freie Spende\n\n„
+ Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte im W
+ erk\, Eintritt gegen freiwillige Spende.\n\nhttps://rave.wien/e/2026-12-
+ 30-rave-am-mittwoch
 URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
@@ -45,11 +46,11 @@ DTEND;TZID=Europe/Vienna:20270101T130000
 SUMMARY:SATURNALIA 2027 – MAGIKA NYE
 LOCATION:Motorenwerk\, Altmannsdorfer Straße 144\, 1230 Wien
 DESCRIPTION:Djane Stone\, Bass\, kolobok\, Patrik Pagan\, Vanessa Sa\, Li
- m Banda\nVeranstalter: Magika\n\nDas Kollektiv Magika feiert Silvester u
- nter dem Motto „Saturnalia – Welcome to Circtopia“: 19 Stunden bis
-  in den Neujahrstag. Techno Airlines und RA führen zwei Einträge (31.1
- 2. ab 19 Uhr und 1.1. ab 0 Uhr) mit demselben Line-up.\n\nhttps://rave.w
- ien/e/2026-12-31-saturnalia-2027-magika-nye
+ m Banda\nVeranstalter: Magika\nEintritt: ab 20 €\n\nDas Kollektiv Magi
+ ka feiert Silvester unter dem Motto „Saturnalia – Welcome to Circtop
+ ia“: 19 Stunden bis in den Neujahrstag. Techno Airlines und RA führen
+  zwei Einträge (31.12. ab 19 Uhr und 1.1. ab 0 Uhr) mit demselben Line-
+ up.\n\nhttps://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
 URL:https://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
 END:VEVENT
 BEGIN:VEVENT
@@ -130,7 +131,8 @@ DTSTART;TZID=Europe/Vienna:20261231T220000
 DTEND;TZID=Europe/Vienna:20270101T060000
 SUMMARY:INFRACT
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Sequent\, MEIOSISS\n\nhttps://rave.wien/e/2026-12-31-infract
+DESCRIPTION:Sequent\, MEIOSISS\nEintritt: 10 €\n\nhttps://rave.wien/e/2
+ 026-12-31-infract
 URL:https://rave.wien/e/2026-12-31-infract
 END:VEVENT
 BEGIN:VEVENT
@@ -373,15 +375,16 @@ DTSTART;TZID=Europe/Vienna:20270101T010000
 DTEND;TZID=Europe/Vienna:20270101T070000
 SUMMARY:Auf der Lauer – The Greatest of All Time Silvester
 DESCRIPTION:Anni Herzer\, Florian Scheibein\, Scheibosan\, Ulfersson\, Th
- omas Grün\, Seba Kayan\nVeranstalter: Auf der Lauer\n\nSilvester-Ausgab
- e der Wiener Partyreihe Auf der Lauer (treibender House\, Tech House und
-  dunkle Grooves) unter dem Motto „The Greatest of All Time“ – Begi
- nn in der Neujahrsnacht um 1 Uhr\, Ende um 7 Uhr. Die Location ist noch 
- nicht angekündigt\; im Vorjahr feierte die Reihe ihre Silvestersause im
-  Funkhaus. Im Line-up stehen Anni Herzer\, Florian Scheibein\, Scheibosa
- n\, Thomas Grün und Seba Kayan\; Preise folgen\, Tickets laufen über R
- A.\n\nhttps://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-t
- ime-silvester
+ omas Grün\, Seba Kayan\nVeranstalter: Auf der Lauer\nEintritt: VVK 45\,
+ 20 € (1st Release) / 56\,50 € (2nd Release)\; Early Bird 20 € und 
+ General Admission 33\,90 € vergriffen\n\nSilvester-Ausgabe der Wiener 
+ Partyreihe Auf der Lauer (treibender House\, Tech House und dunkle Groov
+ es) unter dem Motto „The Greatest of All Time“ – Beginn in der Neu
+ jahrsnacht um 1 Uhr\, Ende um 7 Uhr. Die Location ist noch nicht angekü
+ ndigt\; im Vorjahr feierte die Reihe ihre Silvestersause im Funkhaus. Im
+  Line-up stehen Anni Herzer\, Florian Scheibein\, Scheibosan\, Thomas Gr
+ ün und Seba Kayan\; Preise folgen\, Tickets laufen über RA.\n\nhttps:/
+ /rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-time-silvester
 URL:https://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-time
  -silvester
 END:VEVENT
@@ -634,11 +637,11 @@ DTSTART;TZID=Europe/Vienna:20270108T220000
 DTEND;TZID=Europe/Vienna:20270109T030000
 SUMMARY:LOOSE RHYTHMS
 LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:\nClubnacht LOOSE RHYTHMS im Funkhaus Wien in der Argentinier
- straße\, ab 22:00. Lineup\, Preis und Flyer waren bei der Prüfung noch
-  nicht veröffentlicht\; Tickets und Details laufen über RA. Eine weite
- re Ausgabe ist laut Techno Airlines am 19.12. im Enzo angekündigt.\n\nh
- ttps://rave.wien/e/2027-01-08-loose-rhythms
+DESCRIPTION:Eintritt: ab 10 €\n\nClubnacht LOOSE RHYTHMS im Funkhaus Wi
+ en in der Argentinierstraße\, ab 22:00. Lineup\, Preis und Flyer waren 
+ bei der Prüfung noch nicht veröffentlicht\; Tickets und Details laufen
+  über RA. Eine weitere Ausgabe ist laut Techno Airlines am 19.12. im En
+ zo angekündigt.\n\nhttps://rave.wien/e/2027-01-08-loose-rhythms
 URL:https://rave.wien/e/2027-01-08-loose-rhythms
 END:VEVENT
 BEGIN:VEVENT
@@ -664,9 +667,9 @@ DTEND;TZID=Europe/Vienna:20270109T040000
 SUMMARY:HERZFREQUENZ: Resident FLINTA* Showcase
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Crystal O\, DJ Wolle\, DORAH\, keha\, Joey\nVeranstalter: Her
- zfrequenz\n\nHERZFREQUENZ startet ins neue Jahr mit einem Showcase seine
- r FLINTA*-Residents.\n\nhttps://rave.wien/e/2027-01-08-herzfrequenz-resi
- dent-flinta-showcase
+ zfrequenz\nEintritt: 20 €\n\nHERZFREQUENZ startet ins neue Jahr mit ei
+ nem Showcase seiner FLINTA*-Residents.\n\nhttps://rave.wien/e/2027-01-08
+ -herzfrequenz-resident-flinta-showcase
 URL:https://rave.wien/e/2027-01-08-herzfrequenz-resident-flinta-showcase
 END:VEVENT
 BEGIN:VEVENT
@@ -677,13 +680,13 @@ DTEND;TZID=Europe/Vienna:20270109T040000
 SUMMARY:PARK IT HERE w/ Skalah (UK)
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
 DESCRIPTION:Skalah\, COBRA\, Cherches\, Keeo.fm\, Paul Mile\nVeranstalter
- : Park It Here\n\nDie Wiener UK-Sound-Reihe Park It Here (UK Garage\, Ba
- ssline\, Grime\, Drum & Bass) startet im PRST ins Jahr 2027. Special Gue
- st ist Skalah aus Großbritannien\, dazu spielen die Park-It-Here-Stammg
- äste Cobra\, Cherches und Keeo.fm sowie Paul Mile. Beginn 23:00\; Preis
-  und Flyer waren bei der Prüfung noch nicht veröffentlicht\, Details 
- über Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-park-it-here-w
- -skalah-uk
+ : Park It Here\nEintritt: ab 9 €\n\nDie Wiener UK-Sound-Reihe Park It 
+ Here (UK Garage\, Bassline\, Grime\, Drum & Bass) startet im PRST ins Ja
+ hr 2027. Special Guest ist Skalah aus Großbritannien\, dazu spielen die
+  Park-It-Here-Stammgäste Cobra\, Cherches und Keeo.fm sowie Paul Mile. 
+ Beginn 23:00\; Preis und Flyer waren bei der Prüfung noch nicht veröff
+ entlicht\, Details über Resident Advisor.\n\nhttps://rave.wien/e/2027-0
+ 1-08-park-it-here-w-skalah-uk
 URL:https://rave.wien/e/2027-01-08-park-it-here-w-skalah-uk
 END:VEVENT
 BEGIN:VEVENT
@@ -735,10 +738,11 @@ DTSTART;TZID=Europe/Vienna:20270108T235900
 DTEND;TZID=Europe/Vienna:20270109T050000
 SUMMARY:Démolition de la Blithe
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:\nClubnacht „Démolition de la Blithe“ im Club Lucia in d
- en Gürtelbögen\, ab Mitternacht. Lineup\, Eintritt und Flyer waren bei
-  der Prüfung noch nicht veröffentlicht\; Details über Resident Adviso
- r.\n\nhttps://rave.wien/e/2027-01-08-demolition-de-la-blithe
+DESCRIPTION:Eintritt frei\n\nClubnacht „Démolition de la Blithe“ im 
+ Club Lucia in den Gürtelbögen\, ab Mitternacht. Lineup\, Eintritt und 
+ Flyer waren bei der Prüfung noch nicht veröffentlicht\; Details über 
+ Resident Advisor.\n\nhttps://rave.wien/e/2027-01-08-demolition-de-la-bli
+ the
 URL:https://rave.wien/e/2027-01-08-demolition-de-la-blithe
 END:VEVENT
 BEGIN:VEVENT
@@ -764,13 +768,14 @@ DTSTART;TZID=Europe/Vienna:20270109T200000
 DTEND;TZID=Europe/Vienna:20270110T010000
 SUMMARY:LESBEN WRESTLEN ARM X OCCUPY THE GAZE
 LOCATION:Funkhaus\, Argentinierstraße 30a\, 1040 Wien
-DESCRIPTION:DJ Lucy Bakanal\, anxxxious_t\, Malounadou\n\nLesbisches Armd
- rücken trifft Clubnacht: „Lesben wrestlen Arm“ gemeinsam mit Occupy
-  the Gaze im Funkhaus Wien in der Argentinierstraße\, ab 20:00. Für di
- e Musik sorgen DJ Lucy Bakanal\, anxxxious_t und Malounadou. Mit über 4
- 00 Zusagen auf Resident Advisor eines der gefragtesten Events im Jänner
- \; Eintritt und Flyer waren bei der Prüfung noch nicht veröffentlicht.
- \n\nhttps://rave.wien/e/2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze
+DESCRIPTION:DJ Lucy Bakanal\, anxxxious_t\, Malounadou\nEintritt: ab 10 
+ €\n\nLesbisches Armdrücken trifft Clubnacht: „Lesben wrestlen Arm
+ “ gemeinsam mit Occupy the Gaze im Funkhaus Wien in der Argentinierstr
+ aße\, ab 20:00. Für die Musik sorgen DJ Lucy Bakanal\, anxxxious_t und
+  Malounadou. Mit über 400 Zusagen auf Resident Advisor eines der gefrag
+ testen Events im Jänner\; Eintritt und Flyer waren bei der Prüfung noc
+ h nicht veröffentlicht.\n\nhttps://rave.wien/e/2027-01-09-lesben-wrestl
+ en-arm-x-occupy-the-gaze
 URL:https://rave.wien/e/2027-01-09-lesben-wrestlen-arm-x-occupy-the-gaze
 END:VEVENT
 BEGIN:VEVENT
@@ -813,10 +818,10 @@ DTEND;TZID=Europe/Vienna:20270110T060000
 SUMMARY:Psytrance @ Werk
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Alezzaro\, Caban Lunar\, Djane Happiness\, Kayara\, Leeumash\
- , Oblix\, Pixie Wings\nVeranstalter: FromDuskTillDawn\n\nMonatliche Psyt
- rance-Nacht im Werk\; im Programm der Location heißt der Abend „Psytr
- ance Portals Opening“.\n\nhttps://rave.wien/e/2027-01-09-psytrance-wer
- k
+ , Oblix\, Pixie Wings\nVeranstalter: FromDuskTillDawn\nEintritt: VVK 12 
+ € (Early Bird)\n\nMonatliche Psytrance-Nacht im Werk\; im Programm der
+  Location heißt der Abend „Psytrance Portals Opening“.\n\nhttps://r
+ ave.wien/e/2027-01-09-psytrance-werk
 URL:https://rave.wien/e/2027-01-09-psytrance-werk
 END:VEVENT
 BEGIN:VEVENT
@@ -862,14 +867,14 @@ DTSTART;TZID=Europe/Vienna:20270109T230000
 DTEND;TZID=Europe/Vienna:20270110T050000
 SUMMARY:DISSONANCE
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Gerald VDH\, Violetta\, Farbod\, Albin Brezlan\, ADAM19\n\nCl
- ubnacht „DISSONANCE“ im FLUCC am Praterstern. Laut Techno Airlines u
- nd RA spielen Gerald VDH\, Violetta\, Farbod\, Albin Brezlan und ADAM19 
- – Namen aus der Wiener Techno-Szene\, die u. a. in Reihen wie Fish Mar
- ket (Gerald VDH) und Techno Obscene (Albin Brezlan) auflegen. Beginn 23:
- 00\, Ende gegen 05:00. Floor (Wanne oder Deck)\, Preis und Musikrichtung
-  standen beim Eintrag noch nicht auf der FLUCC-Website.\n\nhttps://rave.
- wien/e/2027-01-09-dissonance
+DESCRIPTION:Gerald VDH\, Violetta\, Farbod\, Albin Brezlan\, ADAM19\nEint
+ ritt: ab 10 €\n\nClubnacht „DISSONANCE“ im FLUCC am Praterstern. L
+ aut Techno Airlines und RA spielen Gerald VDH\, Violetta\, Farbod\, Albi
+ n Brezlan und ADAM19 – Namen aus der Wiener Techno-Szene\, die u. a. i
+ n Reihen wie Fish Market (Gerald VDH) und Techno Obscene (Albin Brezlan)
+  auflegen. Beginn 23:00\, Ende gegen 05:00. Floor (Wanne oder Deck)\, Pr
+ eis und Musikrichtung standen beim Eintrag noch nicht auf der FLUCC-Webs
+ ite.\n\nhttps://rave.wien/e/2027-01-09-dissonance
 URL:https://rave.wien/e/2027-01-09-dissonance
 END:VEVENT
 BEGIN:VEVENT
@@ -881,8 +886,9 @@ SUMMARY:RED GROOVE (Social Club) with Söltmann\, Adrian Tronic\, Manu Sc
  ript & RED GROOVE SYSTEM
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
 DESCRIPTION:Söltmann\, Adrian Tronic\, Manu Script\, Red Groove System\,
-  Techno Ganoven\nVeranstalter: Red Groove Social Club\n\nhttps://rave.wi
- en/e/2027-01-09-red-groove-social-club-with-soltmann-adrian-troni
+  Techno Ganoven\nVeranstalter: Red Groove Social Club\nEintritt: ab 15 
+ €\n\nhttps://rave.wien/e/2027-01-09-red-groove-social-club-with-soltma
+ nn-adrian-troni
 URL:https://rave.wien/e/2027-01-09-red-groove-social-club-with-soltmann-a
  drian-troni
 END:VEVENT
@@ -939,12 +945,13 @@ DTSTART;TZID=Europe/Vienna:20270115T220000
 DTEND;TZID=Europe/Vienna:20270116T030000
 SUMMARY:Panzerschokolade
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Veranstalter: Panzerschokolade\n\nNeue Ausgabe der Wiener Par
- tyreihe Panzerschokolade\, seit 2010 Treffpunkt für Breakcore\, Jungle\
- , Gabber und experimentelle Clubmusik\, diesmal im FLUCC Deck ab 22:00. 
- Lineup und Eintritt standen bei der Prüfung noch nicht auf der FLUCC-We
- bsite\; bei der letzten Ausgabe im Dezember war der Eintritt eine freie 
- Spende.\n\nhttps://rave.wien/e/2027-01-15-panzerschokolade
+DESCRIPTION:Veranstalter: Panzerschokolade\nEintritt: Freie Spende\n\nNeu
+ e Ausgabe der Wiener Partyreihe Panzerschokolade\, seit 2010 Treffpunkt 
+ für Breakcore\, Jungle\, Gabber und experimentelle Clubmusik\, diesmal 
+ im FLUCC Deck ab 22:00. Lineup und Eintritt standen bei der Prüfung noc
+ h nicht auf der FLUCC-Website\; bei der letzten Ausgabe im Dezember war 
+ der Eintritt eine freie Spende.\n\nhttps://rave.wien/e/2027-01-15-panzer
+ schokolade
 URL:https://rave.wien/e/2027-01-15-panzerschokolade
 END:VEVENT
 BEGIN:VEVENT
@@ -1157,9 +1164,9 @@ DTSTART;TZID=Europe/Vienna:20270116T230000
 DTEND;TZID=Europe/Vienna:20270117T040000
 SUMMARY:BLACK SIGNAL
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\n\nTechno-Nacht im Club Luc
- ia mit MIKE MYSTIK\, Techflex und Reika_Dj.\n\nhttps://rave.wien/e/2027-
- 01-16-black-signal
+DESCRIPTION:MIKE MYSTIK\, Techflex\, Reika_Dj\nEintritt: 5 €\n\nTechno-
+ Nacht im Club Lucia mit MIKE MYSTIK\, Techflex und Reika_Dj.\n\nhttps://
+ rave.wien/e/2027-01-16-black-signal
 URL:https://rave.wien/e/2027-01-16-black-signal
 END:VEVENT
 BEGIN:VEVENT
@@ -1169,11 +1176,11 @@ DTSTART;TZID=Europe/Vienna:20270116T230000
 DTEND;TZID=Europe/Vienna:20270117T040000
 SUMMARY:BACKROOM invites Vitess (Paris)
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Vitess\, SUE (AT)\nVeranstalter: BACKROOM\n\nDie Reihe BACKRO
- OM holt Vitess aus Paris ins PRST in der Praterstraße. Support kommt vo
- n SUE aus Wien. Beginn 23:00\; Preis und Flyer waren bei der Prüfung no
- ch nicht veröffentlicht\, Details über Resident Advisor.\n\nhttps://ra
- ve.wien/e/2027-01-16-backroom-invites-vitess-paris
+DESCRIPTION:Vitess\, SUE (AT)\nVeranstalter: BACKROOM\nEintritt: 10 €\n
+ \nDie Reihe BACKROOM holt Vitess aus Paris ins PRST in der Praterstraße
+ . Support kommt von SUE aus Wien. Beginn 23:00\; Preis und Flyer waren b
+ ei der Prüfung noch nicht veröffentlicht\, Details über Resident Advi
+ sor.\n\nhttps://rave.wien/e/2027-01-16-backroom-invites-vitess-paris
 URL:https://rave.wien/e/2027-01-16-backroom-invites-vitess-paris
 END:VEVENT
 BEGIN:VEVENT
@@ -1184,13 +1191,13 @@ DTEND;TZID=Europe/Vienna:20270117T050000
 SUMMARY:SCHLACHTHAUS with KUSS
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
 DESCRIPTION:KUSS\, Alhena_\, Melimeko\, PSMT\nVeranstalter: Schlachthaus\
- n\nDas Wiener Techno-Kollektiv SCHLACHTHAUS ist wieder im FLUCC zu Gast\
- , diesmal mit KUSS als Gast. Dazu spielen Alhena_\, Melimeko und PSMT (P
- SMT stand schon im Oktober beim SCHLACHTHAUS im FLUCC hinter den Decks).
-  Beginn 23:00\, Ende gegen 05:00 laut Techno Airlines. Preis und Floor s
- tanden beim Eintrag noch nicht auf der FLUCC-Website\; die letzten SCHLA
- CHTHAUS-Nächte fanden in der Wanne statt.\n\nhttps://rave.wien/e/2027-0
- 1-16-schlachthaus-with-kuss
+ nEintritt: ab 12 €\n\nDas Wiener Techno-Kollektiv SCHLACHTHAUS ist wie
+ der im FLUCC zu Gast\, diesmal mit KUSS als Gast. Dazu spielen Alhena_\,
+  Melimeko und PSMT (PSMT stand schon im Oktober beim SCHLACHTHAUS im FLU
+ CC hinter den Decks). Beginn 23:00\, Ende gegen 05:00 laut Techno Airlin
+ es. Preis und Floor standen beim Eintrag noch nicht auf der FLUCC-Websit
+ e\; die letzten SCHLACHTHAUS-Nächte fanden in der Wanne statt.\n\nhttps
+ ://rave.wien/e/2027-01-16-schlachthaus-with-kuss
 URL:https://rave.wien/e/2027-01-16-schlachthaus-with-kuss
 END:VEVENT
 BEGIN:VEVENT
@@ -1421,11 +1428,11 @@ DTEND;TZID=Europe/Vienna:20270123T040000
 SUMMARY:ALERT[A]
 LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
 DESCRIPTION:Isabel Soto\, Eminelli\, ninon.\, PAUNA\, VOLTMARIE\nVeransta
- lter: ALERT[A] Vienna\n\nNeue Ausgabe der Wiener Techno-Reihe ALERT[A]\,
-  diesmal im FLUCC am Praterstern\, Beginn 23 Uhr. Laut Techno Airlines b
- zw. RA spielen Isabel Soto\, Eminelli\, ninon.\, PAUNA und VOLTMARIE. Ti
- ckets über RA\; Floor und Preis sind noch nicht veröffentlicht.\n\nhtt
- ps://rave.wien/e/2027-01-22-alert-a
+ lter: ALERT[A] Vienna\nEintritt: 10 €\n\nNeue Ausgabe der Wiener Techn
+ o-Reihe ALERT[A]\, diesmal im FLUCC am Praterstern\, Beginn 23 Uhr. Laut
+  Techno Airlines bzw. RA spielen Isabel Soto\, Eminelli\, ninon.\, PAUNA
+  und VOLTMARIE. Tickets über RA\; Floor und Preis sind noch nicht verö
+ ffentlicht.\n\nhttps://rave.wien/e/2027-01-22-alert-a
 URL:https://rave.wien/e/2027-01-22-alert-a
 END:VEVENT
 BEGIN:VEVENT
@@ -1482,12 +1489,12 @@ DTSTART;TZID=Europe/Vienna:20270122T235900
 DTEND;TZID=Europe/Vienna:20270123T060000
 SUMMARY:Funkloch Charged 003
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:MEIOSISS\, konvolut\n\nDritte Ausgabe der Reihe „Funkloch C
- harged“ im Club Lucia in den Gürtelbögen bei der Thaliastraße\, Beg
- inn kurz vor Mitternacht und laut Techno Airlines bis etwa 6 Uhr. Bisher
-  ist MEIOSISS als Act angekündigt\; weitere Namen\, Preis und Flyer sta
- nden noch aus. Tickets gibt es über Resident Advisor.\n\nhttps://rave.w
- ien/e/2027-01-22-funkloch-charged-003
+DESCRIPTION:MEIOSISS\, konvolut\nEintritt: Freie Spende\n\nDritte Ausgabe
+  der Reihe „Funkloch Charged“ im Club Lucia in den Gürtelbögen bei
+  der Thaliastraße\, Beginn kurz vor Mitternacht und laut Techno Airline
+ s bis etwa 6 Uhr. Bisher ist MEIOSISS als Act angekündigt\; weitere Nam
+ en\, Preis und Flyer standen noch aus. Tickets gibt es über Resident Ad
+ visor.\n\nhttps://rave.wien/e/2027-01-22-funkloch-charged-003
 URL:https://rave.wien/e/2027-01-22-funkloch-charged-003
 END:VEVENT
 BEGIN:VEVENT
@@ -1570,12 +1577,13 @@ DTSTART;TZID=Europe/Vienna:20270123T233000
 DTEND;TZID=Europe/Vienna:20270124T043000
 SUMMARY:Tanzinstanz – RAW Edition
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:NooK\, TONKS\nVeranstalter: Klanggerecht\n\n„RAW Edition“
-  der Reihe Tanzinstanz des Wiener Kollektivs Klanggerecht\, das sonst Ab
- ende zwischen Tech House\, Minimal\, Progressive House und Hardgroove ve
- ranstaltet – diesmal im Club Lucia. Angekündigt sind NooK und TONKS. 
- Beginn 23:30\; Preis\, Ende und Flyer sind noch nicht veröffentlicht.\n
- \nhttps://rave.wien/e/2027-01-23-tanzinstanz-raw-edition
+DESCRIPTION:NooK\, TONKS\nVeranstalter: Klanggerecht\nEintritt: 5 €\n\n
+ „RAW Edition“ der Reihe Tanzinstanz des Wiener Kollektivs Klanggerec
+ ht\, das sonst Abende zwischen Tech House\, Minimal\, Progressive House 
+ und Hardgroove veranstaltet – diesmal im Club Lucia. Angekündigt sind
+  NooK und TONKS. Beginn 23:30\; Preis\, Ende und Flyer sind noch nicht v
+ eröffentlicht.\n\nhttps://rave.wien/e/2027-01-23-tanzinstanz-raw-editio
+ n
 URL:https://rave.wien/e/2027-01-23-tanzinstanz-raw-edition
 END:VEVENT
 BEGIN:VEVENT
@@ -1601,11 +1609,11 @@ DTEND;TZID=Europe/Vienna:20270125T030000
 SUMMARY:Between us x EMDB
 LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
 DESCRIPTION:Alexandra Marr\, Boogaloo Steve\, Flying Horstman\nVeranstalt
- er: Between Us\, EMDB\n\nClubnacht von Between us gemeinsam mit EMDB im 
- Celeste an einem Sonntag ab 22:00. Angekündigt sind Alexandra Marr\, Bo
- ogaloo Steve und Flying Horstman. Weitere Angaben zu Ende\, Preis und Ti
- ckets liegen noch nicht vor.\n\nhttps://rave.wien/e/2027-01-24-between-u
- s-x-emdb
+ er: Between Us\, EMDB\nEintritt: ab 5 €\n\nClubnacht von Between us ge
+ meinsam mit EMDB im Celeste an einem Sonntag ab 22:00. Angekündigt sind
+  Alexandra Marr\, Boogaloo Steve und Flying Horstman. Weitere Angaben zu
+  Ende\, Preis und Tickets liegen noch nicht vor.\n\nhttps://rave.wien/e/
+ 2027-01-24-between-us-x-emdb
 URL:https://rave.wien/e/2027-01-24-between-us-x-emdb
 END:VEVENT
 BEGIN:VEVENT
@@ -1615,10 +1623,10 @@ DTSTART;TZID=Europe/Vienna:20270127T230000
 DTEND;TZID=Europe/Vienna:20270128T040000
 SUMMARY:Klang909 with Benwal
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Benwal\n\n„Klang909“ im Club Praterstraße mit Benwal\, B
- eginn 23 Uhr (laut Techno Airlines und Resident Advisor). Weitere Acts\,
-  Preis und Ende sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/
- 2027-01-27-klang909-with-benwal
+DESCRIPTION:Benwal\nEintritt: 16 €\n\n„Klang909“ im Club Praterstra
+ ße mit Benwal\, Beginn 23 Uhr (laut Techno Airlines und Resident Adviso
+ r). Weitere Acts\, Preis und Ende sind noch nicht veröffentlicht.\n\nht
+ tps://rave.wien/e/2027-01-27-klang909-with-benwal
 URL:https://rave.wien/e/2027-01-27-klang909-with-benwal
 END:VEVENT
 BEGIN:VEVENT
@@ -1660,19 +1668,19 @@ DESCRIPTION:Astrix\, Blastoyz\, Phaxe\, Faders\, Klopfgeister\, Sonic Spe
  cies\, Misaya\, Exelog\, Serex\, Oblix\, Progtamin\, Fullip\, Marakame\,
   Bornvoyage\, Vibechen\, Hanneken\, Tolaris\, PA_olo\, Romen Est Omen\, 
  Cougar\, Anatol\, Auroria\, Kayara\, Cheddar Boyz\, Synaptikon\nVeransta
- lter: FromDuskTillDawn\nEintritt: 69 €\n\nErste Nacht des Paradise Win
- ter Festival 2027 in der BC Vienna Arena (ehemals Hallmann Dome\, Guthei
- l-Schoder-Gasse 9\, 1100 Wien)\, veranstaltet von FromDuskTillDawn. Inte
- rnational angekündigt sind Astrix\, Blastoyz\, Phaxe\, Faders\, Klopfge
- ister und Sonic Species\, dazu rund 20 Acts aus Österreich\; auf welche
-  der beiden Nächte sie verteilt sind\, ist noch nicht veröffentlicht. 
- Zwei Stages auf 2000 m² mit großem Mainfloor\, Chill-out-Bereichen und
-  einer zweiten Stage für Psytrance und Progressive\, außerdem Food Cor
- ner und Shopping-Bereich. Beginn jeweils 21:00\, keine durchgehende Vera
- nstaltung\; Loyalty- und Early-Bird-Pässe sind ausverkauft\, der regul
- äre Wochenend-Festivalpass ist im Verkauf. Eintritt ab 18 (Ausweis mitn
- ehmen).\n\nhttps://rave.wien/e/2027-01-29-paradise-winter-festival-2027-
- nacht-1
+ lter: FromDuskTillDawn\nEintritt: Tagesticket 55 € / Weekend-Festivalp
+ ass 89 €\n\nErste Nacht des Paradise Winter Festival 2027 in der BC Vi
+ enna Arena (ehemals Hallmann Dome\, Gutheil-Schoder-Gasse 9\, 1100 Wien)
+ \, veranstaltet von FromDuskTillDawn. International angekündigt sind As
+ trix\, Blastoyz\, Phaxe\, Faders\, Klopfgeister und Sonic Species\, dazu
+  rund 20 Acts aus Österreich\; auf welche der beiden Nächte sie vertei
+ lt sind\, ist noch nicht veröffentlicht. Zwei Stages auf 2000 m² mit g
+ roßem Mainfloor\, Chill-out-Bereichen und einer zweiten Stage für Psyt
+ rance und Progressive\, außerdem Food Corner und Shopping-Bereich. Begi
+ nn jeweils 21:00\, keine durchgehende Veranstaltung\; Loyalty- und Early
+ -Bird-Pässe sind ausverkauft\, der reguläre Wochenend-Festivalpass ist
+  im Verkauf. Eintritt ab 18 (Ausweis mitnehmen).\n\nhttps://rave.wien/e/
+ 2027-01-29-paradise-winter-festival-2027-nacht-1
 URL:https://rave.wien/e/2027-01-29-paradise-winter-festival-2027-nacht-1
 END:VEVENT
 BEGIN:VEVENT
@@ -1761,11 +1769,11 @@ DTSTART;TZID=Europe/Vienna:20270129T230000
 DTEND;TZID=Europe/Vienna:20270130T040000
 SUMMARY:OFFBEAT / Vol. 1 with Chris Eru x DISCOUNTER All Night Long
 LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Chris Eru\, DISCOUNTER\nVeranstalter: OFFBEAT\n\nAuftakt der 
- neuen Reihe OFFBEAT: Chris Eru und DISCOUNTER spielen gemeinsam die ganz
- e Nacht (All Night Long). Techno Airlines nennt im Lineup zusätzlich Pa
- ul Mile.\n\nhttps://rave.wien/e/2027-01-29-offbeat-vol-1-with-chris-eru-
- x-discounter-all-nig
+DESCRIPTION:Chris Eru\, DISCOUNTER\nVeranstalter: OFFBEAT\nEintritt: ab 5
+  €\n\nAuftakt der neuen Reihe OFFBEAT: Chris Eru und DISCOUNTER spiele
+ n gemeinsam die ganze Nacht (All Night Long). Techno Airlines nennt im L
+ ineup zusätzlich Paul Mile.\n\nhttps://rave.wien/e/2027-01-29-offbeat-v
+ ol-1-with-chris-eru-x-discounter-all-nig
 URL:https://rave.wien/e/2027-01-29-offbeat-vol-1-with-chris-eru-x-discoun
  ter-all-nig
 END:VEVENT
@@ -1825,18 +1833,19 @@ DESCRIPTION:Astrix\, Blastoyz\, Phaxe\, Faders\, Klopfgeister\, Sonic Spe
  cies\, Misaya\, Exelog\, Serex\, Oblix\, Progtamin\, Fullip\, Marakame\,
   Bornvoyage\, Vibechen\, Hanneken\, Tolaris\, PA_olo\, Romen Est Omen\, 
  Cougar\, Anatol\, Auroria\, Kayara\, Cheddar Boyz\, Synaptikon\nVeransta
- lter: FromDuskTillDawn\n\nZweite Nacht des Paradise Winter Festival 2027
-  in der BC Vienna Arena (ehemals Hallmann Dome\, Gutheil-Schoder-Gasse 9
- \, 1100 Wien)\, veranstaltet von FromDuskTillDawn. International angekü
- ndigt sind Astrix\, Blastoyz\, Phaxe\, Faders\, Klopfgeister und Sonic S
- pecies\, dazu rund 20 Acts aus Österreich\; auf welche der beiden Näch
- te sie verteilt sind\, ist noch nicht veröffentlicht. Zwei Stages auf 2
- 000 m² mit großem Mainfloor\, Chill-out-Bereichen und einer zweiten St
- age für Psytrance und Progressive\, außerdem Food Corner und Shopping-
- Bereich. Beginn jeweils 21:00\, keine durchgehende Veranstaltung\; Loyal
- ty- und Early-Bird-Pässe sind ausverkauft\, der reguläre Wochenend-Fes
- tivalpass ist im Verkauf. Eintritt ab 18 (Ausweis mitnehmen).\n\nhttps:/
- /rave.wien/e/2027-01-30-paradise-winter-festival-2027-nacht-2
+ lter: FromDuskTillDawn\nEintritt: Tagesticket 55 € / Weekend-Festivalp
+ ass 89 €\n\nZweite Nacht des Paradise Winter Festival 2027 in der BC V
+ ienna Arena (ehemals Hallmann Dome\, Gutheil-Schoder-Gasse 9\, 1100 Wien
+ )\, veranstaltet von FromDuskTillDawn. International angekündigt sind A
+ strix\, Blastoyz\, Phaxe\, Faders\, Klopfgeister und Sonic Species\, daz
+ u rund 20 Acts aus Österreich\; auf welche der beiden Nächte sie verte
+ ilt sind\, ist noch nicht veröffentlicht. Zwei Stages auf 2000 m² mit 
+ großem Mainfloor\, Chill-out-Bereichen und einer zweiten Stage für Psy
+ trance und Progressive\, außerdem Food Corner und Shopping-Bereich. Beg
+ inn jeweils 21:00\, keine durchgehende Veranstaltung\; Loyalty- und Earl
+ y-Bird-Pässe sind ausverkauft\, der reguläre Wochenend-Festivalpass is
+ t im Verkauf. Eintritt ab 18 (Ausweis mitnehmen).\n\nhttps://rave.wien/e
+ /2027-01-30-paradise-winter-festival-2027-nacht-2
 URL:https://rave.wien/e/2027-01-30-paradise-winter-festival-2027-nacht-2
 END:VEVENT
 BEGIN:VEVENT
@@ -2046,14 +2055,14 @@ DTEND;TZID=Europe/Vienna:20270207T040000
 SUMMARY:Step Forward pres. MCR-T
 LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:MCR-T\, GEN97\, Who is ela¿\, BRX\, Paul Mile\, Aleta\, COLD
-  ASS ICE\, Mischkonsum\nVeranstalter: Step Forward\n\nStep Forward holt 
- MCR-T in die Grelle Forelle – der Produzent und DJ war schon 2022 und 
- 2023 bei Step Forward im PRST zu Gast und steht für schnellen Ghettotec
- h und Electro. Dazu spielen laut Techno Airlines GEN97\, Who is ela¿\, 
- BRX\, Paul Mile\, Aleta\, COLD ASS ICE und Mischkonsum. Beginn ist um 23
-  Uhr\; Tickets laufen über Resident Advisor\, Preis und Flyer waren bei
- m Eintragen noch nicht bekannt.\n\nhttps://rave.wien/e/2027-02-06-step-f
- orward-pres-mcr-t
+  ASS ICE\, Mischkonsum\nVeranstalter: Step Forward\nEintritt: 18–24 
+ €\n\nStep Forward holt MCR-T in die Grelle Forelle – der Produzent u
+ nd DJ war schon 2022 und 2023 bei Step Forward im PRST zu Gast und steht
+  für schnellen Ghettotech und Electro. Dazu spielen laut Techno Airline
+ s GEN97\, Who is ela¿\, BRX\, Paul Mile\, Aleta\, COLD ASS ICE und Misc
+ hkonsum. Beginn ist um 23 Uhr\; Tickets laufen über Resident Advisor\, 
+ Preis und Flyer waren beim Eintragen noch nicht bekannt.\n\nhttps://rave
+ .wien/e/2027-02-06-step-forward-pres-mcr-t
 URL:https://rave.wien/e/2027-02-06-step-forward-pres-mcr-t
 END:VEVENT
 BEGIN:VEVENT
@@ -2111,8 +2120,8 @@ DTEND;TZID=Europe/Vienna:20270213T050000
 SUMMARY:HERZ33 – HERZFREQUENZ x HAUS 33
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Joey\, Kat Ze\, Dominique Lamee\, HNAS\, EDNA\, Crystal O\nVe
- ranstalter: Herzfrequenz\n\nhttps://rave.wien/e/2027-02-12-herz33-herzfr
- equenz-x-haus-33
+ ranstalter: Herzfrequenz\nEintritt: 20 €\n\nhttps://rave.wien/e/2027-0
+ 2-12-herz33-herzfrequenz-x-haus-33
 URL:https://rave.wien/e/2027-02-12-herz33-herzfrequenz-x-haus-33
 END:VEVENT
 BEGIN:VEVENT
@@ -2159,14 +2168,14 @@ DTSTART;TZID=Europe/Vienna:20270213T230000
 DTEND;TZID=Europe/Vienna:20270214T040000
 SUMMARY:TECHNO IN DER STRASSE with DLV [misguided]
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:DLV\, Albin Brezlan\, Dana Melissa\, Huebl\, Telicho\n\n„Te
- chno in der Straße“ im Club Praterstraße mit DLV als Hauptact – de
- r in Berlin und Wien lebende DJ und Produzent betreibt das Label Misguid
- ed und ist für druckvollen\, hypnotischen Techno bekannt. Außerdem spi
- elen Albin Brezlan\, Dana Melissa\, Huebl und Telicho. Beginn 23 Uhr\; T
- ickets über Resident Advisor\, Preis und Flyer waren beim Eintragen noc
- h nicht veröffentlicht.\n\nhttps://rave.wien/e/2027-02-13-techno-in-der
- -strasse-with-dlv-misguided
+DESCRIPTION:DLV\, Albin Brezlan\, Dana Melissa\, Huebl\, Telicho\nEintrit
+ t: ab 12 €\n\n„Techno in der Straße“ im Club Praterstraße mit DL
+ V als Hauptact – der in Berlin und Wien lebende DJ und Produzent betre
+ ibt das Label Misguided und ist für druckvollen\, hypnotischen Techno b
+ ekannt. Außerdem spielen Albin Brezlan\, Dana Melissa\, Huebl und Telic
+ ho. Beginn 23 Uhr\; Tickets über Resident Advisor\, Preis und Flyer war
+ en beim Eintragen noch nicht veröffentlicht.\n\nhttps://rave.wien/e/202
+ 7-02-13-techno-in-der-strasse-with-dlv-misguided
 URL:https://rave.wien/e/2027-02-13-techno-in-der-strasse-with-dlv-misguid
  ed
 END:VEVENT
@@ -2397,8 +2406,8 @@ DTSTART;TZID=Europe/Vienna:20270312T230000
 DTEND;TZID=Europe/Vienna:20270313T050000
 SUMMARY:HERZFREQUENZ x DEVOTED
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Joey\, Kø:lab\, Crystal O\nVeranstalter: Herzfrequenz\n\nhtt
- ps://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
+DESCRIPTION:Joey\, Kø:lab\, Crystal O\nVeranstalter: Herzfrequenz\nEintr
+ itt: 20 €\n\nhttps://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
 URL:https://rave.wien/e/2027-03-12-herzfrequenz-x-devoted
 END:VEVENT
 BEGIN:VEVENT
@@ -2584,8 +2593,8 @@ DTSTART;TZID=Europe/Vienna:20270409T230000
 DTEND;TZID=Europe/Vienna:20270410T050000
 SUMMARY:HERZFREQUENZ
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Herzfrequenz\n\nhttps://rave.wien/e/2027-04-09-
- herzfrequenz
+DESCRIPTION:Veranstalter: Herzfrequenz\nEintritt: 20 €\n\nhttps://rave.
+ wien/e/2027-04-09-herzfrequenz
 URL:https://rave.wien/e/2027-04-09-herzfrequenz
 END:VEVENT
 BEGIN:VEVENT

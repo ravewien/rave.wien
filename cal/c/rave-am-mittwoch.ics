@@ -32,9 +32,10 @@ DTSTART;TZID=Europe/Vienna:20261230T230000
 DTEND;TZID=Europe/Vienna:20261231T040000
 SUMMARY:Rave am Mittwoch
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\n\n„Recharge Wednesdays“ 
- – jede Woche harte Beats und lange Nächte im Werk\, Eintritt gegen fr
- eiwillige Spende.\n\nhttps://rave.wien/e/2026-12-30-rave-am-mittwoch
+DESCRIPTION:Veranstalter: Rave am Mittwoch\nEintritt: Freie Spende\n\n„
+ Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte im W
+ erk\, Eintritt gegen freiwillige Spende.\n\nhttps://rave.wien/e/2026-12-
+ 30-rave-am-mittwoch
 URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
 END:VEVENT
 BEGIN:VEVENT
