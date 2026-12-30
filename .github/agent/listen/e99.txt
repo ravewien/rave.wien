@@ -1,0 +1,19 @@
+# Sonderlauf Events – Liste e99 (18) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen
+2027-01-21-donnerstag-nacht-selektion-005	2027-01-21	SASS Music Club	Donnerstag Nacht – selektion 005	flyer,tickets	2026-12-28	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/donnerstag-nacht-61
+2027-01-21-flotte-karotte-2	2027-01-21	Kramladen	Flotte Karotte #2	price,lineup,flyer	2026-12-28	https://www.technoairlines.com/event/flotte-karotte-2-kramladen-2027-01-21 https://www.technoairlines.com/events/vienna/2027-01 https://ra.co/events/2615329
+2027-01-22-shadow-yard-4-0	2027-01-22	Loop	Shadow Yard 4.0	lineup	2026-12-28	https://loop.co.at/event/shadow-yard-4-0_22_1_26/ https://loop.co.at/events/kategorie/club/
+2027-01-22-semmelweisklinik-open-decks	2027-01-22	Semmelweisklinik	Semmelweisklinik Open Decks	genres,price,lineup,flyer,tickets	2026-12-28	https://ra.co/events/2593224
+2027-01-22-ungeniert-vol-6	2027-01-22	Libelle	Ungeniert Vol. 6	lineup	2026-12-28	https://ungeniert.org/events/ungeniert-vol-6/
+2027-01-22-alert-a	2027-01-22	FLUCC	ALERT[A]	price	2026-12-28	https://www.technoairlines.com/event/alerta-flucc-2027-01-22 https://ra.co/events/2599446
+2027-01-22-selektion-006	2027-01-22	SASS Music Club	selektion 006	flyer,tickets	2026-12-28	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/selektion-006
+2027-01-22-golpe-invites-w-rudosa	2027-01-22	Das Werk	Golpe Invites w/ Rudosa	price,flyer,tickets	2026-12-28	https://www.daswerk.org/program
+2027-01-22-funkloch-charged-003	2027-01-22	Club Lucia	Funkloch Charged 003	price	2026-12-28	https://www.technoairlines.com/event/funkloch-charged-003-club-lucia-2027-01-22 https://www.technoairlines.com/club/club-lucia-vienna https://ra.co/events/2611444
+2027-01-23-kranke-welt	2027-01-23	Club Exil	Kranke Welt	lineup	2026-12-28	https://exil.ticket.io/ https://exil.ticket.io/DtfUHlrq/
+2027-01-23-switch	2027-01-23	Flex	SWITCH!	price,lineup,flyer	2026-12-28	https://flex.at/event/switch-3/ https://flex.at/
+2027-01-23-selektion-007	2027-01-23	SASS Music Club	selektion 007	flyer,tickets	2026-12-28	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/selektion_007
+2027-01-23-synergy	2027-01-23	Das Werk	Synergy	price,lineup,flyer,tickets	2026-12-28	https://www.daswerk.org/program
+2027-01-23-tanzinstanz-raw-edition	2027-01-23	Club Lucia	Tanzinstanz – RAW Edition	price,flyer	2026-12-28	https://www.technoairlines.com/event/kollektiv-klanggerecht-tanzinstanz-raw-edition-club-lucia-2027-01-23 https://ra.co/events/2601280
+2027-01-24-morgengymnastik-die-verleger	2027-01-24	SASS Music Club	Morgengymnastik – Die Verleger	flyer,tickets	2026-12-28	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/morgengymnastik-182
+2027-01-24-between-us-x-emdb	2027-01-24	Celeste	Between us x EMDB	price	2026-12-28	https://www.technoairlines.com/event/between-us-x-emdb-celeste-2027-01-24
+2027-01-27-klang909-with-benwal	2027-01-27	PRST	Klang909 with Benwal	price	2026-12-27	https://www.technoairlines.com/event/klang909-with-benwal-prst-2027-01-27 https://ra.co/events/2594287
+2027-01-27-rave-am-mittwoch	2027-01-27	Das Werk	Rave am Mittwoch	price,lineup,flyer,tickets	2026-12-27	https://www.daswerk.org/program https://www.daswerk.org/program?page=2
