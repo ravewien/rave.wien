@@ -7320,8 +7320,8 @@ const CI={
   "noLogo": "2026-12-30"
  },
  "March of the Machines": {
-  "infoChk": "2026-11-20",
-  "noLogo": "2026-11-20",
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
   "de": "Veranstalter der Bass-Reihe Dubstation; für „Dubstation Interchange“ im März 2027 holt die Crew gemeinsam mit Modulate dr ushuu und madcore in The Loft, mit Drum & Bass und Dubstep.",
   "en": "Promoter of the bass series Dubstation; for 'Dubstation Interchange' in March 2027 the crew teams up with Modulate to bring dr ushuu and madcore to The Loft, with drum & bass and dubstep.",
   "src": [
