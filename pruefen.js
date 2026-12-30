@@ -3777,5 +3777,73 @@ window.PRUEF=[
    "https://ra.co/events/2593057"
   ],
   "karten": []
+ },
+ {
+  "id": "spotify-art-vanessa-sa-links-sp",
+  "ts": "2026-12-30",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Vanessa Sa – Spotify-Artist?",
+  "text": "Spotify-Suche zeigt eine Artist-Seite „Vanessa Sa“; ob es die Wiener DJ ist, ließ sich nicht prüfen (Spotify-Seite nicht abrufbar).",
+  "links": [
+   "https://open.spotify.com/artist/0eI7NfZaEfl7QWxihyJriO",
+   "https://soundcloud.com/vanessa-sa-vienna"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Vanessa Sa",
+   "title": "Spotify-Link setzen",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/0eI7NfZaEfl7QWxihyJriO"
+   }
+  }
+ },
+ {
+  "id": "spotify-pulsinger-irl-spotify-artist-id-fehlt",
+  "ts": "2026-12-30",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Pulsinger & IRL – Spotify-Artist-ID fehlt",
+  "text": "Das Duo hat auf Spotify u. a. das Album AALLIIAASS; die Artist-ID konnte ohne Seitenabruf nicht ermittelt werden.",
+  "links": [
+   "https://open.spotify.com/album/30b97s6Rjj5PFMY1tE6IkM"
+  ],
+  "karten": []
+ },
+ {
+  "id": "link-p-tah-spotify-artist-id-fehlt",
+  "ts": "2026-12-30",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "P.tah – Spotify-Artist-ID fehlt",
+  "text": "Spotify-Tracks von P.tah (z. B. „Airdrop“, „Karma“ mit Atomique & Der-Con) gefunden; Artist-ID nicht ermittelbar.",
+  "links": [
+   "https://open.spotify.com/track/3yUo2U0x7t8v6ia9yrwRI6"
+  ],
+  "karten": []
+ },
+ {
+  "id": "link-art-amina-links-ra",
+  "ts": "2026-12-30",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "Amina (09.01.2027 Funkhaus) – RA-Profil?",
+  "text": "RA hat ein Profil „Amina“ (de.ra.co/dj/amina) und ein Event FIRST GAZE 2025 w/ Amina im PRST; Zuordnung zur Funkhaus-Amina nicht sicher.",
+  "links": [
+   "https://de.ra.co/dj/amina",
+   "https://ra.co/events/2089011"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Amina",
+   "title": "RA-Link setzen",
+   "data": {
+    "links.ra": "https://ra.co/dj/amina"
+   }
+  }
  }
 ];

@@ -1317,6 +1317,12 @@ const CG={
  ],
  "Dubgarden": [
   "Dub Techno"
+ ],
+ "Wiener Wetter": [
+  "UK Garage",
+  "Techno",
+  "Hard Bounce",
+  "Hard Techno"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","ACT OUT","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","am:topia","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","BACKROOM","Barracuda Music","BARVY","Baseline","Bass Cave","BASS&BUNT","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","BUSY-ACTION","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Devoted","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dubgarden","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","Haus 33","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOOSE RHYTHMS","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","Mutualism","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Night of the Dark Tales","Nightdelica","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","OFFBEAT","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Phase Vault Vienna","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Reflect","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schimmer Records","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","selektion","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verirrt","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","WAWA","Wien Modern","Wiener Mischung","Wiener Wetter","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Nights","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","ZwoKollektiv","Zyklop Audio"];
@@ -7833,6 +7839,14 @@ const CI={
   ],
   "infoChk": "2026-12-30",
   "noLogo": "2026-12-30"
+ },
+ "Wiener Wetter": {
+  "from": "Wien",
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
+  "src": [
+   "https://technobeatscloud.com/en/events/event/wiener-wetter-sturmwarnung-2-0-roter-bogen-2027-01-09"
+  ]
  }
 };
 const VI={
@@ -9369,7 +9383,10 @@ const VI={
   ],
   "src": [
    "https://technobeatscloud.com/en/events/event/wiener-wetter-sturmwarnung-2-0-roter-bogen-2027-01-09"
-  ]
+  ],
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
+  "accChk": "2026-12-30"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -12724,7 +12741,8 @@ const AR={
    "de": "Vanessa Sa ist eine DJ aus Österreich, die seit 2023 vor allem in Wiener Clubs wie FLUCC und The Loft auflegt, u. a. an der Seite von BRX, Who is ela¿ und Kollektiv Sheesh.",
    "en": "Vanessa Sa is an Austrian DJ who has been playing mainly in Viennese clubs such as FLUCC and The Loft since 2023, alongside artists like BRX, Who is ela¿ and Kollektiv Sheesh."
   },
-  "infoChk": "2026-11-03"
+  "infoChk": "2026-11-03",
+  "spChk": "2026-12-30"
  },
  "Casanoah": {
   "links": {
@@ -12888,9 +12906,9 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Adam19": {
-  "noLinks": "2026-11-15",
-  "noImg": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLinks": "2026-12-30",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "bio": {
    "de": "Adam19 ist ein DJ-Act aus dem Wiener Umfeld von FIFI Rave, der u. a. bei FIFI RAVE im Werk spielte. Im Club Lucia steht Adam19 bei „Köstlich x Gürtelgroove“ auf dem Lineup, einer Nacht mit UK Garage, Hardgroove und Techno.",
    "en": "Adam19 is a DJ act from the Vienna FIFI Rave circle who has played FIFI RAVE at Das Werk, among others. At Club Lucia, Adam19 is on the line-up of 'Köstlich x Gürtelgroove', a night of UK garage, hardgroove and techno."
@@ -12898,7 +12916,7 @@ const AR={
   "src": [
    "https://de.ra.co/events/2553173"
   ],
-  "spChk": "2026-11-15",
+  "spChk": "2026-12-30",
   "genres": [
    "Techno",
    "House"
@@ -13792,7 +13810,7 @@ const AR={
    "https://soundcloud.com/gorilla-cave/dnbreak-b2b-scarnox-mastered?in=luke-anmacht/sets/dnb"
   ],
   "infoChk": "2026-12-30",
-  "noLinks": "2026-12-10",
+  "noLinks": "2026-12-30",
   "spChk": "2026-12-30",
   "sets": [
    {
@@ -18006,11 +18024,12 @@ const AR={
    }
   ],
   "spChk": "2026-12-30",
-  "noImg": "2026-12-30"
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30"
  },
  "PartyPauli": {
-  "noImg": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noImg": "2026-12-30",
+  "infoChk": "2026-12-30",
   "bio": {
    "de": "PartyPauli legt in der Wiener Clubszene auf, u. a. bei Achterbahn (f2f mit DJ SUSI) im PRST und beim MUSCHI ISST WURST Festival. Auf SoundCloud veröffentlicht PartyPauli eigene Edits, etwa Baile-, Summer-Trance- und Donk-Versionen bekannter Tracks.",
    "en": "PartyPauli plays in Vienna's club scene, including Achterbahn (f2f with DJ SUSI) at PRST and the MUSCHI ISST WURST festival. On SoundCloud, PartyPauli releases their own edits, such as baile, summer-trance and donk versions of well-known tracks."
@@ -18029,7 +18048,12 @@ const AR={
    "https://www.instagram.com/partypaulii/"
   ],
   "setsChecked": "2026-11-02",
-  "spChk": "2026-11-15"
+  "spChk": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "genres": [
+   "Disco",
+   "House"
+  ]
  },
  "Voltmarie": {
   "infoChk": "2026-11-02",
@@ -21548,7 +21572,8 @@ const AR={
   "setsChecked": "2026-11-03",
   "src": [
    "https://www.mixcloud.com/Djscarf256/"
-  ]
+  ],
+  "spChk": "2026-12-30"
  },
  "Djane Stone": {
   "infoChk": "2026-12-30",
@@ -22131,7 +22156,8 @@ const AR={
    "https://soundcloud.com/patrikpagan"
   ],
   "setsChecked": "2026-11-02",
-  "infoChk": "2026-11-02"
+  "infoChk": "2026-11-02",
+  "spChk": "2026-12-30"
  },
  "Relinquo": {
   "img": "https://static.ra.co/images/profiles/square/relinquo.jpg?dateUpdated=1782726657707",
@@ -25252,8 +25278,10 @@ const AR={
    "https://ra.co/dj/pau-6",
    "https://ra.co/events/2153024"
   ],
-  "infoChk": "2026-11-03",
-  "spChk": "2026-12-19"
+  "infoChk": "2026-12-30",
+  "spChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30"
  },
  "Nugi": {
   "img": "https://static.ra.co/images/profiles/square/nugi.jpg?dateUpdated=1744249723000",
@@ -27123,18 +27151,19 @@ const AR={
    "ra": "https://ra.co/dj/mcr-t",
    "ig": "https://www.instagram.com/kolegajj",
    "sc": "https://soundcloud.com/mcr-t",
-   "sp": "https://open.spotify.com/artist/4m7q9onIm2bqhwHy9utqmw"
+   "sp": "https://open.spotify.com/artist/4m7q9onIm2bqhwHy9utqmw",
+   "bc": "https://mcr-t.bandcamp.com"
   },
   "from": {
-   "de": "Deutschland",
-   "en": "Germany"
+   "de": "Berlin, Deutschland",
+   "en": "Berlin, Germany"
   },
   "labels": [
    "Live From Earth"
   ],
   "bio": {
-   "de": "MCR-T ist ein in Deutschland ansässiger DJ und Produzent aus dem Umfeld des Berliner Labels und Kollektivs Live From Earth. Er spielt international, etwa bei Live From Earth Klub im Berghain oder Tunnel in Los Angeles.",
-   "en": "MCR-T is a Germany-based DJ and producer from the circle of Berlin label and collective Live From Earth. He plays internationally, e.g. at Live From Earth Klub at Berghain or Tunnel in Los Angeles."
+   "de": "MCR-T (Julian McCarthy) ist ein Berliner Produzent und DJ aus dem Umfeld des Kunstkollektivs Live From Earth. Er steht für schnelle Ghettotech-, Electro- und Acid-Techno-Sounds und veröffentlichte u. a. die erste Platte der Vinyl-Reihe Live From Earth Klub Musik; außerdem mischte er den RA Podcast RA.928 gemeinsam mit DJ Gigola.",
+   "en": "MCR-T (Julian McCarthy) is a Berlin producer and DJ from the orbit of the art collective Live From Earth. He is known for fast ghettotech, electro and acid techno and released the first record of the Live From Earth Klub Musik vinyl series; he also mixed RA Podcast RA.928 together with DJ Gigola."
   },
   "src": [
    "https://ra.co/dj/mcr-t",
@@ -27143,12 +27172,14 @@ const AR={
    "https://www.technoairlines.com/artist/mcr-t",
    "https://www.last.fm/music/MCR-T/+wiki",
    "https://clubbasis.nl/article-mcr-t-king-of-ghetto-tech/",
-   "https://crackmagazine.net/article/profiles/mcr-t-interview-not-the-same/2"
+   "https://crackmagazine.net/article/profiles/mcr-t-interview-not-the-same/2",
+   "https://mcr-t.bandcamp.com/"
   ],
-  "infoChk": "2026-11-03",
+  "infoChk": "2026-12-30",
   "genres": [
    "Ghettotech",
-   "Electro"
+   "Electro",
+   "Techno"
   ],
   "real": "Julian McCarthy",
   "alias": [
@@ -27156,20 +27187,17 @@ const AR={
   ],
   "sets": [
    {
-    "t": "BCCO Mix Series 100: DJ Mell G b2b MCR-T",
-    "u": "https://soundcloud.com/bcco/djmellgb2bmcrt"
+    "t": "Live From Earth mixed by MCR-T (Crack Magazine)",
+    "u": "https://soundcloud.com/crackmagazine/live-from-earth-mixed-by-mcr-t"
    },
    {
-    "t": "LIVE FROM EARTH Mix w/ MCR-T (35)",
-    "u": "https://soundcloud.com/livefromearth/lfe-klub-mix-w-mcr-t-35"
-   },
-   {
-    "t": "BCCO Mix Series 027: MCR-T",
-    "u": "https://soundcloud.com/bcco/bcco-podcast-027-mcr-t"
+    "t": "MCR-T | Berlin: Live From Earth (Platform)",
+    "u": "https://soundcloud.com/platform/mcr-t-berlin-live-from-earth"
    }
   ],
-  "setsChecked": "2026-12-19",
-  "spChk": "2026-12-19"
+  "setsChecked": "2026-12-30",
+  "spChk": "2026-12-30",
+  "noImg": "2026-12-30"
  },
  "Lea Occhi": {
   "img": "https://static.ra.co/images/profiles/square/leaocchi.jpg?dateUpdated=1775485969317",
@@ -33788,8 +33816,7 @@ const AR={
   "noLinks": "2026-12-30",
   "spChk": "2026-12-30",
   "genres": [
-   "Techno",
-   "Electronica"
+   "Techno"
   ],
   "src": [
    "https://www.wuk.at/programm/zirkus-neujahr/"
@@ -43461,8 +43488,8 @@ const AR={
    "en": "CHAYA is a Vienna-based DJ exploring trance, ambient and experimental music. Her sets move between hypnotic intensity and fragile beauty."
   },
   "from": {
-   "de": "Wien",
-   "en": "Vienna"
+   "de": "Wien, Österreich",
+   "en": "Vienna, Austria"
   },
   "genres": [
    "Trance",
@@ -53492,10 +53519,10 @@ const AR={
   ]
  },
  "Lee U Mash": {
-  "noImg": "2026-12-28",
-  "noLinks": "2026-12-28",
-  "infoChk": "2026-12-28",
-  "spChk": "2026-12-28",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "infoChk": "2026-12-30",
+  "spChk": "2026-12-30",
   "genres": [
    "Psytrance"
   ],
@@ -63513,20 +63540,30 @@ const AR={
   "noImg": "2026-12-30",
   "links": {
    "sc": "https://soundcloud.com/kolobokmusic",
-   "ig": "https://www.instagram.com/kolobok_ufg/"
+   "ig": "https://www.instagram.com/kolobok_ufg/",
+   "ra": "https://ra.co/dj/kolobok"
   },
   "sets": [
    {
-    "t": "Kolobok @ Stadtflucht 2024",
+    "t": "kolobok @ Stadtflucht 2024",
     "u": "https://soundcloud.com/kolobokmusic/kolobok-stadtflucht-2024"
    }
   ],
-  "setsChecked": "2026-12-24",
+  "setsChecked": "2026-12-30",
   "src": [
    "https://gassenauszucker.at/",
-   "https://sassvienna.com/de/programm"
+   "https://sassvienna.com/de/programm",
+   "https://de.ra.co/dj/kolobok",
+   "https://bandcamp.com/kolobok_ufg"
   ],
-  "noLinks": "2026-12-30"
+  "noLinks": "2026-12-30",
+  "from": {
+   "de": "Wien, Österreich",
+   "en": "Vienna, Austria"
+  },
+  "genres": [
+   "Techno"
+  ]
  },
  "Big Stein": {
   "infoChk": "2026-12-24",
@@ -64190,6 +64227,170 @@ const AR={
   ]
  },
  "Bass": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30"
+ },
+ "Pulsinger & IRL": {
+  "alias": [
+   "Pulsinger & Irl"
+  ],
+  "from": {
+   "de": "Wien, Österreich",
+   "en": "Vienna, Austria"
+  },
+  "genres": [
+   "Dub Techno",
+   "Techno"
+  ],
+  "labels": [
+   "Big Beak Recordings"
+  ],
+  "albums": [
+   "Mud (2016)",
+   "AALLIIAASS (2026)"
+  ],
+  "img": "https://f4.bcbits.com/img/0008679745_10.jpg",
+  "bio": {
+   "de": "Pulsinger & Irl ist das Duo des österreichischen Techno-Pioniers Patrick Pulsinger und des bayerischen Produzenten und Toningenieurs Sam Irl, die sich 2012 in Pulsingers Feedback Studio in Wien kennenlernten. Nach zehn Jahren dub-lastiger Live-Sets (Debütalbum Mud, 2016; EPs auf Big Beak Recordings) erschien 2026 das sample-basierte Techno-Album AALLIIAASS. Auftritte u. a. in Berghain/Panorama Bar, beim Sónar und bei Elevate Graz.",
+   "en": "Pulsinger & Irl is the duo of Austrian techno pioneer Patrick Pulsinger and Bavarian producer and sound engineer Sam Irl, who met in 2012 at Pulsinger's Feedback Studio in Vienna. After ten years of dub-driven live sets (debut album Mud, 2016; EPs on Big Beak Recordings) they released the sample-driven techno album AALLIIAASS in 2026. They have played Berghain/Panorama Bar, Sónar and Elevate Graz, among others."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/pulsinger-irl",
+   "bc": "https://pulsingerirl.bandcamp.com",
+   "ig": "https://www.instagram.com/pulsinger.irl/"
+  },
+  "sets": [
+   {
+    "t": "Radio 80000 x Blitz Take Over – Pulsinger & Irl (19.06.2021)",
+    "u": "https://soundcloud.com/blitzclub/radio-80000-x-blitz-978632449"
+   }
+  ],
+  "setsChecked": "2026-12-30",
+  "spChk": "2026-12-30",
+  "infoChk": "2026-12-30",
+  "src": [
+   "https://pulsingerirl.bandcamp.com/releases"
+  ]
+ },
+ "P.tah": {
+  "from": {
+   "de": "Wien, Österreich",
+   "en": "Vienna, Austria"
+  },
+  "genres": [
+   "Dubstep",
+   "Grime",
+   "UK Garage"
+  ],
+  "img": "https://f4.bcbits.com/img/0014837658_10.jpg",
+  "bio": {
+   "de": "P.tah ist ein Wiener Produzent und DJ, der seit 2005 Live-Shows und DJ-Sets auf Festivals und in Clubs spielt. Er betreibt die Wiener Labels Duzz Down San und BLVZE mit und kommt aus Bassmusik, Dubstep, Rap und Grime; mit seinem Partner Kinetical produziert er moderne elektronische Musik.",
+   "en": "P.tah is a Viennese producer and DJ who has been playing live shows and DJ sets at festivals and clubs since 2005. He co-runs the Viennese imprints Duzz Down San and BLVZE and comes from bass music, dubstep, rap and grime; with his partner Kinetical he pushes into modern electronic territory."
+  },
+  "labels": [
+   "Duzz Down San",
+   "BLVZE"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/p_tah",
+   "bc": "https://ptah1.bandcamp.com",
+   "ig": "https://www.instagram.com/p.tah_1/"
+  },
+  "sets": [
+   {
+    "t": "B.Ranks & P.tah x FatKidOnFire (2021 Mood) Mix",
+    "u": "https://soundcloud.com/fatkidonfire/branks-ptah-x-fatkidonfire-2021-mood-mix"
+   },
+   {
+    "t": "P.Tah x B.Ranks – Pulse '16 Mix (BLVZE)",
+    "u": "https://soundcloud.com/blvze-vienna/ptah-x-branks-pulse-16-mix"
+   }
+  ],
+  "setsChecked": "2026-12-30",
+  "spChk": "2026-12-30",
+  "infoChk": "2026-12-30",
+  "src": [
+   "https://ptah1.bandcamp.com/music",
+   "https://themessagemagazine.at/tag/p-tah/page/2"
+  ]
+ },
+ "OLERO": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30",
+  "genres": [
+   "Disco",
+   "House"
+  ]
+ },
+ "KENJI": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30",
+  "genres": [
+   "Disco",
+   "House"
+  ]
+ },
+ "Zlatko": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30",
+  "genres": [
+   "Techno"
+  ]
+ },
+ "Dj Goldblume": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30",
+  "genres": [
+   "Techno"
+  ]
+ },
+ "Ethical:damage": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30",
+  "genres": [
+   "Techno"
+  ]
+ },
+ "Eduard von Edlingen": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30",
+  "genres": [
+   "Techno"
+  ]
+ },
+ "Amina": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30"
+ },
+ "Moodlift": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30"
+ },
+ "LeeuwY": {
+  "infoChk": "2026-12-30",
+  "noImg": "2026-12-30",
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-30"
+ },
+ "Puffzack": {
   "infoChk": "2026-12-30",
   "noImg": "2026-12-30",
   "noLinks": "2026-12-30",
