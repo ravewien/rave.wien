@@ -48,7 +48,8 @@ for (const r of neue) {
   if (r.push && !/^ok/.test(p)) warn.push(`${n} (${zeitVon(r.datei)}): Push nicht ok – „${r.push}“.`);
   if (/kein Schreibzugriff|Push abgelehnt|Prüfung fehlgeschlagen|zurückgenommen/i.test(r.text)) warn.push(`${n} (${zeitVon(r.datei)}): ${(r.text.match(/[^\n]*(kein Schreibzugriff|Push abgelehnt|Prüfung fehlgeschlagen|zurückgenommen)[^\n]*/i) || [""])[0].slice(0, 200)}`);
   if (/Artifact[^\n]{0,40}(Fehler|fehlgeschlagen|abgelehnt)/i.test(r.text) && !/Artifact ok/i.test(r.text)) info.push(`${n}: Artifact-Spiegel fehlgeschlagen (wird beim nächsten Lauf nachgeholt).`);
-  const ok = parseInt(r.abrufe_ok) || 0, ab = parseInt(r.abrufe_abgelehnt) || 0;
+  const zahl = t => +((String(t || "").match(/\d+/) || [0])[0]); // auch „ca. 375 (…)“ lesen
+  const ok = zahl(r.abrufe_ok), ab = zahl(r.abrufe_abgelehnt);
   const freigabe = /Freigabe-Anfrage|PROVENANCE/i.test(r.text) || /^ja/i.test(r.unteragenten || "");
   if (freigabe && ok < 30 && /event-update|profil-lauf/.test(n)) {
     const lauf = /event/.test(n) ? "event-update" : "profil-lauf";
