@@ -13376,7 +13376,7 @@ const AR={
  },
  "Foxloe": {
   "noImg": "2026-12-30",
-  "noLinks": "2026-12-10",
+  "noLinks": "2026-12-30",
   "infoChk": "2026-12-30",
   "spChk": "2026-12-10",
   "links": {
@@ -13623,6 +13623,9 @@ const AR={
   },
   "genres": [
    "Techno"
+  ],
+  "src": [
+   "https://ra.co/dj/kristus"
   ]
  },
  "Pitch Madattak": {
@@ -16294,7 +16297,7 @@ const AR={
  },
  "Incognito": {
   "noImg": "2026-12-30",
-  "noLinks": "2026-11-03",
+  "noLinks": "2026-12-30",
   "src": [
    "https://ra.co/events/1873343",
    "https://ra.co/events/2250635",
@@ -16316,7 +16319,7 @@ const AR={
  },
  "M4YB3": {
   "noImg": "2026-12-30",
-  "noLinks": "2026-11-03",
+  "noLinks": "2026-12-30",
   "src": [
    "https://ra.co/events/2250635",
    "https://loop.co.at/event/forbidden-frequency_15_1_27/",
@@ -17240,7 +17243,8 @@ const AR={
    "https://soundcloud.com/ulfersson",
    "https://www.mixcloud.com/ulfersson_dkm/",
    "https://www.mixcloud.com/ulfersson_dkm/subscribe/",
-   "https://sassvienna.com/en/events/event/morgengymnastik-172"
+   "https://sassvienna.com/en/events/event/morgengymnastik-172",
+   "https://bandcamp.com/ulfersson"
   ],
   "noImg": "2026-12-30",
   "infoChk": "2026-12-30",
@@ -17272,7 +17276,8 @@ const AR={
    }
   ],
   "setsChecked": "2026-11-02",
-  "spChk": "2026-12-24"
+  "spChk": "2026-12-24",
+  "img": "https://f4.bcbits.com/img/0031825487_20.jpg"
  },
  "Drehli Robnik": {
   "from": {
@@ -23750,7 +23755,7 @@ const AR={
  "MAWU": {
   "infoChk": "2026-12-30",
   "noImg": "2026-12-30",
-  "noLinks": "2026-11-15",
+  "noLinks": "2026-12-30",
   "spChk": "2026-11-15",
   "links": {
    "ig": "https://www.instagram.com/mawu_music_/"
@@ -46793,7 +46798,7 @@ const AR={
  "DJ Wolle": {
   "infoChk": "2026-12-30",
   "noImg": "2026-12-30",
-  "noLinks": "2026-11-15",
+  "noLinks": "2026-12-30",
   "spChk": "2026-11-15",
   "links": {
    "ig": "https://www.instagram.com/dj_wolle1/"
@@ -60808,7 +60813,9 @@ const AR={
   "links": {
    "ra": "https://ra.co/dj/documentone",
    "sc": "https://soundcloud.com/documentone",
-   "sp": "https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu"
+   "sp": "https://open.spotify.com/artist/70E0CLEf2H8hCo06gHJ7tu",
+   "bc": "https://doc1.bandcamp.com",
+   "ig": "https://www.instagram.com/documentoneofficial/"
   },
   "bio": {
    "de": "Document One ist ein Drum-&-Bass-Act mit Releases auf Shogun Audio, Technique Recordings und Never Say Die (u. a. „1964“ und die „Reloaded“-EP). Mixe u. a. für BBC Radio 1 (Friction, DNB60) und Sets beim Liquicity Festival.",
@@ -60826,12 +60833,20 @@ const AR={
   ],
   "src": [
    "https://ra.co/dj/documentone",
-   "https://flex.at/event/the-hive-special/"
+   "https://flex.at/event/the-hive-special/",
+   "https://doc1.bandcamp.com/",
+   "https://origin.dropthebass.co/artists/document-one",
+   "https://www.shogunaudio.co.uk/pages/document-one"
   ],
   "infoChk": "2026-12-30",
   "noImg": "2026-12-30",
   "setsChecked": "2026-12-10",
-  "spChk": "2026-12-10"
+  "spChk": "2026-12-10",
+  "img": "https://f4.bcbits.com/img/0013565091_10.jpg",
+  "from": {
+   "de": "Oxford, Großbritannien",
+   "en": "Oxford, UK"
+  }
  },
  "Tantrum Desire": {
   "from": {

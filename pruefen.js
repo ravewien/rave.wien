@@ -3625,5 +3625,80 @@ window.PRUEF=[
     "bc": "https://dubgarden.bandcamp.com/"
    }
   }
+ },
+ {
+  "id": "link-art-kristus-links-sc",
+  "ts": "2026-12-30",
+  "lauf": "luecken-b17",
+  "typ": "link",
+  "titel": "Kristus – SoundCloud-Kandidat",
+  "text": "WebSearch-Treffer „Stream KRISTUS music“ (soundcloud.com/kristus_mit_k) bei der Suche nach Kristus DJ Wien; Bezug zu Das Werk/Wien nicht belegt.",
+  "links": [
+   "https://soundcloud.com/kristus_mit_k"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Kristus",
+   "title": "Kristus",
+   "data": {
+    "links.sc": "https://soundcloud.com/kristus_mit_k"
+   }
+  }
+ },
+ {
+  "id": "link-art-5ha5h-links-mc",
+  "ts": "2026-12-30",
+  "lauf": "luecken-b17",
+  "typ": "link",
+  "titel": "5HA5H – Mixcloud-Kandidat",
+  "text": "Mixcloud-Konto 5ha5h mit Drum-&-Bass-Contest-Mixes (Critical Sound Slovakia, DrumandBass.FM); unklar, ob derselbe Artist wie bei The Hive/Flex.",
+  "links": [
+   "https://www.mixcloud.com/5ha5h/stream/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "5HA5H",
+   "title": "5HA5H",
+   "data": {
+    "links.mc": "https://www.mixcloud.com/5ha5h/"
+   }
+  }
+ },
+ {
+  "id": "link-mawu-soundcloud-kandidat",
+  "ts": "2026-12-30",
+  "lauf": "luecken-b17",
+  "typ": "link",
+  "titel": "MAWU – SoundCloud-Kandidat",
+  "text": "WebSearch-Treffer soundcloud.com/mawu-de bei der Suche MAWU DJ Wien AWSM; Bezug nicht belegt (Endung -de deutet eher auf Deutschland).",
+  "links": [
+   "https://soundcloud.com/mawu-de"
+  ],
+  "karten": []
+ },
+ {
+  "id": "bild-art-malounadou-img",
+  "ts": "2026-12-30",
+  "lauf": "luecken-b17",
+  "typ": "bild",
+  "titel": "Malounadou – Bandcamp-Fanprofil",
+  "text": "bandcamp.com/malounadou ist ein Fan-/Sammlerprofil (Electronic, 310 Käufe) mit Avatar; Name passt, aber kein Bezug auf der Seite belegt, Avatar evtl. kein Personenfoto.",
+  "links": [
+   "https://bandcamp.com/malounadou"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Malounadou",
+   "title": "Malounadou",
+   "data": {
+    "img": "https://f4.bcbits.com/img/0034031575_20.jpg"
+   }
+  }
  }
 ];
