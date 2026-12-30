@@ -195,7 +195,7 @@ const S={
  "shp": "shpilki.com"
 };
 const SO=["4lg","dtm","hg","un","pt","wm","ftr","ksot","stepf","awsm","bio","kore","tl","rr","srd","sw","gl","smt","col","ffq","barr","kgal","pzs","vgau","mw","ttbb","hs","ios","shp"];
-const VR={"Grelle Forelle":{"age":"21+","sound":{"de":"Alcons Audio + Lambda Labs","en":"Alcons Audio + Lambda Labs","src":"https://www.properformance.audio/articles/grelle-forelle-mainfloor","floors":{"main":{"de":"Alcons Audio QR36 Line Arrays, 8× Lambda Labs DW-15 Subs","en":"Alcons Audio QR36 line arrays, 8× Lambda Labs DW-15 subs"},"kitchen":{"de":"Lambda Labs (MF-15A Subs, TX-2A, CX-1A Monitore)","en":"Lambda Labs (MF-15A subs, TX-2A, CX-1A monitors)","src":"https://lambda-labs.com/en/references/grelle-forelle"}}}},"Das Werk":{"age":"18+","ageSrc":"https://www.daswerk.org/faq","sound":{"de":"Alcons Audio RR12 + Eigenbau-Subwoofer (12× 15\")","en":"Alcons Audio RR12 + custom subwoofer (12× 15\")","src":"https://www.prosoundweb.com/art-culture-venue-in-austria-outfitted-with-alcons-audio/"},"accNote":{"de":"Laut Club nicht rollstuhlgerecht zugänglich; das Team hilft nach Voranmeldung vor Ort so gut es geht.","en":"According to the club not physically accessible; the team assists on site as far as possible if contacted in advance."},"accSrc":"https://www.daswerk.org/faq"},"SASS Music Club":{"age":"18+","aw":1,"sound":{"de":"Beschallung mit Alcons-Audio-Lautsprechern (Pro-Ribbon-Technologie), installiert von Pro Performance.","en":"Alcons Audio loudspeakers (pro-ribbon technology), installed by Pro Performance.","src":"https://properformance.at/en/projects/club/club-sass-wien/"}},"O der Klub":{"age":"18+"},"Club Exil":{"sound":{"de":"Lambda-Labs-Soundsystem: Auf dem Mainfloor ein 90°-QX-Setup mit 20 DH-18-Subwoofern.","en":"Lambda Labs sound system: a 90° QX setup with 20 DH-18 subwoofers on the main floor.","src":"https://www.properformance.audio/articles/the-lambda-labs-qx-series","floors":{"mainfloor":{"de":"Lambda Labs QX in 90°-Anordnung mit 20 DH-18-Subwoofern.","en":"Lambda Labs QX in a 90° configuration with 20 DH-18 subwoofers.","src":"https://www.properformance.audio/articles/the-lambda-labs-qx-series"}}},"access":1,"accNote":{"de":"Das Erdgeschoss ist barrierefrei zugänglich, der 1. Stock (Darkrooms) nicht.","en":"The ground floor is step-free accessible, the first floor (darkrooms) is not."},"accSrc":"https://www.club-exil.at/"},"The Loft":{"sound":{"de":"KV2-Anlage im Keller (Dancefloor Unten).","en":"KV2 sound system in the basement (Unten dancefloor).","src":"https://www.wien.info/de/essen-trinken/bars-clubs/clubs-discos/the-loft-361056","floors":{"Unten":{"de":"KV2-Anlage","en":"KV2 sound system","src":"https://www.wien.info/de/essen-trinken/bars-clubs/clubs-discos/the-loft-361056"}}},"accNote":{"de":"Teilweise zugänglich: Café und Toiletten sind barrierefrei, die Floors nur über Stufen (Oben 10, Wohnzimmer 8, Unten 25 Stufen).","en":"Partly accessible: café and toilets are step-free, the floors only via stairs (Oben 10, Wohnzimmer 8, Unten 25 steps)."},"accSrc":"https://www.theloft.at/kontakt/"},"Flex":{"sound":{"de":"Alcons-Soundsystem (Planung/Installation Pro Performance seit 2007): Main Floor seit 2022 mit 8 Alcons QR24 und 2 QM24 als L/R-Arrays, 4 BC543-Cardioid-Bässen und dem berühmten Beton-Horn-Subwoofer; Flex Café mit Alcons LR18; im Außenbereich die früheren QR36.","en":"Alcons sound system (designed/installed by Pro Performance since 2007): since 2022 the main floor runs 8 Alcons QR24 plus 2 QM24 as L/R arrays, 4 BC543 cardioid subs and the famous concrete horn subwoofers; the Flex Café uses Alcons LR18; the former QR36 now cover the outdoor area.","src":"https://www.fast-and-wide.com/faw-news/fast-news/17647-vienna-s-flex","floors":{"Main Floor":{"de":"8× Alcons QR24 (4× QR24/80, 4× QR24/110) + 2× QM24 als L/R-Arrays, 4× BC543 Cardioid-Bass, Beton-Horn-Subwoofer mit je vier 15\"-Treibern pro Seite.","en":"8× Alcons QR24 (4× QR24/80, 4× QR24/110) + 2× QM24 as L/R arrays, 4× BC543 cardioid bass, concrete horn subwoofers with four 15\" drivers per side.","src":"https://www.fast-and-wide.com/faw-news/fast-news/17647-vienna-s-flex"},"Flex Café":{"de":"Alcons LR18 Pro-Ribbon-Line-Array links/rechts der Bühne, Bässe in End-Fire-Anordnung.","en":"Alcons LR18 pro-ribbon line array left/right of the stage, subs in end-fire configuration.","src":"https://www.fast-and-wide.com/faw-news/fast-news/17647-vienna-s-flex"}}},"access":1,"accNote":{"de":"Laut Falter-Lokalführer rollstuhlgerecht und barrierefrei zugänglich.","en":"According to the Falter guide, wheelchair accessible and barrier-free."},"accSrc":"https://www.falter.at/lokal/4812/flex"},"PRST":{"sound":{"de":"Lambda-Labs-Soundsystem von Pro Performance Sound + Acoustics (Wolfgang Sauter): Lambda Labs QX als Haupt-PA, horizontales Double-Endfire-Array aus 8 DH-18-Subwoofern vor und hinter dem DJ-Pult, DJ-Monitoring mit CB-Design-15\"-Subs und Lambda Labs TX-3A; Active Noise Control zwischen Clubraum und Bar.","en":"Lambda Labs sound system by Pro Performance Sound + Acoustics (Wolfgang Sauter): Lambda Labs QX main PA, a horizontal double end-fire array of 8 DH-18 subwoofers in front of and behind the DJ booth, DJ monitoring with CB-Design 15\" subs and Lambda Labs TX-3A; active noise control between club room and bar.","src":"https://www.lewitt-audio.com/blog/PRST-audio-experience"},"access":1,"accNote":{"de":"Bar- und Clubeingang sind rollstuhlgerecht, es gibt ein barrierefreies WC.","en":"Both bar and club entrance are wheelchair accessible; there is an accessible toilet."},"accSrc":"https://www.wienmodern.at/accessibility"},"U4":{"age":"18+"},"B72":{"sound":{"de":"EV-Anlage (Electro-Voice): 4× EV T221 Topteile (zwei für den Mainfloor, zwei für die Galerie), 2× EV T180 18\"-Subwoofer, EV DC One Controller, EV-Q66-Endstufen; Midas-M32-Pult; DJ-Setup mit 2× Technics SL1210 MK2, Pioneer DJM 600 und Denon DJ X1800.","en":"Electro-Voice PA: 4× EV T221 tops (two for the main floor, two for the balcony), 2× EV T180 18\" subwoofers, EV DC One controller, EV Q66 amps; Midas M32 desk; DJ setup with 2× Technics SL1210 MK2, Pioneer DJM 600 and Denon DJ X1800.","src":"https://www.b72.at/downloads/B72_Sound_Specs.pdf"}},"Arena Wien":{"sound":{"de":"Meyer Sound: Open Air seit April 2024 mit PANTHER-Line-Arrays (je 9 pro Seite), 900-LFC- und 2100-LFC-Subwoofern, installiert von ATEC Pro; in der Großen Halle ein MILO-Line-Array mit 700-HP-Subwoofern.","en":"Meyer Sound: since April 2024 the Open Air stage runs PANTHER line arrays (9 per side) with 900-LFC and 2100-LFC subwoofers, installed by ATEC Pro; the Große Halle has a MILO line array with 700-HP subwoofers.","src":"https://meyersound.com/news/arena-vienna/"}},"Prater Dome":{"sound":{"de":"Zur Eröffnung 2008 von der Firma FACE installiert: JBL-Anlage mit rund 130 Lautsprechern und Subwoofern (u. a. SRX 728, SRX 715, Control 26C) und insgesamt ca. 100.000 Watt, Crown-Endstufen (XTi 1000, CT3000) und BSS Soundweb London BLU-160 zur Signalverarbeitung.","en":"Installed by FACE for the 2008 opening: a JBL system with around 130 loudspeakers and subwoofers (incl. SRX 728, SRX 715, Control 26C) totalling about 100,000 watts, Crown amplifiers (XTi 1000, CT3000) and BSS Soundweb London BLU-160 for signal processing.","src":"https://jblpro.com/en/news/bss-audio-at-the-center-of-sound-in-austria-s-new-praterdome"},"access":1,"accNote":{"de":"Zutritt zum Club sowie zu Main Floor und Classics Floor ist barrierefrei; eingetragene Begleitpersonen haben freien Eintritt.","en":"Access to the club, the Main Floor and the Classics Floor is step-free; registered companions get free entry."},"accSrc":"https://www.praterdome.at/faq"},"FLUCC":{"access":1,"accNote":{"de":"Deck und untere Terrasse sind über die Rampe beim Eingang barrierefrei erreichbar, die Wanne über einen Lift (Eurokey). Am Deck und in der Wanne gibt es barrierefreie WCs.","en":"The Deck and the lower terrace are step-free via the ramp at the entrance; the Wanne is reached by a lift (Eurokey). Accessible toilets on the Deck and in the Wanne."},"accSrc":"man"},"Jaz in the City":{"access":1,"accNote":{"de":"Laut wien.info ist das Hotel vollständig rollstuhlgerecht und hat einen Lift; die Dachbar Mariatrink ist dort nicht eigens erwähnt.","en":"According to wien.info the hotel is fully wheelchair accessible with an elevator; the Mariatrink rooftop bar is not mentioned separately."},"accSrc":"https://www.wien.info/en/jaz-in-the-city-vienna-411290"},"LIA Coffee WU Campus":{"access":1,"accNote":{"de":"Laut Falter ist Lia Coffee am WU Campus barrierefrei zugänglich (rollstuhlgerecht).","en":"According to Falter, Lia Coffee on the WU campus has barrier-free, wheelchair-accessible access."},"accSrc":"https://www.falter.at/lokal/8367/lia-coffee-wu-wien"},"WUK":{"access":1,"accNote":{"de":"Laut WUK ist der Saal barrierefrei für Rollstuhlfahrer*innen zugänglich; um Anmeldung wird gebeten.","en":"According to WUK, the Saal is accessible for wheelchair users; please register in advance."},"accSrc":"https://www.wuk.at/programm/trinix/"},"Altia Skybar – DC Tower":{"access":1,"accNote":{"de":"Laut Falter-Lokalführer ist Altia (Restaurant & Skybar im DC Tower) rollstuhlgerecht und barrierefrei zugänglich.","en":"According to the Falter guide, Altia (restaurant & sky bar in the DC Tower) is wheelchair accessible."},"accSrc":"https://www.falter.at/lokal/8769/altia-by-urrechu-restaurant-skybar"},"Rhiz":{"access":1,"accNote":{"de":"Laut Falter-Lokalführer rollstuhlgerecht und barrierefrei zugänglich.","en":"According to the Falter guide, wheelchair accessible and barrier-free."},"accSrc":"https://www.falter.at/lokal/3627/rhiz"},"Otto Wagner Areal":{"accNote":{"de":"Laut Wien Modern ist Pavillon 10 über einen Lift an der Rückseite rollstuhlgerecht erreichbar, mit barrierefreiem WC; andere Gebäude des Areals sind nicht erfasst.","en":"According to Wien Modern, Pavilion 10 is wheelchair accessible via a lift at the rear and has an accessible toilet; other buildings on the site are not covered."},"accSrc":"https://www.wienmodern.at/accessibility"},"Babenberger Passage":{"age":"21+","ageSrc":"https://www.club-passage.at/","sound":{"de":"Maßgeschneidertes Soundsystem von Funktion One.","en":"Tailor-made Funktion One sound system.","src":"https://www.club-passage.at/"}},"Wiener Würstelstand":{"access":1,"accNote":{"de":"Laut Falter-Lokalführer rollstuhlgerecht; Stand mit Gastgarten bei der U-Bahn-Station Spittelau.","en":"Wheelchair accessible according to the Falter restaurant guide; stand with outdoor seating at Spittelau U-Bahn station."},"accSrc":"https://www.falter.at/lokal/12453/wiener-wuerstelstand"},"Ottakringer Brauerei":{"access":1,"accNote":{"de":"Laut Brauerei sind die Party-Räume Hefeboden und Alte Technik sowie der Außenbereich barrierefrei zugänglich.","en":"According to the brewery, the party halls Hefeboden and Alte Technik as well as the outdoor area are accessible."},"accSrc":"https://ottakringerbrauerei.at/en/location-rooms"}};
+const VR={"Grelle Forelle":{"age":"21+","sound":{"de":"Alcons Audio + Lambda Labs","en":"Alcons Audio + Lambda Labs","src":"https://www.properformance.audio/articles/grelle-forelle-mainfloor","floors":{"main":{"de":"Alcons Audio QR36 Line Arrays, 8× Lambda Labs DW-15 Subs","en":"Alcons Audio QR36 line arrays, 8× Lambda Labs DW-15 subs"},"kitchen":{"de":"Lambda Labs (MF-15A Subs, TX-2A, CX-1A Monitore)","en":"Lambda Labs (MF-15A subs, TX-2A, CX-1A monitors)","src":"https://lambda-labs.com/en/references/grelle-forelle"}}}},"Das Werk":{"age":"18+","ageSrc":"https://www.daswerk.org/faq","sound":{"de":"Alcons Audio RR12 + Eigenbau-Subwoofer (12× 15\")","en":"Alcons Audio RR12 + custom subwoofer (12× 15\")","src":"https://www.prosoundweb.com/art-culture-venue-in-austria-outfitted-with-alcons-audio/"},"accNote":{"de":"Laut Club nicht rollstuhlgerecht zugänglich; das Team hilft nach Voranmeldung vor Ort so gut es geht.","en":"According to the club not physically accessible; the team assists on site as far as possible if contacted in advance."},"accSrc":"https://www.daswerk.org/faq"},"SASS Music Club":{"age":"18+","aw":1,"sound":{"de":"Beschallung mit Alcons-Audio-Lautsprechern (Pro-Ribbon-Technologie), installiert von Pro Performance.","en":"Alcons Audio loudspeakers (pro-ribbon technology), installed by Pro Performance.","src":"https://properformance.at/en/projects/club/club-sass-wien/"}},"O der Klub":{"age":"18+"},"Club Exil":{"sound":{"de":"Lambda-Labs-Soundsystem: Auf dem Mainfloor ein 90°-QX-Setup mit 20 DH-18-Subwoofern.","en":"Lambda Labs sound system: a 90° QX setup with 20 DH-18 subwoofers on the main floor.","src":"https://www.properformance.audio/articles/the-lambda-labs-qx-series","floors":{"mainfloor":{"de":"Lambda Labs QX in 90°-Anordnung mit 20 DH-18-Subwoofern.","en":"Lambda Labs QX in a 90° configuration with 20 DH-18 subwoofers.","src":"https://www.properformance.audio/articles/the-lambda-labs-qx-series"}}},"access":1,"accNote":{"de":"Das Erdgeschoss ist barrierefrei zugänglich, der 1. Stock (Darkrooms) nicht.","en":"The ground floor is step-free accessible, the first floor (darkrooms) is not."},"accSrc":"https://www.club-exil.at/"},"The Loft":{"sound":{"de":"KV2-Anlage im Keller (Dancefloor Unten).","en":"KV2 sound system in the basement (Unten dancefloor).","src":"https://www.wien.info/de/essen-trinken/bars-clubs/clubs-discos/the-loft-361056","floors":{"Unten":{"de":"KV2-Anlage","en":"KV2 sound system","src":"https://www.wien.info/de/essen-trinken/bars-clubs/clubs-discos/the-loft-361056"}}},"accNote":{"de":"Teilweise zugänglich: Café und Toiletten sind barrierefrei, die Floors nur über Stufen (Oben 10, Wohnzimmer 8, Unten 25 Stufen).","en":"Partly accessible: café and toilets are step-free, the floors only via stairs (Oben 10, Wohnzimmer 8, Unten 25 steps)."},"accSrc":"https://www.theloft.at/kontakt/"},"Flex":{"sound":{"de":"Alcons-Soundsystem (Planung/Installation Pro Performance seit 2007): Main Floor seit 2022 mit 8 Alcons QR24 und 2 QM24 als L/R-Arrays, 4 BC543-Cardioid-Bässen und dem berühmten Beton-Horn-Subwoofer; Flex Café mit Alcons LR18; im Außenbereich die früheren QR36.","en":"Alcons sound system (designed/installed by Pro Performance since 2007): since 2022 the main floor runs 8 Alcons QR24 plus 2 QM24 as L/R arrays, 4 BC543 cardioid subs and the famous concrete horn subwoofers; the Flex Café uses Alcons LR18; the former QR36 now cover the outdoor area.","src":"https://www.fast-and-wide.com/faw-news/fast-news/17647-vienna-s-flex","floors":{"Main Floor":{"de":"8× Alcons QR24 (4× QR24/80, 4× QR24/110) + 2× QM24 als L/R-Arrays, 4× BC543 Cardioid-Bass, Beton-Horn-Subwoofer mit je vier 15\"-Treibern pro Seite.","en":"8× Alcons QR24 (4× QR24/80, 4× QR24/110) + 2× QM24 as L/R arrays, 4× BC543 cardioid bass, concrete horn subwoofers with four 15\" drivers per side.","src":"https://www.fast-and-wide.com/faw-news/fast-news/17647-vienna-s-flex"},"Flex Café":{"de":"Alcons LR18 Pro-Ribbon-Line-Array links/rechts der Bühne, Bässe in End-Fire-Anordnung.","en":"Alcons LR18 pro-ribbon line array left/right of the stage, subs in end-fire configuration.","src":"https://www.fast-and-wide.com/faw-news/fast-news/17647-vienna-s-flex"}}},"access":1,"accNote":{"de":"Laut Falter-Lokalführer rollstuhlgerecht und barrierefrei zugänglich.","en":"According to the Falter guide, wheelchair accessible and barrier-free."},"accSrc":"https://www.falter.at/lokal/4812/flex"},"PRST":{"sound":{"de":"Lambda-Labs-Soundsystem von Pro Performance Sound + Acoustics (Wolfgang Sauter): Lambda Labs QX als Haupt-PA, horizontales Double-Endfire-Array aus 8 DH-18-Subwoofern vor und hinter dem DJ-Pult, DJ-Monitoring mit CB-Design-15\"-Subs und Lambda Labs TX-3A; Active Noise Control zwischen Clubraum und Bar.","en":"Lambda Labs sound system by Pro Performance Sound + Acoustics (Wolfgang Sauter): Lambda Labs QX main PA, a horizontal double end-fire array of 8 DH-18 subwoofers in front of and behind the DJ booth, DJ monitoring with CB-Design 15\" subs and Lambda Labs TX-3A; active noise control between club room and bar.","src":"https://www.lewitt-audio.com/blog/PRST-audio-experience"},"access":1,"accNote":{"de":"Bar- und Clubeingang sind rollstuhlgerecht, es gibt ein barrierefreies WC.","en":"Both bar and club entrance are wheelchair accessible; there is an accessible toilet."},"accSrc":"https://www.wienmodern.at/accessibility"},"U4":{"age":"18+"},"B72":{"sound":{"de":"EV-Anlage (Electro-Voice): 4× EV T221 Topteile (zwei für den Mainfloor, zwei für die Galerie), 2× EV T180 18\"-Subwoofer, EV DC One Controller, EV-Q66-Endstufen; Midas-M32-Pult; DJ-Setup mit 2× Technics SL1210 MK2, Pioneer DJM 600 und Denon DJ X1800.","en":"Electro-Voice PA: 4× EV T221 tops (two for the main floor, two for the balcony), 2× EV T180 18\" subwoofers, EV DC One controller, EV Q66 amps; Midas M32 desk; DJ setup with 2× Technics SL1210 MK2, Pioneer DJM 600 and Denon DJ X1800.","src":"https://www.b72.at/downloads/B72_Sound_Specs.pdf"}},"Arena Wien":{"sound":{"de":"Meyer Sound: Open Air seit April 2024 mit PANTHER-Line-Arrays (je 9 pro Seite), 900-LFC- und 2100-LFC-Subwoofern, installiert von ATEC Pro; in der Großen Halle ein MILO-Line-Array mit 700-HP-Subwoofern.","en":"Meyer Sound: since April 2024 the Open Air stage runs PANTHER line arrays (9 per side) with 900-LFC and 2100-LFC subwoofers, installed by ATEC Pro; the Große Halle has a MILO line array with 700-HP subwoofers.","src":"https://meyersound.com/news/arena-vienna/"}},"Prater Dome":{"sound":{"de":"Zur Eröffnung 2008 von der Firma FACE installiert: JBL-Anlage mit rund 130 Lautsprechern und Subwoofern (u. a. SRX 728, SRX 715, Control 26C) und insgesamt ca. 100.000 Watt, Crown-Endstufen (XTi 1000, CT3000) und BSS Soundweb London BLU-160 zur Signalverarbeitung.","en":"Installed by FACE for the 2008 opening: a JBL system with around 130 loudspeakers and subwoofers (incl. SRX 728, SRX 715, Control 26C) totalling about 100,000 watts, Crown amplifiers (XTi 1000, CT3000) and BSS Soundweb London BLU-160 for signal processing.","src":"https://jblpro.com/en/news/bss-audio-at-the-center-of-sound-in-austria-s-new-praterdome"},"access":1,"accNote":{"de":"Zutritt zum Club sowie zu Main Floor und Classics Floor ist barrierefrei; eingetragene Begleitpersonen haben freien Eintritt.","en":"Access to the club, the Main Floor and the Classics Floor is step-free; registered companions get free entry."},"accSrc":"https://www.praterdome.at/faq"},"FLUCC":{"access":1,"accNote":{"de":"Deck und untere Terrasse sind über die Rampe beim Eingang barrierefrei erreichbar, die Wanne über einen Lift (Eurokey). Am Deck und in der Wanne gibt es barrierefreie WCs.","en":"The Deck and the lower terrace are step-free via the ramp at the entrance; the Wanne is reached by a lift (Eurokey). Accessible toilets on the Deck and in the Wanne."},"accSrc":"man"},"Jaz in the City":{"access":1,"accNote":{"de":"Laut wien.info ist das Hotel vollständig rollstuhlgerecht und hat einen Lift; die Dachbar Mariatrink ist dort nicht eigens erwähnt.","en":"According to wien.info the hotel is fully wheelchair accessible with an elevator; the Mariatrink rooftop bar is not mentioned separately."},"accSrc":"https://www.wien.info/en/jaz-in-the-city-vienna-411290"},"LIA Coffee WU Campus":{"access":1,"accNote":{"de":"Laut Falter ist Lia Coffee am WU Campus barrierefrei zugänglich (rollstuhlgerecht).","en":"According to Falter, Lia Coffee on the WU campus has barrier-free, wheelchair-accessible access."},"accSrc":"https://www.falter.at/lokal/8367/lia-coffee-wu-wien"},"WUK":{"access":1,"accNote":{"de":"Laut WUK ist der Saal barrierefrei für Rollstuhlfahrer*innen zugänglich; um Anmeldung wird gebeten.","en":"According to WUK, the Saal is accessible for wheelchair users; please register in advance."},"accSrc":"https://www.wuk.at/programm/trinix/"},"Altia Skybar – DC Tower":{"access":1,"accNote":{"de":"Laut Falter-Lokalführer ist Altia (Restaurant & Skybar im DC Tower) rollstuhlgerecht und barrierefrei zugänglich.","en":"According to the Falter guide, Altia (restaurant & sky bar in the DC Tower) is wheelchair accessible."},"accSrc":"https://www.falter.at/lokal/8769/altia-by-urrechu-restaurant-skybar"},"Rhiz":{"access":1,"accNote":{"de":"Laut Falter-Lokalführer rollstuhlgerecht und barrierefrei zugänglich.","en":"According to the Falter guide, wheelchair accessible and barrier-free."},"accSrc":"https://www.falter.at/lokal/3627/rhiz"},"Otto Wagner Areal":{"accNote":{"de":"Laut Wien Modern ist Pavillon 10 über einen Lift an der Rückseite rollstuhlgerecht erreichbar, mit barrierefreiem WC; andere Gebäude des Areals sind nicht erfasst.","en":"According to Wien Modern, Pavilion 10 is wheelchair accessible via a lift at the rear and has an accessible toilet; other buildings on the site are not covered."},"accSrc":"https://www.wienmodern.at/accessibility"},"Babenberger Passage":{"age":"21+","ageSrc":"https://www.club-passage.at/","sound":{"de":"Maßgeschneidertes Soundsystem von Funktion One.","en":"Tailor-made Funktion One sound system.","src":"https://www.club-passage.at/"}},"Wiener Würstelstand":{"access":1,"accNote":{"de":"Laut Falter-Lokalführer rollstuhlgerecht; Stand mit Gastgarten bei der U-Bahn-Station Spittelau.","en":"Wheelchair accessible according to the Falter restaurant guide; stand with outdoor seating at Spittelau U-Bahn station."},"accSrc":"https://www.falter.at/lokal/12453/wiener-wuerstelstand"},"Ottakringer Brauerei":{"access":1,"accNote":{"de":"Laut Brauerei sind die Party-Räume Hefeboden und Alte Technik sowie der Außenbereich barrierefrei zugänglich.","en":"According to the brewery, the party halls Hefeboden and Alte Technik as well as the outdoor area are accessible."},"accSrc":"https://ottakringerbrauerei.at/en/location-rooms"},"Libelle":{"access":1,"accNote":{"de":"Laut Location ist der Zugang barrierefrei.","en":"According to the venue, access is step-free."},"accSrc":"https://www.libelle.at/die-location/"}};
 const CG={
  "303": [
   "Drum & Bass",
@@ -7869,7 +7869,8 @@ const VI={
   "ig": "https://www.instagram.com/semmelweisklinik/",
   "logo": "https://rave.wien/logos/lokal/v-semmelweisklinik.jpg",
   "man": 1,
-  "accChk": "2026-12-28"
+  "accChk": "2026-12-28",
+  "soundChk": "2026-12-30"
  },
  "Arena Wien": {
   "de": "Kulturzentrum im ehemaligen Schlachthof St. Marx, vor allem Konzerte; elektronische Events v. a. Drum-&-Bass-Nächte (z. B. ELEMNT).",
@@ -7950,10 +7951,10 @@ const VI={
   "src": [
    "https://ra.co/events/2573316"
   ],
-  "infoChk": "2026-12-15",
+  "infoChk": "2026-12-30",
   "noLogo": "2026-12-15",
-  "soundChk": "2026-12-15",
-  "accChk": "2026-12-15",
+  "soundChk": "2026-12-30",
+  "accChk": "2026-12-30",
   "logo": "https://rave.wien/logos/v/coco-bar.jpg",
   "web": "https://coco-bar.at/"
  },
@@ -8311,7 +8312,7 @@ const VI={
    "https://www.libelle.at/die-location/",
    "https://www.libelle.at/spielregeln/"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "de": "Nach eigener Angabe Wiens erste sexpositive Location, früher „Schwelle Wien“: über 350 m² in der Tellgasse im Nibelungenviertel (Rudolfsheim-Fünfhaus) mit Workshops rund um Sexualität und Partys, die sexuellen Begegnungen offenstehen, dazu ein Playroom. Grundregel: „Alles außer ein enthusiastisches Ja ist ein Nein.“",
   "en": "By its own account Vienna's first sex-positive venue, formerly \"Schwelle Wien\": over 350 m² on Tellgasse in the Nibelungenviertel (Rudolfsheim-Fünfhaus) hosting workshops on sexuality and parties open to sexual encounters, plus a playroom. Core rule: \"Anything but an enthusiastic yes is a no.\"",
   "io": [
@@ -8320,7 +8321,8 @@ const VI={
   "alias": [
    "Schwelle Wien"
   ],
-  "accChk": "2026-11-23"
+  "accChk": "2026-12-30",
+  "soundChk": "2026-12-30"
  },
  "Pratersauna": {
   "opened": "1965",
@@ -8645,7 +8647,8 @@ const VI={
    "https://ra.co/events/2560557",
    "https://www.melia.com/de/hotels/osterreich/wien/melia-vienna/restaurants/altia-skybar",
    "https://www.dctower.at/en/",
-   "https://www.leadersnet.at/news/94703,ein-restaurant-erfindet-sich-neu-ueber-den-daechern-der-stadt.html"
+   "https://www.leadersnet.at/news/94703,ein-restaurant-erfindet-sich-neu-ueber-den-daechern-der-stadt.html",
+   "https://www.therooftopguide.com/rooftop-bars-in-vienna/altia-restaurant-and-skybar"
   ],
   "io": [
    "Indoor"
@@ -8659,7 +8662,9 @@ const VI={
    "Altia Skybar"
   ],
   "noLogo": "2026-11-15",
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "opened": "2025",
+  "soundChk": "2026-12-30"
  },
  "Event Arena Vösendorf": {
   "io": [
@@ -8718,9 +8723,10 @@ const VI={
    "https://meeting.vienna.info/en/event-planning/venue-finder/metastadt-congress-326114"
   ],
   "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "logo": "https://rave.wien/logos/v/metastadt.png",
-  "accChk": "2026-12-28"
+  "accChk": "2026-12-30",
+  "soundChk": "2026-12-30"
  },
  "Prater (Calafatiplatz)": {
   "io": [
@@ -8919,9 +8925,10 @@ const VI={
   "src": [
    "https://www.goabase.net/party/maiden-voyage/118000"
   ],
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
-  "accChk": "2026-11-23"
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
+  "accChk": "2026-12-30",
+  "soundChk": "2026-12-30"
  },
  "BC Vienna Arena": {
   "io": [
@@ -8996,9 +9003,11 @@ const VI={
    "https://de.ra.co/events/2469178",
    "https://luma.com/intouch-summer-club"
   ],
-  "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15",
-  "accChk": "2026-12-28"
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
+  "accChk": "2026-12-30",
+  "ig": "https://www.instagram.com/gleisneunzehn/",
+  "soundChk": "2026-12-30"
  },
  "Das Lot": {
   "de": "Veranstaltungsraum, Produktionsstudio und Forschungslabor in der Absberggasse in Favoriten mit abendlichen Events, Konzerten, Tanz, Gasttheater und Ausstellungen.",
@@ -9024,9 +9033,10 @@ const VI={
   "alias": [
    "Café-Restaurant Oktogon Am Himmel"
   ],
-  "noLogo": "2026-11-19",
-  "infoChk": "2026-11-19",
-  "accChk": "2026-11-23"
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
+  "accChk": "2026-12-30",
+  "soundChk": "2026-12-30"
  },
  "Kruger Club": {
   "io": [
@@ -9071,11 +9081,15 @@ const VI={
    "Kuppelsaal"
   ],
   "logo": "https://rave.wien/logos/lokal/v-schloss-cobenzl.png",
-  "infoChk": "2026-11-20",
+  "infoChk": "2026-12-30",
   "src": [
-   "https://www.weitsicht-cobenzl.at/"
+   "https://www.weitsicht-cobenzl.at/",
+   "https://wien.orf.at/stories/3173601/",
+   "https://www.vienna.at/weitsicht-cobenzl-in-wien-nach-renovierung-neu-eroeffnet/7634287"
   ],
-  "accChk": "2026-11-23"
+  "accChk": "2026-12-30",
+  "opened": "2022",
+  "soundChk": "2026-12-30"
  },
  "Babenberger Passage": {
   "io": [
@@ -9118,10 +9132,11 @@ const VI={
   "de": "Club in Wien-Wieden, auf RA als eigene Club-Location gelistet.",
   "en": "Club in Vienna's Wieden district, listed on RA as a club venue.",
   "noLogo": "2026-12-03",
-  "infoChk": "2026-12-03",
-  "accChk": "2026-12-03",
+  "infoChk": "2026-12-30",
+  "accChk": "2026-12-30",
   "logo": "https://rave.wien/logos/v/opera-club.png",
-  "web": "https://www.operaclub.at/"
+  "web": "https://www.operaclub.at/",
+  "soundChk": "2026-12-30"
  },
  "Palais Auersperg": {
   "io": [
@@ -9199,11 +9214,12 @@ const VI={
   "io": [
    "Indoor"
   ],
-  "infoChk": "2026-12-10",
+  "infoChk": "2026-12-30",
   "noLogo": "2026-12-10",
-  "accChk": "2026-12-10",
+  "accChk": "2026-12-30",
   "logo": "https://rave.wien/logos/v/motorenwerk.svg",
-  "web": "https://www.motorenwerk.at/"
+  "web": "https://www.motorenwerk.at/",
+  "soundChk": "2026-12-30"
  },
  "Szene Wien": {
   "de": "Konzert- und Clublokal in Simmering.",
@@ -9215,9 +9231,10 @@ const VI={
   "src": [
    "https://www.wien.info/en/lifestyle-scene/nightlife/live-locations/szene-wien-360768"
   ],
-  "infoChk": "2026-12-10",
-  "noLogo": "2026-12-10",
-  "accChk": "2026-12-10"
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
+  "accChk": "2026-12-30",
+  "soundChk": "2026-12-30"
  },
  "TMNL Vienna": {
   "de": "Großclub in einer rund 5.000 m² großen Halle in der Brunner Straße 83 in Liesing, der sich als erster Superclub Österreichs bezeichnet; drei Floors, Secret Areas, Chillout- und Open-Air-Bereich, bargeldlos. Eröffnung am 22. Jänner 2027. Anreise per Gratis-Shuttle ab U6 Perfektastraße.",
