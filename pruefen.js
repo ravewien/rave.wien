@@ -3603,5 +3603,27 @@ window.PRUEF=[
    "https://www.instagram.com/hive_dnb/"
   ],
   "karten": []
+ },
+ {
+  "id": "link-col-dubgarden-bc",
+  "ts": "2026-12-30",
+  "lauf": "luecken-c15",
+  "typ": "link",
+  "titel": "Dubgarden – Bandcamp dubgarden.bandcamp.com?",
+  "text": "Bandcamp-Profil „Dub Garden“ (Album Spiral, 2021) passt zum Namen; ein Wien-Bezug ist auf der Seite nicht erkennbar.",
+  "links": [
+   "https://dubgarden.bandcamp.com/",
+   "https://loop.co.at/event/dubgarden-dub-techno-special_30_1_26/"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "col",
+   "op": "edit",
+   "key": "Dubgarden",
+   "title": "Dubgarden",
+   "data": {
+    "bc": "https://dubgarden.bandcamp.com/"
+   }
+  }
  }
 ];

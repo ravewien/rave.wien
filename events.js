@@ -1314,13 +1314,16 @@ const CG={
  ],
  "Techno Obscene": [
   "Techno"
+ ],
+ "Dubgarden": [
+  "Dub Techno"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","ACT OUT","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","am:topia","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","BACKROOM","Barracuda Music","BARVY","Baseline","Bass Cave","BASS&BUNT","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","BUSY-ACTION","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Devoted","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dubgarden","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","Haus 33","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOOSE RHYTHMS","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","Mutualism","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Night of the Dark Tales","Nightdelica","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","OFFBEAT","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Phase Vault Vienna","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Reflect","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schimmer Records","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","selektion","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verirrt","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","WAWA","Wien Modern","Wiener Mischung","Wiener Wetter","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Nights","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","ZwoKollektiv","Zyklop Audio"];
 const CI={
  "303": {
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "de": "Drum-&-Bass-Veranstalter mit Abenden im Wiener Flex, darunter „303 goes Flex“ (November 2025, Neurofunk/Drum & Bass) und „303 presents Hanzom Label Night“ (2026).",
   "en": "Drum & bass promoter running nights at Vienna's Flex, including “303 goes Flex” (November 2025, neurofunk/drum & bass) and “303 presents Hanzom Label Night” (2026).",
   "src": [
@@ -2117,8 +2120,8 @@ const CI={
    "https://ra.co/events/716790",
    "https://ra.co/events/1198279"
   ],
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "type": [
    "Reihe"
   ],
@@ -2229,11 +2232,13 @@ const CI={
   "web": "https://www.kinkygalore.net/",
   "src": [
    "https://de.ra.co/events/2556687",
-   "https://www.stuttgarter-zeitung.de/lokales/stuttgart/kinky-galore-veranstalter-jan-ehret-warum-stuttgart-ein-hotspot-von-sexpositiv-partys-ist-78961504.html"
+   "https://www.stuttgarter-zeitung.de/lokales/stuttgart/kinky-galore-veranstalter-jan-ehret-warum-stuttgart-ein-hotspot-von-sexpositiv-partys-ist-78961504.html",
+   "https://www.kinkygalore.net/"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "noLogo": "2026-11-15",
-  "logo": "https://rave.wien/logos/lokal/c-kinky-galore.png"
+  "logo": "https://rave.wien/logos/lokal/c-kinky-galore.png",
+  "ig": "https://www.instagram.com/kinkygalore.berlin/"
  },
  "Zyklop Audio": {
   "de": "Vinyl-only-Label aus Wien, 2025 von Kormos gegründet; als Zyklop veranstaltet es auch Partys, etwa Open Airs mit Dunia.",
@@ -2717,14 +2722,16 @@ const CI={
   "src": [
    "https://de.ra.co/events/2445780",
    "https://collapse.ticket.io/j0hmygbn/",
-   "https://de.ra.co/events/2086897"
+   "https://de.ra.co/events/2086897",
+   "https://www.collapse-recordings.com/"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "web": "https://www.collapse-recordings.com",
   "type": [
    "Promoter"
   ],
-  "logo": "https://rave.wien/logos/c/collapse.svg"
+  "logo": "https://rave.wien/logos/c/collapse.svg",
+  "ig": "https://www.instagram.com/collapserecordings/"
  },
  "Dunkelton Kollektiv": {
   "noLogo": "2026-11-15",
@@ -3785,8 +3792,8 @@ const CI={
    "https://de.ra.co/events/2445175",
    "https://ra.co/events/2423221"
   ],
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "by": [
    "KARTELL.FM"
   ]
@@ -3926,11 +3933,12 @@ const CI={
    "https://www.aaa-events.at/",
    "https://ra.co/events/2546243"
   ],
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "type": [
    "Promoter"
-  ]
+  ],
+  "ig": "https://www.instagram.com/triplea_events.at/"
  },
  "Flashback": {
   "de": "Partyreihe mit Techno-Klassikern („Techno Classics“) in der Grellen Forelle, mit Sommer-Ausgaben und mehreren Floors. 2026 gab es zudem ein Free-Open-Air-Special gemeinsam mit „Techno am Wasser“.",
@@ -4383,8 +4391,9 @@ const CI={
    "https://viennawurstelstand.com/event/dubfire-gaiser-nils-frahm-afterparty-turbo",
    "https://ra.co/events/2075257"
   ],
-  "infoChk": "2026-11-15",
-  "noLogo": "2026-11-15"
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
+  "ig": "https://www.instagram.com/turbo_projects/"
  },
  "Wiener Mischung": {
   "de": "Wiener DJ-Kollektiv, 2018 von Leo Stussy gegründet, das sich als Familie versteht und genreoffen von sanften bis harten Sets spielt. Es veranstaltet regelmäßig Abende im Kramladen („Mitmischen“, meist bei freiem Eintritt), hostet Floors in der Pratersauna und betreibt die Reihe „Secret Floor“.",
@@ -4913,12 +4922,12 @@ const CI={
   "type": [
    "Reihe"
   ],
-  "noLogo": "2026-11-15",
+  "noLogo": "2026-12-30",
   "src": [
    "https://de.ra.co/events/2365223",
    "https://edmdancedirectory.com/news/verknallt-with-nikolina-x-ben-techy-vienna-2026-tickets-and-lineup-vienna"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "ig": "https://www.instagram.com/verknallt.perplex/"
  },
  "Vienn_a_Tek": {
@@ -7077,12 +7086,12 @@ const CI={
    "ALERT[A]"
   ],
   "from": "Wien",
-  "noLogo": "2026-11-17",
+  "noLogo": "2026-12-30",
   "src": [
    "https://ra.co/promoters/198028",
    "https://ra.co/events/2586433"
   ],
-  "infoChk": "2026-11-17",
+  "infoChk": "2026-12-30",
   "type": [
    "Kollektiv"
   ]
@@ -7307,8 +7316,8 @@ const CI={
   "noLogo": "2026-11-20"
  },
  "Modulate": {
-  "infoChk": "2026-11-20",
-  "noLogo": "2026-11-20"
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30"
  },
  "March of the Machines": {
   "infoChk": "2026-11-20",
@@ -7408,8 +7417,8 @@ const CI={
   ]
  },
  "EMDB": {
-  "infoChk": "2026-11-20",
-  "noLogo": "2026-11-20",
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
   "src": [
    "https://www.technoairlines.com/event/between-us-x-emdb-celeste-2027-01-24"
   ]
@@ -7423,10 +7432,11 @@ const CI={
   "from": "Wien",
   "web": "https://www.barracudamusic.at",
   "logo": "https://rave.wien/logos/lokal/c-barracuda-music.png",
-  "infoChk": "2026-11-20",
+  "infoChk": "2026-12-30",
   "src": [
    "https://www.barracudamusic.at/barracuda-music/"
-  ]
+  ],
+  "ig": "https://www.instagram.com/barracuda.music/"
  },
  "Panzerschokolade": {
   "de": "Wiener Partyreihe für Breakcore, Jungle, Gabber und experimentelle Clubmusik – seit 2010 über 30 Ausgaben, zuletzt meist im FLUCC (Wanne), dazu Sonderausgaben wie Tropicana, Kripta oder Donaucanale. Auf der eigenen Website erzählt die Reihe augenzwinkernd die Legende eines Wiener Rave-Kults um „roland schoko panzer“.",
@@ -7440,9 +7450,12 @@ const CI={
   "src": [
    "https://panzerschokolade.klingt.org/",
    "https://panzerschokolade.klingt.org/event/index.xml",
-   "https://panzerschokolade.klingt.org/about/"
+   "https://panzerschokolade.klingt.org/about/",
+   "https://flucc.at/events/CmyyLb-panzerschokolade/"
   ],
-  "infoChk": "2026-11-23"
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30",
+  "ig": "https://www.instagram.com/pan23rschokolade/"
  },
  "Off The Grid": {
   "ig": "https://www.instagram.com/off.the.grid_vie/",
@@ -7692,8 +7705,8 @@ const CI={
   "type": [
    "Reihe"
   ],
-  "noLogo": "2026-12-15",
-  "infoChk": "2026-12-15",
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
   "src": [
    "https://www.technoairlines.com/event/backroom-invites-vitess-paris-vienna-prst-2027-01-16"
   ]
@@ -7817,7 +7830,9 @@ const CI={
   "en": "Organiser of the 'Dub Techno Special' at Loop on Lerchenfelder Gürtel (listed by Loop as 'Dubgarden pres.').",
   "src": [
    "https://loop.co.at/event/dubgarden-dub-techno-special_30_1_26/"
-  ]
+  ],
+  "infoChk": "2026-12-30",
+  "noLogo": "2026-12-30"
  }
 };
 const VI={
