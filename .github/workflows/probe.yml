@@ -4,18 +4,11 @@ permissions: {contents: write}
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: {node-version: 20}
       - run: |
-          node .github/scripts/portale.js > /tmp/l.txt; wc -l /tmp/l.txt
-          T=$(node -e 'const s=require("fs").readFileSync("events.js","utf8").split("\n").filter(l=>/^\{"d":/.test(l)).map(l=>JSON.parse(l.replace(/,$/,""))).filter(e=>e.d>="2026-12-30"&&!e.flyer);console.log(["https://www.grelleforelle.com/programm/",...new Set(s.flatMap(e=>(e.src||[]).map(x=>x[1])))].filter(u=>!/ra\.co|viebe/.test(u)).join(" "))')
-          URLS="$(cat /tmp/l.txt | tr '\n' ' ') $T" node .github/scripts/abruf.js /tmp/abruf | tail -2
-          cat /tmp/l.txt
-          node .github/scripts/flyer-auto.js /tmp/abruf
-          mkdir -p /tmp/s && (cd /tmp/s && npm init -y >/dev/null && npm i sharp >/dev/null 2>&1)
-          NODE_PATH=/tmp/s/node_modules node .github/scripts/flyer-lokal.js
-          node .github/scripts/validate.js; git config user.name ravewien; git config user.email ravewien@users.noreply.github.com
-          mkdir -p .github/workflows; git add flyers events.js && git commit -qm "Ergebnis [skip ci]" && git push -q
+          node probe2.js; git config user.name ravewien; git config user.email ravewien@users.noreply.github.com
+          git add logos logomap.json && git commit -qm "Logos [skip ci]" && git push -q
