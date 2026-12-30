@@ -1,0 +1,48 @@
+name: Bilder lokal ablegen
+# Legt Flyer aus Portal-Speichern und Logos fremder Websites als eigene Kopie auf rave.wien ab (flyers/auto, logos/lokal).
+# Läuft nach dem Abrufdienst, nach jeder Datenänderung der automatischen Läufe und einmal täglich.
+on:
+  push:
+    branches: [main]
+    paths: [events.js]
+  workflow_run:
+    workflows: [Abrufdienst]
+    types: [completed]
+  schedule:
+    - cron: "40 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bilder-lokal
+  cancel-in-progress: false
+jobs:
+  bilder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Ablegen
+        run: |
+          git config user.name "rave.wien Bilder"
+          git config user.email "ravewien@users.noreply.github.com"
+          mkdir -p "$RUNNER_TEMP/s" && (cd "$RUNNER_TEMP/s" && npm init -y >/dev/null && npm i sharp@0.33.5 >/dev/null)
+          export NODE_PATH="$RUNNER_TEMP/s/node_modules"
+          for i in 1 2 3 4; do
+            git fetch -q origin main && git reset -q --hard origin/main && git clean -fdq flyers logos
+            node .github/scripts/flyer-lokal.js && node .github/scripts/logo-lokal.js
+            node .github/scripts/validate.js || exit 1
+            git add -A flyers logos
+            git diff --cached --quiet || git commit -q -m "Flyer und Logos auf rave.wien abgelegt"
+            git add events.js
+            git diff --cached --quiet || git commit -q -m "Daten-Update: Bildadressen auf eigene Kopien umgestellt"
+            [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] && { echo "Nichts zu tun."; exit 0; }
+            git push -q origin HEAD:main && exit 0
+            sleep $((i*7))
+          done
+          exit 1

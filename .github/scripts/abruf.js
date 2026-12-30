@@ -26,13 +26,15 @@ else {
   // Spuren der Profil-Läufe (Termine/Programmseiten, die das Event-Update prüfen soll)
   try { fs.readFileSync(path.join(root, ".github/agent/spuren.tsv"), "utf8").split("\n").slice(1).forEach(l => { const u = l.split("\t")[5]; if (/^https:\/\//.test(u || "")) urls.push(u.trim()); }); } catch (_) {}
 }
+// viebe.at-Eventseiten zu Events ohne Flyer/Preis (enthalten u. a. die RA-Flyer); landen auch in der Adressliste des Raspberry Pi
+if (!process.env.URLS) try { const l = require("child_process").execFileSync("node", [path.join(__dirname, "portale.js")], { encoding: "utf8", timeout: 60000 }).split("\n").filter(u => /^https:/.test(u)); urls.push(...l); console.log(l.length + " Portalseiten für fehlende Flyer/Preise"); } catch (e) { console.log("Portalseiten:", e.message); }
 const norm = u => { try { const x = new URL(u); x.hash = ""; return x.toString(); } catch (_) { return ""; } };
 urls = [...new Set(urls.map(norm).filter(Boolean))].filter(u => !/(instagram\.com|facebook\.com|fb\.me|soundcloud\.com|spotify\.com|youtube\.com|tiktok\.com)/.test(u));
 console.log(`${urls.length} Adressen`);
 // Auftrag für den Raspberry Pi (holt dieselben Seiten von einem Heimanschluss aus, außer ra.co; dazu Instagram-Profilbilder von Veranstaltern ohne Bild)
 if (!process.env.URLS) {
-  const c2 = {}; vm.runInNewContext(fs.readFileSync(path.join(root, "events.js"), "utf8") + ";this.CI=CI", c2);
-  const ig = Object.entries(c2.CI).filter(([k, v]) => v && !v.logo && v.ig).map(([k, v]) => ({ name: k, h: ((v.ig.match(/instagram\.com\/([A-Za-z0-9_.]+)/) || [])[1] || "") })).filter(x => x.h);
+  const c2 = {}; vm.runInNewContext(fs.readFileSync(path.join(root, "events.js"), "utf8") + ";this.CI=CI;this.VI=VI", c2);
+  const ig = [...Object.entries(c2.CI), ...Object.entries(c2.VI)].filter(([k, v]) => v && !v.logo && v.ig).map(([k, v]) => ({ name: k, h: ((v.ig.match(/instagram\.com\/([A-Za-z0-9_.]+)/) || [])[1] || "") })).filter(x => x.h);
   fs.writeFileSync(path.join(out, "adressen.json"), JSON.stringify({ zeit: new Date().toISOString(), urls: urls.filter(u => !/(^|\.)ra\.co$/.test(new URL(u).host)), ig }, null, 0));
 }
 
