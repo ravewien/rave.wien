@@ -8181,12 +8181,12 @@ const VI={
   "io": [
    "Indoor"
   ],
-  "infoChk": "2026-12-15",
+  "infoChk": "2026-12-30",
   "web": "https://www.celeste.co.at/",
   "logo": "https://rave.wien/logos/lokal/v-celeste.png",
   "ig": "https://www.instagram.com/celeste_wien/",
   "accChk": "2026-11-23",
-  "soundChk": "2026-12-15"
+  "soundChk": "2026-12-30"
  },
  "Weberknecht": {
   "web": "https://weberknecht.at/",
@@ -8229,11 +8229,11 @@ const VI={
   "io": [
    "Indoor"
   ],
-  "infoChk": "2026-12-15",
+  "infoChk": "2026-12-30",
   "logo": "https://rave.wien/logos/lokal/v-tagada.png",
   "accChk": "2026-11-23",
   "ig": "https://www.instagram.com/tagada.club/",
-  "soundChk": "2026-12-15"
+  "soundChk": "2026-12-30"
  },
  "Club Lucia": {
   "web": "https://www.clublucia.at/",
@@ -8251,10 +8251,10 @@ const VI={
   "de": "Live-Musik- und Club-Location in den Stadtbahnbögen 24/25 am Gürtel (1080, nahe U6 Thaliastraße), seit August 2025 – Konzerte unter der Woche, am Wochenende Clubnächte mit House, Techno und Drum & Bass.",
   "en": "Live music and club venue in railway arches 24/25 on the Gürtel (1080, near U6 Thaliastraße), open since August 2025 – concerts on weeknights, club nights with house, techno and drum & bass at weekends.",
   "opened": "2025",
-  "infoChk": "2026-12-15",
+  "infoChk": "2026-12-30",
   "ig": "https://www.instagram.com/lucia.vienna/",
   "accChk": "2026-11-23",
-  "soundChk": "2026-12-15"
+  "soundChk": "2026-12-30"
  },
  "O der Klub": {
   "web": "https://o-klub.at/",
@@ -8751,10 +8751,10 @@ const VI={
    "Indoor"
   ],
   "logo": "https://rave.wien/logos/lokal/v-loop.jpg",
-  "infoChk": "2026-12-15",
+  "infoChk": "2026-12-30",
   "ig": "https://www.instagram.com/loopwien/",
   "accChk": "2026-11-23",
-  "soundChk": "2026-12-15"
+  "soundChk": "2026-12-30"
  },
  "Jaz in the City": {
   "de": "Hotel Jaz in the City in der Windmühlgasse (Mariahilf) mit der Dachbar Mariatrink, in der die Rooftop Series mit DJ-Sets stattfindet.",
@@ -8922,9 +8922,10 @@ const VI={
   ],
   "web": "https://www.hallmann-dome.at/",
   "opened": "1984",
-  "noLogo": "2026-11-15",
-  "infoChk": "2026-11-15",
-  "accChk": "2026-11-23"
+  "noLogo": "2026-12-30",
+  "infoChk": "2026-12-30",
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-30"
  },
  "WUK": {
   "web": "https://www.wuk.at",
@@ -8944,12 +8945,13 @@ const VI={
    "Kunsthalle Exnergasse",
    "Initiativenraum"
   ],
-  "infoChk": "2026-11-15",
+  "infoChk": "2026-12-30",
   "logo": "https://rave.wien/logos/lokal/v-wuk.png",
   "src": [
    "https://www.wuk.at/en/offers/renting-spaces/"
   ],
-  "accChk": "2026-11-23"
+  "accChk": "2026-11-23",
+  "soundChk": "2026-12-30"
  },
  "Creative Cluster Vienna": {
   "de": "Kuratierter, interdisziplinärer Inkubator für Kreativschaffende in einer ehemaligen Schule der Stadt Wien in Margareten; rund 140 Kreative auf über 3.600 m² (Malerei, Film, Tanz, Design, Musik).",
@@ -9216,8 +9218,9 @@ const VI={
   ],
   "logo": "https://rave.wien/logos/lokal/v-tmnl-vienna.png",
   "ig": "https://www.instagram.com/tmnl.vienna/",
-  "infoChk": "2026-12-12",
-  "accChk": "2026-12-12"
+  "infoChk": "2026-12-30",
+  "accChk": "2026-12-12",
+  "soundChk": "2026-12-30"
  },
  "Donauinsel": {
   "de": "Die Donauinsel ist das große Erholungsgebiet zwischen Donau und Neuer Donau. Für Open-Air-Festivals wie Isle of Summer wird der Abschnitt bei der U6-Station Neue Donau zwischen Georg-Danzer-Steg und Brigittenauer Brücke genutzt.",
