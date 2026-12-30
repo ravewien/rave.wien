@@ -2221,7 +2221,7 @@ const CI={
   ],
   "infoChk": "2026-11-15",
   "noLogo": "2026-11-15",
-  "logo": "https://www.kinkygalore.net/assets/images/kgb-white-text.png"
+  "logo": "https://rave.wien/logos/lokal/c-kinky-galore.png"
  },
  "Zyklop Audio": {
   "de": "Vinyl-only-Label aus Wien, 2025 von Kormos gegründet; als Zyklop veranstaltet es auch Partys, etwa Open Airs mit Dunia.",
@@ -3298,7 +3298,7 @@ const CI={
   ],
   "infoChk": "2026-11-02",
   "ig": "https://www.instagram.com/queertactics.at/",
-  "logo": "https://queertactics.at/wp-content/uploads/2025/10/queertactics_schriftzug_rot-scaled.png",
+  "logo": "https://rave.wien/logos/lokal/c-queertactics.png",
   "rules": {
    "lgbtq": 1
   },
