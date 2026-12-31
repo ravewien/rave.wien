@@ -32,16 +32,10 @@ DTSTART;TZID=Europe/Vienna:20261231T235900
 DTEND;TZID=Europe/Vienna:20270101T120000
 SUMMARY:New Years Eve at PRST Club
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Tzena\, Felix Rupprecht\, Julani\, LiSSTN\, Reinhard Zach\, R
- izmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nDer alljäh
- rliche Silvester-Marathon im PRST Club an der Praterstraße („PRST NYE
-  Marathon“): Einlass ab 23:59\, laut Ticketshop des Clubs läuft die P
- arty bis Neujahr 12:00 Mittag („Doors close at ????“). Am Pult stehe
- n neun Wiener DJs aus dem PRST-Umfeld – Tzena\, Felix Rupprecht\, Jula
- ni\, LiSSTN\, Reinhard Zach\, Rizmo\, Rayya\, Stipo und Veronika Amie 
- –\, die sich durch die lange Nacht zwischen House und Techno abwechsel
- n. Tickets gibt es ab 20 €\; PRST hat nur einen Floor.\n\nhttps://rave
- .wien/e/2026-12-31-new-years-eve-at-prst-club
+DESCRIPTION:Tzena\, Felix Rupprecht\, Gilista\, Julani\, LiSSTN\, Reinhar
+ d Zach\, Rizmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nD
+ er alljährliche Silvester-Marathon im PRST – bis Neujahr zu Mittag.\n
+ \nhttps://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 END:VEVENT
 BEGIN:VEVENT
@@ -122,6 +116,17 @@ DESCRIPTION:Wolfram\nEintritt: ab 12 €\n\nDisco-Nacht „Disco Ball“
 URL:https://rave.wien/e/2027-01-22-disco-ball-w-wolfram
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-23-toy-tonics@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T040000
+SUMMARY:TOY TONICS
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: Toy Tonics\n\nhttps://rave.wien/e/2027-01-23-to
+ y-tonics
+URL:https://rave.wien/e/2027-01-23-toy-tonics
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-27-klang909-with-benwal@rave.wien
 DTSTAMP:20270127T000000Z
 DTSTART;TZID=Europe/Vienna:20270127T230000
@@ -132,6 +137,17 @@ DESCRIPTION:Benwal\nEintritt: 16 €\n\n„Klang909“ im Club Praterstra
  ße mit Benwal\, Beginn 23 Uhr (laut Techno Airlines und Resident Adviso
  r).\n\nhttps://rave.wien/e/2027-01-27-klang909-with-benwal
 URL:https://rave.wien/e/2027-01-27-klang909-with-benwal
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-rhythm-science@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T230000
+DTEND;TZID=Europe/Vienna:20270130T040000
+SUMMARY:RHYTHM SCIENCE
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: Rhythm Science\nEintritt: ab 12 €\n\nhttps://
+ rave.wien/e/2027-01-29-rhythm-science
+URL:https://rave.wien/e/2027-01-29-rhythm-science
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-05-redivider-pres-paquita-gordon@rave.wien

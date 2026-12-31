@@ -41,4 +41,21 @@ DESCRIPTION:Madjunga\, Gawdesque\, মm.\, Mina Mora\nEintritt: 11 € (S
  ty Ticket um 16 €.\n\nhttps://rave.wien/e/2027-01-01-new-beginnings
 URL:https://rave.wien/e/2027-01-01-new-beginnings
 END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-rauhnacht-palestine-fundraiser-club@rave.wien
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Vienna:20270105T210000
+DTEND;TZID=Europe/Vienna:20270106T020000
+SUMMARY:RAUHNACHT – Palestine Fundraiser Club
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:zey\, Yves\, মm.\, m4¡Lbr34k3r\, KONTAMINIERUNGSALARM\, tr
+ uck\nEintritt: AK 10 €\n\nLokale DJs aus Wiens politischer\, diasporis
+ cher\, queerer und experimenteller Clubszene spielen einen weiteren Fund
+ raiser für zwei Palästinenser:innen: Abdul\, der mit seiner Familie in
+  Gaza ums Überleben kämpft\, und die austro-palästinensische Aktivist
+ in Tamara Ghalia\, die hohe Prozesskosten trägt. Günstigere oder freie
+  Community-Tickets gibt es auf Nachfrage.\n\nhttps://rave.wien/e/2027-01
+ -05-rauhnacht-palestine-fundraiser-club
+URL:https://rave.wien/e/2027-01-05-rauhnacht-palestine-fundraiser-club
+END:VEVENT
 END:VCALENDAR

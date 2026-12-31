@@ -26,6 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2027-01-29-rhythm-science@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T230000
+DTEND;TZID=Europe/Vienna:20270130T040000
+SUMMARY:RHYTHM SCIENCE
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: Rhythm Science\nEintritt: ab 12 €\n\nhttps://
+ rave.wien/e/2027-01-29-rhythm-science
+URL:https://rave.wien/e/2027-01-29-rhythm-science
+END:VEVENT
+BEGIN:VEVENT
 UID:2024-04-30-rhythm-science-x-club-pompadour-zwidemu-afterpart@rave.wien
 DTSTAMP:20240430T000000Z
 DTSTART;VALUE=DATE:20240430

@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Kontaminierungsalarm · rave.wien
+X-WR-CALNAME:KONTAMINIERUNGSALARM · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,23 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-04-booster-club@rave.wien
-DTSTAMP:20261204T000000Z
-DTSTART;TZID=Europe/Vienna:20261204T230000
-DTEND;TZID=Europe/Vienna:20261205T050000
-SUMMARY:Booster Club
-LOCATION:FLUCC\, Praterstern 5\, 1020 Wien
-DESCRIPTION:Yero\, DJ Lucy Bakanal\, gute ausländerin\, Kontaminierungsa
- larm\, Flo\nVeranstalter: Tanz oder gar nicht\, Booster Club\nEintritt: 
- 0–20 € (Spende\, nur AK)\n\n„F+ck die Welt“ – Fundraiser-Party
-  des Kollektivs Booster Club im FLUCC Deck von 23 bis 5 Uhr. Der Erlös 
- unterstützt eine queere geflüchtete Person aus dem Freundeskreis\, die
-  wegen Arbeitslosigkeit\, gesundheitlicher Probleme und Sprachhürden Mi
- ete und Rechnungen derzeit nicht zahlen kann. Es legen Yero\, DJ Lucy Ba
- kanal\, gute ausländerin\, Kontaminierungsalarm und Flo auf. Eintritt g
- egen Spende nach eigenem Ermessen (0–20 €)\, nur an der Abendkasse. 
- Der Termin stand zuvor als „Tanz oder gar nicht“ im Programm.\n\nhtt
- ps://rave.wien/e/2026-12-04-booster-club
-URL:https://rave.wien/e/2026-12-04-booster-club
+UID:2027-01-05-rauhnacht-palestine-fundraiser-club@rave.wien
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Vienna:20270105T210000
+DTEND;TZID=Europe/Vienna:20270106T020000
+SUMMARY:RAUHNACHT – Palestine Fundraiser Club
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:zey\, Yves\, মm.\, m4¡Lbr34k3r\, KONTAMINIERUNGSALARM\, tr
+ uck\nEintritt: AK 10 €\n\nLokale DJs aus Wiens politischer\, diasporis
+ cher\, queerer und experimenteller Clubszene spielen einen weiteren Fund
+ raiser für zwei Palästinenser:innen: Abdul\, der mit seiner Familie in
+  Gaza ums Überleben kämpft\, und die austro-palästinensische Aktivist
+ in Tamara Ghalia\, die hohe Prozesskosten trägt. Günstigere oder freie
+  Community-Tickets gibt es auf Nachfrage.\n\nhttps://rave.wien/e/2027-01
+ -05-rauhnacht-palestine-fundraiser-club
+URL:https://rave.wien/e/2027-01-05-rauhnacht-palestine-fundraiser-club
 END:VEVENT
 END:VCALENDAR

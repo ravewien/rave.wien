@@ -275,16 +275,10 @@ DTSTART;TZID=Europe/Vienna:20261231T235900
 DTEND;TZID=Europe/Vienna:20270101T120000
 SUMMARY:New Years Eve at PRST Club
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Tzena\, Felix Rupprecht\, Julani\, LiSSTN\, Reinhard Zach\, R
- izmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nDer alljäh
- rliche Silvester-Marathon im PRST Club an der Praterstraße („PRST NYE
-  Marathon“): Einlass ab 23:59\, laut Ticketshop des Clubs läuft die P
- arty bis Neujahr 12:00 Mittag („Doors close at ????“). Am Pult stehe
- n neun Wiener DJs aus dem PRST-Umfeld – Tzena\, Felix Rupprecht\, Jula
- ni\, LiSSTN\, Reinhard Zach\, Rizmo\, Rayya\, Stipo und Veronika Amie 
- –\, die sich durch die lange Nacht zwischen House und Techno abwechsel
- n. Tickets gibt es ab 20 €\; PRST hat nur einen Floor.\n\nhttps://rave
- .wien/e/2026-12-31-new-years-eve-at-prst-club
+DESCRIPTION:Tzena\, Felix Rupprecht\, Gilista\, Julani\, LiSSTN\, Reinhar
+ d Zach\, Rizmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nD
+ er alljährliche Silvester-Marathon im PRST – bis Neujahr zu Mittag.\n
+ \nhttps://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 END:VEVENT
 BEGIN:VEVENT
@@ -385,6 +379,18 @@ DESCRIPTION:Anni Herzer\, Florian Scheibein\, Scheibosan\, Ulfersson\, Th
  ilvester
 URL:https://rave.wien/e/2027-01-01-auf-der-lauer-the-greatest-of-all-time
  -silvester
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-01-circa-afterhours-new-year-s-day-2027@rave.wien
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Vienna:20270101T050000
+DTEND;TZID=Europe/Vienna:20270101T120000
+SUMMARY:CIRCA AFTERHOURS – New Year’s Day 2027
+LOCATION:Club Schwarzenberg\, Schwarzenbergplatz 7\, 1030 Wien
+DESCRIPTION:Dennes Deen\nEintritt: VVK 15 € / AK 20 €\n\nCIRCA × HYP
+ NOTIC präsentieren die Neujahrs-Afterhour: Dennes Deen & Friends.\n\nht
+ tps://rave.wien/e/2027-01-01-circa-afterhours-new-year-s-day-2027
+URL:https://rave.wien/e/2027-01-01-circa-afterhours-new-year-s-day-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-01-2027-transmission@rave.wien
@@ -492,6 +498,23 @@ DESCRIPTION:Malek\, Elias Vo\nVeranstalter: Morgengymnastik\nEintritt: 15
  SS-Veranstaltungen werden von einem Awareness-Team begleitet\; Einlass a
  b 18.\n\nhttps://rave.wien/e/2027-01-03-morgengymnastik
 URL:https://rave.wien/e/2027-01-03-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-05-rauhnacht-palestine-fundraiser-club@rave.wien
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Vienna:20270105T210000
+DTEND;TZID=Europe/Vienna:20270106T020000
+SUMMARY:RAUHNACHT – Palestine Fundraiser Club
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:zey\, Yves\, মm.\, m4¡Lbr34k3r\, KONTAMINIERUNGSALARM\, tr
+ uck\nEintritt: AK 10 €\n\nLokale DJs aus Wiens politischer\, diasporis
+ cher\, queerer und experimenteller Clubszene spielen einen weiteren Fund
+ raiser für zwei Palästinenser:innen: Abdul\, der mit seiner Familie in
+  Gaza ums Überleben kämpft\, und die austro-palästinensische Aktivist
+ in Tamara Ghalia\, die hohe Prozesskosten trägt. Günstigere oder freie
+  Community-Tickets gibt es auf Nachfrage.\n\nhttps://rave.wien/e/2027-01
+ -05-rauhnacht-palestine-fundraiser-club
+URL:https://rave.wien/e/2027-01-05-rauhnacht-palestine-fundraiser-club
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-05-dj-hogus-pogus@rave.wien
@@ -1091,6 +1114,22 @@ DESCRIPTION:CRASTY\, Acidic Juice\, Incognito\, M4YB3\, M4X0\, FrechDachs
 URL:https://rave.wien/e/2027-01-15-forbidden-frequency
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-15-going-bananas-vol-2-kollektiv-saftladen@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T235900
+DTEND;TZID=Europe/Vienna:20270116T045900
+SUMMARY:GOING BANANAS VOL. 2 – Kollektiv Saftladen
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Veranstalter: Kollektiv Saftladen\nEintritt: AK 5–8 €\n\n
+ Der Saftladen geht Bananas Vol. 2. Nach dem ersten Event im Club Lucia w
+ ird wieder geschüttelt\, bis die Schalen fallen: ein feiner Mix aus Har
+ dhouse\, Hardgroove\, Trance und Bounce\, der eure Trommelfelle bassiert
+ \, bis euch gelb vor Augen wird. Klassischer Saftladen halt. Als kleine 
+ Stärkung warten bei der Kassa wieder Schokobananen.\n\nhttps://rave.wie
+ n/e/2027-01-15-going-bananas-vol-2-kollektiv-saftladen
+URL:https://rave.wien/e/2027-01-15-going-bananas-vol-2-kollektiv-saftladen
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-16-break-the-beat-praq-live@rave.wien
 DTSTAMP:20270116T000000Z
 DTSTART;TZID=Europe/Vienna:20270116T200000
@@ -1569,6 +1608,17 @@ DESCRIPTION:Veranstalter: Synergy\n\nhttps://rave.wien/e/2027-01-23-syner
 URL:https://rave.wien/e/2027-01-23-synergy
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-23-toy-tonics@rave.wien
+DTSTAMP:20270123T000000Z
+DTSTART;TZID=Europe/Vienna:20270123T230000
+DTEND;TZID=Europe/Vienna:20270124T040000
+SUMMARY:TOY TONICS
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: Toy Tonics\n\nhttps://rave.wien/e/2027-01-23-to
+ y-tonics
+URL:https://rave.wien/e/2027-01-23-toy-tonics
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-23-tanzinstanz-raw-edition@rave.wien
 DTSTAMP:20270123T000000Z
 DTSTART;TZID=Europe/Vienna:20270123T233000
@@ -1771,6 +1821,17 @@ DESCRIPTION:Chris Eru\, DISCOUNTER\nVeranstalter: OFFBEAT\nEintritt: ab 5
  ol-1-with-chris-eru-x-discounter-all-nig
 URL:https://rave.wien/e/2027-01-29-offbeat-vol-1-with-chris-eru-x-discoun
  ter-all-nig
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-29-rhythm-science@rave.wien
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=Europe/Vienna:20270129T230000
+DTEND;TZID=Europe/Vienna:20270130T040000
+SUMMARY:RHYTHM SCIENCE
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: Rhythm Science\nEintritt: ab 12 €\n\nhttps://
+ rave.wien/e/2027-01-29-rhythm-science
+URL:https://rave.wien/e/2027-01-29-rhythm-science
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-29-phase-01@rave.wien

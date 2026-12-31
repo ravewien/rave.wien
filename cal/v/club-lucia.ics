@@ -55,6 +55,23 @@ DESCRIPTION:Escapism\, ICY.DJ\, Incognito\, Invasive\, M4YB3\, Shaxoron\n
 URL:https://rave.wien/e/2027-01-02-fuelized-friends-first-strike-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-05-rauhnacht-palestine-fundraiser-club@rave.wien
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=Europe/Vienna:20270105T210000
+DTEND;TZID=Europe/Vienna:20270106T020000
+SUMMARY:RAUHNACHT – Palestine Fundraiser Club
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:zey\, Yves\, মm.\, m4¡Lbr34k3r\, KONTAMINIERUNGSALARM\, tr
+ uck\nEintritt: AK 10 €\n\nLokale DJs aus Wiens politischer\, diasporis
+ cher\, queerer und experimenteller Clubszene spielen einen weiteren Fund
+ raiser für zwei Palästinenser:innen: Abdul\, der mit seiner Familie in
+  Gaza ums Überleben kämpft\, und die austro-palästinensische Aktivist
+ in Tamara Ghalia\, die hohe Prozesskosten trägt. Günstigere oder freie
+  Community-Tickets gibt es auf Nachfrage.\n\nhttps://rave.wien/e/2027-01
+ -05-rauhnacht-palestine-fundraiser-club
+URL:https://rave.wien/e/2027-01-05-rauhnacht-palestine-fundraiser-club
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-demolition-de-la-blithe@rave.wien
 DTSTAMP:20270108T000000Z
 DTSTART;TZID=Europe/Vienna:20270108T235900
@@ -66,6 +83,22 @@ DESCRIPTION:Zlatko\, Dj Goldblume\, Ethical:damage\, Patrick M4SS\, Eduar
  “ im Club Lucia in den Gürtelbögen\, ab Mitternacht.\n\nhttps://rave
  .wien/e/2027-01-08-demolition-de-la-blithe
 URL:https://rave.wien/e/2027-01-08-demolition-de-la-blithe
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-15-going-bananas-vol-2-kollektiv-saftladen@rave.wien
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=Europe/Vienna:20270115T235900
+DTEND;TZID=Europe/Vienna:20270116T045900
+SUMMARY:GOING BANANAS VOL. 2 – Kollektiv Saftladen
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Veranstalter: Kollektiv Saftladen\nEintritt: AK 5–8 €\n\n
+ Der Saftladen geht Bananas Vol. 2. Nach dem ersten Event im Club Lucia w
+ ird wieder geschüttelt\, bis die Schalen fallen: ein feiner Mix aus Har
+ dhouse\, Hardgroove\, Trance und Bounce\, der eure Trommelfelle bassiert
+ \, bis euch gelb vor Augen wird. Klassischer Saftladen halt. Als kleine 
+ Stärkung warten bei der Kassa wieder Schokobananen.\n\nhttps://rave.wie
+ n/e/2027-01-15-going-bananas-vol-2-kollektiv-saftladen
+URL:https://rave.wien/e/2027-01-15-going-bananas-vol-2-kollektiv-saftladen
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-16-black-signal@rave.wien
