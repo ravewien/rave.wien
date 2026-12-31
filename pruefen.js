@@ -3883,5 +3883,17 @@ window.PRUEF=[
    "https://viebe.at/event/rhythm-science-4381fd0a"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-22-01-2027-semmelweisklinik-open-decks-keine-genres",
+  "ts": "2026-12-31",
+  "lauf": "luecken-e100",
+  "typ": "genre",
+  "titel": "22.01.2027 Semmelweisklinik Open Decks – keine Genres",
+  "text": "Unbestätigter Open-Decks-Termin (jeder vierte Freitag); Quellen nennen keine Genres, Ableitung aus Lineup/Veranstalter nicht möglich.",
+  "links": [
+   "https://ra.co/events/2593224"
+  ],
+  "karten": []
  }
 ];
