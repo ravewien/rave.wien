@@ -1330,6 +1330,12 @@ const CG={
  "Toy Tonics": [
   "House",
   "Disco"
+ ],
+ "Kollektiv Saftladen": [
+  "Hard House",
+  "Hardgroove",
+  "Trance",
+  "Bounce"
  ]
 };
 const KC=["[kju:t]","303","4lthangrund","50 Herz","54Hz","Acid Lambada","Acidic Juice","ACT OUT","Addicted to Pressure","AIMmanagemnt","ALERT[A] Vienna","Alles Allen","am:topia","AMBIEVENT","Amore AG","Analogique","Apartment Acht","AR Gang","Art Attech","AUDIO303","Auf der Lauer","Ausländer Haus","AWSM","BACKROOM","Barracuda Music","BARVY","Baseline","Bass Cave","BASS&BUNT","Bassbussi","Bassclub","Bassic Instinct","Bassproduction","BASST SCHO","Basstrace","Belly Dance Services","Below the Surface","Bestand","Between Us","Bionic Ritual","BLUR","BLVZE","Bonkers","Booster Club","Bouncylicious","Buntergrund","BUSY-ACTION","Café Mondo","Callshop Radio","Captive Soul","Cardio Cult","CIRCA","CitrusCue","CIVIC","ClassiX","Club Casa","Club Fatale","Club Pompadour","Clubgewandte","Collapse","Connecting People","Contrast","Cosmic Connection","Cosmic Egg","Cosmic Space Disco","CPE","created-on-earth","Crisp","Crossover","Cybertribe","Cyclic Existence","Dance 2 House","Dance Spirit Events","Danza Obscura","Dark Pressure","Das Syndikat","DEAD END","deep cut","Deep Dive","Der Radio","Derisch","Devoted","Discordia","Donnerstrada","Drum & Bassick","Drumworks","Du Tanzt Mich Mal","Dualism","Duality","Dubgarden","Dunkelton Kollektiv","Dystopia Rave","Electric Gallery","ELEMNT","EMDB","Empyreon","Endless Grooves","Endless Insanity","Entrance","Entropy","euphonic records","Euphoria","Exceso","Exposed","F*cken Plus","FactX","Fader Friends","Fadercult","Febration","Female Pleasure","Festklub","Feuchte Träume","Fifi","Firlefunk","Fish Market","Flashback","Fluffig","fm.einfamilienhaus","FM4 Unlimited","FORA","Forbidden Frequency","Fourcast","Fractal Fusion","Freeride Millenium","Frieden & Liebe","FromDuskTillDawn","Fuelized","Function Blue","Galapa","Garten von Eben","Gassen aus Zucker","GDN","GLITCH","Green Light Collective","Groove Operators","Groove Revival","Groovers","Gürtelgroove","Habibi Party","Halli Galli","Hallraum","Hanzom","Hardline","Harmony Rec.","Hart & Zart","Hart Lab","Haus 33","hausgemacht","Heimlich","HEKTISCH","hereandthere","Herrensauna","Herzfrequenz","HERZZZ","High Steppin","High Voltage Fairies","Hit It Hard","Homebase","Homesounds","Hot & Flirty","House of Ludic","House of Plüsch","Housebesuch","Housetiere","Hypertrash","HYPNOTIC","Im Freudentaumel","Impulse","In Love","It's George","Jah Power Sound","Jeez Louise","Journey to Tarab","Just Kidding","Kaisa Bodega","Kann&Will","KARTELL.FM","Kinky Galore","KISSEN","Klanggerecht","Klassentreffen","Kleingeld Kollektiv","Klub Halal","Kollektiv Birdhouse","Kollektiv Ost:West","Kollektiv Saftladen","KØRE","Köstlich","KRAWALL","KSOT","Lighthouse","Liminal","Little Beat More","LOOP","LOOSE RHYTHMS","LOVEDANCIN'","Löwenzahn","LSH","Luft & Liebe","LustMusik","Luv Affair","Magika","Mahlwerk","March of the Machines","Meier","MEIOSISS","Melodic Monday","Melting Minds","Merkwürdig","Mind Entertainment","MinimaL","Mixed","Modulate","Monochrom","Morgengymnastik","Multicolor","Mutualism","NachtAktiv","Nachtschub","Nass vom Bass","Nasty Connexion","Night of the Dark Tales","Nightdelica","Nine O Nine","Ninecircles","nomenklatur","nomind.","Non Funxion","NOTYOURORDINARY","Off The Grid","OFFBEAT","Opération","Out of Space","Oxygene","Palazzo Recordings","Panzerschokolade","Paradies Garten","Park It Here","Patches","Perspective","Phase Vault Vienna","Pingpaya Fenty Savage","Pink Mayhem","Pirotecnia","Playdate","Pole Circle","Polyamor","Ponyhof","Praternostra","Profiliga","Psytrance Universe","Publegenden","Purradox","PURRR","PUSH","Qualia","Queertactics","Radiance","Radio Rudina","Raqsouna","Rave am Mittwoch","Rave On Society","Rave On Vienna","RaveCon","Raveladen","Ravenbogen","Raverknecht","Red Groove Social Club","Redivider","Reflect","Resonance Social Artists","Restless","Rhythmic Playground","Ritual","Rude Bwoy Embassy","S.O.U.L.","Sachsentrance","sama recordings","sch:cht","Schall & Schabernack","Schere3000","Schimmer Records","Schlachthaus","Schlaflos","Schroedinger's Groove","Schwerkraft","Selected","selektion","served","Shameless Kollektiv","Shapes & Fugazi","shared frequencies","SHPILKI","SIGNAL","SIN","Slutlabs","Sniffin´ Glue","Sorry Mom","Soularium","Soundbüglerei","Soundhouse","Soundlabs","Spätschicht","Spectral","Spectrum","Spumante Records","Stay Acid","Step Forward","Step to Tek","Store Beats","Straat 264","STRICT!","Sub Zero","SubRosaDictum","Subwaves","Super Disco","Superego Records","Superfly","Superstate","SWEAT","Switch!","Symbiotikka","Synergy","Taktgefühl","Tanz dich glücklich","Tanz oder gar nicht","Tasteless","Tattu Tatta Glub","Tayrona Records","Techno am Wasser","Techno Komet","Techno Obscene","Techno Vienna","Techno.Kult","techNOage","technolog","TECHNOLOT","The Academy","The Hive","The House of Funk","the zound partisans","Tiefklang Sound System","Titti Queer Club","Tohuwabohu","Toner","Toy Tonics","Tribal Vibes","Triple A Events","Tropical Thunder","TUFF","TURBO","Überdruck","Unframed","Ungeniert","Uniquely Journeys","Unkwn","unlock|me","Unstoppable Organizerteam","Untz Baby Untz","up/or","Vangardist","Ventil Records","Verirrt DJ Collective","Verknallt","Vertigo","Verum Gaudium","VG+","VIE.W","VIE'n'B","Vienn_a_Tek","Vision Serpent","Vitality Base","Vitamin.BPM","VLAN","VNV","VOID","Volta","Votiv Session","VVAX","WAWA","Wien Modern","Wiener Mischung","Wiener Wetter","Wire Rave","Wohnzimmer","WOS Soundsystem","Wreck","Wu Wolves","Wums","Wyldhearts","Xperiment Nights","Xperiment Records","YE","YN Collective","Yolo Taxi","Zorro Azul","Zuckerwatt","ZwoKollektiv","Zyklop Audio"];
@@ -7857,6 +7863,19 @@ const CI={
   "src": [
    "https://technobeatscloud.com/en/events/event/wiener-wetter-sturmwarnung-2-0-roter-bogen-2027-01-09"
   ]
+ },
+ "Kollektiv Saftladen": {
+  "de": "Wiener Kollektiv mit der Partyreihe „Going Bananas“ im Club Lucia – ein Mix aus Hard House, Hardgroove, Trance und Bounce, an der Kassa gibt es Schokobananen.",
+  "en": "Viennese collective behind the party series 'Going Bananas' at Club Lucia – a mix of hard house, hardgroove, trance and bounce, with chocolate bananas at the till.",
+  "type": [
+   "Kollektiv"
+  ],
+  "noLogo": "2026-12-31",
+  "infoChk": "2026-12-31",
+  "src": [
+   "https://viebe.at/event/going-bananas-vol-2-kollektiv-saftladen-d7a9275c",
+   "https://www.clublucia.at/event/going-bananas-vol-2-kollektiv-saftladen/"
+  ]
  }
 };
 const VI={
@@ -9412,8 +9431,14 @@ const VI={
   ],
   "src": [
    "https://viebe.at/event/circa-afterhours-new-year-s-day-2027-3c4ee352",
-   "https://www.technoairlines.com/event/circa-afterhour-club-schwarzenberg-2027-01-01"
-  ]
+   "https://www.technoairlines.com/event/circa-afterhour-club-schwarzenberg-2027-01-01",
+   "https://www.vienna.at/club-schwarzenberg-neuester-wiener-hot-spot-feiert-club-opening-des-jahres/5518735"
+  ],
+  "web": "https://www.clubschwarzenberg.at/",
+  "opened": "2017",
+  "noLogo": "2026-12-31",
+  "infoChk": "2026-12-31",
+  "accChk": "2026-12-31"
  }
 };
 /* LS = Logo-Suche ohne Treffer für Locations (v) / Kollektive (c) ohne VI-/CI-Eintrag: Datum der letzten Suche; frühestens 60 Tage danach erneut suchen. */
@@ -14270,6 +14295,9 @@ const AR={
   "genres": [
    "Bounce",
    "Trance"
+  ],
+  "alias": [
+   "LUCA."
   ]
  },
  "Hanno": {
@@ -14457,7 +14485,8 @@ const AR={
   ],
   "img": "https://i1.sndcdn.com/avatars-gzJnOoEawccUTjYG-wHH6xg-t500x500.jpg",
   "links": {
-   "sc": "https://soundcloud.com/anniherzer"
+   "sc": "https://soundcloud.com/anniherzer",
+   "ra": "https://ra.co/dj/anniherzer"
   },
   "man": 1,
   "sets": [
@@ -14472,7 +14501,14 @@ const AR={
   ],
   "setsChecked": "2026-10-31",
   "infoChk": "2026-10-31",
-  "spChk": "2026-11-26"
+  "spChk": "2026-11-26",
+  "bio": {
+   "de": "Wiener DJ zwischen House, Hard House, 90s House und Acid House. Spielt u. a. im SASS Music Club, wo ein Set unter dem Titel HERZZZ aufgenommen wurde.",
+   "en": "Vienna-based DJ moving between house, hard house, 90s house and acid house. Plays at venues such as SASS Music Club, where a set titled HERZZZ was recorded."
+  },
+  "src": [
+   "https://ra.co/dj/anniherzer"
+  ]
  },
  "DJ Observer": {
   "img": "https://static.ra.co/images/profiles/djobserver.jpg?dateUpdated=1223075127497",
@@ -15180,7 +15216,9 @@ const AR={
   ],
   "src": [
    "https://imahousegangster.libsyn.com/dennes-deen-gangstercast-81"
-  ]
+  ],
+  "setsChecked": "2026-12-31",
+  "spChk": "2026-12-31"
  },
  "Duracell": {
   "noImg": "2026-11-03",
@@ -15564,7 +15602,8 @@ const AR={
  "Gilista": {
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "spChk": "2026-12-31"
  },
  "Artemuse": {
   "img": "https://static.ra.co/images/profiles/square/artemuse.jpg?dateUpdated=1744275702490",
@@ -21252,7 +21291,8 @@ const AR={
  "Lucy Bakanal": {
   "infoChk": "2026-12-30",
   "noImg": "2026-12-30",
-  "noLinks": "2026-12-30"
+  "noLinks": "2026-12-30",
+  "spChk": "2026-12-31"
  },
  "LCA": {
   "infoChk": "2026-11-15",
@@ -53555,6 +53595,9 @@ const AR={
   ],
   "src": [
    "https://www.goabase.net/de/party/psytrance-werk/118294"
+  ],
+  "alias": [
+   "Leeumash"
   ]
  },
  "Opthix": {
@@ -59322,10 +59365,50 @@ const AR={
   "spChk": "2026-11-27"
  },
  "mister bellini": {
-  "noImg": "2026-11-27",
-  "noLinks": "2026-11-27",
-  "infoChk": "2026-11-27",
-  "spChk": "2026-11-27"
+  "infoChk": "2026-12-31",
+  "spChk": "2026-12-31",
+  "img": "https://strumandiodine.com/wp-content/uploads/2025/04/1.jpg",
+  "from": {
+   "de": "Wien",
+   "en": "Vienna"
+  },
+  "genres": [
+   "Ghettotech",
+   "Electro",
+   "Footwork",
+   "Breakbeat"
+  ],
+  "labels": [
+   "Deep Shopping",
+   "Struma+Iodine"
+  ],
+  "albums": [
+   "Cheugy"
+  ],
+  "bio": {
+   "de": "Produzent und DJ aus Wien. Seine Platten stehen für rohen Lo-Fi-DIY-Sound, freche Vocals und harte Beats – inspiriert von Electro und frühem Detroit-Ghettotech, Chicago-Ghetto-House und Footwork sowie UK-Breakbeat und Bass Music. 2018 gründete er das Label Deep Shopping, auf dem u. a. sein Debütalbum „Cheugy“ erschien.",
+   "en": "Producer and DJ from Vienna. His records are known for raw DIY lo-fi aesthetics, cheeky vocals and hard beats – drawing on electro and early Detroit ghettotech, Chicago ghetto house and footwork, and UK breakbeat and bass music. In 2018 he launched his label Deep Shopping, home to his debut album 'Cheugy'."
+  },
+  "links": {
+   "sc": "https://soundcloud.com/mister-bellini",
+   "bc": "https://misterbellini.bandcamp.com/",
+   "ig": "https://www.instagram.com/mister_bellini/",
+   "sp": "https://open.spotify.com/artist/3TP1u9GSrecHyKk39hRjoy"
+  },
+  "sets": [
+   {
+    "t": "Freakin' Time with Freakenstein with Mister Bellini – Rinse FM (02.06.2023)",
+    "u": "https://soundcloud.com/rinsefm/freakintimewithfreakensteinwithmisterbellini020623"
+   },
+   {
+    "t": "Booty House Vol. 3 „Don't Ya Want All That Booty“ by Mister Bellini",
+    "u": "https://soundcloud.com/ldyosc/booty-house-vol-3-dont-ya-want-all-that-booty-by-mister-bellini"
+   }
+  ],
+  "setsChecked": "2026-12-31",
+  "src": [
+   "https://strumandiodine.com/artist/mister-bellini"
+  ]
  },
  "pazzo": {
   "noImg": "2026-11-27",
@@ -64413,6 +64496,98 @@ const AR={
   "noImg": "2026-12-30",
   "noLinks": "2026-12-30",
   "spChk": "2026-12-30"
+ },
+ "Yves": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31"
+ },
+ "m4¡Lbr34k3r": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31"
+ },
+ "truck": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31"
+ },
+ "dj blackout": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31",
+  "genres": [
+   "Breakcore",
+   "Jungle",
+   "Gabber"
+  ]
+ },
+ "cave people": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31",
+  "genres": [
+   "Breakcore",
+   "Jungle",
+   "Gabber"
+  ]
+ },
+ "edith tiaf": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31",
+  "genres": [
+   "Breakcore",
+   "Jungle",
+   "Gabber"
+  ]
+ },
+ "evren da concecao": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31",
+  "genres": [
+   "Breakcore",
+   "Jungle",
+   "Gabber"
+  ]
+ },
+ "Mantsche & Hindz": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31",
+  "genres": [
+   "Dub",
+   "Techno"
+  ]
+ },
+ "Morten B.": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31",
+  "genres": [
+   "Dub",
+   "Techno"
+  ]
+ },
+ "Hyko Dubz": {
+  "infoChk": "2026-12-31",
+  "noImg": "2026-12-31",
+  "noLinks": "2026-12-31",
+  "spChk": "2026-12-31",
+  "genres": [
+   "Dub",
+   "Techno"
+  ]
  }
 };
 
