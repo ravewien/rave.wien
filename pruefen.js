@@ -3845,5 +3845,43 @@ window.PRUEF=[
     "links.ra": "https://ra.co/dj/amina"
    }
   }
+ },
+ {
+  "id": "hinweis-klang909-im-prst-27-oder-28-01-2027",
+  "ts": "2026-12-31",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Klang909 im PRST: 27. oder 28.01.2027?",
+  "text": "RAW führt „Klang909 with Benwal“ am Mi 27.01. (Techno Airlines/RA). Der eigene PRST-Kalender (savedate) und viebe nennen KLANG909 am Do 28.01. um 23:00. Datum bitte prüfen.",
+  "links": [
+   "https://savedate.io/@prst/e/klang-28-jan-27-wup",
+   "https://www.technoairlines.com/event/klang909-with-benwal-prst-2027-01-27"
+  ],
+  "karten": []
+ },
+ {
+  "id": "doppelt-prst-22-01-2027-fora-vs-disco-ball-w-wolfram",
+  "ts": "2026-12-31",
+  "lauf": "event-update",
+  "typ": "doppelt",
+  "titel": "PRST 22.01.2027: FORA vs. Disco Ball w/ Wolfram",
+  "text": "Der PRST-Kalender (savedate/viebe) listet am 22.01. „FORA“, in RAW steht am selben Abend „Disco Ball w/ Wolfram“ (ticket.io). Möglicherweise derselbe Abend unter anderem Namen oder eine Änderung.",
+  "links": [
+   "https://savedate.io/@prst/e/fora-22-jan-27-a8r",
+   "https://prst.ticket.io/Xwxo0R1f/"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-rhythm-science-29-01-2027-prst-genres",
+  "ts": "2026-12-31",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "RHYTHM SCIENCE 29.01.2027 (PRST): Genres",
+  "text": "Keine Genres in den Quellen; die Reihe beschreibt sich als „eklektisch“.",
+  "links": [
+   "https://viebe.at/event/rhythm-science-4381fd0a"
+  ],
+  "karten": []
  }
 ];
