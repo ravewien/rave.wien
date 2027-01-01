@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-30-rave-am-mittwoch@rave.wien
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=Europe/Vienna:20261230T230000
-DTEND;TZID=Europe/Vienna:20261231T040000
-SUMMARY:Rave am Mittwoch
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\nEintritt: Freie Spende\n\n„
- Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte im W
- erk\, Eintritt gegen freiwillige Spende.\n\nhttps://rave.wien/e/2026-12-
- 30-rave-am-mittwoch
-URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-01-silvester-im-werk@rave.wien
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Vienna:20270101T010000
@@ -81,10 +68,10 @@ DTSTART;TZID=Europe/Vienna:20270105T230000
 DTEND;TZID=Europe/Vienna:20270106T040000
 SUMMARY:HIT IT HARD hosted by GDN
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: GDN\nEintritt: 6–8 €\n\nBounce\, Hard Tranc
- e & Hard Techno – keine Grenzen\, nur Energie. Im Programm auf daswerk
- .org stand der Abend beim Eintrag noch nicht\, nur im Ticketshop des Wer
- ks.\n\nhttps://rave.wien/e/2027-01-05-hit-it-hard-hosted-by-gdn
+DESCRIPTION:ANER\, Anatol\, LUZZT\, Trugbild\, Gopnikbarbie\nVeranstalter
+ : GDN\nEintritt: 6–8 €\n\nBounce\, Hard Trance & Hard Techno – kei
+ ne Grenzen\, nur Energie.\n\nhttps://rave.wien/e/2027-01-05-hit-it-hard-
+ hosted-by-gdn
 URL:https://rave.wien/e/2027-01-05-hit-it-hard-hosted-by-gdn
 END:VEVENT
 BEGIN:VEVENT
@@ -3719,5 +3706,18 @@ DESCRIPTION:presso\, DJ Böhm\nVeranstalter: Synergy\, KARTELL.FM\, HEKTI
   1–3 13/15/18 €) / AK 15 € (bis 00:00)\, danach 18 €\n\nhttps://
  rave.wien/e/2026-12-26-synergy
 URL:https://rave.wien/e/2026-12-26-synergy
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-rave-am-mittwoch@rave.wien
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Vienna:20261230T230000
+DTEND;TZID=Europe/Vienna:20261231T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\nEintritt: Freie Spende\n\n„
+ Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte im W
+ erk\, Eintritt gegen freiwillige Spende.\n\nhttps://rave.wien/e/2026-12-
+ 30-rave-am-mittwoch
+URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
 END:VEVENT
 END:VCALENDAR

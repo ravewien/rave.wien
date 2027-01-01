@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-30-rave-am-mittwoch@rave.wien
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=Europe/Vienna:20261230T230000
-DTEND;TZID=Europe/Vienna:20261231T040000
-SUMMARY:Rave am Mittwoch
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\nEintritt: Freie Spende\n\n„
- Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte im W
- erk\, Eintritt gegen freiwillige Spende.\n\nhttps://rave.wien/e/2026-12-
- 30-rave-am-mittwoch
-URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-06-rave-am-mittwoch@rave.wien
 DTSTAMP:20270106T000000Z
 DTSTART;TZID=Europe/Vienna:20270106T230000
@@ -529,5 +516,18 @@ DESCRIPTION:Adam19\, Huebl\, Meril Fox\nVeranstalter: Rave am Mittwoch\,
  ausnahmsweise an einem Freitag.\n\nhttps://rave.wien/e/2026-12-25-rave-a
  m-mittwoch-special
 URL:https://rave.wien/e/2026-12-25-rave-am-mittwoch-special
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-rave-am-mittwoch@rave.wien
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Vienna:20261230T230000
+DTEND;TZID=Europe/Vienna:20261231T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\nEintritt: Freie Spende\n\n„
+ Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte im W
+ erk\, Eintritt gegen freiwillige Spende.\n\nhttps://rave.wien/e/2026-12-
+ 30-rave-am-mittwoch
+URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
 END:VEVENT
 END:VCALENDAR

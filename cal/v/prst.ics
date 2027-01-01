@@ -39,6 +39,17 @@ DESCRIPTION:Tzena\, Felix Rupprecht\, Gilista\, Julani\, LiSSTN\, Reinhar
 URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-07-wu-wolves-x-prst@rave.wien
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=Europe/Vienna:20270107T230000
+DTEND;TZID=Europe/Vienna:20270108T040000
+SUMMARY:WU WOLVES x PRST
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Anna Ullrich\nVeranstalter: Wu Wolves\n\nhttps://rave.wien/e/
+ 2027-01-07-wu-wolves-x-prst
+URL:https://rave.wien/e/2027-01-07-wu-wolves-x-prst
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-08-park-it-here-w-skalah-uk@rave.wien
 DTSTAMP:20270108T000000Z
 DTSTART;TZID=Europe/Vienna:20270108T230000
@@ -67,6 +78,17 @@ DESCRIPTION:Söltmann\, Adrian Tronic\, Manu Script\, Red Groove System\,
  nn-adrian-troni
 URL:https://rave.wien/e/2027-01-09-red-groove-social-club-with-soltmann-a
  drian-troni
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-donnerstrada@rave.wien
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=Europe/Vienna:20270114T210000
+DTEND;TZID=Europe/Vienna:20270115T020000
+SUMMARY:Donnerstrada
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: Donnerstrada\nEintritt frei\n\nhttps://rave.wie
+ n/e/2027-01-14-donnerstrada
+URL:https://rave.wien/e/2027-01-14-donnerstrada
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-15-paradies-garten-with-james-creed-the-ghost@rave.wien
@@ -100,20 +122,40 @@ DESCRIPTION:Vitess\, SUE (AT)\nVeranstalter: BACKROOM\nEintritt: 10 €\n
 URL:https://rave.wien/e/2027-01-16-backroom-invites-vitess-paris
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-21-swound-sound@rave.wien
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=Europe/Vienna:20270121T230000
+DTEND;TZID=Europe/Vienna:20270122T040000
+SUMMARY:SWOUND SOUND
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: Swound Sound\n\nhttps://rave.wien/e/2027-01-21-
+ swound-sound
+URL:https://rave.wien/e/2027-01-21-swound-sound
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-22-disco-ball-w-wolfram@rave.wien
 DTSTAMP:20270122T000000Z
 DTSTART;TZID=Europe/Vienna:20270122T230000
 DTEND;TZID=Europe/Vienna:20270123T060000
 SUMMARY:Disco Ball w/ Wolfram
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Wolfram\nEintritt: ab 12 €\n\nDisco-Nacht „Disco Ball“ 
- im Club Praterstraße (PRST) mit Wolfram als Headliner\, von 23:00 bis 0
- 6:00. Wolfram ist ein österreichischer Produzent und DJ\, auch als Disk
- okaine bekannt\, der u. a. auf Permanent Vacation\, DFA\, Mute\, Gomma u
- nd Crème Organization veröffentlicht hat und für Disco\, Italo und El
- ectro steht. Tickets gibt es ab 12 € im PRST-Ticketshop.\n\nhttps://ra
- ve.wien/e/2027-01-22-disco-ball-w-wolfram
+DESCRIPTION:Wolfram\nEintritt: ab 12 €\n\nDisco-Nacht mit Wolfram\, auc
+ h bekannt als Diskokaine (Permanent Vacation\, DFA\, Mute\, Gomma). Wide
+ rspruch: PRST führt auf savedate für denselben Abend „FORA“.\n\nht
+ tps://rave.wien/e/2027-01-22-disco-ball-w-wolfram
 URL:https://rave.wien/e/2027-01-22-disco-ball-w-wolfram
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-fora@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:FORA
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: FORA\n\nWiderspruch: Für denselben Abend führ
+ t der PRST-Ticketshop „Disco Ball w/ Wolfram“ – welche Nacht statt
+ findet\, ist noch unklar.\n\nhttps://rave.wien/e/2027-01-22-fora
+URL:https://rave.wien/e/2027-01-22-fora
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-23-toy-tonics@rave.wien
@@ -133,9 +175,10 @@ DTSTART;TZID=Europe/Vienna:20270127T230000
 DTEND;TZID=Europe/Vienna:20270128T040000
 SUMMARY:Klang909 with Benwal
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Benwal\nEintritt: 16 €\n\n„Klang909“ im Club Praterstra
- ße mit Benwal\, Beginn 23 Uhr (laut Techno Airlines und Resident Adviso
- r).\n\nhttps://rave.wien/e/2027-01-27-klang909-with-benwal
+DESCRIPTION:Benwal\nEintritt: 16 €\n\nDatum unklar: Techno Airlines und
+  Resident Advisor nennen Mittwoch\, 27. Jänner\, die PRST-Seite auf sav
+ edate Donnerstag\, 28. Jänner (23 Uhr).\n\nhttps://rave.wien/e/2027-01-
+ 27-klang909-with-benwal
 URL:https://rave.wien/e/2027-01-27-klang909-with-benwal
 END:VEVENT
 BEGIN:VEVENT

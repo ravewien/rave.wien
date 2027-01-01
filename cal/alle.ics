@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-30-rave-am-mittwoch@rave.wien
-DTSTAMP:20261230T000000Z
-DTSTART;TZID=Europe/Vienna:20261230T230000
-DTEND;TZID=Europe/Vienna:20261231T040000
-SUMMARY:Rave am Mittwoch
-LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: Rave am Mittwoch\nEintritt: Freie Spende\n\n„
- Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte im W
- erk\, Eintritt gegen freiwillige Spende.\n\nhttps://rave.wien/e/2026-12-
- 30-rave-am-mittwoch
-URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-31-saturnalia-2027-magika-nye@rave.wien
 DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Vienna:20261231T180000
@@ -557,10 +544,10 @@ DTSTART;TZID=Europe/Vienna:20270105T230000
 DTEND;TZID=Europe/Vienna:20270106T040000
 SUMMARY:HIT IT HARD hosted by GDN
 LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Veranstalter: GDN\nEintritt: 6–8 €\n\nBounce\, Hard Tranc
- e & Hard Techno – keine Grenzen\, nur Energie. Im Programm auf daswerk
- .org stand der Abend beim Eintrag noch nicht\, nur im Ticketshop des Wer
- ks.\n\nhttps://rave.wien/e/2027-01-05-hit-it-hard-hosted-by-gdn
+DESCRIPTION:ANER\, Anatol\, LUZZT\, Trugbild\, Gopnikbarbie\nVeranstalter
+ : GDN\nEintritt: 6–8 €\n\nBounce\, Hard Trance & Hard Techno – kei
+ ne Grenzen\, nur Energie.\n\nhttps://rave.wien/e/2027-01-05-hit-it-hard-
+ hosted-by-gdn
 URL:https://rave.wien/e/2027-01-05-hit-it-hard-hosted-by-gdn
 END:VEVENT
 BEGIN:VEVENT
@@ -615,6 +602,17 @@ DESCRIPTION:Fabiano José\, Florian\, Artemuse\nEintritt: 10–15 €\n\n
  rave.wien/e/2027-01-07-donnerstag-nacht-fabiano-s-birthday-bash
 URL:https://rave.wien/e/2027-01-07-donnerstag-nacht-fabiano-s-birthday-ba
  sh
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-wu-wolves-x-prst@rave.wien
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=Europe/Vienna:20270107T230000
+DTEND;TZID=Europe/Vienna:20270108T040000
+SUMMARY:WU WOLVES x PRST
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Anna Ullrich\nVeranstalter: Wu Wolves\n\nhttps://rave.wien/e/
+ 2027-01-07-wu-wolves-x-prst
+URL:https://rave.wien/e/2027-01-07-wu-wolves-x-prst
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-08-nachtschicht-revival-deluxe-edition@rave.wien
@@ -948,6 +946,17 @@ DESCRIPTION:Veranstalter: Rave am Mittwoch\n\nDer wöchentliche Rave am M
   Woche harte Beats und lange Nächte.\n\nhttps://rave.wien/e/2027-01-13-
  rave-am-mittwoch
 URL:https://rave.wien/e/2027-01-13-rave-am-mittwoch
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-14-donnerstrada@rave.wien
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=Europe/Vienna:20270114T210000
+DTEND;TZID=Europe/Vienna:20270115T020000
+SUMMARY:Donnerstrada
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: Donnerstrada\nEintritt frei\n\nhttps://rave.wie
+ n/e/2027-01-14-donnerstrada
+URL:https://rave.wien/e/2027-01-14-donnerstrada
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-14-donnerstag-nacht-schimmer-records@rave.wien
@@ -1327,6 +1336,17 @@ DESCRIPTION:Eintritt: Freie Spende\n\nZweite Ausgabe der Clubnacht Flotte
 URL:https://rave.wien/e/2027-01-21-flotte-karotte-2
 END:VEVENT
 BEGIN:VEVENT
+UID:2027-01-21-swound-sound@rave.wien
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=Europe/Vienna:20270121T230000
+DTEND;TZID=Europe/Vienna:20270122T040000
+SUMMARY:SWOUND SOUND
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: Swound Sound\n\nhttps://rave.wien/e/2027-01-21-
+ swound-sound
+URL:https://rave.wien/e/2027-01-21-swound-sound
+END:VEVENT
+BEGIN:VEVENT
 UID:2027-01-22-shadow-yard-4-0@rave.wien
 DTSTAMP:20270122T000000Z
 DTSTART;TZID=Europe/Vienna:20270122T190000
@@ -1449,13 +1469,10 @@ DTSTART;TZID=Europe/Vienna:20270122T230000
 DTEND;TZID=Europe/Vienna:20270123T060000
 SUMMARY:Disco Ball w/ Wolfram
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Wolfram\nEintritt: ab 12 €\n\nDisco-Nacht „Disco Ball“ 
- im Club Praterstraße (PRST) mit Wolfram als Headliner\, von 23:00 bis 0
- 6:00. Wolfram ist ein österreichischer Produzent und DJ\, auch als Disk
- okaine bekannt\, der u. a. auf Permanent Vacation\, DFA\, Mute\, Gomma u
- nd Crème Organization veröffentlicht hat und für Disco\, Italo und El
- ectro steht. Tickets gibt es ab 12 € im PRST-Ticketshop.\n\nhttps://ra
- ve.wien/e/2027-01-22-disco-ball-w-wolfram
+DESCRIPTION:Wolfram\nEintritt: ab 12 €\n\nDisco-Nacht mit Wolfram\, auc
+ h bekannt als Diskokaine (Permanent Vacation\, DFA\, Mute\, Gomma). Wide
+ rspruch: PRST führt auf savedate für denselben Abend „FORA“.\n\nht
+ tps://rave.wien/e/2027-01-22-disco-ball-w-wolfram
 URL:https://rave.wien/e/2027-01-22-disco-ball-w-wolfram
 END:VEVENT
 BEGIN:VEVENT
@@ -1518,6 +1535,18 @@ LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
 DESCRIPTION:Rudosa\, Golpe\n\nhttps://rave.wien/e/2027-01-22-golpe-invite
  s-w-rudosa
 URL:https://rave.wien/e/2027-01-22-golpe-invites-w-rudosa
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-22-fora@rave.wien
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=Europe/Vienna:20270122T230000
+DTEND;TZID=Europe/Vienna:20270123T040000
+SUMMARY:FORA
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Veranstalter: FORA\n\nWiderspruch: Für denselben Abend führ
+ t der PRST-Ticketshop „Disco Ball w/ Wolfram“ – welche Nacht statt
+ findet\, ist noch unklar.\n\nhttps://rave.wien/e/2027-01-22-fora
+URL:https://rave.wien/e/2027-01-22-fora
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-01-22-funkloch-charged-003@rave.wien
@@ -1669,9 +1698,10 @@ DTSTART;TZID=Europe/Vienna:20270127T230000
 DTEND;TZID=Europe/Vienna:20270128T040000
 SUMMARY:Klang909 with Benwal
 LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Benwal\nEintritt: 16 €\n\n„Klang909“ im Club Praterstra
- ße mit Benwal\, Beginn 23 Uhr (laut Techno Airlines und Resident Adviso
- r).\n\nhttps://rave.wien/e/2027-01-27-klang909-with-benwal
+DESCRIPTION:Benwal\nEintritt: 16 €\n\nDatum unklar: Techno Airlines und
+  Resident Advisor nennen Mittwoch\, 27. Jänner\, die PRST-Seite auf sav
+ edate Donnerstag\, 28. Jänner (23 Uhr).\n\nhttps://rave.wien/e/2027-01-
+ 27-klang909-with-benwal
 URL:https://rave.wien/e/2027-01-27-klang909-with-benwal
 END:VEVENT
 BEGIN:VEVENT
@@ -31600,5 +31630,18 @@ DESCRIPTION:Migu\nVeranstalter: Morgengymnastik\nEintritt: 15 €\n\nNach
  t Hagel die Reihe Move & Connect und lebt seit 2023 in Wien.\n\nhttps://
  rave.wien/e/2026-12-27-morgengymnastik
 URL:https://rave.wien/e/2026-12-27-morgengymnastik
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-30-rave-am-mittwoch@rave.wien
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Vienna:20261230T230000
+DTEND;TZID=Europe/Vienna:20261231T040000
+SUMMARY:Rave am Mittwoch
+LOCATION:Das Werk\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Veranstalter: Rave am Mittwoch\nEintritt: Freie Spende\n\n„
+ Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte im W
+ erk\, Eintritt gegen freiwillige Spende.\n\nhttps://rave.wien/e/2026-12-
+ 30-rave-am-mittwoch
+URL:https://rave.wien/e/2026-12-30-rave-am-mittwoch
 END:VEVENT
 END:VCALENDAR
