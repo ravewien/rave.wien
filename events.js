@@ -27505,43 +27505,6 @@ const AR={
   "infoChk": "2026-11-03",
   "noImg": "2026-11-03"
  },
- "Rumi Von Baires": {
-  "img": "https://images.ctfassets.net/taoiy3h84mql/5IgXuyDhwnJMpwl5WiutZG/35c3c6a04978dcf41ecd335375704be8/10741938720_IMG_3492.JPG?w=3840&h=2160&q=75&fm=jpg&fl=progressive&f=faces&fit=fill",
-  "links": {
-   "bc": "https://bandcamp.com/rumivonbaires"
-  },
-  "from": {
-   "de": "Buenos Aires, Argentinien; lebt seit 2016 in Wien",
-   "en": "Buenos Aires, Argentina; based in Vienna since 2016"
-  },
-  "real": "Romualdo Ramos",
-  "genres": [
-   "House",
-   "Disco",
-   "Breakbeat",
-   "Techno"
-  ],
-  "bio": {
-   "de": "Rumi von Baires ist DJ und Produzent, aufgewachsen in Buenos Aires in kapverdischen Familien. Seit seinem Umzug nach Wien 2016 ist er in der Szene aktiv: Er gründete die House-Party „A party called Jack“ und 2021 die LGBTQI+-Reihe GAZE mit. Seine Sets bewegen sich zwischen House, Disco, Breaks und Techno mit Jazz-, Soul- und afro-lateinamerikanischen Einflüssen.",
-   "en": "Rumi von Baires is a DJ and producer raised in Buenos Aires in Cape Verdean families. Since moving to Vienna in 2016 he has been active in the scene, co-founding the house party \"A party called Jack\" and, in 2021, the LGBTQI+ series GAZE. His sets move across house, disco, breaks and techno with jazz, soul and Afro-Latin influences."
-  },
-  "sets": [
-   {
-    "t": "GEMS | Rumi von Baires (Refuge Worldwide, 30.03.2024)",
-    "u": "https://refugeworldwide.com/radio/gems-rumi-von-baires-30-mar-2024"
-   },
-   {
-    "t": "GEMS | Rumi von Baires (Refuge Worldwide, 11.04.2023)",
-    "u": "https://refugeworldwide.com/radio/gems-rumi-von-baires-11-apr-2023"
-   }
-  ],
-  "setsChecked": "2026-11-03",
-  "src": [
-   "https://refugeworldwide.com/artists/rumi-von-baires",
-   "https://re-imagine-europe.eu/?p=20158"
-  ],
-  "infoChk": "2026-11-03"
- },
  "Theo Meier": {
   "img": "https://static.ra.co/images/profiles/square/theomeier.jpg?dateUpdated=1556841600000",
   "links": {
@@ -52968,12 +52931,6 @@ const AR={
   "noLinks": "2026-11-15",
   "spChk": "2026-11-15"
  },
- "Distorgina": {
-  "infoChk": "2026-11-15",
-  "noImg": "2026-11-15",
-  "noLinks": "2026-11-15",
-  "spChk": "2026-11-15"
- },
  "Elyante": {
   "bio": {
    "de": "Elyante ist Teil der Kölner KRAWALL-Crew und veröffentlicht auf SoundCloud Remixe und Edits als Free Downloads, u. a. gemeinsam mit Kippenhaus.",
@@ -54318,7 +54275,8 @@ const AR={
    "ig": "https://www.instagram.com/evrendaconceicao/"
   },
   "alias": [
-   "Evren da Conceição"
+   "Evren da Conceição",
+   "evren da concecao"
   ],
   "from": {
    "de": "Österreich",
@@ -54335,7 +54293,12 @@ const AR={
    "https://ra.co/dj/evrendeconcecao",
    "https://strumandiodine.com/artist/evren-da-conceicao"
   ],
-  "setsChecked": "2026-11-15"
+  "setsChecked": "2026-11-15",
+  "genres": [
+   "Breakcore",
+   "Jungle",
+   "Gabber"
+  ]
  },
  "MORASS": {
   "from": {
@@ -55846,16 +55809,6 @@ const AR={
    "Techno",
    "Acid"
   ]
- },
- "Marco Manaco": {
-  "infoChk": "2026-11-20",
-  "noImg": "2026-11-20",
-  "noLinks": "2026-11-20",
-  "genres": [
-   "Tech House",
-   "Electro"
-  ],
-  "spChk": "2026-11-20"
  },
  "DJ Glebaty": {
   "infoChk": "2026-11-20",
@@ -60731,7 +60684,14 @@ const AR={
   "infoChk": "2026-12-10",
   "noImg": "2026-12-10",
   "noLinks": "2026-12-10",
-  "spChk": "2026-12-10"
+  "spChk": "2026-12-10",
+  "genres": [
+   "Tech House",
+   "Electro"
+  ],
+  "alias": [
+   "Marco Manaco"
+  ]
  },
  "MARRE": {
   "infoChk": "2026-12-10",
@@ -61698,6 +61658,11 @@ const AR={
   "src": [
    "https://elevate.at/en/music/artists/distortina_jackhammer/",
    "https://www.theloft.at/busy-action/"
+  ],
+  "noImg": "2026-11-15",
+  "noLinks": "2026-11-15",
+  "alias": [
+   "Distorgina"
   ]
  },
  "DJ Jackhammer": {
@@ -62766,7 +62731,8 @@ const AR={
  },
  "Rumi de Baires": {
   "alias": [
-   "Rumi von Baires"
+   "Rumi von Baires",
+   "Rumi Von Baires"
   ],
   "real": "Romualdo Ramos",
   "from": {
@@ -62786,7 +62752,8 @@ const AR={
   "img": "https://images.ctfassets.net/cp7twrvu7vxo/1iXWdCWkqaPkRU3VPfmeVo/f405728c3c1959b4cb7544606e9470a2/IMG_9903.jpeg",
   "links": {
    "sc": "https://soundcloud.com/rumivonbaires",
-   "mc": "https://www.mixcloud.com/rumivonbaires/"
+   "mc": "https://www.mixcloud.com/rumivonbaires/",
+   "bc": "https://bandcamp.com/rumivonbaires"
   },
   "sets": [
    {
@@ -62804,7 +62771,8 @@ const AR={
   "src": [
    "https://kioskradio.com/episode/2025-02-07/rumi-de-baires",
    "https://refugeworldwide.com/artists/rumi-von-baires",
-   "https://dev2.elevate.at/en/music/artists/rumi_von_baires"
+   "https://dev2.elevate.at/en/music/artists/rumi_von_baires",
+   "https://re-imagine-europe.eu/?p=20158"
   ]
  },
  "Tsodor": {
@@ -64549,17 +64517,6 @@ const AR={
    "Gabber"
   ]
  },
- "evren da concecao": {
-  "infoChk": "2026-12-31",
-  "noImg": "2026-12-31",
-  "noLinks": "2026-12-31",
-  "spChk": "2026-12-31",
-  "genres": [
-   "Breakcore",
-   "Jungle",
-   "Gabber"
-  ]
- },
  "Mantsche & Hindz": {
   "infoChk": "2026-12-31",
   "noImg": "2026-12-31",
@@ -64777,7 +64734,7 @@ const RAW=[
 {"d":"2027-01-13","s":"23:00","title":"Rave am Mittwoch","venue":"Das Werk","coll":["Rave am Mittwoch"],"floors":[{"f":"","a":["TBA"]}],"note":{"de":"Der wöchentliche Rave am Mittwoch (RAM) im Werk unter dem Motto „Recharge Wednesdays“ – jede Woche harte Beats und lange Nächte.","en":"The weekly Rave am Mittwoch (RAM) at Das Werk under the motto 'Recharge Wednesdays' – heavy beats and long nights every week."},"vok":1,"chk":"2026-12-30","srcChk":"2026-12-30","na":["lineup","price","flyer","tickets","e"],"src":[["dw","https://www.daswerk.org/program"]],"genres":["Hardgroove","Techno"],"gAuto":1},
 {"d":"2027-01-14","s":"21:00","title":"Donnerstrada","venue":"PRST","coll":["Donnerstrada"],"floors":[{"f":"","a":["TBA"]}],"price":"Eintritt frei","flyer":"https://rave.wien/flyers/auto/2027-01-14-donnerstrada.jpg","vok":1,"chk":"2027-01-01","srcChk":"2027-01-01","na":["tickets","note","e","lineup"],"src":[["sd","https://savedate.io/@prst/e/donne-14-jan-27-u7k"],["vb","https://viebe.at/en/event/donnerstrada-02a06431"]],"genres":["Tech House"],"gAuto":1},
 {"d":"2027-01-14","s":"23:00","e":"06:00","title":"Donnerstag Nacht – Schimmer Records","venue":"SASS Music Club","vok":1,"age":"18+","aw":1,"chk":"2026-12-30","srcChk":"2026-12-30","coll":["Schimmer Records"],"floors":[{"f":"","a":["D.Ø. Dorant","Harry Knaypp","PAUNA","Nunø"]}],"price":"10–15 € / Studierende 0–5 €","note":{"de":"Donnerstag Nacht im SASS Music Club, ausgerichtet vom Wiener Label Schimmer Records, von 23 bis 6 Uhr. An den Decks stehen D.Ø. Dorant, Harry Knaypp, PAUNA und Nunø; weitere Acts sind laut Club noch offen. Eintritt 10–15 €, für Studierende 0–5 €, jeweils inklusive Willkommensgetränk. Alle SASS-Veranstaltungen werden von einem Awareness-Team begleitet; Einlass ab 18.","en":"Donnerstag Nacht at SASS Music Club, hosted by the Viennese label Schimmer Records, from 11 pm to 6 am. Behind the decks are D.Ø. Dorant, Harry Knaypp, PAUNA and Nunø; further acts are still to be announced according to the club. Entry €10–15, students €0–5, each including a welcome drink. All SASS events are accompanied by an awareness team; entry 18+."},"src":[["sa","https://sassvienna.com/de/programm"],["sa","https://sassvienna.com/de/programm/event/donnerstag-nacht-60"]],"genres":["Techno","Hypnotic Techno"],"gAuto":1,"na":["flyer","tickets"]},
-{"d":"2027-01-15","s":"22:00","title":"Panzerschokolade","venue":"FLUCC","coll":["Panzerschokolade"],"floors":[{"f":"","a":["dj blackout","cave people","edith tiaf","evren da concecao","faz og","Mister Bellini"]}],"vok":1,"note":{"de":"Neue Ausgabe der Wiener Partyreihe Panzerschokolade, seit 2010 Treffpunkt für Breakcore, Jungle, Gabber und experimentelle Clubmusik, diesmal im FLUCC Deck ab 22:00.","en":"New edition of Viennese party series Panzerschokolade, a meeting point for breakcore, jungle, gabber and experimental club music since 2010, this time at FLUCC Deck from 22:00."},"na":["tickets"],"src":[["fl","https://flucc.at/events/CmyyLb-panzerschokolade/"],["fl","https://flucc.at/"],["man","https://viebe.at/en/venue/flucc"]],"chk":"2026-12-30","srcChk":"2026-12-30","genres":["Breakcore","Jungle","Gabber","Hardcore"],"gAuto":1,"price":"Freie Spende","flyer":"https://assets-flucc-at.fra1.digitaloceanspaces.com/flucc-at-uploads/images/150127_Panzerschokolade_Deck_-_Lukas.max-600x600.jpg","e":"06:00"},
+{"d":"2027-01-15","s":"22:00","title":"Panzerschokolade","venue":"FLUCC","coll":["Panzerschokolade"],"floors":[{"f":"","a":["dj blackout","cave people","edith tiaf","Evren de concecao","faz og","Mister Bellini"]}],"vok":1,"note":{"de":"Neue Ausgabe der Wiener Partyreihe Panzerschokolade, seit 2010 Treffpunkt für Breakcore, Jungle, Gabber und experimentelle Clubmusik, diesmal im FLUCC Deck ab 22:00.","en":"New edition of Viennese party series Panzerschokolade, a meeting point for breakcore, jungle, gabber and experimental club music since 2010, this time at FLUCC Deck from 22:00."},"na":["tickets"],"src":[["fl","https://flucc.at/events/CmyyLb-panzerschokolade/"],["fl","https://flucc.at/"],["man","https://viebe.at/en/venue/flucc"]],"chk":"2026-12-30","srcChk":"2026-12-30","genres":["Breakcore","Jungle","Gabber","Hardcore"],"gAuto":1,"price":"Freie Spende","flyer":"https://assets-flucc-at.fra1.digitaloceanspaces.com/flucc-at-uploads/images/150127_Panzerschokolade_Deck_-_Lukas.max-600x600.jpg","e":"06:00"},
 {"d":"2027-01-15","s":"23:00","title":"Klangkarussell","venue":"O der Klub","coll":["SIGNAL"],"genres":["Melodic House","Electronica"],"floors":[{"f":"","a":["Klangkarussell"]}],"age":"18+","tickets":"https://shop.o-klub.at/shop/registrations?event_id=76c5bcef-4ee5-47aa-9404-84fbb3ce1fe6","flyer":"https://o-klub.at/wp-content/uploads/2025/07/Klangkarussell_feed-web.jpg","note":{"de":"SIGNAL präsentiert das österreichische Duo Klangkarussell („Sonnentanz“, über 2 Milliarden Streams) mit einem DJ-Set zwischen organischen Klangflächen, zeitlosen Melodien und euphorischer Clubenergie. Beginn 23:00, Dresscode casual. Im Ticketshop von O der Klub kosten die Early-Bird-Tickets 21 € (Einlass vor 01:00) bzw. 25 € (ganze Nacht), die 19-€-Stufe ist ausverkauft; dazu gibt es streng limitierte Stage-Tickets um 129 €.","en":"SIGNAL presents Austrian duo Klangkarussell ('Sonnentanz', more than 2 billion streams) with a DJ set of organic soundscapes, timeless melodies and euphoric club energy. Starts 23:00, dress code casual. In O der Klub's ticket shop, early bird tickets cost €21 (entry before 01:00) or €25 (all night), the €19 tier is sold out; strictly limited stage tickets cost €129."},"vok":1,"src":[["ok","https://o-klub.at/events/klang-karussell/"],["ta","https://www.technoairlines.com/event/signal-presents-klangkarussell-o-der-klub-2027-01-15"],["ra","https://ra.co/events/2556649"],["oks","https://shop.o-klub.at/shop/registrations?event_id=76c5bcef-4ee5-47aa-9404-84fbb3ce1fe6"]],"head":["Klangkarussell"],"chk":"2026-12-27","srcChk":"2026-11-20","e":"06:00","price":"21–29 € (Second Release, je nach Einlasszeit; Early Bird vergriffen) / Stage-Ticket 129 €"},
 {"d":"2027-01-15","s":"23:00","title":"Paradies Garten with James Creed (The Ghost)","venue":"PRST","coll":["Paradies Garten"],"floors":[{"f":"","a":["James Creed","Izy","LUCA.","Isi","Dorian Mast","Da Vid","Alice (IT)"]}],"head":["James Creed"],"note":{"de":"Das Team des Paradies Garten Festivals (Schloss Prugg) bespielt den PRST Club an der Praterstraße. Headliner ist James Creed, der hinter dem Projekt The Ghost steht; dazu kommen Izy, LUCA., Isi, Dorian Mast, Da Vid und Alice (IT). Preise und Ticketlink sind noch nicht bekannt; Infos laut Techno Airlines, das auf die RA-Eventseite verweist.","en":"The team behind the Paradies Garten Festival (Schloss Prugg) takes over PRST Club on Praterstraße. Headliner is James Creed, the artist behind The Ghost; joined by Izy, LUCA., Isi, Dorian Mast, Da Vid and Alice (IT). Prices and ticket link are not known yet; details according to Techno Airlines, which links to the RA event page."},"chk":"2026-12-30","srcChk":"2026-12-30","src":[["ta","https://www.technoairlines.com/event/paradies-garten-with-james-creed-the-ghost-prst-prst-2027-01-15"],["ra","https://ra.co/events/2605397"]],"genres":["Bounce","Hard Dance","Trance","Acid"],"gAuto":1,"tickets":"https://ra.co/events/2605397","na":["price"],"flyer":"https://images.ra.co/7af9c4cd4a0507f3b63916a510b7d67686ecf750.jpg"},
 {"d":"2027-01-15","s":"23:00","e":"06:00","title":"FISH MARKET w/ Oscar Mulero","venue":"Grelle Forelle","coll":["Fish Market"],"floors":[{"f":"Mainfloor","a":["Oscar Mulero"]},{"f":"Kitchen","a":["TBA"]}],"head":["Oscar Mulero"],"price":"28–30 € (Regular mit/ohne Newsletter-Abo; Early Bird 20 € ausverkauft)","tickets":"https://shop.eventjet.at/de/df7305d0-298a-4a10-935a-24b53aa7ece0/event/42128257-e29c-49f4-9897-a702cbeba628","flyer":"https://www.grelleforelle.com/wp-content/uploads/2026/12/fishmarket_150127_web.jpg","note":{"de":"Die queere Techno-Reihe Fish Market von Meat Market Vienna startet mit dem spanischen Techno-Pionier Oscar Mulero ins neue Jahr. Mulero prägt seit den 1990ern die Techno-Szene in Madrid, betreibt die Labels Warm Up und PoleGroup und steht für dunklen, hypnotischen Techno. Am Mainfloor folgen laut Grelle Forelle weitere Acts, das Kitchen-Lineup ist noch offen. Von 23:00 bis 06:00; Vorverkauf über Eventjet (Regular 28 € mit Newsletter-Abo bzw. 30 €, Early Bird ausverkauft), Abendkassa ab 23:00.","en":"Meat Market Vienna's queer techno series Fish Market starts the new year with Spanish techno pioneer Oscar Mulero. Mulero has shaped Madrid's techno scene since the 1990s, runs the labels Warm Up and PoleGroup and stands for dark, hypnotic techno. According to Grelle Forelle, more acts will follow on the mainfloor; the Kitchen line-up is still open. From 23:00 to 06:00; presale via Eventjet (regular €28 with newsletter subscription or €30, early bird sold out), box office from 23:00."},"vok":1,"chk":"2026-12-27","srcChk":"2026-12-11","src":[["gf","https://www.grelleforelle.com/programm/"],["gf","https://www.grelleforelle.com/project/1501-fish-market-w-oscar-mulero/"],["ej","https://shop.eventjet.at/de/df7305d0-298a-4a10-935a-24b53aa7ece0/event/42128257-e29c-49f4-9897-a702cbeba628"]],"genres":["Techno"],"gAuto":1},
