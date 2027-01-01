@@ -3978,5 +3978,62 @@ window.PRUEF=[
     ]
    }
   }
+ },
+ {
+  "id": "spotify-art-mister-bellini-links-sp",
+  "ts": "2027-01-01",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "Mister Bellini – Spotify-Kandidat",
+  "text": "Spotify-Artist „Mister Bellini“ (Tracks „Pikachoo“, „Content Creator“); passt vermutlich zum Wiener Produzenten (Deep Shopping), aber nicht über Label belegt.",
+  "links": [
+   "https://open.spotify.com/artist/3TP1u9GSrecHyKk39hRjoy",
+   "https://strumandiodine.com/artist/mister-bellini"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Mister Bellini",
+   "title": "Spotify-Link setzen",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/3TP1u9GSrecHyKk39hRjoy"
+   }
+  }
+ },
+ {
+  "id": "spotify-art-mike-mystik-links-sp",
+  "ts": "2027-01-01",
+  "lauf": "profil-lauf",
+  "typ": "spotify",
+  "titel": "MIKE MYSTIK – Spotify-Kandidat",
+  "text": "Spotify-Artist „Mike Mystik“ (EP „Mechanium“); unklar, ob derselbe Techno-DJ wie bei BLACK SIGNAL (Club Lucia, 16.01.2027).",
+  "links": [
+   "https://open.spotify.com/artist/14iGrGvpOYCzPLQHZEVn04",
+   "https://open.spotify.com/album/5dprSrySda6hJ6zOjqY4jy"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "MIKE MYSTIK",
+   "title": "Spotify-Link setzen",
+   "data": {
+    "links.sp": "https://open.spotify.com/artist/14iGrGvpOYCzPLQHZEVn04"
+   }
+  }
+ },
+ {
+  "id": "hinweis-swound-sound-prst-21-01-2027-fm4-swound-sound",
+  "ts": "2027-01-01",
+  "lauf": "profil-lauf",
+  "typ": "hinweis",
+  "titel": "Swound Sound (PRST, 21.01.2027) = FM4 Swound Sound?",
+  "text": "Als FM4 Swound Sound (DJ Makossa & MC Sugar B, seit 1992) angelegt, weil der Name eindeutig ist; die Eventseiten nennen aber keinen Veranstalter-Text. Bitte bestätigen.",
+  "links": [
+   "https://fm4v3.orf.at/radio/stories/fm4swoundsoundsystem",
+   "https://savedate.io/@prst/e/swoun-21-jan-27-lpr"
+  ],
+  "karten": []
  }
 ];

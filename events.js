@@ -1611,7 +1611,8 @@ const CI={
   "ig": "https://www.instagram.com/zuckerwatt",
   "type": [
    "Reihe"
-  ]
+  ],
+  "from": "Wien"
  },
  "Herzfrequenz": {
   "founded": "2023",
@@ -3639,7 +3640,7 @@ const CI={
    "https://de.ra.co/promoters/146609",
    "https://radiorudina.ticket.io/sbEA0Me0/"
   ],
-  "infoChk": "2026-11-02"
+  "infoChk": "2027-01-01"
  },
  "Club Pompadour": {
   "noLogo": "2026-11-15",
@@ -4101,11 +4102,13 @@ const CI={
   "logo": "https://rave.wien/logos/lokal/c-s-o-u-l.jpg",
   "src": [
    "https://www.soul-events.at/",
-   "https://sexpositives.com/en/events/soul-utopia-wild-things-wien-2026-11-13/"
+   "https://sexpositives.com/en/events/soul-utopia-wild-things-wien-2026-11-13/",
+   "https://www.soul-events.at/awareness/"
   ],
-  "infoChk": "2026-11-02",
+  "infoChk": "2027-01-01",
   "rules": {
-   "sexpos": 1
+   "sexpos": 1,
+   "aw": 1
   }
  },
  "Tanz oder gar nicht": {
@@ -7877,6 +7880,25 @@ const CI={
    "https://viebe.at/event/going-bananas-vol-2-kollektiv-saftladen-d7a9275c",
    "https://www.clublucia.at/event/going-bananas-vol-2-kollektiv-saftladen/"
   ]
+ },
+ "Swound Sound": {
+  "de": "Seit 1992 bestehende Wiener Party- und Radioreihe von DJ Makossa & MC Sugar B (vormals Silly Solid Swound Sound System), jeden Samstag als „FM4 Swound Sound“ im Radio, dazu Clubnächte.",
+  "en": "Viennese party and radio series by DJ Makossa & MC Sugar B running since 1992 (formerly Silly Solid Swound Sound System), on air every Saturday as 'FM4 Swound Sound', plus club nights.",
+  "alias": [
+   "FM4 Swound Sound"
+  ],
+  "type": [
+   "Reihe"
+  ],
+  "founded": "1992",
+  "from": "Wien",
+  "sc": "https://soundcloud.com/swoundsounds",
+  "noLogo": "2027-01-01",
+  "infoChk": "2027-01-01",
+  "src": [
+   "https://fm4v3.orf.at/radio/stories/fm4swoundsoundsystem",
+   "https://viebe.at/en/event/swound-sound-e2255d67"
+  ]
  }
 };
 const VI={
@@ -8072,7 +8094,7 @@ const VI={
   "io": [
    "Indoor"
   ],
-  "infoChk": "2026-10-31",
+  "infoChk": "2027-01-01",
   "ig": "https://www.instagram.com/grelle_forelle/",
   "accChk": "2026-11-23"
  },
@@ -8450,7 +8472,7 @@ const VI={
    "Indoor"
   ],
   "opened": "2009",
-  "infoChk": "2026-10-31",
+  "infoChk": "2027-01-01",
   "ig": "https://www.instagram.com/theloftvienna/",
   "accChk": "2026-11-23"
  },
@@ -11546,7 +11568,7 @@ const AR={
  },
  "WO.IZZY": {
   "links": {
-   "sc": "https://soundcloud.com/der-radio-wo-izzy",
+   "sc": "https://soundcloud.com/wo-izzy",
    "ig": "https://www.instagram.com/wo.izzy_",
    "ra": "https://ra.co/dj/wo.izzy"
   },
@@ -11559,7 +11581,7 @@ const AR={
     "u": "https://soundcloud.com/sodaclubsalzburg/sodastreams-38-wo-izzy"
    }
   ],
-  "setsChecked": "2026-10-27",
+  "setsChecked": "2027-01-01",
   "img": "https://static.ra.co/images/profiles/square/wo.izzy.jpg?dateUpdated=1769419964937",
   "linksOk": "2026-10-29",
   "from": {
@@ -11571,12 +11593,13 @@ const AR={
    "de": "WO.IZZY ist eine Newcomerin der Wiener Elektronikszene. Ihr RA-Profil beschreibt sie als abenteuerlustig, neugierig, verspielt und furchtlos. Sie spielt u. a. im SASS Music Club, Celeste und Das Werk.",
    "en": "WO.IZZY is a rising newcomer in Vienna's electronic scene. Her RA profile describes her as adventurous, curious, playful and fearless. She plays at venues including SASS Music Club, Celeste and Das Werk."
   },
-  "infoChk": "2026-10-31",
-  "spChk": "2026-11-15",
+  "infoChk": "2027-01-01",
+  "spChk": "2027-01-01",
   "genres": [
    "Trance",
    "Techno"
-  ]
+  ],
+  "noImg": "2027-01-01"
  },
  "Vivienna": {
   "links": {
@@ -12960,20 +12983,24 @@ const AR={
  },
  "Adam19": {
   "noLinks": "2026-12-30",
-  "noImg": "2026-12-30",
-  "infoChk": "2026-12-30",
+  "noImg": "2027-01-01",
+  "infoChk": "2027-01-01",
   "bio": {
    "de": "Adam19 ist ein DJ-Act aus dem Wiener Umfeld von FIFI Rave, der u. a. bei FIFI RAVE im Werk spielte. Im Club Lucia steht Adam19 bei „Köstlich x Gürtelgroove“ auf dem Lineup, einer Nacht mit UK Garage, Hardgroove und Techno.",
    "en": "Adam19 is a DJ act from the Vienna FIFI Rave circle who has played FIFI RAVE at Das Werk, among others. At Club Lucia, Adam19 is on the line-up of 'Köstlich x Gürtelgroove', a night of UK garage, hardgroove and techno."
   },
   "src": [
-   "https://de.ra.co/events/2553173"
+   "https://de.ra.co/events/2553173",
+   "https://ra.co/dj/adam19"
   ],
-  "spChk": "2026-12-30",
+  "spChk": "2027-01-01",
   "genres": [
    "Techno",
    "House"
-  ]
+  ],
+  "links": {
+   "ra": "https://ra.co/dj/adam19"
+  }
  },
  "Meril Fox": {
   "noLinks": "2026-11-03",
@@ -13665,7 +13692,8 @@ const AR={
  "Gopnikbarbie": {
   "noImg": "2026-11-03",
   "infoChk": "2026-11-03",
-  "noLinks": "2026-11-03"
+  "noLinks": "2026-11-03",
+  "spChk": "2027-01-01"
  },
  "Hello Kiffy": {
   "noImg": "2026-11-03",
@@ -15483,7 +15511,7 @@ const AR={
   "src": [
    "https://ra.co/dj/mikemystik"
   ],
-  "infoChk": "2026-12-10",
+  "infoChk": "2027-01-01",
   "sets": [
    {
     "t": "MIKE MYSTIK – Raw Techno X-mas Special 2024",
@@ -15495,8 +15523,9 @@ const AR={
    }
   ],
   "setsChecked": "2026-12-10",
-  "spChk": "2026-11-15",
-  "noImg": "2026-12-10"
+  "spChk": "2027-01-01",
+  "noImg": "2027-01-01",
+  "noLinks": "2027-01-01"
  },
  "Zuckerfrei": {
   "infoChk": "2026-11-03",
@@ -15631,7 +15660,7 @@ const AR={
    "https://soundcloud.com/artemis-katefidis"
   ],
   "infoChk": "2026-11-02",
-  "setsChecked": "2026-11-02",
+  "setsChecked": "2027-01-01",
   "spChk": "2026-11-22"
  },
  "Michael Wagner": {
@@ -15833,7 +15862,8 @@ const AR={
   },
   "real": "Elena Eichhorn",
   "genres": [
-   "Techno"
+   "Ghettotech",
+   "Electro"
   ],
   "bio": {
    "de": "DJ aus Österreich, bekannt für treibende Basslines, eingängige Sounds und energiegeladene Sets. Ihr Sound verbindet experimentellen Techno, hüpfende Melodien und harte Underground-Stile, mit Fokus auf Energie und unerwartete Momente.",
@@ -15843,23 +15873,16 @@ const AR={
    "https://ra.co/dj/whoisela%C2%BF",
    "https://ra.co/events/2523457"
   ],
-  "infoChk": "2026-10-31",
+  "infoChk": "2027-01-01",
   "sets": [
    {
-    "t": "who is ela - ID Mix",
-    "u": "https://soundcloud.com/whos_elaaa/who-is-ela-id-mix"
-   },
-   {
-    "t": "derradio - Who is Ela¿",
+    "t": "derradio – Who is Ela¿",
     "u": "https://soundcloud.com/whos_elaaa/derradio-who-is-ela"
-   },
-   {
-    "t": "Wilde Möhre Festival - Who Is Ela¿",
-    "u": "https://soundcloud.com/whos_elaaa/wilde-mohre-who-is-ela"
    }
   ],
-  "setsChecked": "2026-11-15",
-  "spChk": "2026-11-15"
+  "setsChecked": "2027-01-01",
+  "spChk": "2027-01-01",
+  "noImg": "2027-01-01"
  },
  "DJ SDRICCI": {
   "links": {
@@ -16270,7 +16293,7 @@ const AR={
   "links": {
    "sc": "https://soundcloud.com/pa_olo"
   },
-  "setsChecked": "2026-11-02",
+  "setsChecked": "2027-01-01",
   "spChk": "2026-11-15"
  },
  "Romen Est Omen": {
@@ -16282,7 +16305,7 @@ const AR={
    "https://soundcloud.com/romen_est_omen"
   ],
   "infoChk": "2026-12-30",
-  "setsChecked": "2026-11-02",
+  "setsChecked": "2027-01-01",
   "spChk": "2026-11-15"
  },
  "Peter Illias": {
@@ -16712,7 +16735,7 @@ const AR={
    "https://ra.co/dj/anxxxious_t/biography"
   ],
   "infoChk": "2026-11-02",
-  "setsChecked": "2026-11-02",
+  "setsChecked": "2027-01-01",
   "spChk": "2026-11-15"
  },
  "Ayū": {
@@ -18095,8 +18118,8 @@ const AR={
   "noLinks": "2026-12-30"
  },
  "PartyPauli": {
-  "noImg": "2026-12-30",
-  "infoChk": "2026-12-30",
+  "noImg": "2027-01-01",
+  "infoChk": "2027-01-01",
   "bio": {
    "de": "PartyPauli legt in der Wiener Clubszene auf, u. a. bei Achterbahn (f2f mit DJ SUSI) im PRST und beim MUSCHI ISST WURST Festival. Auf SoundCloud veröffentlicht PartyPauli eigene Edits, etwa Baile-, Summer-Trance- und Donk-Versionen bekannter Tracks.",
    "en": "PartyPauli plays in Vienna's club scene, including Achterbahn (f2f with DJ SUSI) at PRST and the MUSCHI ISST WURST festival. On SoundCloud, PartyPauli releases their own edits, such as baile, summer-trance and donk versions of well-known tracks."
@@ -18115,20 +18138,20 @@ const AR={
    "https://www.instagram.com/partypaulii/"
   ],
   "setsChecked": "2026-11-02",
-  "spChk": "2026-12-30",
-  "noLinks": "2026-12-30",
+  "spChk": "2027-01-01",
+  "noLinks": "2027-01-01",
   "genres": [
    "Disco",
    "House"
   ]
  },
  "Voltmarie": {
-  "infoChk": "2026-11-02",
+  "infoChk": "2027-01-01",
   "img": "https://static.ra.co/images/profiles/square/voltmarie.jpg?dateUpdated=1768946676507",
   "links": {
    "ra": "https://ra.co/dj/voltmarie",
    "sc": "https://soundcloud.com/voltmarie",
-   "ig": "https://www.instagram.com/volt.marie",
+   "ig": "https://www.instagram.com/volt.marie/",
    "bc": "https://bandcamp.com/voltmarie"
   },
   "from": {
@@ -18155,8 +18178,8 @@ const AR={
     "u": "https://soundcloud.com/push_femaledjnetwork/push-invites-voltmarie-35"
    }
   ],
-  "setsChecked": "2026-12-13",
-  "spChk": "2026-12-13"
+  "setsChecked": "2027-01-01",
+  "spChk": "2027-01-01"
  },
  "DJ Backstage": {
   "from": {
@@ -18940,7 +18963,7 @@ const AR={
    "https://de.ra.co/dj/mariephi",
    "https://sassvienna.com/de/programm/event/23XI-Berlin"
   ],
-  "setsChecked": "2026-11-02",
+  "setsChecked": "2027-01-01",
   "noImg": "2026-11-27",
   "noLinks": "2026-11-27",
   "spChk": "2026-11-28",
@@ -20662,14 +20685,24 @@ const AR={
    "Techno",
    "Hard Techno"
   ],
-  "setsChecked": "2026-11-02",
+  "setsChecked": "2027-01-01",
   "src": [
    "https://ra.co/dj/biia",
    "https://ra.co/dj/biia/biography",
    "https://6amgroup.com/articles/all/navigating-the-electronic-landscape-biia-on-sound-style-and-inspiration"
   ],
   "infoChk": "2026-11-02",
-  "spChk": "2026-11-15"
+  "spChk": "2026-11-15",
+  "sets": [
+   {
+    "t": "BIIA – Possession x Brunch Electronik Set",
+    "u": "https://soundcloud.com/biiamusic/mix"
+   },
+   {
+    "t": "BIIA @ Verknipt Easter Special",
+    "u": "https://soundcloud.com/verknipt-events/biia-verknipt-easter-special"
+   }
+  ]
  },
  "ARAS JE'TÄM": {
   "infoChk": "2026-11-15",
@@ -24320,15 +24353,13 @@ const AR={
   ]
  },
  "DJ Odd": {
-  "noImg": "2026-11-26",
-  "noLinks": "2026-11-26",
-  "infoChk": "2026-11-26",
-  "spChk": "2026-11-21",
+  "noImg": "2027-01-01",
+  "noLinks": "2027-01-01",
+  "infoChk": "2027-01-01",
+  "spChk": "2027-01-01",
   "genres": [
-   "House",
-   "UK Garage",
-   "Breakbeat",
-   "Electro"
+   "Dub",
+   "Techno"
   ]
  },
  "dj-spike": {
@@ -25346,10 +25377,10 @@ const AR={
    "https://ra.co/dj/pau-6",
    "https://ra.co/events/2153024"
   ],
-  "infoChk": "2026-12-30",
-  "spChk": "2026-12-30",
-  "noImg": "2026-12-30",
-  "noLinks": "2026-12-30"
+  "infoChk": "2027-01-01",
+  "spChk": "2027-01-01",
+  "noImg": "2027-01-01",
+  "noLinks": "2027-01-01"
  },
  "Nugi": {
   "img": "https://static.ra.co/images/profiles/square/nugi.jpg?dateUpdated=1744249723000",
@@ -25434,8 +25465,9 @@ const AR={
    "https://tmnl.live/event/opening-festival/"
   ],
   "setsChecked": "2026-11-03",
-  "infoChk": "2026-11-03",
-  "spChk": "2026-12-13"
+  "infoChk": "2027-01-01",
+  "spChk": "2027-01-01",
+  "noImg": "2027-01-01"
  },
  "Ivan": {
   "img": "https://static.ra.co/images/profiles/square/ivan-au.jpg?dateUpdated=1723128828000",
@@ -27223,15 +27255,15 @@ const AR={
    "bc": "https://mcr-t.bandcamp.com"
   },
   "from": {
-   "de": "Berlin, Deutschland",
-   "en": "Berlin, Germany"
+   "de": "Berlin",
+   "en": "Berlin"
   },
   "labels": [
    "Live From Earth"
   ],
   "bio": {
-   "de": "MCR-T (Julian McCarthy) ist ein Berliner Produzent und DJ aus dem Umfeld des Kunstkollektivs Live From Earth. Er steht für schnelle Ghettotech-, Electro- und Acid-Techno-Sounds und veröffentlichte u. a. die erste Platte der Vinyl-Reihe Live From Earth Klub Musik; außerdem mischte er den RA Podcast RA.928 gemeinsam mit DJ Gigola.",
-   "en": "MCR-T (Julian McCarthy) is a Berlin producer and DJ from the orbit of the art collective Live From Earth. He is known for fast ghettotech, electro and acid techno and released the first record of the Live From Earth Klub Musik vinyl series; he also mixed RA Podcast RA.928 together with DJ Gigola."
+   "de": "MCR-T ist das Projekt des Berliner Produzenten, Rappers und DJs Julian McCarthy, aufgewachsen in Berlin-Zehlendorf mit jamaikanisch-amerikanischen Wurzeln. Früher als Rapper MCNZI bekannt, verbindet er als MCR-T Miami Bass, Booty House, Ghettotech und Hard Techno. Er veröffentlicht auf Live From Earth (Album „Not the Same≠“, 2024) und spielte u. a. im Berghain und bei Boiler Room.",
+   "en": "MCR-T is the project of Berlin producer, rapper and DJ Julian McCarthy, raised in Berlin-Zehlendorf with Jamaican-American roots. Formerly known as the rapper MCNZI, as MCR-T he blends Miami bass, booty house, ghettotech and hard techno. He releases on Live From Earth (album 'Not the Same≠', 2024) and has played Berghain and Boiler Room, among others."
   },
   "src": [
    "https://ra.co/dj/mcr-t",
@@ -27241,13 +27273,15 @@ const AR={
    "https://www.last.fm/music/MCR-T/+wiki",
    "https://clubbasis.nl/article-mcr-t-king-of-ghetto-tech/",
    "https://crackmagazine.net/article/profiles/mcr-t-interview-not-the-same/2",
-   "https://mcr-t.bandcamp.com/"
+   "https://mcr-t.bandcamp.com/",
+   "https://crackmagazine.net/article/profiles/mcr-t-interview-not-the-same/",
+   "https://www.cphdistortion.dk/artists/mcr-t"
   ],
-  "infoChk": "2026-12-30",
+  "infoChk": "2027-01-01",
   "genres": [
    "Ghettotech",
    "Electro",
-   "Techno"
+   "Hard Techno"
   ],
   "real": "Julian McCarthy",
   "alias": [
@@ -27255,16 +27289,12 @@ const AR={
   ],
   "sets": [
    {
-    "t": "Live From Earth mixed by MCR-T (Crack Magazine)",
-    "u": "https://soundcloud.com/crackmagazine/live-from-earth-mixed-by-mcr-t"
-   },
-   {
-    "t": "MCR-T | Berlin: Live From Earth (Platform)",
+    "t": "MCR-T – Boiler Room Berlin: Live From Earth",
     "u": "https://soundcloud.com/platform/mcr-t-berlin-live-from-earth"
    }
   ],
   "setsChecked": "2026-12-30",
-  "spChk": "2026-12-30",
+  "spChk": "2027-01-01",
   "noImg": "2026-12-30"
  },
  "Lea Occhi": {
@@ -35213,14 +35243,15 @@ const AR={
    "de": "Reika ist eine Techno-DJ aus Österreich mit rohem, tiefem und hypnotischem Sound – dunkle Atmosphären und unerbittlicher Puls. In Wien spielte sie u. a. bei KONZEPT im FLUCC und bei „5 Years Exil“ mit Rødhåd im Club Exil.",
    "en": "Reika is an Austrian techno DJ with a raw, deep and hypnotic sound – dark atmospheres and a relentless pulse. In Vienna she has played KONZEPT at FLUCC and \"5 Years Exil\" with Rødhåd at Club Exil."
   },
-  "infoChk": "2026-12-17",
+  "infoChk": "2027-01-01",
   "src": [
    "https://ra.co/dj/reika_dj",
    "https://www.technoairlines.com/event/konzept-x-dark-pressure-kramladen-2026-11-26"
   ],
-  "spChk": "2026-12-17",
+  "spChk": "2027-01-01",
   "setsChecked": "2026-11-20",
-  "noImg": "2026-12-17"
+  "noImg": "2027-01-01",
+  "noLinks": "2027-01-01"
  },
  "Stoik": {
   "links": {
@@ -45775,12 +45806,15 @@ const AR={
   "src": [
    "https://ra.co/dj/isi-2"
   ],
-  "infoChk": "2026-11-26",
-  "spChk": "2026-11-23",
+  "infoChk": "2027-01-01",
+  "spChk": "2027-01-01",
   "genres": [
    "Bounce",
+   "Hard Dance",
    "Trance"
-  ]
+  ],
+  "noImg": "2027-01-01",
+  "noLinks": "2027-01-01"
  },
  "Lars Huismann": {
   "img": "https://static.ra.co/images/profiles/square/larshuismann.jpg?dateUpdated=1789218884027",
@@ -49761,16 +49795,16 @@ const AR={
    "sp": "https://open.spotify.com/artist/18F3j10NWRggq0MTOcXKkx"
   },
   "from": {
-   "de": "Berlin, Deutschland",
-   "en": "Berlin, Germany"
+   "de": "Berlin",
+   "en": "Berlin"
   },
   "genres": [
    "Hard Techno",
    "Hard Trance"
   ],
   "bio": {
-   "de": "In Berlin geborene und lebende DJ und Produzentin, die Hard Techno, Hard Trance und rhythmische Genre-Wechsel verbindet. Sie spielte u. a. bei Teletech, World Club Dome, Verknipt, PollerWiesen und HIVE Festival und ist durch ihre „Transition Tuesday“-Videos bekannt.",
-   "en": "Berlin-born and based DJ and producer blending hard techno, hard trance and rhythmic genre switches. She has played Teletech, World Club Dome, Verknipt, PollerWiesen and HIVE Festival and is known for her “Transition Tuesday” videos."
+   "de": "In Berlin geborene und lebende DJ und Produzentin, die Hard Techno, Hard Trance und rhythmische Genre-Wechsel verbindet; bekannt u. a. durch ihre „Transition Tuesday“-Clips. Sie spielte bei Teletech, World Club Dome, Verknipt, PollerWiesen und HIVE Festival und hat einen klassischen Klavier-Hintergrund.",
+   "en": "Berlin-born and based DJ and producer blending hard techno, hard trance and rhythmic genre switches, known among other things for her 'Transition Tuesday' clips. She has played Teletech, World Club Dome, Verknipt, PollerWiesen and HIVE Festival and has a classical piano background."
   },
   "src": [
    "https://ra.co/dj/ani",
@@ -49780,19 +49814,19 @@ const AR={
    "https://www.technoairlines.com/artist/a-n-i/",
    "https://boomtownfair.co.uk/artist/a-n-i"
   ],
-  "infoChk": "2026-12-28",
+  "infoChk": "2027-01-01",
   "sets": [
    {
-    "t": "A.N.I. @ Symbiotikka / KitKat Club (20.09.2023)",
-    "u": "https://soundcloud.com/a_n_i_dj/ani-symbiotikka-kitkat-club-20092023"
+    "t": "A.N.I. @ Open Beatz 2025",
+    "u": "https://soundcloud.com/a_n_i_dj/ani-open-beatz-2025"
    }
   ],
-  "setsChecked": "2026-12-28",
-  "spChk": "2026-12-28",
+  "setsChecked": "2027-01-01",
+  "spChk": "2027-01-01",
   "alias": [
    "A.N.I"
   ],
-  "noImg": "2026-12-28"
+  "noImg": "2027-01-01"
  },
  "Laurine": {
   "img": "https://static.ra.co/images/profiles/laurine.jpg?dateUpdated=1787144435867",
@@ -51914,10 +51948,10 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Tonks": {
-  "noImg": "2026-12-30",
-  "noLinks": "2026-12-10",
-  "infoChk": "2026-12-30",
-  "spChk": "2026-12-10",
+  "noImg": "2027-01-01",
+  "noLinks": "2027-01-01",
+  "infoChk": "2027-01-01",
+  "spChk": "2027-01-01",
   "genres": [
    "House"
   ],
@@ -56744,12 +56778,15 @@ const AR={
  },
  "Kontaminierungsalarm": {
   "genres": [
-   "Techno"
+   "Footwork",
+   "Jersey Club",
+   "Gqom",
+   "Jungle"
   ],
-  "infoChk": "2026-11-20",
-  "noImg": "2026-11-20",
-  "noLinks": "2026-11-20",
-  "spChk": "2026-11-20"
+  "infoChk": "2027-01-01",
+  "noImg": "2027-01-01",
+  "noLinks": "2027-01-01",
+  "spChk": "2027-01-01"
  },
  "Flo": {
   "genres": [
@@ -59319,8 +59356,8 @@ const AR={
   "spChk": "2026-11-27"
  },
  "mister bellini": {
-  "infoChk": "2026-12-31",
-  "spChk": "2026-12-31",
+  "infoChk": "2027-01-01",
+  "spChk": "2027-01-01",
   "img": "https://strumandiodine.com/wp-content/uploads/2025/04/1.jpg",
   "from": {
    "de": "Wien",
@@ -59333,19 +59370,18 @@ const AR={
    "Breakbeat"
   ],
   "labels": [
-   "Deep Shopping",
-   "Struma+Iodine"
+   "Deep Shopping"
   ],
   "albums": [
    "Cheugy"
   ],
   "bio": {
-   "de": "Produzent und DJ aus Wien. Seine Platten stehen für rohen Lo-Fi-DIY-Sound, freche Vocals und harte Beats – inspiriert von Electro und frühem Detroit-Ghettotech, Chicago-Ghetto-House und Footwork sowie UK-Breakbeat und Bass Music. 2018 gründete er das Label Deep Shopping, auf dem u. a. sein Debütalbum „Cheugy“ erschien.",
-   "en": "Producer and DJ from Vienna. His records are known for raw DIY lo-fi aesthetics, cheeky vocals and hard beats – drawing on electro and early Detroit ghettotech, Chicago ghetto house and footwork, and UK breakbeat and bass music. In 2018 he launched his label Deep Shopping, home to his debut album 'Cheugy'."
+   "de": "Produzent und DJ aus Wien. Seine Platten stehen für DIY-Lo-Fi-Ästhetik, freche Texte und rohe Beats, inspiriert von Electro und frühem Detroit-Ghettotech, Chicago-Ghettohouse und Footwork sowie UK-Breakbeat und Bass Music. 2018 gründete er das Label Deep Shopping, auf dem u. a. sein Debütalbum „Cheugy“ erschien.",
+   "en": "Producer and DJ from Vienna. His records are known for DIY lo-fi aesthetics, cheeky lyrics and raw beats, inspired by electro and early Detroit ghettotech, Chicago ghetto house and footwork as well as UK breakbeat and bass music. In 2018 he launched the label Deep Shopping, home to releases including his debut album 'Cheugy'."
   },
   "links": {
    "sc": "https://soundcloud.com/mister-bellini",
-   "bc": "https://misterbellini.bandcamp.com/",
+   "bc": "https://misterbellini.bandcamp.com",
    "ig": "https://www.instagram.com/mister_bellini/",
    "sp": "https://open.spotify.com/artist/3TP1u9GSrecHyKk39hRjoy"
   },
@@ -59359,9 +59395,10 @@ const AR={
     "u": "https://soundcloud.com/ldyosc/booty-house-vol-3-dont-ya-want-all-that-booty-by-mister-bellini"
    }
   ],
-  "setsChecked": "2026-12-31",
+  "setsChecked": "2027-01-01",
   "src": [
-   "https://strumandiodine.com/artist/mister-bellini"
+   "https://strumandiodine.com/artist/mister-bellini",
+   "https://misterbellini.bandcamp.com/"
   ]
  },
  "pazzo": {
