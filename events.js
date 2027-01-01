@@ -11568,7 +11568,7 @@ const AR={
  },
  "WO.IZZY": {
   "links": {
-   "sc": "https://soundcloud.com/wo-izzy",
+   "sc": "https://soundcloud.com/der-radio-wo-izzy",
    "ig": "https://www.instagram.com/wo.izzy_",
    "ra": "https://ra.co/dj/wo.izzy"
   },
@@ -15862,8 +15862,7 @@ const AR={
   },
   "real": "Elena Eichhorn",
   "genres": [
-   "Ghettotech",
-   "Electro"
+   "Techno"
   ],
   "bio": {
    "de": "DJ aus Österreich, bekannt für treibende Basslines, eingängige Sounds und energiegeladene Sets. Ihr Sound verbindet experimentellen Techno, hüpfende Melodien und harte Underground-Stile, mit Fokus auf Energie und unerwartete Momente.",
@@ -15876,8 +15875,16 @@ const AR={
   "infoChk": "2027-01-01",
   "sets": [
    {
+    "t": "who is ela - ID Mix",
+    "u": "https://soundcloud.com/whos_elaaa/who-is-ela-id-mix"
+   },
+   {
     "t": "derradio – Who is Ela¿",
     "u": "https://soundcloud.com/whos_elaaa/derradio-who-is-ela"
+   },
+   {
+    "t": "Wilde Möhre Festival - Who Is Ela¿",
+    "u": "https://soundcloud.com/whos_elaaa/wilde-mohre-who-is-ela"
    }
   ],
   "setsChecked": "2027-01-01",
@@ -18151,7 +18158,7 @@ const AR={
   "links": {
    "ra": "https://ra.co/dj/voltmarie",
    "sc": "https://soundcloud.com/voltmarie",
-   "ig": "https://www.instagram.com/volt.marie/",
+   "ig": "https://www.instagram.com/volt.marie",
    "bc": "https://bandcamp.com/voltmarie"
   },
   "from": {
@@ -24358,8 +24365,10 @@ const AR={
   "infoChk": "2027-01-01",
   "spChk": "2027-01-01",
   "genres": [
-   "Dub",
-   "Techno"
+   "House",
+   "UK Garage",
+   "Breakbeat",
+   "Electro"
   ]
  },
  "dj-spike": {
@@ -27255,15 +27264,15 @@ const AR={
    "bc": "https://mcr-t.bandcamp.com"
   },
   "from": {
-   "de": "Berlin",
-   "en": "Berlin"
+   "de": "Berlin, Deutschland",
+   "en": "Berlin, Germany"
   },
   "labels": [
    "Live From Earth"
   ],
   "bio": {
-   "de": "MCR-T ist das Projekt des Berliner Produzenten, Rappers und DJs Julian McCarthy, aufgewachsen in Berlin-Zehlendorf mit jamaikanisch-amerikanischen Wurzeln. Früher als Rapper MCNZI bekannt, verbindet er als MCR-T Miami Bass, Booty House, Ghettotech und Hard Techno. Er veröffentlicht auf Live From Earth (Album „Not the Same≠“, 2024) und spielte u. a. im Berghain und bei Boiler Room.",
-   "en": "MCR-T is the project of Berlin producer, rapper and DJ Julian McCarthy, raised in Berlin-Zehlendorf with Jamaican-American roots. Formerly known as the rapper MCNZI, as MCR-T he blends Miami bass, booty house, ghettotech and hard techno. He releases on Live From Earth (album 'Not the Same≠', 2024) and has played Berghain and Boiler Room, among others."
+   "de": "MCR-T (Julian McCarthy) ist ein Berliner Produzent und DJ aus dem Umfeld des Kunstkollektivs Live From Earth. Er steht für schnelle Ghettotech-, Electro- und Acid-Techno-Sounds und veröffentlichte u. a. die erste Platte der Vinyl-Reihe Live From Earth Klub Musik; außerdem mischte er den RA Podcast RA.928 gemeinsam mit DJ Gigola.",
+   "en": "MCR-T (Julian McCarthy) is a Berlin producer and DJ from the orbit of the art collective Live From Earth. He is known for fast ghettotech, electro and acid techno and released the first record of the Live From Earth Klub Musik vinyl series; he also mixed RA Podcast RA.928 together with DJ Gigola."
   },
   "src": [
    "https://ra.co/dj/mcr-t",
@@ -27281,13 +27290,17 @@ const AR={
   "genres": [
    "Ghettotech",
    "Electro",
-   "Hard Techno"
+   "Techno"
   ],
   "real": "Julian McCarthy",
   "alias": [
    "MCNZI"
   ],
   "sets": [
+   {
+    "t": "Live From Earth mixed by MCR-T (Crack Magazine)",
+    "u": "https://soundcloud.com/crackmagazine/live-from-earth-mixed-by-mcr-t"
+   },
    {
     "t": "MCR-T – Boiler Room Berlin: Live From Earth",
     "u": "https://soundcloud.com/platform/mcr-t-berlin-live-from-earth"
@@ -45810,7 +45823,6 @@ const AR={
   "spChk": "2027-01-01",
   "genres": [
    "Bounce",
-   "Hard Dance",
    "Trance"
   ],
   "noImg": "2027-01-01",
@@ -49795,16 +49807,16 @@ const AR={
    "sp": "https://open.spotify.com/artist/18F3j10NWRggq0MTOcXKkx"
   },
   "from": {
-   "de": "Berlin",
-   "en": "Berlin"
+   "de": "Berlin, Deutschland",
+   "en": "Berlin, Germany"
   },
   "genres": [
    "Hard Techno",
    "Hard Trance"
   ],
   "bio": {
-   "de": "In Berlin geborene und lebende DJ und Produzentin, die Hard Techno, Hard Trance und rhythmische Genre-Wechsel verbindet; bekannt u. a. durch ihre „Transition Tuesday“-Clips. Sie spielte bei Teletech, World Club Dome, Verknipt, PollerWiesen und HIVE Festival und hat einen klassischen Klavier-Hintergrund.",
-   "en": "Berlin-born and based DJ and producer blending hard techno, hard trance and rhythmic genre switches, known among other things for her 'Transition Tuesday' clips. She has played Teletech, World Club Dome, Verknipt, PollerWiesen and HIVE Festival and has a classical piano background."
+   "de": "In Berlin geborene und lebende DJ und Produzentin, die Hard Techno, Hard Trance und rhythmische Genre-Wechsel verbindet. Sie spielte u. a. bei Teletech, World Club Dome, Verknipt, PollerWiesen und HIVE Festival und ist durch ihre „Transition Tuesday“-Videos bekannt.",
+   "en": "Berlin-born and based DJ and producer blending hard techno, hard trance and rhythmic genre switches. She has played Teletech, World Club Dome, Verknipt, PollerWiesen and HIVE Festival and is known for her “Transition Tuesday” videos."
   },
   "src": [
    "https://ra.co/dj/ani",
@@ -49819,6 +49831,10 @@ const AR={
    {
     "t": "A.N.I. @ Open Beatz 2025",
     "u": "https://soundcloud.com/a_n_i_dj/ani-open-beatz-2025"
+   },
+   {
+    "t": "A.N.I. @ Symbiotikka / KitKat Club (20.09.2023)",
+    "u": "https://soundcloud.com/a_n_i_dj/ani-symbiotikka-kitkat-club-20092023"
    }
   ],
   "setsChecked": "2027-01-01",
@@ -56778,10 +56794,7 @@ const AR={
  },
  "Kontaminierungsalarm": {
   "genres": [
-   "Footwork",
-   "Jersey Club",
-   "Gqom",
-   "Jungle"
+   "Techno"
   ],
   "infoChk": "2027-01-01",
   "noImg": "2027-01-01",
@@ -59370,18 +59383,19 @@ const AR={
    "Breakbeat"
   ],
   "labels": [
-   "Deep Shopping"
+   "Deep Shopping",
+   "Struma+Iodine"
   ],
   "albums": [
    "Cheugy"
   ],
   "bio": {
-   "de": "Produzent und DJ aus Wien. Seine Platten stehen für DIY-Lo-Fi-Ästhetik, freche Texte und rohe Beats, inspiriert von Electro und frühem Detroit-Ghettotech, Chicago-Ghettohouse und Footwork sowie UK-Breakbeat und Bass Music. 2018 gründete er das Label Deep Shopping, auf dem u. a. sein Debütalbum „Cheugy“ erschien.",
-   "en": "Producer and DJ from Vienna. His records are known for DIY lo-fi aesthetics, cheeky lyrics and raw beats, inspired by electro and early Detroit ghettotech, Chicago ghetto house and footwork as well as UK breakbeat and bass music. In 2018 he launched the label Deep Shopping, home to releases including his debut album 'Cheugy'."
+   "de": "Produzent und DJ aus Wien. Seine Platten stehen für rohen Lo-Fi-DIY-Sound, freche Vocals und harte Beats – inspiriert von Electro und frühem Detroit-Ghettotech, Chicago-Ghetto-House und Footwork sowie UK-Breakbeat und Bass Music. 2018 gründete er das Label Deep Shopping, auf dem u. a. sein Debütalbum „Cheugy“ erschien.",
+   "en": "Producer and DJ from Vienna. His records are known for raw DIY lo-fi aesthetics, cheeky vocals and hard beats – drawing on electro and early Detroit ghettotech, Chicago ghetto house and footwork, and UK breakbeat and bass music. In 2018 he launched his label Deep Shopping, home to his debut album 'Cheugy'."
   },
   "links": {
    "sc": "https://soundcloud.com/mister-bellini",
-   "bc": "https://misterbellini.bandcamp.com",
+   "bc": "https://misterbellini.bandcamp.com/",
    "ig": "https://www.instagram.com/mister_bellini/",
    "sp": "https://open.spotify.com/artist/3TP1u9GSrecHyKk39hRjoy"
   },
