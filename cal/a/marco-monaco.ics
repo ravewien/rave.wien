@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2026-12-04-barvy-shpilki-good-girl-gone-bad@rave.wien
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Vienna:20261204T210000
+DTEND;TZID=Europe/Vienna:20261205T020000
+SUMMARY:BARVY × SHPILKI: Good Girl Gone Bad
+LOCATION:Cupra City Garage\, Maysedergasse 4\, 1010 Wien
+DESCRIPTION:Marco Monaco\, DJ Glebaty\nVeranstalter: SHPILKI\, BARVY\nEin
+ tritt: 10–20 €\n\nBARVY und SHPILKI laden unter dem Motto „Good Gi
+ rl Gone Bad“ in die Cupra City Garage in der Innenstadt. An den Decks 
+ stehen Marco Manaco und DJ Glebaty\, angekündigt sind Tech House und El
+ ectro. Motto laut Ankündigung: „Come as you are.“ Ab 18.\n\nhttps:/
+ /rave.wien/e/2026-12-04-barvy-shpilki-good-girl-gone-bad
+URL:https://rave.wien/e/2026-12-04-barvy-shpilki-good-girl-gone-bad
+END:VEVENT
+BEGIN:VEVENT
 UID:2026-12-17-donnerstag-nacht-apua-friends@rave.wien
 DTSTAMP:20261217T000000Z
 DTSTART;TZID=Europe/Vienna:20261217T230000

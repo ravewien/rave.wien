@@ -1,1 +1,1 @@
-window.RWV={"events.js":"e7d20e903855","past.js":"170770b60141","logos.js":"0115bf073ee8","geo.js":"36783ba1401d","wetter.js":"f508c4874d93"};
+window.RWV={"events.js":"cfb2ba75d0cf","past.js":"373acc35c1bd","logos.js":"0115bf073ee8","geo.js":"36783ba1401d","wetter.js":"f508c4874d93"};
