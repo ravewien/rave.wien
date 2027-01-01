@@ -1,22 +1,24 @@
-# Sonderlauf Events – Liste e100 (21) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen
-2027-01-16-traveling-without-moving	2027-01-16	Funkhaus	traveling without moving	price,lineup	2026-12-30	https://ra.co/events/2557923 https://www.technoairlines.com/event/traveling-without-moving-funkhaus-2027-01-16 https://www.technoairlines.com/events/vienna/2027-01
-2027-01-16-contrast-pres-the-return-of-noisia	2027-01-16	Grelle Forelle	Contrast pres. The Return Of Noisia	price	2026-12-30	https://www.technoairlines.com/event/contrast-presents-the-return-of-noisia-grelle-forelle-2027-01-16 https://ra.co/events/2585333 https://www.grelleforelle.com/project/1601-contrast-pres-the-return-of-noisia-18/ https://www.grelleforelle.com/programm/
-2027-01-16-saschka-invites	2027-01-16	SASS Music Club	saschka invites …	flyer,tickets	2026-12-30	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/stefanie
-2027-01-16-reflect-pres-metaraph	2027-01-16	Das Werk	Reflect pres. Metaraph	price,flyer,tickets	2026-12-30	https://www.daswerk.org/program
-2027-01-17-morgengymnastik	2027-01-17	SASS Music Club	Morgengymnastik	flyer,tickets	2026-12-30	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/morgengymnastik-181
-2027-01-20-rave-am-mittwoch	2027-01-20	Das Werk	Rave am Mittwoch	price,lineup,flyer,tickets	2026-12-30	https://www.daswerk.org/program
-2027-01-21-donnerstag-nacht-selektion-005	2027-01-21	SASS Music Club	Donnerstag Nacht – selektion 005	flyer,tickets	2026-12-30	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/donnerstag-nacht-61
-2027-01-21-flotte-karotte-2	2027-01-21	Kramladen	Flotte Karotte #2	lineup	2026-12-30	https://www.technoairlines.com/event/flotte-karotte-2-kramladen-2027-01-21 https://www.technoairlines.com/events/vienna/2027-01 https://ra.co/events/2615329
-2027-01-22-shadow-yard-4-0	2027-01-22	Loop	Shadow Yard 4.0	lineup	2026-12-30	https://loop.co.at/event/shadow-yard-4-0_22_1_26/ https://loop.co.at/events/kategorie/club/
-2027-01-22-semmelweisklinik-open-decks	2027-01-22	Semmelweisklinik	Semmelweisklinik Open Decks	genres,price,lineup,flyer,tickets	2026-12-30	https://ra.co/events/2593224
-2027-01-22-ungeniert-vol-6	2027-01-22	Libelle	Ungeniert Vol. 6	lineup	2026-12-30	https://ungeniert.org/events/ungeniert-vol-6/
-2027-01-22-selektion-006	2027-01-22	SASS Music Club	selektion 006	flyer,tickets	2026-12-30	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/selektion-006
-2027-01-22-golpe-invites-w-rudosa	2027-01-22	Das Werk	Golpe Invites w/ Rudosa	price,flyer,tickets	2026-12-30	https://www.daswerk.org/program
-2027-01-23-kranke-welt	2027-01-23	Club Exil	Kranke Welt	lineup	2026-12-30	https://exil.ticket.io/ https://exil.ticket.io/DtfUHlrq/
-2027-01-23-switch	2027-01-23	Flex	SWITCH!	price,lineup	2026-12-30	https://flex.at/event/switch-3/ https://flex.at/
-2027-01-23-selektion-007	2027-01-23	SASS Music Club	selektion 007	flyer,tickets	2026-12-30	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/selektion_007
-2027-01-23-synergy	2027-01-23	Das Werk	Synergy	price,lineup,flyer,tickets	2026-12-30	https://www.daswerk.org/program
-2027-01-23-toy-tonics	2027-01-23	PRST	TOY TONICS	price,lineup,flyer,tickets	2026-12-31	https://savedate.io/@prst/e/toyto-23-jan-27-2ng https://viebe.at/event/toy-tonics-c11a31d0
-2027-01-24-morgengymnastik-die-verleger	2027-01-24	SASS Music Club	Morgengymnastik – Die Verleger	flyer,tickets	2026-12-30	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/morgengymnastik-182
-2027-01-27-rave-am-mittwoch	2027-01-27	Das Werk	Rave am Mittwoch	price,lineup,flyer,tickets	2026-12-30	https://www.daswerk.org/program https://www.daswerk.org/program?page=2
-2027-01-28-donnerstag-nacht	2027-01-28	SASS Music Club	Donnerstag Nacht	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/donnerstag-nacht-62
+# Sonderlauf Events – Liste e100 (23) – automatisch aus der Lauf-Kontrolle. Format: Schlüssel<TAB>Datum<TAB>Location<TAB>Titel<TAB>fehlt<TAB>zuletzt geprüft<TAB>Quellen
+2027-01-17-morgengymnastik	2027-01-17	SASS Music Club	Morgengymnastik	flyer,tickets	2026-12-31	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/morgengymnastik-181
+2027-01-20-rave-am-mittwoch	2027-01-20	Das Werk	Rave am Mittwoch	price,lineup,flyer,tickets	2026-12-31	https://www.daswerk.org/program
+2027-01-21-donnerstag-nacht-selektion-005	2027-01-21	SASS Music Club	Donnerstag Nacht – selektion 005	flyer,tickets	2026-12-31	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/donnerstag-nacht-61
+2027-01-21-flotte-karotte-2	2027-01-21	Kramladen	Flotte Karotte #2	lineup	2026-12-31	https://www.technoairlines.com/event/flotte-karotte-2-kramladen-2027-01-21 https://www.technoairlines.com/events/vienna/2027-01 https://ra.co/events/2615329
+2027-01-21-swound-sound	2027-01-21	PRST	SWOUND SOUND	genres,price,lineup,tickets	2027-01-01	https://savedate.io/@prst/e/swoun-21-jan-27-lpr https://viebe.at/en/event/swound-sound-e2255d67
+2027-01-22-shadow-yard-4-0	2027-01-22	Loop	Shadow Yard 4.0	lineup	2026-12-31	https://loop.co.at/event/shadow-yard-4-0_22_1_26/ https://loop.co.at/events/kategorie/club/
+2027-01-22-semmelweisklinik-open-decks	2027-01-22	Semmelweisklinik	Semmelweisklinik Open Decks	genres,price,lineup,flyer,tickets	2026-12-31	https://ra.co/events/2593224
+2027-01-22-ungeniert-vol-6	2027-01-22	Libelle	Ungeniert Vol. 6	lineup	2026-12-31	https://ungeniert.org/events/ungeniert-vol-6/ https://www.libelle.at/ https://ungeniert.org/
+2027-01-22-selektion-006	2027-01-22	SASS Music Club	selektion 006	flyer,tickets	2026-12-31	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/selektion-006
+2027-01-22-golpe-invites-w-rudosa	2027-01-22	Das Werk	Golpe Invites w/ Rudosa	price,flyer,tickets	2026-12-31	https://www.daswerk.org/program
+2027-01-22-fora	2027-01-22	PRST	FORA	genres,price,lineup,tickets	2027-01-01	https://savedate.io/@prst/e/fora-22-jan-27-a8r https://viebe.at/en/event/fora-32c272a3
+2027-01-23-kranke-welt	2027-01-23	Club Exil	Kranke Welt	lineup	2026-12-31	https://exil.ticket.io/ https://exil.ticket.io/DtfUHlrq/
+2027-01-23-switch	2027-01-23	Flex	SWITCH!	price,lineup	2026-12-31	https://flex.at/event/switch-3/ https://flex.at/
+2027-01-23-selektion-007	2027-01-23	SASS Music Club	selektion 007	flyer,tickets	2026-12-31	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/selektion_007
+2027-01-23-synergy	2027-01-23	Das Werk	Synergy	price,lineup,flyer,tickets	2026-12-31	https://www.daswerk.org/program
+2027-01-23-toy-tonics	2027-01-23	PRST	TOY TONICS	price,lineup,tickets	2026-12-31	https://savedate.io/@prst/e/toyto-23-jan-27-2ng https://viebe.at/event/toy-tonics-c11a31d0
+2027-01-24-morgengymnastik-die-verleger	2027-01-24	SASS Music Club	Morgengymnastik – Die Verleger	flyer,tickets	2026-12-31	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/morgengymnastik-182
+2027-01-27-rave-am-mittwoch	2027-01-27	Das Werk	Rave am Mittwoch	price,lineup,flyer,tickets	2026-12-31	https://www.daswerk.org/program https://www.daswerk.org/program?page=2
+2027-01-28-donnerstag-nacht	2027-01-28	SASS Music Club	Donnerstag Nacht	flyer,tickets	2026-12-31	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/donnerstag-nacht-62
+2027-01-29-titti-titti-bang-bang	2027-01-29	The Loft	Titti Titti Bang Bang	lineup,tickets	2026-12-30	https://www.theloft.at/titti-titti-bang-bang-15/ https://www.theloft.at/programm/ https://theloft.stager.co/shop/default/events/111685670
+2027-01-29-votiv-session	2027-01-29	SASS Music Club	Votiv Session	flyer,tickets	2026-12-24	https://sassvienna.com/de/programm https://sassvienna.com/de/programm/event/votiv-session-0127
+2027-01-29-offbeat-vol-1-with-chris-eru-x-discounter-all-nig	2027-01-29	Club Lucia	OFFBEAT / Vol. 1 with Chris Eru x DISCOUNTER All Night Long	genres	2026-12-30	https://www.technoairlines.com/event/offbeat-vol-1-with-chris-eru-x-discounter-all-night-long-club-lucia-2027-01-29 https://ra.co/events/2616683 https://viebe.at/en/venue/club-lucia
+2027-01-29-rhythm-science	2027-01-29	PRST	RHYTHM SCIENCE	genres,lineup	2026-12-31	https://savedate.io/@prst/e/rhyth-29-jan-27-jum https://viebe.at/event/rhythm-science-4381fd0a https://events.tickethead.io/de/tickethead/event/6248
