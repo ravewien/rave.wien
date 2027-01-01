@@ -3895,5 +3895,88 @@ window.PRUEF=[
    "https://ra.co/events/2593224"
   ],
   "karten": []
+ },
+ {
+  "id": "doppelt-22-01-2027-prst-fora-oder-disco-ball-w-wolfram",
+  "ts": "2027-01-01",
+  "lauf": "event-update",
+  "typ": "doppelt",
+  "titel": "22.01.2027 PRST: FORA oder Disco Ball w/ Wolfram?",
+  "text": "PRST hat nur einen Floor. Der PRST-Ticketshop (ticket.io) führt am 22.01. „Disco Ball w/ Wolfram“, die PRST-Seite auf savedate und viebe führen am selben Abend „FORA“. Eines davon ist vermutlich verlegt oder abgesagt.",
+  "links": [
+   "https://savedate.io/@prst/e/fora-22-jan-27-a8r",
+   "https://prst.ticket.io/Xwxo0R1f/"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-ev-2027-01-27-klang909-with-benwal-d",
+  "ts": "2027-01-01",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "Klang909 with Benwal: 27. oder 28.01.2027?",
+  "text": "Techno Airlines und RA nennen Mittwoch, 27.01., die PRST-Seite auf savedate (und viebe) Donnerstag, 28.01., 23 Uhr. Bitte Datum prüfen.",
+  "links": [
+   "https://savedate.io/@prst/e/klang-28-jan-27-wup",
+   "https://ra.co/events/2594287"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-27-klang909-with-benwal",
+   "title": "Klang909 with Benwal",
+   "data": {
+    "d": "2027-01-28"
+   }
+  }
+ },
+ {
+  "id": "genre-ev-2027-01-21-swound-sound-genres",
+  "ts": "2027-01-01",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "21.01.2027 SWOUND SOUND (PRST): Genres fehlen",
+  "text": "Weder savedate/viebe noch Websuche nennen Genres; Swound Sound ist eine Wiener Label-/Session-Reihe. Vermutung: Techno/House.",
+  "links": [
+   "https://savedate.io/@prst/e/swoun-21-jan-27-lpr"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-21-swound-sound",
+   "title": "SWOUND SOUND",
+   "data": {
+    "genres": [
+     "Techno",
+     "House"
+    ]
+   }
+  }
+ },
+ {
+  "id": "genre-ev-2027-01-22-fora-genres",
+  "ts": "2027-01-01",
+  "lauf": "event-update",
+  "typ": "genre",
+  "titel": "22.01.2027 FORA (PRST): Genres fehlen",
+  "text": "Keine Quelle nennt Genres; beim Jubiläum im Oktober spielten ADOBEAR, BAD PANDA und YAKKA. Vermutung: House/Afro House.",
+  "links": [
+   "https://savedate.io/@prst/e/fora-22-jan-27-a8r"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-22-fora",
+   "title": "FORA",
+   "data": {
+    "genres": [
+     "House",
+     "Afro House"
+    ]
+   }
+  }
  }
 ];
