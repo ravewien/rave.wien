@@ -4035,5 +4035,54 @@ window.PRUEF=[
    "https://savedate.io/@prst/e/swoun-21-jan-27-lpr"
   ],
   "karten": []
+ },
+ {
+  "id": "genre-ev-2027-01-29-rhythm-science-genres",
+  "ts": "2027-01-01",
+  "lauf": "luecken-e100",
+  "typ": "genre",
+  "titel": "29.01.2027 · RHYTHM SCIENCE (PRST) – Genre fehlt",
+  "text": "Event- und Ticketseiten nennen keine Genres; Rhythm Science ist eine Wiener Reihe (frühere Gäste u. a. Momo Trosman, Move D-Umfeld bei PRST). Vermutung House/Minimal.",
+  "links": [
+   "https://viebe.at/event/rhythm-science-4381fd0a",
+   "https://edmdancedirectory.com/news/rhythm-science-with-momo-trosman-vienna-2026-tickets-and-lineup-vienna"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "ev",
+   "op": "edit",
+   "key": "2027-01-29-rhythm-science",
+   "title": "RHYTHM SCIENCE",
+   "data": {
+    "genres": [
+     "House",
+     "Minimal"
+    ]
+   }
+  }
+ },
+ {
+  "id": "genre-22-01-2027-fora-prst-genre-fehlt",
+  "ts": "2027-01-01",
+  "lauf": "luecken-e100",
+  "typ": "genre",
+  "titel": "22.01.2027 · FORA (PRST) – Genre fehlt",
+  "text": "savedate und viebe führen das Event ohne Beschreibung, Lineup oder Genre; Suche ergab nichts zum Veranstalter FORA.",
+  "links": [
+   "https://viebe.at/en/event/fora-32c272a3"
+  ],
+  "karten": []
+ },
+ {
+  "id": "genre-29-01-2027-offbeat-vol-1-mit-chris-eru-x-discounter-club-lucia-genre-fehlt",
+  "ts": "2027-01-01",
+  "lauf": "luecken-e100",
+  "typ": "genre",
+  "titel": "29.01.2027 · OFFBEAT Vol. 1 mit Chris Eru x DISCOUNTER (Club Lucia) – Genre fehlt",
+  "text": "Techno Airlines führt das Event nur allgemein; zu Chris Eru und DISCOUNTER keine Genre-Angaben gefunden, RA gesperrt.",
+  "links": [
+   "https://www.technoairlines.com/event/offbeat-vol-1-with-chris-eru-x-discounter-all-night-long-club-lucia-2027-01-29"
+  ],
+  "karten": []
  }
 ];
