@@ -2,7 +2,7 @@
 //   /e/<event-id>  /a/<artist>  /c/<veranstalter>  /v/<location>
 // Messenger und soziale Netzwerke lesen daraus Titel, Text und Bild;
 // Menschen werden sofort auf die passende Karte in rave.wien weitergeleitet.
-// AUSNAHME seit 02.01.2027 (vom Betreiber beauftragt, damit Google die Events findet): /e/<id> KOMMENDER Events sind echte Seiten mit allen Infos
+// DERZEIT AUS (ECHTE_SEITEN = false, 02.01.2027): /e/<id> KOMMENDER Events sind echte Seiten mit allen Infos
 // (event-seiten.js) – ohne Weiterleitung, indexierbar, in sitemap.xml. Nur mit „?s“ (Teilen-Knopf) oder „?ref=…“ geht es direkt in die App.
 // Vergangene Events fallen auf die alte Weiterleitungsseite mit noindex zurück.
 const fs = require("fs"), path = require("path"), vm = require("vm");
@@ -122,8 +122,9 @@ Object.keys(V).filter(v => v !== "TBA" && v !== "Secret Location").forEach(n => 
   add("v", s, { url: `${SITE}/v/${s}`, target: `/#v/${s}`, title: n, desc: txt, img: isImg(vi.logo) ? vi.logo : "" });
 });
 
-// Echte Seiten für kommende Events, Übersicht /events/ und sitemap.xml
-for (const [rel, html] of require("./event-seiten.js")({ kommend, V, AR, CI, VI, VG, SITE, DEF_IMG, slug, esc, clip, isImg })) out.set(rel, html);
+// Echte Seiten für kommende Events (event-seiten.js): vom Betreiber am 02.01.2027 wieder abgeschaltet – jeder Event-Link muss die Karte in der App öffnen.
+const ECHTE_SEITEN = false;
+if (ECHTE_SEITEN) for (const [rel, html] of require("./event-seiten.js")({ kommend, V, AR, CI, VI, VG, SITE, DEF_IMG, slug, esc, clip, isImg })) out.set(rel, html);
 
 let n = 0;
 for (const [rel, html] of out) {
