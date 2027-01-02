@@ -1,0 +1,140 @@
+{
+ "zeit": "2027-01-02T05:41:54.655Z",
+ "adressen": 561,
+ "ok": 425,
+ "fehler": 136,
+ "hosts": {
+  "de.ra.co": {
+   "n": 5,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "eventfrog.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "linktr.ee": {
+   "n": 6,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "mahlwerkmoves.com": {
+   "n": 6,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "ra.co": {
+   "n": 66,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "shop.o-klub.at": {
+   "n": 6,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "theinnercircle.at": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "viebe.at": {
+   "n": 3,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.euphonic.de": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.eventim-light.com": {
+   "n": 9,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.funkhaus.wien": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.g5musicgroup.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.grelleforelle.com": {
+   "n": 7,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.hallmann-dome.at": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.libelle.at": {
+   "n": 1,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.melia.com": {
+   "n": 1,
+   "grund": [
+    "HTTP 403"
+   ]
+  },
+  "www.oeticket.com": {
+   "n": 4,
+   "grund": [
+    "Zeitüberschreitung"
+   ]
+  },
+  "www.regioactive.de": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.songkick.com": {
+   "n": 6,
+   "grund": [
+    "HTTP 406"
+   ]
+  },
+  "www.szenewien.com": {
+   "n": 1,
+   "grund": [
+    "fetch failed"
+   ]
+  },
+  "www.theloft.at": {
+   "n": 7,
+   "grund": [
+    "HTTP 404"
+   ]
+  },
+  "www.zorro-azul.com": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  }
+ }
+}
