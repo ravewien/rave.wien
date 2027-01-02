@@ -6,7 +6,7 @@ const lang = d => { const [y, m, t] = teil(d); return `${WT[wtag(d)]}, ${t}. ${M
 const plus = (d, n) => new Date(Date.parse(d + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
 // Zeitzonen-Abstand für Wien an diesem Tag, z. B. "+01:00"
 const off = (d, z) => { const x = new Date(`${d}T${z}:00Z`), w = new Date(x.toLocaleString("en-US", { timeZone: "Europe/Vienna" })), u = new Date(x.toLocaleString("en-US", { timeZone: "UTC" })); return "+0" + Math.round((w - u) / 36e5) + ":00"; };
-const preisZahl = p => { if (!p) return null; const t = p.replace(/\([^)]*\)/g, " ").replace(/[^/;]*(vergriffen|ausverkauft)[^/;]*/gi, " "), z = [...t.matchAll(/(\d+(?:[.,]\d{1,2})?)(?=\s*(?:[–/-]\s*\d+(?:[.,]\d{1,2})?\s*)?€)/g)].map(m => +m[1].replace(",", ".")); if (/€/.test(t) && z.length) return Math.min(...z); return /frei|spende/i.test(t) ? 0 : null; };
+const preisZahl = p => { if (!p) return null; const t = p.replace(/\([^)]*\)/g, " ").replace(/[^/;]*(vergriffen|ausverkauft)[^/;]*/gi, " ").replace(/\/[^/;]*(erm(ä|ae)(ß|ss)igt|studierende|sch(ü|ue)ler)[^/;]*/gi, " "), z = [...t.matchAll(/(\d+(?:[.,]\d{1,2})?)(?=\s*(?:[–/-]\s*\d+(?:[.,]\d{1,2})?\s*)?€)/g)].map(m => +m[1].replace(",", ".")); if (/€/.test(t) && z.length) return Math.min(...z); return /frei|spende/i.test(t) ? 0 : null; };
 
 module.exports = ({ kommend, V, AR, CI, VI, VG, SITE, DEF_IMG, slug, esc, clip, isImg }) => {
   const out = new Map(), ab = new Date(Date.now() - 12 * 36e5).toLocaleDateString("sv-SE", { timeZone: "Europe/Vienna" });
@@ -45,7 +45,7 @@ ${extra}<meta property="og:image" content="${esc(img || DEF_IMG)}">
     const og = bild ? SITE + bild + (x.ogf ? x.ogv : "") : isImg(e.flyer) ? e.flyer : "";
     const titel = `${e.title}${geheim ? "" : " – " + v}, ${kurz(e.d)}`, coll = (e.coll || []).filter(Boolean);
     const satz = `${e.title} am ${lang(e.d)}${geheim ? " in Wien" : ` in Wien, ${v}`}${e.s ? `, ab ${e.s} Uhr` : ""}.`;
-    const desc = clip([satz, x.arts.length ? "Line-up: " + x.arts.slice(0, 8).join(", ") + "." : "", e.price ? "Eintritt: " + e.price + "." : ""].filter(Boolean).join(" "), 300);
+    const desc = clip([satz, e.price ? "Eintritt: " + e.price.replace(/\s*\([^)]*\)/g, "") + "." : "", x.arts.length ? "Line-up: " + x.arts.slice(0, 8).join(", ") + "." : ""].filter(Boolean).join(" "), 300);
     const info = [["Datum", lang(e.d)], ["Zeit", e.s ? e.s + (e.e ? "–" + e.e : "") + " Uhr" : "noch nicht bekannt"],
       ["Location", geheim ? esc(ortName(v)) : `${ahref("v", v)}<br>${esc(adr(v))}`, 1], ["Eintritt", e.price || "noch nicht bekannt"],
       coll.length ? ["Veranstalter", coll.map(c => ahref("c", c)).join(", "), 1] : 0, (e.genres || []).length ? ["Musik", e.genres.join(", ")] : 0, e.age ? ["Alter", "ab " + String(e.age).replace("+", "")] : 0].filter(Boolean);
