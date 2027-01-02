@@ -4165,5 +4165,17 @@ window.PRUEF=[
     "links.sc": "https://soundcloud.com/nicole-cherches"
    }
   }
+ },
+ {
+  "id": "genre-22-01-fora-prst-genres-fehlen",
+  "ts": "2027-01-02",
+  "lauf": "luecken-e100",
+  "typ": "genre",
+  "titel": "22.01. FORA (PRST) – Genres fehlen",
+  "text": "savedate und viebe nennen nur Titel und Uhrzeit; auch eine Websuche brachte keine Genres. Bitte einordnen, sobald Infos da sind.",
+  "links": [
+   "https://viebe.at/en/event/fora-32c272a3"
+  ],
+  "karten": []
  }
 ];
