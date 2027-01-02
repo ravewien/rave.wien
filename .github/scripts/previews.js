@@ -2,15 +2,18 @@
 //   /e/<event-id>  /a/<artist>  /c/<veranstalter>  /v/<location>
 // Messenger und soziale Netzwerke lesen daraus Titel, Text und Bild;
 // Menschen werden sofort auf die passende Karte in rave.wien weitergeleitet.
+// AUSNAHME seit 02.01.2027 (vom Betreiber beauftragt, damit Google die Events findet): /e/<id> KOMMENDER Events sind echte Seiten mit allen Infos
+// (event-seiten.js) – ohne Weiterleitung, indexierbar, in sitemap.xml. Nur mit „?s“ (Teilen-Knopf) oder „?ref=…“ geht es direkt in die App.
+// Vergangene Events fallen auf die alte Weiterleitungsseite mit noindex zurück.
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const root = path.resolve(__dirname, "..", "..");
 const ctx = {};
 vm.runInNewContext(
   fs.readFileSync(path.join(root, "events.js"), "utf8") +
-    "\n;this.RAW=RAW;this.V=V;this.AR=typeof AR!=='undefined'?AR:{};this.CI=typeof CI!=='undefined'?CI:{};this.VI=typeof VI!=='undefined'?VI:{};",
+    "\n;this.RAW=RAW;this.V=V;this.AR=typeof AR!=='undefined'?AR:{};this.CI=typeof CI!=='undefined'?CI:{};this.VI=typeof VI!=='undefined'?VI:{};this.VG=typeof VG!=='undefined'?VG:{};",
   ctx
 );
-const { RAW, V, AR, CI, VI } = ctx;
+const { RAW, V, AR, CI, VI, VG } = ctx;
 const pctx = {};
 try { vm.runInNewContext(fs.readFileSync(path.join(root, "past.js"), "utf8") + "\n;this.PAST=PAST;", pctx); } catch (_) { pctx.PAST = []; }
 const PAST = pctx.PAST || [];
@@ -56,6 +59,7 @@ function page({ url, target, title, desc, img }) {
 
 const out = new Map(); // relative path -> html
 const add = (dir, key, o) => { if (!key) return; const rel = `${dir}/${key}.html`; if (!out.has(rel)) out.set(rel, page(o)); };
+const kommend = []; // Events für die echten Seiten
 
 // Events (gleiche ID-Bildung wie in index.html)
 const today = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
@@ -72,6 +76,7 @@ RAW.slice().sort((a, b) => (a.d + (a.s || "99")).localeCompare(b.d + (b.s || "99
   const note = e.note && (e.note.de || e.note.en) ? clip((e.note.de || e.note.en).replace(/\s+/g, " "), 160) : "";
   const desc = [bits, lu, !lu ? note : ""].filter(Boolean).join(" — ");
   const ogf = path.join(root, "og", "e", k + ".jpg");   // eigene, verkleinerte Kopie (og-bilder.js) – zuverlässiger für WhatsApp & Co.
+  kommend.push({ e, k, desc, arts: order, ogf: fs.existsSync(ogf) ? `/og/e/${k}.jpg` : "", ogv: fs.existsSync(ogf) ? "?v=" + fs.statSync(ogf).size.toString(36) : "" });
   add("e", k, { url: `${SITE}/e/${k}`, target: `/#${k}`, title: e.title, desc, img: fs.existsSync(ogf) ? `${SITE}/og/e/${k}.jpg?v=${fs.statSync(ogf).size.toString(36)}` : isImg(e.flyer) ? e.flyer : "" });
 });
 
@@ -116,6 +121,9 @@ Object.keys(V).filter(v => v !== "TBA" && v !== "Secret Location").forEach(n => 
   const txt = [addr, vi.de ? clip(vi.de.replace(/\s+/g, " "), 160) : ""].filter(Boolean).join(" — ");
   add("v", s, { url: `${SITE}/v/${s}`, target: `/#v/${s}`, title: n, desc: txt, img: isImg(vi.logo) ? vi.logo : "" });
 });
+
+// Echte Seiten für kommende Events, Übersicht /events/ und sitemap.xml
+for (const [rel, html] of require("./event-seiten.js")({ kommend, V, AR, CI, VI, VG, SITE, DEF_IMG, slug, esc, clip, isImg })) out.set(rel, html);
 
 let n = 0;
 for (const [rel, html] of out) {

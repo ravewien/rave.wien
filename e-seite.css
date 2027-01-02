@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+body{margin:0;background:#131519;color:#e8ecf1;font:16px/1.55 Barlow,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:#6fb1ff}
+.w{max-width:760px;margin:0 auto;padding:18px 18px 48px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:14px;border-bottom:3px solid #1f8bff;margin-bottom:22px}
+header .logo{font:900 26px/1 Doto,"JetBrains Mono",monospace;color:#fff;text-decoration:none}
+nav.bc{font-size:14px;color:#9aa4b2;margin:0 0 12px}
+nav.bc a{color:#9aa4b2}
+h1{font:700 clamp(28px,7vw,42px)/1.1 "Barlow Condensed",Barlow,sans-serif;margin:0 0 14px;overflow-wrap:anywhere}
+h2{font:700 22px/1.2 "Barlow Condensed",Barlow,sans-serif;margin:30px 0 10px}
+h3{font-size:16px;margin:16px 0 4px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0 0 20px;background:#1c2027;padding:14px 16px;border-left:3px solid #1f8bff}
+dt{color:#9aa4b2}dd{margin:0;overflow-wrap:anywhere}
+.fl{display:block;max-width:100%;max-height:640px;height:auto;margin:20px 0;border-radius:4px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+.b{display:inline-block;padding:11px 18px;border-radius:4px;border:1px solid #3a424e;color:#e8ecf1;text-decoration:none;font-weight:600}
+.b.p{background:#1f8bff;border-color:#1f8bff;color:#06121f}
+ul{padding-left:20px;margin:8px 0}li{margin:5px 0;overflow-wrap:anywhere}
+.t{color:#9aa4b2;font-variant-numeric:tabular-nums}
+p{margin:0 0 12px}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid #2b313a;font-size:14px;color:#9aa4b2}
