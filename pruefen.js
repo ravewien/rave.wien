@@ -4084,5 +4084,42 @@ window.PRUEF=[
    "https://www.technoairlines.com/event/offbeat-vol-1-with-chris-eru-x-discounter-all-night-long-club-lucia-2027-01-29"
   ],
   "karten": []
+ },
+ {
+  "id": "hinweis-2027-02-18-look-mum-no-computer-flex-aufnehmen",
+  "ts": "2027-01-02",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2027-02-18 LOOK MUM NO COMPUTER (Flex) – aufnehmen?",
+  "text": "Elektronischer Synth-Live-Act im Flex (Einlass 19 Uhr, UK-Eurovision-Teilnehmer 2027). Eher Konzert als Clubnacht, daher nicht eingetragen.",
+  "links": [
+   "https://flex.at/event/look-mum-no-computer/"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-2027-02-13-devil-s-house-the-body-club-night-club-u",
+  "ts": "2027-01-02",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2027-02-13 Devil's House: The Body Club Night (Club U)",
+  "text": "Nur auf Techno Airlines gelistet (Ticketswap-Link), keine Angaben zu Lineup/Genre, auf club-u.at noch nicht zu finden. Nicht eingetragen.",
+  "links": [
+   "https://www.technoairlines.com/event/devils-house-the-body-club-night-club-u-2027-02-13"
+  ],
+  "karten": []
+ },
+ {
+  "id": "hinweis-2027-02-27-boogie-duck-roller-disco-vhs-liesing",
+  "ts": "2027-01-02",
+  "lauf": "event-update",
+  "typ": "hinweis",
+  "titel": "2027-02-27 Boogie Duck Roller Disco (VHS Liesing)",
+  "text": "Rollschuh-Disco mit DJ-Kollektiv LuvAffair (House, Disco, Funk), nachmittags All Ages, abends 18+. Eher Skate-Event als Rave, daher nicht eingetragen.",
+  "links": [
+   "https://ntry.at/boogieduckrolldiscos?l=de",
+   "https://www.technoairlines.com/events/vienna/2027-02"
+  ],
+  "karten": []
  }
 ];
