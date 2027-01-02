@@ -1,0 +1,20 @@
+{
+ "zeit": "2027-01-02T13:27:20.256Z",
+ "adressen": 5,
+ "ok": 3,
+ "fehler": 2,
+ "hosts": {
+  "teamwass.com": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  },
+  "www.amsterdam-dance-event.nl": {
+   "n": 1,
+   "grund": [
+    "Schutzseite (Cloudflare/Captcha)"
+   ]
+  }
+ }
+}
