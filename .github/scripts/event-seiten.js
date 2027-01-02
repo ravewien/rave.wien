@@ -45,7 +45,7 @@ ${extra}<meta property="og:image" content="${esc(img || DEF_IMG)}">
     const og = bild ? SITE + bild + (x.ogf ? x.ogv : "") : isImg(e.flyer) ? e.flyer : "";
     const titel = `${e.title}${geheim ? "" : " – " + v}, ${kurz(e.d)}`, coll = (e.coll || []).filter(Boolean);
     const satz = `${e.title} am ${lang(e.d)}${geheim ? " in Wien" : ` in Wien, ${v}`}${e.s ? `, ab ${e.s} Uhr` : ""}.`;
-    const desc = clip([satz, e.price ? "Eintritt: " + e.price.replace(/\s*\([^)]*\)/g, "") + "." : "", x.arts.length ? "Line-up: " + x.arts.slice(0, 8).join(", ") + "." : ""].filter(Boolean).join(" "), 300);
+    const desc = clip([satz, e.price ? (/^eintritt/i.test(e.price) ? "" : "Eintritt: ") + e.price.replace(/\s*\([^)]*\)/g, "") + "." : "", x.arts.length ? "Line-up: " + x.arts.slice(0, 8).join(", ") + "." : ""].filter(Boolean).join(" "), 300);
     const info = [["Datum", lang(e.d)], ["Zeit", e.s ? e.s + (e.e ? "–" + e.e : "") + " Uhr" : "noch nicht bekannt"],
       ["Location", geheim ? esc(ortName(v)) : `${ahref("v", v)}<br>${esc(adr(v))}`, 1], ["Eintritt", e.price || "noch nicht bekannt"],
       coll.length ? ["Veranstalter", coll.map(c => ahref("c", c)).join(", "), 1] : 0, (e.genres || []).length ? ["Musik", e.genres.join(", ")] : 0, e.age ? ["Alter", "ab " + String(e.age).replace("+", "")] : 0].filter(Boolean);
