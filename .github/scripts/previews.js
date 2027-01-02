@@ -121,8 +121,9 @@ Object.keys(V).filter(v => v !== "TBA" && v !== "Secret Location").forEach(n => 
 });
 
 // Kommende Events: unter /e/<id> startet die App selbst mit offener Karte, lesbar für Google (event-karten.js).
-// NUR = Testlauf mit einzelnen Events (Betreiber gibt erst danach alle frei); null = alle kommenden Events.
-const NUR = ["2027-01-22-tmnl-opening-festival"];
+// Vom Betreiber am 02.01.2027 nach Test für alle kommenden Events freigegeben. Jeder Event-Link MUSS die Karte zeigen, nie eine eigene Vollbild-Seite.
+// NUR = null: alle; zum Testen eine Liste von IDs eintragen.
+const NUR = null;
 try { for (const [rel, html] of require("./event-karten.js")({ root, kommend, nur: NUR, V, VG, SITE, DEF_IMG, slug, esc, clip, isImg })) out.set(rel, html); }
 catch (err) { console.error("::warning::Event-Karten nicht erzeugt, Weiterleitungsseiten bleiben:", err.message); }
 
