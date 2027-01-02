@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-nye-gala@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T230000
-DTEND;TZID=Europe/Vienna:20270101T120000
-SUMMARY:NYE Gala
-LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
-DESCRIPTION:Vanessa\, Fritello Tonat\, maximo\, Leon Diamant\, Migu\nEint
- ritt: 18 € (inkl. Willkommensgetränk)\n\nSilvester im SASS Music Club
- : Die „NYE Gala“ – laut Club eine „Silvester im Sass Sause“ 
- – läuft von 23 Uhr bis 12 Uhr mittags am Neujahrstag. Es spielen Vane
- ssa\, Fritello Tonat\, maximo\, Leon Diamant und Migu. Eintritt 10–15 
- € inklusive Willkommensgetränk. Alle SASS-Veranstaltungen werden von 
- einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2
- 026-12-31-nye-gala
-URL:https://rave.wien/e/2026-12-31-nye-gala
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-10-31-connecting-people@rave.wien
 DTSTAMP:20261031T000000Z
 DTSTART;TZID=Europe/Vienna:20261031T230000
@@ -62,5 +45,22 @@ DESCRIPTION:Peradise\, Sweet Spot\, maximo\nVeranstalter: Connecting Peop
  p. Welcome Drink inklusive\, Awareness-Team vor Ort.\n\nhttps://rave.wie
  n/e/2026-10-31-connecting-people
 URL:https://rave.wien/e/2026-10-31-connecting-people
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-nye-gala@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T120000
+SUMMARY:NYE Gala
+LOCATION:SASS Music Club\, Karlsplatz 1\, 1010 Wien
+DESCRIPTION:Vanessa\, Fritello Tonat\, maximo\, Leon Diamant\, Migu\nEint
+ ritt: 18 € (inkl. Willkommensgetränk)\n\nSilvester im SASS Music Club
+ : Die „NYE Gala“ – laut Club eine „Silvester im Sass Sause“ 
+ – läuft von 23 Uhr bis 12 Uhr mittags am Neujahrstag. Es spielen Vane
+ ssa\, Fritello Tonat\, maximo\, Leon Diamant und Migu. Eintritt 10–15 
+ € inklusive Willkommensgetränk. Alle SASS-Veranstaltungen werden von 
+ einem Awareness-Team begleitet\; Einlass ab 18.\n\nhttps://rave.wien/e/2
+ 026-12-31-nye-gala
+URL:https://rave.wien/e/2026-12-31-nye-gala
 END:VEVENT
 END:VCALENDAR

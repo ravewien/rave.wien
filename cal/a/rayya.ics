@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T120000
-SUMMARY:New Years Eve at PRST Club
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Tzena\, Felix Rupprecht\, Gilista\, Julani\, LiSSTN\, Reinhar
- d Zach\, Rizmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nD
- er alljährliche Silvester-Marathon im PRST – bis Neujahr zu Mittag.\n
- \nhttps://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
-URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
-END:VEVENT
-BEGIN:VEVENT
 UID:2025-09-25-groove-revival-w-rayya@rave.wien
 DTSTAMP:20250925T000000Z
 DTSTART;VALUE=DATE:20250925
@@ -88,5 +75,18 @@ DESCRIPTION:Apua\, Marco Monaco\, Rayya\nEintritt: 10–15 € / Studiere
  ive\, Awareness-Team vor Ort.\n\nhttps://rave.wien/e/2026-12-17-donnerst
  ag-nacht-apua-friends
 URL:https://rave.wien/e/2026-12-17-donnerstag-nacht-apua-friends
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T120000
+SUMMARY:New Years Eve at PRST Club
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Tzena\, Felix Rupprecht\, Gilista\, Julani\, LiSSTN\, Reinhar
+ d Zach\, Rizmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nD
+ er alljährliche Silvester-Marathon im PRST – bis Neujahr zu Mittag.\n
+ \nhttps://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
+URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 END:VEVENT
 END:VCALENDAR

@@ -26,17 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-infract@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T060000
-SUMMARY:INFRACT
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Sequent\, MEIOSISS\nEintritt: 10 €\n\nhttps://rave.wien/e/2
- 026-12-31-infract
-URL:https://rave.wien/e/2026-12-31-infract
-END:VEVENT
-BEGIN:VEVENT
 UID:2025-02-21-contrast-x-10-yrs-at-grelle-forelle@rave.wien
 DTSTAMP:20250221T000000Z
 DTSTART;VALUE=DATE:20250221
@@ -115,5 +104,16 @@ DESCRIPTION:Dru\, IDENMIND\, Rudolfode\, Sequent\nVeranstalter: BASST SCH
  hlt man\, was man möchte\, danach kostet der Eintritt 5 €.\n\nhttps:/
  /rave.wien/e/2026-12-07-basst-scho-presents-dru
 URL:https://rave.wien/e/2026-12-07-basst-scho-presents-dru
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-infract@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:INFRACT
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Sequent\, MEIOSISS\nEintritt: 10 €\n\nhttps://rave.wien/e/2
+ 026-12-31-infract
+URL:https://rave.wien/e/2026-12-31-infract
 END:VEVENT
 END:VCALENDAR

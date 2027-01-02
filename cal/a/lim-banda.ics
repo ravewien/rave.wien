@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-saturnalia-2027-magika-nye@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T180000
-DTEND;TZID=Europe/Vienna:20270101T130000
-SUMMARY:SATURNALIA 2027 – MAGIKA NYE
-LOCATION:Motorenwerk\, Altmannsdorfer Straße 144\, 1230 Wien
-DESCRIPTION:Djane Stone\, Bass\, kolobok\, Patrik Pagan\, Vanessa Sa\, Li
- m Banda\nVeranstalter: Magika\nEintritt: ab 20 €\n\nDas Kollektiv Magi
- ka feiert Silvester unter dem Motto „Saturnalia – Welcome to Circtop
- ia“: 19 Stunden bis in den Neujahrstag. Techno Airlines und RA führen
-  zwei Einträge (31.12. ab 19 Uhr und 1.1. ab 0 Uhr) mit demselben Line-
- up.\n\nhttps://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
-URL:https://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-20-fish-market-w-altinbas-annika-stein-gerald-vdh@rave.wien
 DTSTAMP:20261120T000000Z
 DTSTART;TZID=Europe/Vienna:20261120T230000
@@ -100,5 +85,20 @@ DESCRIPTION:The Trip\, Bambi-S\, Lim Banda\nEintritt: ab 15 € (Early Bi
   sind noch nicht veröffentlicht.\n\nhttps://rave.wien/e/2026-12-18-prst
  -invites-the-trip
 URL:https://rave.wien/e/2026-12-18-prst-invites-the-trip
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-saturnalia-2027-magika-nye@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T180000
+DTEND;TZID=Europe/Vienna:20270101T130000
+SUMMARY:SATURNALIA 2027 – MAGIKA NYE
+LOCATION:Motorenwerk\, Altmannsdorfer Straße 144\, 1230 Wien
+DESCRIPTION:Djane Stone\, Bass\, kolobok\, Patrik Pagan\, Vanessa Sa\, Li
+ m Banda\nVeranstalter: Magika\nEintritt: ab 20 €\n\nDas Kollektiv Magi
+ ka feiert Silvester unter dem Motto „Saturnalia – Welcome to Circtop
+ ia“: 19 Stunden bis in den Neujahrstag. Techno Airlines und RA führen
+  zwei Einträge (31.12. ab 19 Uhr und 1.1. ab 0 Uhr) mit demselben Line-
+ up.\n\nhttps://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
+URL:https://rave.wien/e/2026-12-31-saturnalia-2027-magika-nye
 END:VEVENT
 END:VCALENDAR

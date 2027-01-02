@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T120000
-SUMMARY:New Years Eve at PRST Club
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Tzena\, Felix Rupprecht\, Gilista\, Julani\, LiSSTN\, Reinhar
- d Zach\, Rizmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nD
- er alljährliche Silvester-Marathon im PRST – bis Neujahr zu Mittag.\n
- \nhttps://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
-URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-07-wu-wolves-x-prst@rave.wien
 DTSTAMP:20270107T000000Z
 DTSTART;TZID=Europe/Vienna:20270107T230000
@@ -3745,5 +3732,18 @@ DESCRIPTION:Anna Ullrich\, TAUSEND2Ø\, Krawallbarbie\, DJ Shady MF\, Diz
  zyDray\, MARØ\nEintritt: 10 €\n\nhttps://rave.wien/e/2026-12-26-anna-
  ullrich-pres-achterbahn-allstars
 URL:https://rave.wien/e/2026-12-26-anna-ullrich-pres-achterbahn-allstars
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T120000
+SUMMARY:New Years Eve at PRST Club
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Tzena\, Felix Rupprecht\, Gilista\, Julani\, LiSSTN\, Reinhar
+ d Zach\, Rizmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nD
+ er alljährliche Silvester-Marathon im PRST – bis Neujahr zu Mittag.\n
+ \nhttps://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
+URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 END:VEVENT
 END:VCALENDAR

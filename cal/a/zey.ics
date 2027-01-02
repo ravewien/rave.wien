@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-ashida-park-x-underworld-nye-2027@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T070000
-SUMMARY:Ashida Park x Underworld NYE 2027
-LOCATION:Opera Club\, Mittersteig 30\, 1040 Wien
-DESCRIPTION:acideplastique\, Amblio\, Antonia XM\, Xavior™\, CHAYA\, es
- ti\, zey\n\nhttps://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-
- 2027
-URL:https://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-05-rauhnacht-palestine-fundraiser-club@rave.wien
 DTSTAMP:20270105T000000Z
 DTSTART;TZID=Europe/Vienna:20270105T210000
@@ -106,5 +94,17 @@ DESCRIPTION:Chinyere\, zey\, Linko\, Atlana\nVeranstalter: PURRR\, TECHNO
  Flyer waren beim Abruf nicht verfügbar\; Details stehen auf der RA-Even
  tseite.\n\nhttps://rave.wien/e/2026-12-05-purrr-x-technolot
 URL:https://rave.wien/e/2026-12-05-purrr-x-technolot
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-ashida-park-x-underworld-nye-2027@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T070000
+SUMMARY:Ashida Park x Underworld NYE 2027
+LOCATION:Opera Club\, Mittersteig 30\, 1040 Wien
+DESCRIPTION:acideplastique\, Amblio\, Antonia XM\, Xavior™\, CHAYA\, es
+ ti\, zey\n\nhttps://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-
+ 2027
+URL:https://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-2027
 END:VEVENT
 END:VCALENDAR

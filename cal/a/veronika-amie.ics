@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T120000
-SUMMARY:New Years Eve at PRST Club
-LOCATION:PRST\, Praterstraße 18\, 1020 Wien
-DESCRIPTION:Tzena\, Felix Rupprecht\, Gilista\, Julani\, LiSSTN\, Reinhar
- d Zach\, Rizmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nD
- er alljährliche Silvester-Marathon im PRST – bis Neujahr zu Mittag.\n
- \nhttps://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
-URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
-END:VEVENT
-BEGIN:VEVENT
 UID:2024-07-13-flashback-techno-classics-pompadour-grelle-forell@rave.wien
 DTSTAMP:20240713T000000Z
 DTSTART;TZID=Europe/Vienna:20240713T230000
@@ -82,5 +69,18 @@ DESCRIPTION:Veronika Amie\, Paul Panther\, Philipp Blecha\nVeranstalter:
  s-Team vor Ort\; Set-Zeiten wurden nicht veröffentlicht.\n\nhttps://rav
  e.wien/e/2026-11-14-club-pompadour
 URL:https://rave.wien/e/2026-11-14-club-pompadour
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-new-years-eve-at-prst-club@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T120000
+SUMMARY:New Years Eve at PRST Club
+LOCATION:PRST\, Praterstraße 18\, 1020 Wien
+DESCRIPTION:Tzena\, Felix Rupprecht\, Gilista\, Julani\, LiSSTN\, Reinhar
+ d Zach\, Rizmo\, Rayya\, Stipo\, Veronika Amie\nEintritt: ab 20 €\n\nD
+ er alljährliche Silvester-Marathon im PRST – bis Neujahr zu Mittag.\n
+ \nhttps://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
+URL:https://rave.wien/e/2026-12-31-new-years-eve-at-prst-club
 END:VEVENT
 END:VCALENDAR

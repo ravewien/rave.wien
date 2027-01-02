@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-new-year-s-eve@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T230000
-DTEND;TZID=Europe/Vienna:20270101T040000
-SUMMARY:New Year's Eve
-LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
-DESCRIPTION:Eintritt: 35–45 € (Last Release\, je nach Einlasszeit) / 
- VIP-Stage-Ticket 149 €\n\nSilvester im O – der Klub unter der Staats
- oper\, drei Floors mit eigenem Sound: Core mit Hits & Classics\, Orbit m
- it Melodic House & Techno\, Konsulat mit Hip-Hop & Urban. DJs noch nicht
-  genannt. Beginn 23:00\, ab 18\, Dresscode casual chic. Last-Release-Tic
- kets kosten je nach Einlasszeit 32 € (vor 0 Uhr)\, 37 € (vor 2 Uhr) 
- oder 42 € (ganze Nacht)\; das limitierte VIP-Stage-Ticket mit Fast Lan
- e\, Garderobe und Bereich hinter dem DJ-Pult 149 €.\n\nhttps://rave.wi
- en/e/2026-12-31-new-year-s-eve
-URL:https://rave.wien/e/2026-12-31-new-year-s-eve
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-01-2027-transmission@rave.wien
 DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Vienna:20270101T230000
@@ -138,6 +120,20 @@ DESCRIPTION:Korter\, Philthy\, Yunique.\nVeranstalter: ACT OUT\nEintritt:
  ations geht es jetzt mitten ins Wiener Nachtleben. It’s time to go all
   in.\n\nhttps://rave.wien/e/2027-02-04-act-out
 URL:https://rave.wien/e/2027-02-04-act-out
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-02-05-one-more-time@rave.wien
+DTSTAMP:20270205T000000Z
+DTSTART;TZID=Europe/Vienna:20270205T230000
+DTEND;TZID=Europe/Vienna:20270206T040000
+SUMMARY:ONE MORE TIME
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Eintritt: 15 €\n\nWir erwecken die guten alten Zeiten des n
+ och „richtigen Technos“ und der Buffalo-Plateauschuhe\, der Nike-Kap
+ pen und Lacoste-Polos wieder zum Leben. Die DJ-Helden aus den 90er- und 
+ 2000er-Jahren kommen in den O-Klub und lassen es noch einmal so richtig 
+ krachen.\n\nhttps://rave.wien/e/2027-02-05-one-more-time
+URL:https://rave.wien/e/2027-02-05-one-more-time
 END:VEVENT
 BEGIN:VEVENT
 UID:2027-02-12-schrotthagen@rave.wien
@@ -365,5 +361,23 @@ DESCRIPTION:Eintritt: 8–12 € / Stage-Ticket 49 €\n\nMonatliche „T
  ginn 23:00\, Tickets 8–12 €\, Dresscode casual chic.\n\nhttps://rave
  .wien/e/2026-12-18-december-transmission
 URL:https://rave.wien/e/2026-12-18-december-transmission
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-new-year-s-eve@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:New Year's Eve
+LOCATION:O der Klub\, Opernring/Operngasse\, 1010 Wien
+DESCRIPTION:Eintritt: 35–45 € (Last Release\, je nach Einlasszeit) / 
+ VIP-Stage-Ticket 149 €\n\nSilvester im O – der Klub unter der Staats
+ oper\, drei Floors mit eigenem Sound: Core mit Hits & Classics\, Orbit m
+ it Melodic House & Techno\, Konsulat mit Hip-Hop & Urban. DJs noch nicht
+  genannt. Beginn 23:00\, ab 18\, Dresscode casual chic. Last-Release-Tic
+ kets kosten je nach Einlasszeit 32 € (vor 0 Uhr)\, 37 € (vor 2 Uhr) 
+ oder 42 € (ganze Nacht)\; das limitierte VIP-Stage-Ticket mit Fast Lan
+ e\, Garderobe und Bereich hinter dem DJ-Pult 149 €.\n\nhttps://rave.wi
+ en/e/2026-12-31-new-year-s-eve
+URL:https://rave.wien/e/2026-12-31-new-year-s-eve
 END:VEVENT
 END:VCALENDAR

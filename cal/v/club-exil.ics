@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-addicted-to-pressure-30h-nye-rave@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T040000
-SUMMARY:Addicted to Pressure 30h NYE Rave
-LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
-DESCRIPTION:Adam Vandal\, Sevenum Six\, Enko\, Ling Ling\, TMH aka Tim Ha
- ze\nVeranstalter: Addicted to Pressure\nEintritt: 23 €\n\nSilvester-Ra
- ve von Addicted to Pressure im Club Exil\, angekündigt als 30-Stunden-R
- ave („2027 starts with a bang!“) mit Acid\, Tekno\, Techno\, Rave\, 
- Mental und Trash. Los geht es am 31. Dezember um 22:00\, Schluss ist lau
- t Ticketshop am 2. Jänner um 04:00. Im Lineup stehen Adam Vandal\, Seve
- num Six\, Enko\, Ling Ling und TMH aka Tim Haze. Tickets gibt es im Exil
- -Ticketshop um 23 €.\n\nhttps://rave.wien/e/2026-12-31-addicted-to-pre
- ssure-30h-nye-rave
-URL:https://rave.wien/e/2026-12-31-addicted-to-pressure-30h-nye-rave
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-23-kranke-welt@rave.wien
 DTSTAMP:20270123T000000Z
 DTSTART;TZID=Europe/Vienna:20270123T220000
@@ -678,5 +660,23 @@ DESCRIPTION:Sabina\, Max Kernmayer\, Tinutus\, Frau Hofmann\, Saint A\, F
  renztes Kontingent an Sozialtickets ist per Mail anfragbar.\n\nhttps://r
  ave.wien/e/2026-12-19-zusammenkommen-16
 URL:https://rave.wien/e/2026-12-19-zusammenkommen-16
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-addicted-to-pressure-30h-nye-rave@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:Addicted to Pressure 30h NYE Rave
+LOCATION:Club Exil\, Marktstraße 13A\, 2331 Vösendorf Wien
+DESCRIPTION:Adam Vandal\, Sevenum Six\, Enko\, Ling Ling\, TMH aka Tim Ha
+ ze\nVeranstalter: Addicted to Pressure\nEintritt: 23 €\n\nSilvester-Ra
+ ve von Addicted to Pressure im Club Exil\, angekündigt als 30-Stunden-R
+ ave („2027 starts with a bang!“) mit Acid\, Tekno\, Techno\, Rave\, 
+ Mental und Trash. Los geht es am 31. Dezember um 22:00\, Schluss ist lau
+ t Ticketshop am 2. Jänner um 04:00. Im Lineup stehen Adam Vandal\, Seve
+ num Six\, Enko\, Ling Ling und TMH aka Tim Haze. Tickets gibt es im Exil
+ -Ticketshop um 23 €.\n\nhttps://rave.wien/e/2026-12-31-addicted-to-pre
+ ssure-30h-nye-rave
+URL:https://rave.wien/e/2026-12-31-addicted-to-pressure-30h-nye-rave
 END:VEVENT
 END:VCALENDAR

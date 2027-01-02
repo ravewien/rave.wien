@@ -26,29 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-nye2027-grelle-forelle@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T060000
-SUMMARY:NYE2027 | Grelle Forelle
-LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
-DESCRIPTION:Mainfloor: Marcel Fengler\, Steya\, Alex Maurer\, Manu:ra\, P
- urrdition\, Kat Ze\nKitchen: Alice\, Bambalan\, Foxloe\, Schoenhofer\, V
- erleger\nEintritt: VVK über Eventim Light ausverkauft (Phasen 15–25 
- €)\; Abendkassa ab 22:00\n\nSilvester in der Grelle Forelle: Der Club 
- an der Spittelauer Lände feiert den Jahreswechsel 2026/27 mit der eigen
- en Nacht „NYE2027“ (Veranstalter laut oeticket Turbo-Projects\, die 
- Betreiberfirma der Grelle Forelle). Am Mainfloor spielen Marcel Fengler 
- b2b Steya – Fengler ist langjähriger Berghain-Resident und Techno-Pro
- duzent aus Berlin –\, dazu Alex Maurer\, Manu:ra sowie Purrdition b2b 
- Kat Ze. Die Kitchen bespielen Alice\, Bambalan\, Foxloe\, Schoenhofer un
- d Verleger. Einlass und Abendkassa ab 22:00\; der Vorverkauf über den T
- icketshop der Grelle Forelle (Eventim Light\, Phasen 15–25 €) ist la
- ut Stand 14.12. vollständig ausverkauft\; oeticket führt den Abend ebe
- nfalls.\n\nhttps://rave.wien/e/2026-12-31-nye2027-grelle-forelle
-URL:https://rave.wien/e/2026-12-31-nye2027-grelle-forelle
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-08-george-radsport-grelle-forelle-club-night@rave.wien
 DTSTAMP:20270108T000000Z
 DTSTART;TZID=Europe/Vienna:20270108T230000
@@ -3957,5 +3934,28 @@ DESCRIPTION:Malugi\, Vivienna\, Aschenbrenner\, Chiara Allnutt\, MARØ\,
  ase One und Two nicht mehr verfügbar).\n\nhttps://rave.wien/e/2026-12-1
  9-15yrs-grelle-forelle-malugi
 URL:https://rave.wien/e/2026-12-19-15yrs-grelle-forelle-malugi
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-nye2027-grelle-forelle@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:NYE2027 | Grelle Forelle
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Marcel Fengler\, Steya\, Alex Maurer\, Manu:ra\, Purrdition\,
+  Kat Ze\, Alice\, Bambalan\, Foxloe\, Schoenhofer\, Verleger\nEintritt: 
+ VVK über Eventim Light ausverkauft (Phasen 15–25 €)\; Abendkassa ab
+  22:00\n\nSilvester in der Grelle Forelle: Der Club an der Spittelauer L
+ ände feiert den Jahreswechsel 2026/27 mit der eigenen Nacht „NYE2027
+ “ (Veranstalter laut oeticket Turbo-Projects\, die Betreiberfirma der 
+ Grelle Forelle). Am Mainfloor spielen Marcel Fengler b2b Steya – Fengl
+ er ist langjähriger Berghain-Resident und Techno-Produzent aus Berlin 
+ –\, dazu Alex Maurer\, Manu:ra sowie Purrdition b2b Kat Ze. Die Kitche
+ n bespielen Alice\, Bambalan\, Foxloe\, Schoenhofer und Verleger. Einlas
+ s und Abendkassa ab 22:00\; der Vorverkauf über den Ticketshop der Grel
+ le Forelle (Eventim Light\, Phasen 15–25 €) ist laut Stand 14.12. vo
+ llständig ausverkauft\; oeticket führt den Abend ebenfalls.\n\nhttps:/
+ /rave.wien/e/2026-12-31-nye2027-grelle-forelle
+URL:https://rave.wien/e/2026-12-31-nye2027-grelle-forelle
 END:VEVENT
 END:VCALENDAR

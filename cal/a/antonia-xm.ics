@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-ashida-park-x-underworld-nye-2027@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T070000
-SUMMARY:Ashida Park x Underworld NYE 2027
-LOCATION:Opera Club\, Mittersteig 30\, 1040 Wien
-DESCRIPTION:acideplastique\, Amblio\, Antonia XM\, Xavior™\, CHAYA\, es
- ti\, zey\n\nhttps://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-
- 2027
-URL:https://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-16-hypertrash-x-rosarote-bar-pres-gfoty@rave.wien
 DTSTAMP:20270116T000000Z
 DTSTART;TZID=Europe/Vienna:20270116T223000
@@ -48,5 +36,17 @@ DESCRIPTION:GFOTY\, FVLCRVM\, Antonia XM\, yarx\, Peter Puenktlich\, hapu
  k\nVeranstalter: Hypertrash\nEintritt: VVK 15 € / AK 18 €\n\nhttps:/
  /rave.wien/e/2027-01-16-hypertrash-x-rosarote-bar-pres-gfoty
 URL:https://rave.wien/e/2027-01-16-hypertrash-x-rosarote-bar-pres-gfoty
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-ashida-park-x-underworld-nye-2027@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T235900
+DTEND;TZID=Europe/Vienna:20270101T070000
+SUMMARY:Ashida Park x Underworld NYE 2027
+LOCATION:Opera Club\, Mittersteig 30\, 1040 Wien
+DESCRIPTION:acideplastique\, Amblio\, Antonia XM\, Xavior™\, CHAYA\, es
+ ti\, zey\n\nhttps://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-
+ 2027
+URL:https://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-2027
 END:VEVENT
 END:VCALENDAR

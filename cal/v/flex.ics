@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-the-hive-new-year-s-special-2027@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T230000
-DTEND;TZID=Europe/Vienna:20270101T040000
-SUMMARY:THE HIVE New Year's Special 2027
-LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
-DESCRIPTION:Document One\, Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H\,
-  2FOUR2FIVE\nVeranstalter: The Hive\nEintritt: 15–18 € VVK (Phase 1 
- 15 €\, Phase 2 18 €\; Early Bird 12 € ausverkauft) / AK 20 €\n\n
- Die Drum-&-Bass-Reihe THE HIVE feiert Silvester im Flex. Headliner ist d
- as britische Duo Document One\, dazu Drum Dad & Bass Boy\, DNBreak\, Buz
- z\, 5HA5H und 2FOUR2FIVE. Einlass ab 23 Uhr.\n\nhttps://rave.wien/e/2026
- -12-31-the-hive-new-year-s-special-2027
-URL:https://rave.wien/e/2026-12-31-the-hive-new-year-s-special-2027
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-08-high-voltage-fairies-in-the-pit@rave.wien
 DTSTAMP:20270108T000000Z
 DTSTART;TZID=Europe/Vienna:20270108T230000
@@ -268,5 +252,21 @@ DESCRIPTION:AC13\, Pythius\, Demased\, Splinta\, Concept One\, Mina\, Sch
  Abendkassa und im Vorverkauf über ticket.io\; einen Preis nennt das Fle
  x noch nicht.\n\nhttps://rave.wien/e/2026-12-19-switch
 URL:https://rave.wien/e/2026-12-19-switch
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-the-hive-new-year-s-special-2027@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T230000
+DTEND;TZID=Europe/Vienna:20270101T040000
+SUMMARY:THE HIVE New Year's Special 2027
+LOCATION:Flex\, Augartenbrücke 1\, 1010 Wien
+DESCRIPTION:Document One\, Drum Dad & Bass Boy\, DNBreak\, Buzz\, 5HA5H\,
+  2FOUR2FIVE\nVeranstalter: The Hive\nEintritt: 15–18 € VVK (Phase 1 
+ 15 €\, Phase 2 18 €\; Early Bird 12 € ausverkauft) / AK 20 €\n\n
+ Die Drum-&-Bass-Reihe THE HIVE feiert Silvester im Flex. Headliner ist d
+ as britische Duo Document One\, dazu Drum Dad & Bass Boy\, DNBreak\, Buz
+ z\, 5HA5H und 2FOUR2FIVE. Einlass ab 23 Uhr.\n\nhttps://rave.wien/e/2026
+ -12-31-the-hive-new-year-s-special-2027
+URL:https://rave.wien/e/2026-12-31-the-hive-new-year-s-special-2027
 END:VEVENT
 END:VCALENDAR

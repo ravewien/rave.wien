@@ -26,17 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-infract@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T060000
-SUMMARY:INFRACT
-LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
-DESCRIPTION:Sequent\, MEIOSISS\nEintritt: 10 €\n\nhttps://rave.wien/e/2
- 026-12-31-infract
-URL:https://rave.wien/e/2026-12-31-infract
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-22-funkloch-charged-003@rave.wien
 DTSTAMP:20270122T000000Z
 DTSTART;TZID=Europe/Vienna:20270122T235900
@@ -71,5 +60,16 @@ DESCRIPTION:Jules Foe\, Lila Gold\, MEIOSISS\nVeranstalter: MEIOSISS\, Ho
  m Titel „HOT & FLIRTY #6“.\n\nhttps://rave.wien/e/2026-11-14-hot-n-w
  et
 URL:https://rave.wien/e/2026-11-14-hot-n-wet
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-infract@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:INFRACT
+LOCATION:Club Lucia\, U-Bahnbogen 24–25\, 1080 Wien
+DESCRIPTION:Sequent\, MEIOSISS\nEintritt: 10 €\n\nhttps://rave.wien/e/2
+ 026-12-31-infract
+URL:https://rave.wien/e/2026-12-31-infract
 END:VEVENT
 END:VCALENDAR

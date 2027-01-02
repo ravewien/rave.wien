@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-auslander-haus-new-year-s-party@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T220000
-DTEND;TZID=Europe/Vienna:20270101T060000
-SUMMARY:Ausländer Haus New Year's Party
-LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
-DESCRIPTION:DJ Scarf\, Djane Stone\, DJ Zidi\, Lucy Bakanal\nVeranstalter
- : Ausländer Haus\nEintritt: Early Bird 13\,65 € / Online 17\,85 €\n
- \nSilvesterparty der Wiener Reihe Ausländer HAUS! im Celeste: laut Ank
- ündigung Beats aus dem Globalen Süden und hüftschwingende Tunes\, gef
- eiert wird bis open end. An den Decks stehen laut Programm des Celeste D
- J Scarf\, Djane Stone\, DJ Zidi und Lucy Bakanal. Das Celeste nennt 23:5
- 9 bis 8 Uhr\, der Ticketshop Einlass ab 23:30 und Beginn um Mitternacht.
-  Tickets online 17\,85 € (Early Bird 13\,65 € nicht mehr verfügbar)
- .\n\nhttps://rave.wien/e/2026-12-31-auslander-haus-new-year-s-party
-URL:https://rave.wien/e/2026-12-31-auslander-haus-new-year-s-party
-END:VEVENT
-BEGIN:VEVENT
 UID:2027-01-24-between-us-x-emdb@rave.wien
 DTSTAMP:20270124T000000Z
 DTSTART;TZID=Europe/Vienna:20270124T220000
@@ -775,5 +757,23 @@ DESCRIPTION:Grelka\, Georg Stögermayer\, Captain of None\, Ssnurssla\, A
  en diskriminierendes Verhalten.\n\nhttps://rave.wien/e/2026-12-19-sama-r
  ecordings-pres-schweben
 URL:https://rave.wien/e/2026-12-19-sama-recordings-pres-schweben
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-auslander-haus-new-year-s-party@rave.wien
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Vienna:20261231T220000
+DTEND;TZID=Europe/Vienna:20270101T060000
+SUMMARY:Ausländer Haus New Year's Party
+LOCATION:Celeste\, Hamburgerstraße 18\, 1050 Wien
+DESCRIPTION:DJ Scarf\, Djane Stone\, DJ Zidi\, Lucy Bakanal\nVeranstalter
+ : Ausländer Haus\nEintritt: Early Bird 13\,65 € / Online 17\,85 €\n
+ \nSilvesterparty der Wiener Reihe Ausländer HAUS! im Celeste: laut Ank
+ ündigung Beats aus dem Globalen Süden und hüftschwingende Tunes\, gef
+ eiert wird bis open end. An den Decks stehen laut Programm des Celeste D
+ J Scarf\, Djane Stone\, DJ Zidi und Lucy Bakanal. Das Celeste nennt 23:5
+ 9 bis 8 Uhr\, der Ticketshop Einlass ab 23:30 und Beginn um Mitternacht.
+  Tickets online 17\,85 € (Early Bird 13\,65 € nicht mehr verfügbar)
+ .\n\nhttps://rave.wien/e/2026-12-31-auslander-haus-new-year-s-party
+URL:https://rave.wien/e/2026-12-31-auslander-haus-new-year-s-party
 END:VEVENT
 END:VCALENDAR

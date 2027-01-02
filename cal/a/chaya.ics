@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//rave.wien//Kalender//DE
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:CHAYA · rave.wien
+X-WR-CALNAME:Chaya · rave.wien
 X-WR-TIMEZONE:Europe/Vienna
 X-WR-CALDESC:Termine von rave.wien – aktualisiert sich automatisch
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
@@ -26,15 +26,15 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-12-31-ashida-park-x-underworld-nye-2027@rave.wien
-DTSTAMP:20261231T000000Z
-DTSTART;TZID=Europe/Vienna:20261231T235900
-DTEND;TZID=Europe/Vienna:20270101T070000
-SUMMARY:Ashida Park x Underworld NYE 2027
-LOCATION:Opera Club\, Mittersteig 30\, 1040 Wien
-DESCRIPTION:acideplastique\, Amblio\, Antonia XM\, Xavior™\, CHAYA\, es
- ti\, zey\n\nhttps://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-
- 2027
-URL:https://rave.wien/e/2026-12-31-ashida-park-x-underworld-nye-2027
+UID:2025-06-18-polyamor-vienna@rave.wien
+DTSTAMP:20250618T000000Z
+DTSTART;VALUE=DATE:20250618
+DTEND;VALUE=DATE:20250619
+SUMMARY:Polyamor Vienna
+LOCATION:Grelle Forelle\, Spittelauer Lände 12\, 1090 Wien
+DESCRIPTION:Cleopard2000\, Elotrance\, Justin Tinderdate\, Vivienna\, Cha
+ ya\, Armin Hermann\, Serafin\nVeranstalter: Polyamor\n\nhttps://rave.wie
+ n/e/2025-06-18-polyamor-vienna
+URL:https://rave.wien/e/2025-06-18-polyamor-vienna
 END:VEVENT
 END:VCALENDAR
