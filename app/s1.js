@@ -1,0 +1,1 @@
+/* Versionskennung der Daten (winzige Datei, immer frisch) */(()=>{if(/(^|\.)rave\.wien$/.test(location.hostname))document.write('<script src="/ver.js?t='+Math.floor(Date.now()/60000)+'"><\/script>')})()

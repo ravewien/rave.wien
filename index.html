@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-BLnrLSiBOO+11mcKPCnmo4V/AoW+sV10DyW/sBtB78k=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-VF1tVTQead1QLdG91Wm3t5zdGfOTnUouPEr00NzGwvs=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UwTgCtsmuVD6kKljVTDlZpsPIj2HEVUMEbfnueqjp54=' 'sha256-it0K3qzdTyrMa3xeJ1F724GB6zXPL6LNRgjahQe1omc=' 'sha256-jFBE86HtYhw0oCMzlAOiSDOnoaZnLhb7kU2/whMJD/k=' 'sha256-Pqd6juWkLbqRC13d46A4u9qXhGWJ/DhH2r/9DAddk00=' 'sha256-BLnrLSiBOO+11mcKPCnmo4V/AoW+sV10DyW/sBtB78k=' 'sha256-1OsrFcTt5HN3jpNbhuSgylTDmcxVCtxEtADiyxyowvg=' 'sha256-/WCk2wbAkS0vhqZuVoBgRkkNMX7sQJgozyQeGL+9XbE=' 'sha256-ElrbmS6vI10T9AKIeADMn8lnpNmEng9Ct7Ep7RP/5E8=' 'sha256-Ok6VE/H4RDOKjSTIEuiBZKFTV41TBJO4SrVAcPsNZdE='; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: https:; frame-src https://w.soundcloud.com https://www.mixcloud.com https://player-widget.mixcloud.com https://open.spotify.com; connect-src 'self' https://ravedotwien.goatcounter.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="description" content="Alle Techno-, House- und Rave-Events in Wien auf einen Blick: Lineups, Timetables, Preise, Locations, Kollektive und Artists – täglich aktualisiert.">
 <meta property="og:site_name" content="rave.wien">
@@ -2008,10 +2008,12 @@ function renderArtists(ev){
   $("out").innerHTML=`<div class="xlist x-art">${xheadHTML("art")}${withLetters(rows,html)}${hid?`<p class="xhid">${l.artHidden.replace("{n}",hid)}</p>`:""}</div>`;
 }
 const EMBED=/(^|\.)rave\.wien$/.test(location.hostname);
+/* Event-Adresse /e/<id>: dieselbe App, die Karte ist beim Start schon offen (siehe .github/scripts/event-karten.js) */
+const EVS=document.documentElement.dataset.ev||"",aufEvs=()=>!!EVS&&location.pathname.startsWith("/e/");
 const GCQ=[];function gc(path,title,event){if(!EMBED)return;const o={path,title:title||path,event:!!event};try{if(window.goatcounter&&window.goatcounter.count)window.goatcounter.count(o);else GCQ.push(o)}catch(_){}}
-if(EMBED){try{window.goatcounter={no_onload:false};const sc=document.createElement("script");sc.async=true;sc.src="/vendor/count.js";sc.dataset.goatcounter="https://ravedotwien.goatcounter.com/count";
-  {const sp=new URLSearchParams(location.search);const src=(sp.get("ref")||sp.get("q")||sp.get("utm_source")||"").trim().slice(0,60);
-    if(src==="geteilt"){const h=decodeURIComponent(location.hash.slice(1)).slice(0,90);GCQ.push({path:"geteilt/"+(h||"start"),title:"Geteilter Link geöffnet"+(h?": "+h:""),event:true})}
+if(EMBED){try{window.goatcounter=EVS?{no_onload:false,path:"/",title:"rave.wien"}:{no_onload:false};const sc=document.createElement("script");sc.async=true;sc.src="/vendor/count.js";sc.dataset.goatcounter="https://ravedotwien.goatcounter.com/count";
+  {const sp=new URLSearchParams(location.search);const src=(sp.get("ref")||sp.get("q")||sp.get("utm_source")||(EVS?(/^https?:\/\/([^/]+\.)?(google|bing|duckduckgo|ecosia|startpage|qwant)\./.test(document.referrer)?"suche-event":"geteilt"):"")).trim().slice(0,60);
+    if(src==="geteilt"){const h=decodeURIComponent(location.hash.slice(1)||EVS).slice(0,90);GCQ.push({path:"geteilt/"+(h||"start"),title:"Geteilter Link geöffnet"+(h?": "+h:""),event:true})}
     else if(src){const k=src==="st"?"sticker":src.toLowerCase().replace(/[^a-z0-9äöüß_-]+/g,"-");GCQ.push({path:k==="sticker"?"sticker":"quelle/"+k,title:k==="sticker"?"QR-Sticker gescannt":"Quelle: "+src,event:true})}
     try{if(src)history.replaceState(history.state,"",location.pathname+location.hash)}catch(_){}}sc.onload=()=>{setTimeout(()=>{while(GCQ.length&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count(GCQ.shift())},300)};document.head.appendChild(sc)}catch(_){}}
 const scEmbed=u=>`<iframe class="sc" title="SoundCloud" loading="lazy" allow="autoplay" src="https://w.soundcloud.com/player/?url=${encodeURIComponent(u)}&color=%231f8bff&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false&visual=false"></iframe>`;
@@ -2429,6 +2431,7 @@ const WICON={cal:'<svg viewBox="0 0 16 16"><path fill="none" stroke="currentColo
   search:'<svg viewBox="0 0 16 16"><circle cx="6.8" cy="6.8" r="4.3" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 10l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>',
   check:"✓",fav:"★",abo:ICAL,sc:ICPLAY};
 function renderDeck(){
+  const vk=$("vorab");if(vk)vk.remove();
   const rc=$("rcol");const keep=new Set();const l=L();
   st.cards.forEach(c=>{const key=ck(c);keep.add(key);let el=CEL[key];if(!el){el=document.createElement("section");el.setAttribute("aria-live","polite");rc.appendChild(el);CEL[key]=el;el.dataset.fresh=1}
     el.className="deck k-"+c.k;el.dataset.card=key;const sc=el.scrollTop;
@@ -2480,8 +2483,8 @@ function renderEv(dk,id){
 const shareURL=e=>"https://rave.wien/e/"+e.id;
 const shareK=(k,n)=>"https://rave.wien/"+k+"/"+slug(n);
 function fromSlug(k,sl){const pool=k==="a"?ALLART():k==="c"?[...UNI.c,...EV.flatMap(e=>e.coll)]:UNI.v;const t=slug(sl);return pool.find(n=>slug(n)===t)||(k==="v"?Object.keys(VINFO).find(n=>aliasOf("v",n).some(x=>slug(x)===t)):undefined)}
-function setHash(id){try{if(id){if(location.hash!=="#"+id)history.replaceState(history.state,"","#"+id)}else if(location.hash)history.replaceState(history.state,"",location.pathname+location.search)}catch(_){}}
-function fromHash(){const id=decodeURIComponent((location.hash||"").slice(1));if(!id)return;
+function setHash(id){try{if(aufEvs()){if(id===EVS&&!location.hash)return;history.replaceState(history.state,"","/"+location.search+(id?"#"+id:""));return}if(id){if(location.hash!=="#"+id)history.replaceState(history.state,"","#"+id)}else if(location.hash)history.replaceState(history.state,"",location.pathname+location.search)}catch(_){}}
+function fromHash(){const id=decodeURIComponent((location.hash||"").slice(1))||(aufEvs()?EVS:"");if(!id)return;
   if(id==="impressum"||id==="datenschutz"){setTimeout(()=>openLegal(id==="impressum"?"imp":"ds"),0);return}
   const lk=!FHDONE;FHDONE=1;const m=/^([acv])\/(.+)$/.exec(id);if(m){const n=fromSlug(m[1],m[2]);if(n){const k={a:"art",c:"col",v:"ven"}[m[1]];addCard(k,n);gcCard(k,n,lk)}return}
   const e=EV.find(x=>x.id===id)||EV.find(x=>id.startsWith(x.d)&&(x.id.startsWith(id)||id.startsWith(x.id)));if(e){addCard("ev",e.id);gcCard("ev",e.id,lk);if(st.view==="cal")st.month=e.d.slice(0,7)}else if(PBYID[id]){addCard("ev",id);gcCard("ev",id,lk)}else if(ALL.some(x=>x.id===id)){st.gone=true}}
@@ -2749,7 +2752,7 @@ function hasSaved(){try{return !!localStorage.getItem(FKEY)}catch(_){return fals
 function loadSaved(){try{const o=JSON.parse(localStorage.getItem(FKEY)||"null");if(!o)return;FK.forEach(k=>{if(Array.isArray(o[k]))st[k]=new Set(o[k]);if(o.x&&Array.isArray(o.x[k]))st.x[k]=new Set(o.x[k])});}catch(_){}}
 applyZ();placeSearch();loadSaved();fromHash();render();setTop();sidePeek();
 function zuLink(){const id=st.sel;if(!id)return;let n=0;const go=()=>{const r=document.querySelector('#out [data-id="'+CSS.escape(id)+'"]');if(!r){if(++n<20)setTimeout(go,100);return}markCur();const m=matchMedia("(prefers-reduced-motion: reduce)").matches;r.scrollIntoView({block:"center",behavior:m?"auto":"smooth"})};setTimeout(go,350)}
-if(location.hash.length>1)zuLink();
+if(location.hash.length>1||EVS)zuLink();
 addEventListener("hashchange",()=>{if(Date.now()-HPOP<400)return;const id=location.hash.slice(1);if(id&&id!==st.sel){fromHash();render();zuLink()}});
 
 if(EMBED&&!CONS)showBanner();
