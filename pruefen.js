@@ -4121,5 +4121,49 @@ window.PRUEF=[
    "https://www.technoairlines.com/events/vienna/2027-02"
   ],
   "karten": []
+ },
+ {
+  "id": "link-art-farbod-links-ra",
+  "ts": "2027-01-02",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "Farbod – RA-Profil?",
+  "text": "Bei der Suche nach Farbod (DISSONANCE, FLUCC, 09.01.2027) taucht das RA-Profil ra.co/dj/farbod auf; ohne Ausschnitt nicht sicher, dass es der Wiener DJ ist.",
+  "links": [
+   "https://ra.co/dj/farbod",
+   "https://ra.co/events/2614179"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Farbod",
+   "title": "Farbod: RA-Link",
+   "data": {
+    "links.ra": "https://ra.co/dj/farbod"
+   }
+  }
+ },
+ {
+  "id": "link-art-cherches-links-sc",
+  "ts": "2027-01-02",
+  "lauf": "profil-lauf",
+  "typ": "link",
+  "titel": "Cherches – SoundCloud?",
+  "text": "SoundCloud-Profil „CHERCHES“ (nicole-cherches) gefunden; ob es zu Cherches bei PARK IT HERE (PRST, 08.01.2027) gehört, ist nicht belegt.",
+  "links": [
+   "https://soundcloud.com/nicole-cherches",
+   "https://ra.co/dj/cherches"
+  ],
+  "karten": [],
+  "vorschlag": {
+   "kind": "art",
+   "op": "edit",
+   "key": "Cherches",
+   "title": "Cherches: SoundCloud-Link",
+   "data": {
+    "links.sc": "https://soundcloud.com/nicole-cherches"
+   }
+  }
  }
 ];

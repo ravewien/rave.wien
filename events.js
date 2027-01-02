@@ -3033,6 +3033,9 @@ const CI={
   "from": "Wien",
   "src": [
    "https://ra.co/promoters/193999"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "Nine O Nine": {
@@ -6971,6 +6974,9 @@ const CI={
    "https://www.goabase.net/de/party/psytrance-werk/118295",
    "https://www.goabase.net/party/paradise-winter-festival-2027/118070",
    "https://shamanz.online/party/336/paradise-winter-festival-2027"
+  ],
+  "type": [
+   "Promoter"
   ]
  },
  "Nasty Connexion": {
@@ -12939,9 +12945,9 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Farbod": {
-  "noLinks": "2026-11-03",
-  "noImg": "2026-11-03",
-  "infoChk": "2026-11-03",
+  "noLinks": "2027-01-02",
+  "noImg": "2027-01-02",
+  "infoChk": "2027-01-02",
   "spChk": "2026-12-22"
  },
  "Patrick M4SS": {
@@ -13694,9 +13700,9 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Gopnikbarbie": {
-  "noImg": "2026-11-03",
-  "infoChk": "2026-11-03",
-  "noLinks": "2026-11-03",
+  "noImg": "2027-01-02",
+  "infoChk": "2027-01-02",
+  "noLinks": "2027-01-02",
   "spChk": "2027-01-01"
  },
  "Hello Kiffy": {
@@ -13821,7 +13827,7 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Cheddar Boyz": {
-  "noImg": "2026-11-03",
+  "noImg": "2027-01-02",
   "noLinks": "2026-10-31",
   "infoChk": "2026-11-03",
   "links": {
@@ -15784,10 +15790,21 @@ const AR={
   "spChk": "2026-11-15"
  },
  "Tolaris": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
+  "infoChk": "2027-01-02",
+  "noImg": "2027-01-02",
   "noLinks": "2026-11-03",
-  "spChk": "2026-11-21"
+  "spChk": "2026-11-21",
+  "genres": [
+   "Psytrance"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/dj_tolaris"
+  },
+  "setsChecked": "2027-01-02",
+  "src": [
+   "https://soundcloud.com/dj_tolaris",
+   "https://ra.co/events/2415964"
+  ]
  },
  "MC Mars": {
   "bio": {
@@ -17754,9 +17771,9 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Chris Eru": {
-  "noImg": "2026-11-03",
+  "noImg": "2027-01-02",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03",
+  "infoChk": "2027-01-02",
   "spChk": "2026-12-26",
   "links": {
    "ra": "https://ra.co/dj/chriseru"
@@ -18893,10 +18910,27 @@ const AR={
   "infoChk": "2026-11-03"
  },
  "Fullip": {
-  "noImg": "2026-11-03",
+  "noImg": "2027-01-02",
   "noLinks": "2026-11-03",
-  "infoChk": "2026-11-03",
-  "spChk": "2026-11-21"
+  "infoChk": "2027-01-02",
+  "spChk": "2026-11-21",
+  "genres": [
+   "Psytrance"
+  ],
+  "links": {
+   "sc": "https://soundcloud.com/fullip"
+  },
+  "setsChecked": "2027-01-02",
+  "sets": [
+   {
+    "t": "Fullip – Summer Vibes (1000 Likes Mix)",
+    "u": "https://soundcloud.com/fullip/summer-vibes-1000-likes-mix"
+   }
+  ],
+  "src": [
+   "https://soundcloud.com/fullip",
+   "https://ra.co/events/2446899"
+  ]
  },
  "Poison": {
   "noImg": "2026-11-03",
@@ -24991,7 +25025,7 @@ const AR={
    "https://www.viberate.com/artist/tomagan/"
   ],
   "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
+  "noImg": "2027-01-02",
   "setsChecked": "2026-11-03",
   "spChk": "2026-12-13"
  },
@@ -26373,8 +26407,14 @@ const AR={
    "https://soundcloud.com/nina-schuster-2"
   ],
   "infoChk": "2026-11-03",
-  "setsChecked": "2026-11-03",
-  "spChk": "2026-12-24"
+  "setsChecked": "2027-01-02",
+  "spChk": "2026-12-24",
+  "sets": [
+   {
+    "t": "DJ Sprudel b2b Aimé – AMORE SOUND 003",
+    "u": "https://soundcloud.com/amore-vienna/amoresound003"
+   }
+  ]
  },
  "Kim Swim": {
   "img": "https://static.ra.co/images/profiles/square/kimswim.jpg?dateUpdated=1764142220930",
@@ -27729,7 +27769,7 @@ const AR={
    "https://soundcloud.com/mela_leone"
   ],
   "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
+  "noImg": "2027-01-02",
   "spChk": "2026-12-24"
  },
  "Sabu": {
@@ -33281,9 +33321,9 @@ const AR={
   "spChk": "2026-11-27"
  },
  "faz og": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
-  "noLinks": "2026-11-03",
+  "infoChk": "2027-01-02",
+  "noImg": "2027-01-02",
+  "noLinks": "2027-01-02",
   "spChk": "2026-11-27"
  },
  "samuel": {
@@ -34331,10 +34371,16 @@ const AR={
   ]
  },
  "wanek": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
+  "infoChk": "2027-01-02",
+  "noImg": "2027-01-02",
   "noLinks": "2026-11-03",
-  "spChk": "2026-12-24"
+  "spChk": "2026-12-24",
+  "links": {
+   "ra": "https://ra.co/dj/wanek"
+  },
+  "src": [
+   "https://ra.co/dj/wanek"
+  ]
  },
  "Välth": {
   "infoChk": "2026-11-03",
@@ -35395,10 +35441,16 @@ const AR={
   "noLinks": "2026-11-03"
  },
  "Cherches": {
-  "infoChk": "2026-11-03",
-  "noImg": "2026-11-03",
+  "infoChk": "2027-01-02",
+  "noImg": "2027-01-02",
   "noLinks": "2026-11-03",
-  "spChk": "2026-12-15"
+  "spChk": "2026-12-15",
+  "links": {
+   "ra": "https://ra.co/dj/cherches"
+  },
+  "src": [
+   "https://ra.co/dj/cherches"
+  ]
  },
  "LEAH": {
   "infoChk": "2026-11-03",
@@ -64599,6 +64651,15 @@ const AR={
   "spChk": "2026-12-31",
   "genres": [
    "Dub",
+   "Techno"
+  ]
+ },
+ "DJ Marcamillion": {
+  "infoChk": "2027-01-02",
+  "noImg": "2027-01-02",
+  "noLinks": "2027-01-02",
+  "genres": [
+   "Disco",
    "Techno"
   ]
  }
